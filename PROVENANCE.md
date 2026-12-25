@@ -4,7 +4,7 @@
 
 ## How the notes were made
 
-The arguments and text were produced by Claude, an AI model made by Anthropic, under human direction. Gemini, an AI model made by Google, was used as a reviewer from a different model family. AI review is not human peer review.
+The arguments and text were produced by Claude, an AI model made by Anthropic, under the research coordination of Theo7c. Gemini, an AI model made by Google, was used as a reviewer from a different model family. AI review is not human peer review.
 
 ## Random projection products
 
@@ -12,21 +12,21 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 |---|---|---|---|
 | Original proof | Gemini | passed, no gap | - |
 | Passages added in the full manuscript | Gemini | passed, no required repair | - |
-| Wording, citation and related-work edits made afterwards | Claude only | theorem and proofs reported unchanged | **not seen by Gemini** |
+| Wording, citation and related-work edits made afterwards | Claude, then Gemini 4 Neon independent release-diff review | PASS; theorem assumptions and arguments unchanged | targeted diff review, not a new end-to-end proof |
 | Numerical spot-checks of some identities | Claude | consistent | not a proof |
 | Literature search | Claude | no earlier proof found | many neighbouring papers read only in part; Muirhead's book not opened |
 
-This public copy differs from the reviewed draft only in its status line.
+The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
 
 ## Ritz-value sine bound, k = 3
 
 | Check | By | Result | Limit |
 |---|---|---|---|
 | Whole source argument | Gemini | no mathematical gap; five wording clarifications | - |
-| This write-up: added clarifications, connecting text, citations | Claude only | five small wording fixes, applied; no mathematical error found | **not independent; no different model family has read this wording** |
-| Search for earlier work | Claude | no public proof or refutation of k = 3 found | a 2012 dissertation by Peizhen Zhu and several citing works not read |
+| This write-up: added clarifications, connecting text, citations | Claude, then Gemini 4 Neon independent release-diff review | PASS; no mathematical errors or missing caveats | targeted review of first release, not another full proof review |
+| Search for earlier work | Claude | no public proof or refutation of k = 3 found | Zhu 2012 Chapters 6–7 read in part; remaining chapters keyword-searched, several citing works not read |
 
-This public copy differs from the last private draft only in its status and author lines, one sentence about the unread dissertation, and three phrases in section 4.
+The first public copy differs from the last private draft only in its status and author lines, one sentence about the then-unread dissertation, and three phrases in section 4. Its complete released mathematical argument passed an independent Gemini 4 Neon diff review. This revision updates only the Zhu thesis literature paragraph and bibliography; the proof section remains unchanged.
 
 ## Not done for either
 

@@ -6,7 +6,7 @@
 |---|---|
 | Catalogue | [Left to Solve: mo-485413-large-power](https://lefttosolve.com/p/mo-485413-large-power) |
 | Paper proof | [WIP manuscript](proof.md) |
-| Review | AI cross-family review of the core; final wording review pending |
+| Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |
 | Lean formalisation | Not yet verified |

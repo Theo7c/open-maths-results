@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite this repository and credit Theo7c as research coordinator. The proof text is AI-assisted and has not been human peer reviewed."
+title: "Open maths results: AI-assisted research notes"
+authors:
+  - family-names: "Theo7c"
+    alias: "Theo7c"
+repository-code: "https://github.com/Theo7c/open-maths-results"
+url: "https://github.com/Theo7c/open-maths-results"
+date-released: 2026-12-25
+type: software
+abstract: "A work-in-progress collection of AI-assisted mathematical proof notes, coordinated by Theo7c. The cited account is the research coordinator, not a claim of sole mathematical authorship. Novelty is unestablished and the notes have not been formally verified in Lean or independently reviewed by a human mathematician."

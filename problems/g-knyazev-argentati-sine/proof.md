@@ -54,7 +54,7 @@ The literature check behind this section read many of the papers only in part, m
 
 **One invariant subspace.** Argentati, Knyazev, Paige and Panayotov [AKPP08] proved squared-sine bounds with a single spread under conditions on the invariant subspace, and a weaker bound in general. Knyazev and Argentati [KA10, Theorem 2.2] proved (2.4) when the invariant subspace belongs to the k largest (or k smallest) eigenvalues. A preprint of Fang [F] claims (2.4) for every invariant subspace, and notes that the sine bound follows in that case. We have not checked its proof. None of these covers two general subspaces.
 
-**Not yet read.** "Angles between subspaces and the Rayleigh-Ritz method" (2012), a dissertation by Peizhen Zhu, is listed among the works citing [KA10]. It is the likeliest place for further partial cases, so overlap with earlier work cannot be ruled out until it has been read.
+**Zhu dissertation.** Peizhen Zhu's 2012 dissertation [Z] was read in part (Chapters 6 and 7, with keyword searches of the remaining chapters). Theorem 6.4.2 (p. 128) quotes the known bound with a single full spectral spread. Conjectures 6.3.5 (p. 122) and 6.3.11 (p. 124) concern residual-based bounds. We did not find a proof or refutation of the exact k = 3 spread-times-sine case in the parts examined. This does not establish novelty.
 
 ---
 
@@ -545,3 +545,4 @@ Publication details of the journal articles were checked against Crossref record
 - **[MSZ20]** P. Massey, D. Stojanoff, S. Zarate, "Majorization bounds for Ritz values of self-adjoint matrices", SIAM J. Matrix Anal. Appl. 41(2) (2020), 554-572. arXiv 1905.06998.
 - **[MSZ21]** P. Massey, D. Stojanoff, S. Zarate, "Absolute variation of Ritz values, principal angles and spectral spread", SIAM J. Matrix Anal. Appl. 42(4) (2021), 1506-1527. arXiv 2012.09018.
 - **[W]** H. Wielandt, "An extremum property of sums of eigenvalues", Proc. Amer. Math. Soc. 6 (1955), 106-110. DOI 10.1090/S0002-9939-1955-0067842-9.
+- **[Z]** P. Zhu, "Angles between subspaces and the Rayleigh-Ritz method", Ph.D. thesis, University of Colorado Denver, 2012. [Archived thesis](https://web.archive.org/web/20200321151834/http://math.ucdenver.edu/theses/Zhu_PhdThesis.pdf), Chapters 6–7, pp. 122, 124 and 128.

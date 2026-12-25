@@ -29,7 +29,7 @@ Both entries were listed as open, with no verified solution, when checked on 25 
 
 **Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
 
-**Limits.** Nothing is claimed for k >= 4. This is one case of a conjecture of Knyazev and Argentati. A 2012 dissertation that may contain related partial cases has not been read.
+**Limits.** Nothing is claimed for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
 
 ## How to review
 
@@ -37,7 +37,7 @@ Reports of a gap, a counterexample, or earlier literature are all useful. Please
 
 ## Attribution and reuse
 
-You are welcome to read, check and cite these notes; please credit this repository and the works listed in each note's references. **No open licence has been chosen yet**, so no permission to redistribute or adapt is granted beyond what applicable law and the hosting platform's terms already allow.
+Research coordinated by **Theo7c**. Original notes and documentation are available under **CC BY 4.0**, and original code or Lean source under **Apache 2.0**, to the extent we hold the relevant rights. Please preserve attribution and cite the relevant note and version; see [licensing and credit](LICENSE.md) and [CITATION.cff](CITATION.cff). Third-party material retains its own terms.
 
 ## Repository layout
 
