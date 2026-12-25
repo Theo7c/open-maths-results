@@ -28,7 +28,11 @@ The first public copy differs from the last private draft only in its status lin
 
 The first public copy differs from the last private draft only in its status and author lines, one sentence about the then-unread dissertation, and three phrases in section 4. Its complete released mathematical argument passed an independent Gemini 4 Neon diff review. This revision updates only the Zhu thesis literature paragraph and bibliography; the proof section remains unchanged.
 
-## Not done for either
+## Directed 4-cycles, part size 8
+
+See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md) for the separate Gemini and GPT reviews, certificate checks, independent verifier and exact reproduction runs. The 2002 originating paper was read in full; further sources were searched as documented in the [prior-art note](problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md). The result remains a partial computer-assisted proof candidate.
+
+## Not done for any complete result
 
 No human mathematician has checked them. No Lean formalisation. Novelty is unknown.
 

@@ -1,6 +1,6 @@
-# Lean formalisation: feasibility plan (not started)
+# Lean formalisation: feasibility and work in progress
 
-No Lean code exists for either note, and no formalisation job has been run. The difficulty notes below are estimates from paper review, not from trying it. What Mathlib currently provides has not been checked.
+No complete formally verified proof is claimed for any note. Private source drafts and feasibility checks are underway; this public plan is not a proof or a claim that the listed entry has been formally solved.
 
 ## Step 0, before any work: resource and statement check
 
@@ -25,3 +25,7 @@ Suggested order: deterministic criterion (Proposition 3), then the corollary fro
 ## `g-knyazev-argentati-sine` (k = 3 is only part of the listed statement)
 
 A k = 3 formalisation would be a useful check but would **not** satisfy the catalogue entry. Needed: Courant-Fischer and interlacing, majorisation inequalities, inertia additivity, first-order eigenvalue perturbation, a Danskin-type derivative, convex separation, and a long case analysis. Suggested order: the transport and trace lemmas, then m = 1, 2, then the extremiser argument. Effort is likely large.
+
+## `brualdi-shen-directed-four-cycle-decomposition` (part size 8 only)
+
+Formalise the zero-net matching construction, bounded-prefix ordering lemma, signed-permutation invariant and finite certificate checker. Use exact integer arithmetic and a kernel-checkable finite certificate. Any reduced certificate needs its own proof and verification; the paper note uses the original 960-case certificate. This cannot establish the unrestricted catalogue statement.

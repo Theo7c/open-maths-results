@@ -1,0 +1,48 @@
+# Provenance and verification status: K_{8,n}
+
+25 December 2026.
+
+The argument, text, certificate and original checker (`verify/verify.py`) were produced by Claude, an AI model made by Anthropic, under the research coordination of Theo7c. Gemini, an AI model made by Google, reviewed the argument and wrote the separate checker (`verify/independent_checker_v2.py`) from the written statement. GPT, an AI model made by OpenAI, reviewed the argument separately. AI review is not human peer review.
+
+## What was checked
+
+| Check | By | Result | Limit |
+|---|---|---|---|
+| Written argument (sections 1 to 3) | Gemini | no error found | AI review |
+| Written argument, and logic of the original checker | GPT | no error found, no repair needed | AI review; did not rerun the 960 cases, relied on recorded runs; did not audit the separate checker |
+| Structure of the certificate: all 2,268 rows, their row sums, list sizes and the count of 960 cases | GPT, with its own code | as stated in the note | does not test the 960 cases themselves |
+| Claim 3 on the certificate, original checker, as supplied here | Claude | 960 of 960 cases, exit code 0 | written and run by the same model family as the proof |
+| **Run A.** Claim 3 on the certificate, separate checker, version 1 | program by Gemini, run by Claude | 960 of 960 cases, exit code 0 | reads the author's certificate |
+| **Run B.** Lists rebuilt from C_0 alone, separate checker, version 2 | program by Gemini, run by Claude | 960 of 960 cases, exit code 0 | a different version from Run A |
+| **Run C.** Both parts in one run (`--mode all`), using the checker and certificate supplied here | program by Gemini, run by Claude | 960 of 960 on the certificate and 960 of 960 on the rebuilt lists, exit code 0 | same program as Run B, so not a further independent check |
+| Search for earlier work | Claude | see [PRIOR-ART](PRIOR-ART.md) | not exhaustive |
+
+**Run A** also built 22 example decompositions, with n from 0 to 20, and checked them arc by arc. As a control, allowing only the first list as a target made 288 of 320 cases fail, so the checker can report failure.
+
+**Run B** rebuilt lists of sizes 24, 648 and 1596, the same sizes as the certificate. Each rebuilt list equals the certificate's list up to a symmetry. It also checked 7 example decompositions, with n from 0 to 12, arc by arc.
+
+**Run C** repeated the examples and the control above, with the same results.
+
+The logged run of the original checker, and Runs A, B and C, used Python 3.12.3 on one core, without `-O`. The original checker took 21 seconds, Runs A and B under 25 seconds each, and Run C 44 seconds.
+
+## Limits
+
+- Runs A, B and C use one checker, the separate one, in two versions. Only version 2 is supplied here; Run C covers both parts with it.
+- The first attempt at the rebuild, with version 1, stopped with an error. The cause was a fault in the checker, which did not close its working set under all symmetries. Version 2 repairs this. Its opening comment describes the change and mentions version 1, which is not included.
+- Gemini has not seen the output of Runs B and C. GPT read a record of Run B, but has not seen Run C.
+- No human mathematician has checked the note. There is no Lean formalisation. Novelty is unknown.
+
+## Changes from the reviewed draft
+
+The text from the title to the end of section 3 of [proof.md](proof.md) is byte-for-byte the reviewed draft. The status banner is new, and section 4 (how to reproduce) is rewritten for this folder. Section 4 also adds two reading notes suggested in review.
+
+| File | SHA-256 |
+|---|---|
+| reviewed draft | `faff5ff25d53e63ef2b2880a20c362915390abcf6f820ff5bd6ca0c9b283d491` |
+| `certificate_m8.json`, unchanged | `0f3b9ffe493bcdc4fdf90fc52d00c950b35d47b1063ae68e8cc209891697b23b` |
+| `verify/verify.py`, original checker, unchanged | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
+| `verify/independent_checker_v2.py`, separate checker, unchanged | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
+
+## Third-party material
+
+No third-party paper or code is reproduced. Earlier work is cited and summarised in our own words.

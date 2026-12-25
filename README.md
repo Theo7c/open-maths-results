@@ -10,8 +10,9 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 |---|---|---|---|
 | [Random projection products](problems/mo-485413-large-power/README.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | the corollary appears to match the listed statement; not verified in Lean |
 | [Ritz-value sine bound, k = 3](problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: the entry asks for every k |
+| [Directed 4-cycles, part size 8](problems/brualdi-shen-directed-four-cycle-decomposition/README.md) | every Eulerian orientation of K_{8,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**: the entry asks for all m and n |
 
-Both entries were listed as open, with no verified solution, when checked on 25 December 2026. Nothing here has been submitted to that catalogue.
+All three entries were listed as open, with no verified solution, when checked on 25 December 2026. Nothing here has been submitted to that catalogue.
 
 ### 1. Random projection products
 
@@ -30,6 +31,12 @@ Both entries were listed as open, with no verified solution, when checked on 25 
 **Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
 
 **Limits.** Nothing is claimed for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
+
+### 3. Directed 4-cycle decomposition, part size 8
+
+**Claim.** Every Eulerian orientation of K_{8,n}, for even n, admits an arc partition into directed 4-cycles. The proof uses a finite invariant checked in 960 exact cases; the supplied certificate and two checkers make this step reproducible. Gemini and GPT separately reviewed the written argument.
+
+**Limits.** This is a computer-assisted paper candidate for one fixed part size only, not the full Brualdi-Shen conjecture; it has not been human-peer-reviewed or fully formalised in Lean. No earlier proof of the all-even-n size-8 case was found in the sources examined, but novelty remains unestablished. See the [note and prior-art record](problems/brualdi-shen-directed-four-cycle-decomposition/README.md).
 
 ## How to review
 
