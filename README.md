@@ -1,0 +1,44 @@
+# Two AI-assisted mathematics notes (work in progress)
+
+Dated 25 December 2026.
+
+**Read this first.** These are work-in-progress proof notes produced with AI assistance. They have **not** been checked by a human mathematician, **not** peer reviewed and **not** formally verified in Lean. **Novelty is not established** and no priority is claimed. Errors may remain. Independent review is welcome.
+
+## The notes
+
+| Note | Claim | Catalogue ID ([Left to Solve](https://lefttosolve.com)) | Relation to the catalogue entry |
+|---|---|---|---|
+| [Random projection products](proofs/random-projections-dominant-eigenvalue.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | the corollary appears to match the listed statement; not verified in Lean |
+| [Ritz-value sine bound, k = 3](proofs/ritz-values-sine-bound-k3.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: the entry asks for every k |
+
+Both entries were listed as open, with no verified solution, when checked on 25 December 2026. Nothing here has been submitted to that catalogue.
+
+### 1. Random projection products
+
+**Assumptions.** v_1, ..., v_d are independent, uniformly random unit vectors in real d-dimensional space, and A = (I - v_d v_d^T) ... (I - v_1 v_1^T).
+
+**Claim.** With probability 1 - O(d^(-1/4) (log d)^(1/2)), A has a simple real eigenvalue in (0, 1) strictly larger in modulus than every other eigenvalue. Consequently
+
+    lim (d -> infinity) limsup (s -> infinity) Pr( tr(A^s) < ||A^s||_F^2 ) = 0.
+
+**Limits.** The order of the limits matters. The constants are large, so the bound says nothing useful for small d, and the exponent is not claimed to be optimal.
+
+### 2. Ritz-value sine bound, dimension 3
+
+**Assumptions.** A is a d x d Hermitian matrix with d >= 3; X and Y are 3-dimensional subspaces with principal angles theta_1 >= theta_2 >= theta_3; s_j is the j-th largest minus the j-th smallest eigenvalue of A (zero when j > d/2).
+
+**Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
+
+**Limits.** Nothing is claimed for k >= 4. This is one case of a conjecture of Knyazev and Argentati. A 2012 dissertation that may contain related partial cases has not been read.
+
+## How to review
+
+Reports of a gap, a counterexample, or earlier literature are all useful. Please open an issue and quote the section or step.
+
+## Attribution and reuse
+
+You are welcome to read, check and cite these notes; please credit this repository and the works listed in each note's references. **No open licence has been chosen yet**, so no permission to redistribute or adapt is granted beyond what applicable law and the hosting platform's terms already allow.
+
+## Files
+
+[PROVENANCE.md](PROVENANCE.md) (who did and checked what), [LEAN-PLAN.md](LEAN-PLAN.md), [MANIFEST.md](MANIFEST.md) and `SHA256SUMS`.
