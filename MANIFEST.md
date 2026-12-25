@@ -18,14 +18,14 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/README.md` | 2225 | `84cad4252bacc1568cbc9faf5ae0a4763bc9a95cea05919fcebd47a1c658b37a` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/independent_checker_v2.py` | 55740 | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/verify.py` | 2953 | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
-| `problems/g-knyazev-argentati-sine/proof.md` | 56133 | `b74f30358b97f3aa6e3bc49c35b596d972e3084d2056d50801079668df91e332` |
+| `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
 | `problems/g-knyazev-argentati-sine/README.md` | 1044 | `cbf1ae64a0f5553b6a5a76fb70a3208b27b714ac431d53a21a9530bd24019961` |
 | `problems/mo-485413-large-power/proof.md` | 28629 | `8a5d359e86e3e16ef9098e72540d82d9b93abdc08bef0d77589e8b549b8daaf5` |
 | `problems/mo-485413-large-power/README.md` | 815 | `01bd52ae75f708c84d799ba8639d54ab2db4c63b7651fd0a9e980d44d6b9c37d` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 3000 | `0cbbad25ea80fbf703290efff03153067eb455b57f7962747ca4fb9233902ea3` |
+| `PROVENANCE.md` | 3507 | `4fde7aa8c24f1e91126b67ff8705b5634f0c3e4ab26c638cef363e6119401e98` |
 | `README.md` | 4808 | `b4cf76c67d29b308598d129bdaf86ebec586153146faa1483b364ab3cf3a1130` |
 
 ## Original source draft hashes

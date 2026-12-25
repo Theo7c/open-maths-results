@@ -135,7 +135,7 @@ Other degeneracies: equal angles (step 6); zero angle theta_3 = 0 is allowed ins
 
     sum_(i in I) |Delta_i| <= tr(A D),    D = P_(L+) - P_(J L+) - P_(L-) + P_(J L-).        (1)
 
-No relation between L+ and L- is assumed. D has trace 0, is supported on range X + range Y, and has at most m positive and at most m negative eigenvalues (its positive part is dominated by the rank-<=m matrix P_(L+) + P_(J L-), similarly the negative part).
+No relation between L+ and L- is assumed. D has trace 0, is supported on range X + range Y, and has at most m positive and at most m negative eigenvalues (on the kernel of P_(L+) + P_(J L-), whose codimension is at most m, D equals -P_(J L+) - P_(L-) and so is nonpositive; hence D has at most m positive eigenvalues. Exchange the signs for the negative ones).
 
 **Lemma T (trace criterion).** Let tau_1 >= ... >= tau_h >= 0 with 2h <= d. Let D be Hermitian d x d, trace 0, with at most h positive and h negative eigenvalues and lambda_j(D), lambda_j(-D) <= tau_j for j <= h. Then tr(AD) <= sum_(j<=h) s_j tau_j.
 

@@ -26,7 +26,9 @@ The first public copy differs from the last private draft only in its status lin
 | This write-up: added clarifications, connecting text, citations | Claude, then Gemini 4 Neon independent release-diff review | PASS; no mathematical errors or missing caveats | targeted review of first release, not another full proof review |
 | Search for earlier work | Claude | no public proof or refutation of k = 3 found | Zhu 2012 Chapters 6–7 read in part; remaining chapters keyword-searched, several citing works not read |
 
-The first public copy differs from the last private draft only in its status and author lines, one sentence about the then-unread dissertation, and three phrases in section 4. Its complete released mathematical argument passed an independent Gemini 4 Neon diff review. This revision updates only the Zhu thesis literature paragraph and bibliography; the proof section remains unchanged.
+The first public copy differs from the last private draft only in its status and author lines, one sentence about the then-unread dissertation, and three phrases in section 4. Its complete released mathematical argument passed an independent Gemini 4 Neon diff review. The preceding revision updated only the Zhu thesis literature paragraph and bibliography; the proof section was unchanged in that revision.
+
+**Correction (25 December 2026):** GPT 6.3 Astra independently reviewed the k=3 argument and found a false supporting assertion about domination of the positive spectral part in section 3.1. The theorem and later argument stand with the replacement dimension argument: the difference is nonpositive on the kernel of its positive-semidefinite summand, whose codimension is at most m. The authoring master separately checked this repair. This is still not a human or Lean verification.
 
 ## Directed 4-cycles, part size 8
 
