@@ -1,15 +1,15 @@
-# Two AI-assisted mathematics notes (work in progress)
+# Open maths results
 
-Dated 25 December 2026.
+An ongoing catalogue of AI-assisted mathematical research. First notes published 25 December 2026.
 
 **Read this first.** These are work-in-progress proof notes produced with AI assistance. They have **not** been checked by a human mathematician, **not** peer reviewed and **not** formally verified in Lean. **Novelty is not established** and no priority is claimed. Errors may remain. Independent review is welcome.
 
-## The notes
+## Problem catalogue
 
 | Note | Claim | Catalogue ID ([Left to Solve](https://lefttosolve.com)) | Relation to the catalogue entry |
 |---|---|---|---|
-| [Random projection products](proofs/random-projections-dominant-eigenvalue.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | the corollary appears to match the listed statement; not verified in Lean |
-| [Ritz-value sine bound, k = 3](proofs/ritz-values-sine-bound-k3.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: the entry asks for every k |
+| [Random projection products](problems/mo-485413-large-power/README.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | the corollary appears to match the listed statement; not verified in Lean |
+| [Ritz-value sine bound, k = 3](problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: the entry asks for every k |
 
 Both entries were listed as open, with no verified solution, when checked on 25 December 2026. Nothing here has been submitted to that catalogue.
 
@@ -38,6 +38,10 @@ Reports of a gap, a counterexample, or earlier literature are all useful. Please
 ## Attribution and reuse
 
 You are welcome to read, check and cite these notes; please credit this repository and the works listed in each note's references. **No open licence has been chosen yet**, so no permission to redistribute or adapt is granted beyond what applicable law and the hosting platform's terms already allow.
+
+## Repository layout
+
+Each problem lives in `problems/<catalogue-id>/`, with a status README and the current paper proof. Future checked Lean files, review notes, and reproducible certificates can be added inside that problem folder; a paper candidate is never labelled formally verified until it passes the relevant checker. Old proof links redirect to their new location.
 
 ## Files
 
