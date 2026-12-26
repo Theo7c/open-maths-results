@@ -5,14 +5,14 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `.gitattributes` | 8 | `705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da` |
-| `CITATION.cff` | 791 | `50964558526a72732cc45859d9cbb4f9f187851e2e172c440d2f53c1462adac4` |
-| `LEAN-PLAN.md` | 2643 | `223b09ea5cc9d8763a07cdb02579405e9c1be2864a1b05fafccf8561fca885c7` |
+| `CITATION.cff` | 842 | `72a625bbf8e42d1c725104ec427d4a93eabd8c899059e5a08c70758cdc0861ff` |
+| `LEAN-PLAN.md` | 3046 | `4591e29ab3c5fef2105d0a6e701f32f3dfc15a2efa42aa76a0b875f30cc44f15` |
 | `LICENSE.md` | 1438 | `ca268e4e748be487721cf79e2174ce547e87bd8080ccd8557d7afa1c5aaa0c18` |
 | `LICENSES/Apache-2.0.txt` | 10280 | `074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff` |
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 555 | `36a20c2c08888824883a752db021909ab87be4185e908332d0f045046c303845` |
-| `PROVENANCE.md` | 3668 | `4b0fa1a9b6cf22061c9c2f05803d9cb898245ed5e4ec82cb62adb580375da731` |
-| `README.md` | 4960 | `90e60b18ca1415e92e4aaaf862445eaab1fa4858c16c5703b01cf26a39f7051f` |
+| `PROVENANCE.md` | 4219 | `204d0150b368deeb33d88374404d29df0c7d92badb62cc36b976ae72bc887728` |
+| `README.md` | 6011 | `b125c12e3243385b6ca95003a96812074b7f5d17cb8aa63d6cff326d1cc11356` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md` | 3367 | `2ff09ec286118670a88d97bdb4a2e26c26368799fc8f841a2d72428ada991729` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md` | 4774 | `ba78603e59c840806fa66e2886bc7aec2a15d8271d8021bcdf4c32e8423ccf51` |
@@ -36,6 +36,9 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/proof.md` | 5961 | `e6ae754938fff2b28954d03e11d5d366efbc90b2e30e19ecb138b6ced9266f96` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/independent_checker_v2.py` | 55740 | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/verify.py` | 2953 | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
+| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 3113 | `257443606b06765dccdf6f14d995f0d5d5b6c9483fb924ec072ac43b1de23144` |
+| `problems/floating-body-homothety-conjecture/README.md` | 1694 | `b5374e6d50c9edc8bbe5d0557f5831c3bf8489db669e3c496ce032d37f85c556` |
+| `problems/floating-body-homothety-conjecture/proof.md` | 26214 | `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5` |
 | `problems/g-knyazev-argentati-sine/README.md` | 1044 | `cbf1ae64a0f5553b6a5a76fb70a3208b27b714ac431d53a21a9530bd24019961` |
 | `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
 | `problems/mo-485413-large-power/README.md` | 815 | `01bd52ae75f708c84d799ba8639d54ab2db4c63b7651fd0a9e980d44d6b9c37d` |
@@ -50,3 +53,4 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mo-485413-large-power/proof.md` | `f37287c064e2a1960de38bb624fda8af7fd5861d27ec8a2e451f3423270d20ed` |
 | `problems/g-knyazev-argentati-sine/proof.md` | `d194b80c8b508722bed74142f86469451ea19dba4fdd6cab615686676205823b` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/proof.md` | `faff5ff25d53e63ef2b2880a20c362915390abcf6f820ff5bd6ca0c9b283d491` |
+| `problems/floating-body-homothety-conjecture/proof.md` | `509ae69c5513314bfb2f60c31fb3d922f91aa3755376c3918fbe8e6551fa7b41` |

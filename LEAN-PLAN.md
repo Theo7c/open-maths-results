@@ -29,3 +29,7 @@ A k = 3 formalisation would be a useful check but would **not** satisfy the cata
 ## `brualdi-shen-directed-four-cycle-decomposition` (part size 8 only)
 
 Completed for size 8 on 26 December 2026: the zero-net matching construction, bounded-prefix ordering lemma, signed-permutation invariant and finite certificate checker are formally verified. See the [standalone Lean package](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md). Use exact integer arithmetic and a kernel-checkable finite certificate. Any reduced certificate needs its own proof and verification; the paper note uses the original 960-case certificate. This cannot establish the unrestricted catalogue statement.
+
+## `floating-body-homothety-conjecture` (centrally symmetric planar case)
+
+Paper candidate only, independently AI-reviewed. The registry asks for every dimension. Feasibility review should map the planar floating-body definition and regularity prerequisites, cap-area/chord identities, smooth support parametrization and the osculating-form/Sard argument to Mathlib. No verified Lean proof is claimed.

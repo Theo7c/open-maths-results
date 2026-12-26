@@ -1,0 +1,18 @@
+# Floating-body homothety, centrally symmetric plane
+
+**Status:** Partial, AI-reviewed paper-proof candidate for the centrally symmetric planar single-level case. No claim for dimension three or higher, or for nonsymmetric bodies.
+
+**Claim.** Let K be a centrally symmetric planar convex body. If its convex floating body at one cap area strictly between zero and half the area of K is a positive homothet of K, then K is an ellipse. No regularity or extra reflection symmetry is assumed.
+
+| Field | Status |
+|---|---|
+| Catalogue | [Left to Solve: floating-body-homothety-conjecture](https://lefttosolve.com/p/floating-body-homothety-conjecture) |
+| Scope | Partial case n=2 of the [all-dimensional registry statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/floating-body-homothety-conjecture.lean) |
+| Paper proof | [WIP manuscript](proof.md) |
+| Review | Original Gemini audit and separate Lemma 2 check; subsequent independent GPT 6.3 Astra full-manuscript review found no proof gap and requested a correction to the half-area remark, applied before release |
+| Human peer review | Not done |
+| Novelty | Unestablished; no priority claimed |
+| Lean formalisation | Not verified |
+| Upstream proof PR | None by us |
+
+The original Meyer–Reisner article (1991) was checked from indexed full article text; the midpoint and convexity claims match Theorem 3. Earlier work includes affine images of reflection-symmetric bodies and homothety over intervals of cap areas. The proof note explains the difference in scope. See [provenance](PROVENANCE.md) for review limits. The manuscript SHA-256 is `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5`.

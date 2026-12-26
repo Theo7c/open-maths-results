@@ -11,8 +11,9 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 | [Random projection products](problems/mo-485413-large-power/README.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | the corollary appears to match the listed statement; not verified in Lean |
 | [Ritz-value sine bound, k = 3](problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: the entry asks for every k |
 | [Directed 4-cycles, part size 8](problems/brualdi-shen-directed-four-cycle-decomposition/README.md) | every Eulerian orientation of K_{8,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**: the entry asks for all m and n |
+| [Floating-body homothety, symmetric plane](problems/floating-body-homothety-conjecture/README.md) | centrally symmetric planar single-level homothety implies ellipse | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**: the entry asks for all dimensions; not verified in Lean |
 
-All three entries were listed as open, with no verified solution, when checked on 25 December 2026. Nothing here has been submitted to that catalogue.
+The first three entries were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue.
 
 ### 1. Random projection products
 
@@ -37,6 +38,12 @@ All three entries were listed as open, with no verified solution, when checked o
 **Claim.** Every Eulerian orientation of K_{8,n}, for even n, admits an arc partition into directed 4-cycles. The proof uses a finite invariant checked in 960 exact cases; the supplied certificate and two checkers make this step reproducible. Gemini and GPT separately reviewed the written argument.
 
 **Limits.** This is a computer-assisted paper candidate for one fixed part size only, not the full Brualdi-Shen conjecture; the size-8 theorem has been [formally verified in Lean](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md), but it has not been human-peer-reviewed. No earlier proof of the all-even-n size-8 case was found in the sources examined, but novelty remains unestablished. See the [note and prior-art record](problems/brualdi-shen-directed-four-cycle-decomposition/README.md).
+
+### 4. Floating-body homothety, centrally symmetric plane
+
+**Claim.** A centrally symmetric planar convex body homothetic to its floating body at a single positive cap area below half its area is an ellipse. The proof uses chord midpoints, regularity bootstrapping and an osculating-quadratic-form argument.
+
+**Limits.** This covers only the centrally symmetric planar case. It has been independently AI-reviewed, not human-peer-reviewed or verified in Lean. No novelty or priority is claimed. [Read the note and review provenance](problems/floating-body-homothety-conjecture/README.md).
 
 ## How to review
 
