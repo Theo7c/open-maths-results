@@ -1,0 +1,205 @@
+$ lake build
+⚠ [8706/8708] Built OMAStatements.S_g_knyazev_argentati_sine (51s)
+warning: OMAStatements/S_g_knyazev_argentati_sine.lean:51:8: declaration uses `sorry`
+⚠ [8707/8708] Built RitzTopTwo (123s)
+warning: RitzTopTwo.lean:639:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: RitzTopTwo.lean:1298:65: Variable name `htau` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:1299:5: Variable name `htau0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:1418:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_assemble`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1436:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_finrank_map`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1473:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_form_sum`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1540:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_plane`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1785:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_all`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1802:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_empty`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1812:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_transport_cast`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:1821:45: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:2019:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.lkCo_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzTopTwo.lean:2118:68: Variable name `hU2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:9664:45: This simp argument is unused:
+  Matrix.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SI, Matrix.conjTranspose_neg, Matrix.mul_neg, neg_neg, Matrix.mul_smul, Matrix.smul_mul,
+    Matrix.mul_one, Complex.ofReal_neg, neg_smul, smul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzTopTwo.lean:10190:28: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_mul, Matrix.mul_sub, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzTopTwo.lean:10194:28: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.sub_mul, Matrix.mul_add, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzTopTwo.lean:11254:10: Unused tactic linter: `change ρ i * form Yi v - _ ≤ ρ next * (form Yi v - _)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzTopTwo.lean:12902:11: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:12902:13: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:12903:12: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:12903:14: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzTopTwo.lean:13216:8: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (8708 jobs).
+[exit 0]
+
+$ lake env lean Verify.lean
+OMA.S_g_knyazev_argentati_sine.Endpoint.Three.registry_le_two : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ)
+  (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian) (hX : (X.conjTranspose * A * X).IsHermitian)
+  (hY : (Y.conjTranspose * A * Y).IsHermitian)
+  (hM : ((X.conjTranspose * Y).conjTranspose * (X.conjTranspose * Y)).IsHermitian),
+  X.conjTranspose * X = 1 →
+    Y.conjTranspose * Y = 1 →
+      ∀ m ≤ k,
+        m ≤ 2 →
+          OMA.S_g_knyazev_argentati_sine.topSum
+              (List.map
+                (fun i =>
+                  |(OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD i 0 -
+                      (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD i 0|)
+                do
+                let a ← List.finRange k
+                pure ↑a)
+              m ≤
+            ∑ j ∈ Finset.range m,
+              OMA.S_g_knyazev_argentati_sine.spread A hA (j + 1) *
+                (OMA.S_g_knyazev_argentati_sine.sines X Y hM).getD j 0
+OMA.S_g_knyazev_argentati_sine.registry_top_two_restated : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ)
+  (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian) (hX : (X.conjTranspose * A * X).IsHermitian)
+  (hY : (Y.conjTranspose * A * Y).IsHermitian)
+  (hM : ((X.conjTranspose * Y).conjTranspose * (X.conjTranspose * Y)).IsHermitian),
+  X.conjTranspose * X = 1 →
+    Y.conjTranspose * Y = 1 →
+      ∀ m ≤ k,
+        m ≤ 2 →
+          OMA.S_g_knyazev_argentati_sine.topSum
+              (List.map
+                (fun i =>
+                  |(OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD i 0 -
+                      (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD i 0|)
+                do
+                let a ← List.finRange k
+                pure ↑a)
+              m ≤
+            ∑ j ∈ Finset.range m,
+              OMA.S_g_knyazev_argentati_sine.spread A hA (j + 1) *
+                (OMA.S_g_knyazev_argentati_sine.sines X Y hM).getD j 0
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.registry_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.registry_top_two_restated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.registry_iff_all_upTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.registryUpTo_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.S_g_knyazev_argentati_sine.main : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ) (X Y : Matrix (Fin d) (Fin k) ℂ)
+  (hA : A.IsHermitian) (hX : (X.conjTranspose * A * X).IsHermitian) (hY : (Y.conjTranspose * A * Y).IsHermitian)
+  (hM : ((X.conjTranspose * Y).conjTranspose * (X.conjTranspose * Y)).IsHermitian),
+  X.conjTranspose * X = 1 →
+    Y.conjTranspose * Y = 1 →
+      ∀ m ≤ k,
+        OMA.S_g_knyazev_argentati_sine.topSum
+            (List.map
+              (fun i =>
+                |(OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD i 0 -
+                    (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD i 0|)
+              do
+              let a ← List.finRange k
+              pure ↑a)
+            m ≤
+          ∑ j ∈ Finset.range m,
+            OMA.S_g_knyazev_argentati_sine.spread A hA (j + 1) * (OMA.S_g_knyazev_argentati_sine.sines X Y hM).getD j 0
+[exit 0]
