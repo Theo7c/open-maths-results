@@ -20,7 +20,7 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. Its bounds C2 and C3 were afterwards [verified in Lean](problems/mo-485413-large-power/lean-rate/README.md). Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
-**Sharp rate note (26 December 2026):** the separate [sharp rate note](problems/mo-485413-large-power/sharp-rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required no repair. It is not Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
+**Sharp rate note (26 December 2026):** the separate [sharp rate note](problems/mo-485413-large-power/sharp-rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required no repair. Its Theorem 1 and Corollary were afterwards [verified in Lean](problems/mo-485413-large-power/lean-sharp-rate/README.md). Details are in its [provenance page](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
 
 ## Ritz-value sine bound, k = 3
 
@@ -58,7 +58,7 @@ The proof was written by Claude as one section of a longer working manuscript. G
 
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit and its explicit rate, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 2 and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 2 and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

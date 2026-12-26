@@ -19,7 +19,7 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 | [Strong shift equivalence: one trace-4 pair](problems/similar-2x2-implies-sse/README.md) | explicit ten-step certificate for two nonnegative integer matrices | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **one instance only**, exact integer check and AI-reviewed; not a registry proof or Lean-verified |
 | [Discrete Lane–Emden, two solutions](problems/discrete-lane-emden-critical-exponent-zd/README.md) | at least two positive fast-decaying solutions for exponents just below the Sobolev exponent, d >= 3 | [`discrete-lane-emden-critical-exponent-zd`](https://lefttosolve.com/p/discrete-lane-emden-critical-exponent-zd) | **related partial result**, paper-reviewed by AI, not Lean-verified: the entry asks a different question |
 
-Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue. **Update, 26 December:** an independent proof of the random-projection entry by another author, @pankajarm, has since been merged there ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)); we claim no catalogue credit for it.
+Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue. **Update, 26 December:** an independent proof of the random-projection entry by another author, @pankajarm, has since been merged there ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)), followed by another by @mjkang-estrella ([PR 373732](https://github.com/lefttosolve2/open-math-agents/pull/373732)); we claim no catalogue credit for it.
 
 ### 1. Random projection products
 
@@ -37,7 +37,7 @@ Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verif
 
 The bound is below 1, and so says something, only from about d = 10^16.5. No published explicit rate was found, but the search was limited and novelty is not established. See the [rate provenance](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
-**Exact asymptotic order (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** A further [note](problems/mo-485413-large-power/sharp-rate.md) proves that, as d -> infinity,
+**Exact asymptotic order (new, 26 December 2026; [Lean-verified](problems/mo-485413-large-power/lean-sharp-rate/README.md)).** A further [note](problems/mo-485413-large-power/sharp-rate.md) proves that, as d -> infinity,
 
     d * F(d) -> 1/4 - (2/9) sqrt(pi e / 2) erfc(1/sqrt(2)) = 0.10429...
 

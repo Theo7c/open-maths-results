@@ -15,7 +15,7 @@ The package also proves `B301Rate.failProb_limsup_rate_third`: 4200 (1 + log d)^
 ## Limits
 
 - The constants are far from sharp. A probability is at most 1 anyway, so the 1/2 bound says something only from about d = 10^16.5.
-- The exact order 1/d in the [sharp rate note](../sharp-rate.md) is **not** proved in Lean.
+- The exact order 1/d in the [sharp rate note](../sharp-rate.md) is not proved in this package; it has [its own](../lean-sharp-rate/README.md).
 
 ## AI assistance
 

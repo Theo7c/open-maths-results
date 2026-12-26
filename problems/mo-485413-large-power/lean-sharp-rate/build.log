@@ -1,0 +1,107 @@
+# Clean build of all 78 files, 26 December 2026, one at a time, 9 GB memory limit, no swap
+memory.max=9663676416 swap.max=0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+78 sources verified
+OMAStatements/S_mo_485413_large_power.lean exit=0 4s
+B301/ProbLaw.lean exit=0 7s
+B301Angle/Slices.lean exit=0 5s
+B301Angle/Curve.lean exit=0 5s
+B301Angle/Pencil.lean exit=0 4s
+B301Angle/Base.lean exit=0 4s
+B301Angle/Line.lean exit=0 5s
+B301/LargePower.lean exit=0 4s
+B301/Deterministic.lean exit=0 7s
+B301/ProbResolvent.lean exit=0 5s
+B301/ProbGap.lean exit=0 7s
+B301/ProbMoments.lean exit=0 10s
+B301/Final.lean exit=0 6s
+B301Angle/Domin.lean exit=0 4s
+B301Angle/Angle.lean exit=0 5s
+B301Angle/Ties.lean exit=0 4s
+B301Angle/Base2.lean exit=0 5s
+B301Angle/Generic.lean exit=0 4s
+B301Angle/Cover.lean exit=0 4s
+B301Angle/TracePow.lean exit=0 4s
+B301Angle/Weyl.lean exit=0 5s
+B301Angle/Half.lean exit=0 7s
+B301Angle/HalfN.lean exit=0 4s
+B301Angle/Limsup.lean exit=0 4s
+B301Angle/Positive.lean exit=0 4s
+B301Fin/Events.lean exit=0 4s
+B301Fin/Limits.lean exit=0 4s
+B301Sharp/SecularMap.lean exit=0 5s
+B301Sharp/DixonAnderson.lean exit=0 5s
+B301Sharp/RankOne.lean exit=0 4s
+B301Sharp/SquareLaw.lean exit=0 5s
+B301Sharp/DaConst.lean exit=0 5s
+B301Sharp/RowStep.lean exit=0 4s
+B301Sharp/Wishart.lean exit=0 5s
+B301Rate/BlockGauss.lean exit=0 5s
+B301Lim/GaussAvg.lean exit=0 4s
+B301Sharp/Gap.lean exit=0 6s
+B301Lim/Shift.lean exit=0 4s
+B301Lim/Const.lean exit=0 5s
+B301Sharp/OneDim.lean exit=0 5s
+B301Sharp/Laplace.lean exit=0 5s
+B301Sharp/ConstantIntegral.lean exit=0 4s
+B301Lim/Exact.lean exit=0 5s
+B301Lim/Limit.lean exit=0 4s
+B301Fin/Inputs.lean exit=0 3s
+B301Fin/Final.lean exit=0 4s
+B301Rate/NormBound.lean exit=0 5s
+B301Sharp/EigLaw.lean exit=0 4s
+B301Sharp/NormTail.lean exit=0 4s
+B301Sharp/Gap2.lean exit=0 5s
+B301Sharp/GapLaw.lean exit=0 4s
+B301Sharp/HaarStep.lean exit=0 4s
+B301Sharp/Model.lean exit=0 5s
+B301Sharp/GapCriterion.lean exit=0 19s
+B301Sharp/ChaosFour.lean exit=0 4s
+B301Sharp/HaarFour.lean exit=0 9s
+B301Sharp/RFour.lean exit=0 8s
+B301Sharp/BlockTwo.lean exit=0 8s
+B301Sharp/PencilPoly.lean exit=0 4s
+B301Sharp/TwoCluster.lean exit=0 36s
+B301Sharp/Tilde.lean exit=0 5s
+B301Sharp/SumMoments.lean exit=0 4s
+B301Sharp/F3.lean exit=0 5s
+B301Sharp/CharpolyWish.lean exit=0 4s
+B301Sharp/PencilToSets.lean exit=0 4s
+B301Sharp/F4Events.lean exit=0 6s
+B301Sharp/HaarTwo.lean exit=0 8s
+B301Sharp/STwo.lean exit=0 8s
+B301Sharp/F4Exc.lean exit=0 9s
+B301Fin/MainAvg.lean exit=0 3s
+B301Sharp/F4Main.lean exit=0 9s
+B301Sharp/AMoments.lean exit=0 7s
+B301Sharp/ATwo.lean exit=0 48s
+B301Sharp/TraceTwo.lean exit=0 5s
+B301Sharp/VarOne.lean exit=0 5s
+B301Fin/MainTerm.lean exit=0 4s
+B301Sharp/F4Final.lean exit=0 4s
+B301Sharp/SharpLimit.lean exit=0 4s
+sources unchanged
+compiled 78 files in 484s
+no sorryAx in any log
+'B301Sharp.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B301Sharp.sharp_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B301Sharp.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Output of src/OMAStatements/S_mo_485413_large_power.lean
+src/OMAStatements/S_mo_485413_large_power.lean:83:8: warning: declaration uses `sorry`
+peak_kb=6604724
+
+# Output of src/B301Sharp/SharpLimit.lean
+B301Sharp.sharp_limit : Tendsto (fun d => ↑d * (limsup (fun s => failProb d s) atTop).toReal) atTop
+  (𝓝 (1 / 4 - 2 / 9 * √(Real.pi * Real.exp 1 / 2) * B301Sharp.erfc (1 / √2)))
+B301Sharp.two_sided : ∃ c C,
+  0 < c ∧
+    c < C ∧
+      ∀ (d : ℕ),
+        3 ≤ d →
+          c / ↑d ≤ (limsup (fun s => failProb d s) atTop).toReal ∧
+            (limsup (fun s => failProb d s) atTop).toReal ≤ C / ↑d
+'B301Sharp.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B301Sharp.sharp_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B301Sharp.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_kb=6675700
