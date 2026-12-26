@@ -38,7 +38,7 @@ The first public copy differs from the last private draft only in its status and
 
 **One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. Its full-sum case (m = k) was afterwards [verified in Lean](problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md), and so was its corollary for m = 1 and m = 2, [by a different argument](problems/g-knyazev-argentati-sine/lean-top-two/README.md); the rest is not Lean-verified. It does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 
-**Three-changes note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/three-changes.md) was written by Claude and independently reviewed by Gemini 4 Neon, first as a proof note and then as the released text; no repair was required. It is not Lean-verified and does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md).
+**Three-changes note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/three-changes.md) was written by Claude and independently reviewed by Gemini 4 Neon, first as a proof note and then as the released text; no repair was required. The bound it gives for m <= 3 was afterwards [verified in Lean](problems/g-knyazev-argentati-sine/lean-three-changes-k4/README.md) for k <= 4 only. It does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md).
 
 ## Directed 4-cycles, part size 8
 
@@ -62,7 +62,7 @@ The proof was written by Claude as one section of a longer working manuscript. G
 
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 2 and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 2, the Ritz bound for m <= 3 with k <= 4, and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

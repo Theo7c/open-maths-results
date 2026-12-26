@@ -1,0 +1,6 @@
+src/RitzK3/CoreBothA.lean:224:4: warning: Unused tactic linter: `beta_reduce  at d` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzK3/CoreBothA.lean:239:4: warning: Unused tactic linter: `beta_reduce  at d` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

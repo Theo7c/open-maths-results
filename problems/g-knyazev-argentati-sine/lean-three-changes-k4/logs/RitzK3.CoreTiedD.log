@@ -1,0 +1,13 @@
+src/RitzK3/CoreTiedD.lean:143:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+src/RitzK3/CoreTiedD.lean:77:6: warning: Unused tactic linter: `change _ = _ * (_ - _ * _)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzK3/CoreTiedD.lean:246:4: warning: Unused tactic linter: `beta_reduce  at d2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

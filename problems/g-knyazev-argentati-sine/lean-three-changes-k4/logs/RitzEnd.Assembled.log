@@ -1,0 +1,36 @@
+OMA.S_g_knyazev_argentati_sine.Endpoint.ritz_one_sign_change : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ)
+  (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian) (hX : (X.conjTranspose * A * X).IsHermitian)
+  (hY : (Y.conjTranspose * A * Y).IsHermitian)
+  (hM : ((X.conjTranspose * Y).conjTranspose * (X.conjTranspose * Y)).IsHermitian),
+  X.conjTranspose * X = 1 →
+    Y.conjTranspose * Y = 1 →
+      ∀ q ≤ k,
+        ∀ (s : ℝ),
+          s = 1 ∨ s = -1 →
+            (∀ (i : Fin k),
+                ↑i < q →
+                  0 ≤
+                    s *
+                      ((OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD (↑i) 0 -
+                        (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD (↑i) 0)) →
+              (∀ (i : Fin k),
+                  q ≤ ↑i →
+                    s *
+                        ((OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD (↑i) 0 -
+                          (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD (↑i) 0) ≤
+                      0) →
+                OMA.S_g_knyazev_argentati_sine.topSum
+                    (List.map
+                      (fun i =>
+                        |(OMA.S_g_knyazev_argentati_sine.eigs (X.conjTranspose * A * X) hX).getD i 0 -
+                            (OMA.S_g_knyazev_argentati_sine.eigs (Y.conjTranspose * A * Y) hY).getD i 0|)
+                      do
+                      let a ← List.finRange k
+                      pure ↑a)
+                    k ≤
+                  ∑ j ∈ Finset.range k,
+                    OMA.S_g_knyazev_argentati_sine.spread A hA (j + 1) *
+                      (OMA.S_g_knyazev_argentati_sine.sines X Y hM).getD j 0
+'OMA.S_g_knyazev_argentati_sine.Endpoint.ritz_one_sign_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,6 +1,6 @@
 # Lean formalisation: feasibility and work in progress
 
-The random-projection iterated-limsup registry statement, an explicit rate for it and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum Ritz bound for at most one sign change, the Ritz bound for the two largest changes, and the planar floating-body theorem have been formally verified in Lean. Other work remains partial or at the paper level; the plan does not itself establish a proof.
+The random-projection iterated-limsup registry statement, an explicit rate for it and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum Ritz bound for at most one sign change, the Ritz bound for the two largest changes, the Ritz bound for up to three changes with k <= 4, and the planar floating-body theorem have been formally verified in Lean. Other work remains partial or at the paper level; the plan does not itself establish a proof.
 
 ## Step 0, before any work: resource and statement check
 

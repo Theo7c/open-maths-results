@@ -1,0 +1,90 @@
+src/RitzK3/Core.lean:184:50: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:185:50: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:192:13: warning: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_diagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:293:54: warning: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:294:10: warning: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.one_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:294:41: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_mul, coreDiag, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:346:53: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:347:53: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:416:35: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+src/RitzK3/Core.lean:474:50: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:475:50: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:484:31: warning: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, G, F, coreDiag, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/Core.lean:510:19: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [B, F, G, coreDiag, Matrix.mul_diagonal, Matrix.diagonal_mul, Matrix.sub_apply, ha i j hij] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

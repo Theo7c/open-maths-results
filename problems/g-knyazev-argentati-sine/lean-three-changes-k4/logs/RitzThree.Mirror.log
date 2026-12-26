@@ -1,0 +1,5 @@
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.rhs_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.pmm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.mmp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.mpp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.one_switch' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+src/RitzEnd/Forms.lean:293:45: warning: This simp argument is unused:
+  Matrix.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SI, Matrix.conjTranspose_neg, Matrix.mul_neg, neg_neg, Matrix.mul_smul, Matrix.smul_mul,
+    Matrix.mul_one, Complex.ofReal_neg, neg_smul, smul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

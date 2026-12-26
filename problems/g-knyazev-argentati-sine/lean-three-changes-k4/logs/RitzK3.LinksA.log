@@ -1,0 +1,12 @@
+src/RitzK3/LinksA.lean:161:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.lkCo_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/LinksA.lean:267:68: warning: Variable name `hU2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,14 @@
+src/RitzK3/MultipliersC.lean:319:16: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mlFr, hij.symm, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/MultipliersC.lean:322:16: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mlFr, hik.symm, hjk.symm, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
