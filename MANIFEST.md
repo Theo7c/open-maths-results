@@ -37,10 +37,10 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md` | 2940 | `7b56e7f7990dfe9145624ae35f8d19092d35151f158382bb2dc6037deb00cc26` |
 | `problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md` | 3004 | `0f583a5e32fccf1e3e4fe4e2c57bd0d7c481fb8e6da6243e83c68d4e1865ef36` |
 | `problems/discrete-lane-emden-critical-exponent-zd/README.md` | 1861 | `a9afb71c5578571d1906fd5d324f6e25b9319b074ffc9d22689d72170f2fcfa4` |
-| `problems/floating-body-homothety-conjecture/proof.md` | 26214 | `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5` |
-| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 12514 | `7dfb9aa5f38b3b7a8bbd731503892497a112a6b774265513fa75adfba39e7141` |
-| `problems/floating-body-homothety-conjecture/README.md` | 3293 | `7792ea963b752f0d8f71b34860f55f8c05ba1e18311a10d797da0137d41b9688` |
-| `problems/floating-body-homothety-conjecture/symmetric-classes.md` | 30609 | `14b3724d1b7030e4317d6cec4ed772264e8853c33913bf42f05b6e780b2a7687` |
+| `problems/floating-body-homothety-conjecture/proof.md` | 26722 | `e1ce2446e07588fbabcfdd4b6083e06605878041829ab71619367b3f233df7e1` |
+| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 15336 | `9572fef368b5f20213924e36f5fdd519689407160a81e4d52a7ebea8ef7aeb25` |
+| `problems/floating-body-homothety-conjecture/README.md` | 3953 | `b43bdf329aa5a1a90ba527c104e1480fcddf3f5477472b3f372982cb7929cadd` |
+| `problems/floating-body-homothety-conjecture/symmetric-classes.md` | 31770 | `bea5da3e8b99fe7a172a0f53189714f2f66903489b511dfc524132dba5a99073` |
 | `problems/floating-body-homothety-conjecture/symmetric-classes-regularity.md` | 13696 | `cf5d215fc89c185c0d52dac7829d63ebddc99cf4bb2ec8517cf588edcacdebe4` |
 | `problems/floating-body-homothety-conjecture/cube-symmetry.md` | 12445 | `d44440dcdc300f88e4570f62dbcfd6f7223c7b6351f5365febb77c3b95f368bc` |
 | `problems/floating-body-homothety-conjecture/cube-symmetry-certificate/README.md` | 1258 | `4c161e15ab7e3e5ff6dc13ff2b3932c7c37d9a0e7819157d49cebf176f2fa04e` |
@@ -82,7 +82,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/floating-body-homothety-conjecture/lean/OMAStatements/S_floating_body_homothety_conjecture.lean` | 4446 | `49773a0a016e6ee13d091442104c83ae2921670e36ea53f41aabcf59ff57918b` |
 | `problems/floating-body-homothety-conjecture/lean/build.log` | 3907 | `9c5720d8f88f04a7f66de2ff366f5c9a2532c5555b2afc0c0173c31bdc691093` |
 | `problems/floating-body-homothety-conjecture/lean/README.md` | 3673 | `0f7b13848c023438fa7ac5ae9febba5d43e1cfeaa9ecc97138c9683c65d71d5c` |
-| `problems/floating-body-homothety-conjecture/three-dimensional-range.md` | 11437 | `ce782a0d758a4173e81b4b24a73c23efc8343f216b56349a6b4fbd0d8f4a39b0` |
+| `problems/floating-body-homothety-conjecture/three-dimensional-range.md` | 11648 | `b94d7b1c10850e6a4376d09ff14be1b50105975227333e315453965d9d5aa782` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/README.md` | 2182 | `06319e5a2c5f4f9c332729985bc1ed5adcdae244d8b90b67c10b9bd41f82aaff` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/cert.py` | 7371 | `28afc9abb4e465c0971a6af7bdba4609923286c5f4fc111a63fefefd3b7cd7fe` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/runall.sh` | 702 | `0bc71e9e07fc5be3d2071ea1f7eecc888b269f870f23640f8805a5dffb35f97f` |
@@ -117,7 +117,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/volume/taucert.py` | 2808 | `54d573e531e474b2336d1ae2fd32104180d28d6f24e19d563a0677b6d904e343` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/volume/lower.out` | 139 | `60d284b3a57ed305b1b14ecbc9366487418a899415f06fad4ce5ef5dd0d7eb67` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-range-certificate/volume/upper.out` | 138 | `61367ce1c957fdbb783a32754583512982f68dc1a6527ee2323a8d6221eb3668` |
-| `problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md` | 9228 | `31cc69d8400dee154c6ddb1bd11fa6ca3c3040e281b40eaa49b13529211ad10e` |
+| `problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md` | 9439 | `2396644c9e275562d556eb1b097efbd91e89ee9150eb698988dd4a66f95fec75` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-wider-range-certificate/README.md` | 2338 | `35dd7a9ed1504f9117cacc2d72841c56b2d1a9720b7c3b5e7f4c91bb3c38bd36` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-wider-range-certificate/verify_zonal.py` | 4681 | `ffc071665682af9626c29903a65bdd5aeed80c28563e2360e318da50a35587a4` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-wider-range-certificate/check_all.py` | 579 | `22e95ac0da5c4b89970b2b522de261564328894489b2ff42007d093459576e43` |
@@ -542,7 +542,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
 | `PROVENANCE.md` | 10983 | `5b3b54f955ca0a738308935a4ceb4205878696650a201f46e53d3270a45c7a64` |
-| `README.md` | 19165 | `910a94bee24c8694cedb614eed3685ff160af41a7c35f1039ba4674f5837f36c` |
+| `README.md` | 19861 | `0585456d4efbd3bfa38abceabf2ede6bc062bd6ff05b958c2e3f1c2bf553c44f` |
 | `problems/similar-2x2-implies-sse/README.md` | 10781 | `3cda97187acb40c2e764e61386875690dfea2ce5de6799c1dd20847ffb9d6ca4` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |

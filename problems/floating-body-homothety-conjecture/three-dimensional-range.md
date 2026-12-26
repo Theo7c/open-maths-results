@@ -6,6 +6,8 @@
 
 **A [later note](three-dimensional-wider-range.md) widens both ranges.**
 
+*Notice added 26 December 2026, after release: further [earlier public work](PROVENANCE.md#earlier-public-work-found-after-release) on this problem was found. The part we read does not state the result below.*
+
 ## 0. Result
 
 K = -K is a convex body in Rⁿ, |K| its volume, 0 < t < |K|/2, and K_t is the floating body: the intersection of all closed half-spaces whose complements cut a cap of volume t from K. Suppose K_t is homothetic to K for this one t. Then K_t = λK with 0 < λ < 1.

@@ -2,6 +2,8 @@
 
 *Work in progress, 26 December 2026. **Partial, computer-assisted result.** AI-written and **paper-reviewed by AI, not Lean-verified.** No human check, and novelty is not established. See section 6 and the [provenance](PROVENANCE.md#three-dimensional-wider-range-note).*
 
+*Notice added 26 December 2026, after release: further [earlier public work](PROVENANCE.md#earlier-public-work-found-after-release) on this problem was found. The part we read does not state the result below.*
+
 **Summary.** This note widens the ranges of our [first note](three-dimensional-range.md) on bodies K = -K in R³ whose floating body K_t, for one single volume t, is λK. K is an ellipsoid if 0.440 ≤ λ ≤ 0.722, or if t is between 6.3% and 18.59% of the volume of K. For 0.480 ≤ λ ≤ 0.670 there is a second, simpler proof with its own certificate and checking program. The remaining values stay open.
 
 ## 0. Result

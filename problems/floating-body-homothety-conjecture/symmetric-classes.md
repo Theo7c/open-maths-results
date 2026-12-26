@@ -2,6 +2,8 @@
 
 *Work in progress, 26 December 2026. **Partial result.** The homothety conjecture stays open for general convex bodies, and for general centrally symmetric bodies, in dimension 3 and up. AI-written and AI-reviewed. Not checked in Lean, not read by a human expert, no claim of novelty. See section 9.*
 
+*Notice added 26 December 2026, after release: a statement containing Theorem 1 was already public, with a proposed proof, in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>) (by 14 December 2026). See section 2.3 and the [provenance](PROVENANCE.md#earlier-public-work-found-after-release).*
+
 **Summary.** Schütt and Werner asked whether a convex body that is homothetic to one of its floating bodies must be an ellipsoid. This note proves that it must, for one single volume t, in three classes of bodies defined by a symmetry group:
 
 - **Theorem 1:** bodies invariant under a product O(k1) × ... × O(km) of orthogonal groups, for the block sizes listed below;
@@ -58,7 +60,9 @@ A body invariant under O(k) × O(k) on R^k ⊕ R^k is invariant under the diagon
 - [FRSY, Theorem 5.1] treats all smooth origin-symmetric bodies in dimension n ≥ 3 under homothety for **every** t in an interval ending at |K|/2.
 - In the plane, [ANRSY] proves the conjecture for symmetric bodies near the disc and gives non-symmetric counterexamples.
 
-In the sources we checked we found no statement covering Theorem 1, A or B for one arbitrary t. That search was limited and is not evidence of novelty.
+- **[VV]** treats, for n ≥ 3 and one arbitrary t, bodies invariant under O(d1) × ... × O(dq) with at most two of the block sizes less than 3. This contains Theorem 1: in case (i) there are only two blocks, and in case (ii) at most one block has size less than 3. It also contains bodies of revolution. We found it after this note was released, and have read the statement but not checked the proof.
+
+In the sources we checked we found no statement covering Theorem A or B for one arbitrary t. That search was limited, it had missed [VV], and it is not evidence of novelty.
 
 ## 3. Cited inputs
 
@@ -280,6 +284,7 @@ Floating-point tests only; they prove nothing. For Theorem 1, the kernel was eva
 - [St06] A. Stancu, The floating body problem, Bull. London Math. Soc. 38 (2006), 839–846.
 - [St09] A. Stancu, Two volume product inequalities and their applications, Canad. Math. Bull. 52 (2009), 464–472.
 - [SW] C. Schütt, E. Werner, Homothetic floating bodies, Geom. Dedicata 49 (1994), 335–348.
+- [VV] A. Vázquez Velasco, All-scale rigidity for homothetic floating bodies with orthogonal block symmetry, proposed proof, [public repository](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>), December 2026.
 - [WY] E. Werner, D. Ye, On the homothety conjecture, Indiana Univ. Math. J. 60 (2011), 1–20; arXiv:0911.0642.
 
 [SW], [St06] and [St09] are cited as described in [WY] and [St]; their originals were not opened.
