@@ -1,6 +1,6 @@
 # Lean formalisation: feasibility and work in progress
 
-A formally verified proof of the partial size-8 directed-cycle theorem is available; no full unrestricted catalogue solution is claimed. Private source drafts and feasibility checks are underway; this public plan is not a proof or a claim that the listed entry has been formally solved.
+The random-projection iterated-limsup registry statement, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. Other work remains partial or at the paper level; the plan does not itself establish a proof.
 
 ## Step 0, before any work: resource and statement check
 
@@ -13,6 +13,8 @@ Acceptance there, per its contribution rules as read on 25 December 2026: one fi
 
 ## `mo-485413-large-power` (the note appears to match the whole listed statement)
 
+**Completed 26 December 2026:** the exact registry limit statement is independently verified in the [standalone package](problems/mo-485413-large-power/lean/README.md). The original planning notes below are historical; the formalisation takes a simpler route and does not verify the quantitative rate.
+
 Likely heavy dependencies:
 
 - the joint density of the eigenvalues of a real Wishart matrix;
@@ -24,7 +26,7 @@ Suggested order: deterministic criterion (Proposition 3), then the corollary fro
 
 ## `g-knyazev-argentati-sine` (k = 3 is only part of the listed statement)
 
-A k = 3 formalisation would be a useful check but would **not** satisfy the catalogue entry. Needed: Courant-Fischer and interlacing, majorisation inequalities, inertia additivity, first-order eigenvalue perturbation, a Danskin-type derivative, convex separation, and a long case analysis. Suggested order: the transport and trace lemmas, then m = 1, 2, then the extremiser argument. Effort is likely large.
+**Completed 26 December 2026:** the k = 3 specialization has been independently verified in the [standalone Lean package](problems/g-knyazev-argentati-sine/lean/README.md), but does **not** satisfy the unrestricted catalogue entry. The original planning details below are historical. Needed: Courant-Fischer and interlacing, majorisation inequalities, inertia additivity, first-order eigenvalue perturbation, a Danskin-type derivative, convex separation, and a long case analysis. Suggested order: the transport and trace lemmas, then m = 1, 2, then the extremiser argument. Effort is likely large.
 
 ## `brualdi-shen-directed-four-cycle-decomposition` (part size 8 only)
 

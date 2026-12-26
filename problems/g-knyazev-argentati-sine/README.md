@@ -1,6 +1,6 @@
 # Ritz-value sine bound, dimension 3
 
-**Status:** Partial paper-proof candidate: k = 3 of the sine-bound conjecture only. No claim for k >= 4.
+**Status:** Partial Lean-verified result: k = 3 of the sine-bound conjecture only, for every ambient dimension and every m <= 3. No claim for k >= 4.
 
 | Field | Status |
 |---|---|
@@ -9,9 +9,9 @@
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |
-| Lean formalisation | Not yet verified |
+| Lean formalisation | [Complete k = 3 specialization, independently rebuilt](lean/README.md) |
 | Upstream proof PR | None |
 
 First public version: 25 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).
 
-The mathematical proof is unchanged from the first public commit; the literature paragraph and bibliography now document the Zhu dissertation check. Current note SHA-256: `b74f30358b97f3aa6e3bc49c35b596d972e3084d2056d50801079668df91e332`. First release SHA-256: `3095c4f717cc85c492b77fcf03a34f5863712e54b0aa718c41a3ccf23029da99`.
+The paper argument was corrected as documented in the provenance; the original status line is historical. The separate Lean proof verifies the exact k = 3 specialization. The literature paragraph and bibliography document the Zhu dissertation check. Current paper-note SHA-256: a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066. First release SHA-256: `3095c4f717cc85c492b77fcf03a34f5863712e54b0aa718c41a3ccf23029da99`.

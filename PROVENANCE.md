@@ -16,7 +16,7 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 | Numerical spot-checks of some identities | Claude | consistent | not a proof |
 | Literature search | Claude | no earlier proof found | many neighbouring papers read only in part; Muirhead's book not opened |
 
-The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
+**Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; the standalone build independently reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The paper rate is not formally verified. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
 
 ## Ritz-value sine bound, k = 3
 
@@ -28,7 +28,9 @@ The first public copy differs from the last private draft only in its status lin
 
 The first public copy differs from the last private draft only in its status and author lines, one sentence about the then-unread dissertation, and three phrases in section 4. Its complete released mathematical argument passed an independent Gemini 4 Neon diff review. The preceding revision updated only the Zhu thesis literature paragraph and bibliography; the proof section was unchanged in that revision.
 
-**Correction (25 December 2026):** GPT 6.3 Astra independently reviewed the k=3 argument and found a false supporting assertion about domination of the positive spectral part in section 3.1. The theorem and later argument stand with the replacement dimension argument: the difference is nonpositive on the kernel of its positive-semidefinite summand, whose codimension is at most m. The authoring master separately checked this repair. This is still not a human or Lean verification.
+**Correction (25 December 2026):** GPT 6.3 Astra independently reviewed the k=3 argument and found a false supporting assertion about domination of the positive spectral part in section 3.1. The theorem and later argument stand with the replacement dimension argument: the difference is nonpositive on the kernel of its positive-semidefinite summand, whose codimension is at most m. The authoring master separately checked this repair. This correction was a paper review, not human or Lean verification.
+
+**Lean update (26 December 2026):** the exact k = 3 specialization, for all ambient dimensions and all m <= 3, was accepted by Lean. The independent standalone build reproduced it with 8,707 jobs and only the three standard axioms; the original registry definitions were matched by reflexivity. See the [verification package](problems/g-knyazev-argentati-sine/lean/README.md). The unrestricted conjecture is still open.
 
 ## Directed 4-cycles, part size 8
 
@@ -40,7 +42,7 @@ The original Claude proof, a Gemini review and separate Lemma 2 check, and a ful
 
 ## Not done for any complete result
 
-No human mathematician has checked them. Only the partial size-8 directed-cycle theorem has been formally verified in Lean; the other notes remain unformalised. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

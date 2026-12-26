@@ -11,4 +11,4 @@ Third-party works, quotations, citations, and material subject to other rights a
 
 Research coordinated by **Theo7c**; proof generation and checking are AI-assisted as documented in [PROVENANCE.md](PROVENANCE.md). When reusing licensed material, credit the repository and retain appropriate notices under the applicable licence. To cite this research, use [CITATION.cff](CITATION.cff) and include the relevant problem-note link and version/commit. We welcome independent rederivations and formalizations, with appropriate scholarly attribution.
 
-The notes are work in progress, not human-peer-reviewed or Lean-verified. The licences apply only to rights that exist and do not purport to restrict mathematical ideas as such or guarantee priority. They provide no endorsement or warranty.
+The notes are work in progress and not human-peer-reviewed. Only the statements explicitly identified in the verification packages are Lean-verified. The licences apply only to rights that exist and do not purport to restrict mathematical ideas as such or guarantee priority. They provide no endorsement or warranty.

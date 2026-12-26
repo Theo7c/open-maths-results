@@ -8,4 +8,4 @@ repository-code: "https://github.com/Theo7c/open-maths-results"
 url: "https://github.com/Theo7c/open-maths-results"
 date-released: 2026-12-25
 type: software
-abstract: "A work-in-progress collection of AI-assisted mathematical proof notes, coordinated by Theo7c. The cited account is the research coordinator, not a claim of sole mathematical authorship. Novelty is unestablished and only the partial size-8 directed-cycle theorem has been formally verified in Lean, and no note has been independently reviewed by a human mathematician."
+abstract: "A work-in-progress collection of AI-assisted mathematical proof notes, coordinated by Theo7c. The cited account is the research coordinator, not a claim of sole mathematical authorship. Novelty is unestablished and the random-projection registry limit, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. No note has been independently reviewed by a human mathematician."

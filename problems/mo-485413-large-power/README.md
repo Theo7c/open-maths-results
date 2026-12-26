@@ -1,6 +1,6 @@
 # Random projection products
 
-**Status:** Full matching paper-proof candidate (iterated limsup); not formally verified.
+**Status:** Full registry statement (iterated limsup) formally verified in Lean; the quantitative rate in the paper note is not formally verified.
 
 | Field | Status |
 |---|---|
@@ -9,9 +9,9 @@
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |
-| Lean formalisation | Not yet verified |
+| Lean formalisation | [Complete exact registry statement, independently rebuilt](lean/README.md) |
 | Upstream proof PR | None |
 
 First public version: 25 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).
 
-The proof is unchanged from the first public commit; SHA-256: `8a5d359e86e3e16ef9098e72540d82d9b93abdc08bef0d77589e8b549b8daaf5`.
+The paper manuscript is preserved from the first public commit; its original status line is historical. The separate Lean proof verifies the registry limit, not every quantitative assertion in the manuscript. Its paper-proof SHA-256: `8a5d359e86e3e16ef9098e72540d82d9b93abdc08bef0d77589e8b549b8daaf5`.

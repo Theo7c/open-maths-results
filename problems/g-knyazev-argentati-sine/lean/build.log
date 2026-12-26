@@ -1,0 +1,310 @@
+Sat Dec 26 02:33:43 UTC 2026
+⚠ [8706/8707] Built RitzK3Solution (108s)
+warning: RitzK3Solution.lean:789:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: RitzK3Solution.lean:1058:50: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1059:50: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1066:13: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_diagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1167:54: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1168:10: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.one_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1168:41: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal_mul, coreDiag, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1220:53: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1221:53: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1290:35: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzK3Solution.lean:1348:50: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1349:50: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coreDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1358:31: This simp argument is unused:
+  Matrix.diagonal_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [C, G, F, coreDiag, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1384:19: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [B, F, G, coreDiag, Matrix.mul_diagonal, Matrix.diagonal_mul, Matrix.sub_apply, ha i j hij] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1541:49: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oneDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1542:49: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oneDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1575:12: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:1968:4: Unused tactic linter: `change ((D.H - S) * D.M).trace - ((D.K - S) * D.N).trace = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:2106:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: RitzK3Solution.lean:2130:48: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tiedDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:2131:48: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tiedDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:2531:53: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, hij, hk j]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:2590:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: RitzK3Solution.lean:3311:4: Unused tactic linter: `beta_reduce  at d` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:3326:4: Unused tactic linter: `beta_reduce  at d` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:4182:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: RitzK3Solution.lean:4279:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: RitzK3Solution.lean:4572:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: RitzK3Solution.lean:4506:6: Unused tactic linter: `change _ = _ * (_ - _ * _)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:4675:4: Unused tactic linter: `beta_reduce  at d2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:4950:4: Unused tactic linter: `beta_reduce  at d2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:5764:65: Variable name `htau` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzK3Solution.lean:5765:5: Variable name `htau0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzK3Solution.lean:5892:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_assemble`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:5911:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_finrank_map`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:5952:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_form_sum`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6022:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_plane`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6276:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_all`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6294:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_empty`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6304:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_transport_cast`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6314:45: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzK3Solution.lean:6526:0: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.lkCo_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RitzK3Solution.lean:6632:68: Variable name `hU2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzK3Solution.lean:10556:6: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:10560:6: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RitzK3Solution.lean:11460:16: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mlFr, hij.symm, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:11463:16: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mlFr, hik.symm, hjk.symm, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzK3Solution.lean:11875:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RitzK3Solution.lean:12055:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: RitzK3Solution.lean:12493:5: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (8707 jobs).
+Verify.lean:27:8: warning: declaration uses `sorry`
+registry_main_at_three : ∀ (d : ℕ) (A : Matrix (Fin d) (Fin d) ℂ) (X Y : Matrix (Fin d) (Fin 3) ℂ) (hA : A.IsHermitian)
+  (hX : (Xᴴ * A * X).IsHermitian) (hY : (Yᴴ * A * Y).IsHermitian) (hM : ((Xᴴ * Y)ᴴ * (Xᴴ * Y)).IsHermitian),
+  Xᴴ * X = 1 →
+    Yᴴ * Y = 1 →
+      ∀ m ≤ 3,
+        RegOrig.topSum
+            (List.map (fun i => |(RegOrig.eigs (Xᴴ * A * X) hX).getD i 0 - (RegOrig.eigs (Yᴴ * A * Y) hY).getD i 0|) do
+              let a ← List.finRange 3
+              pure ↑a)
+            m ≤
+          ∑ j ∈ Finset.range m, RegOrig.spread A hA (j + 1) * (RegOrig.sines X Y hM).getD j 0
+'OMA.S_g_knyazev_argentati_sine.K3.multipliersExist_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.K3.registryK3_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'registry_main_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sat Dec 26 02:35:43 UTC 2026
