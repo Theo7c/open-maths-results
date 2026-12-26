@@ -2,9 +2,13 @@
 
 26 December 2026. A bounded search for [band-3t-4t.md](band-3t-4t.md), not a novelty finding. t = trace, D = det < 0, p = |D|. Target: similar 2x2 nonnegative integer matrices with 3t < p ≤ 4t (or any band with p > t, for all t) are SSE over Z+.
 
-## Verdict: NOT FOUND (bounded)
+## Verdict: CLAIMED in two recent texts, not verified by us
 
-The search did not see the band, or any all-t result beyond p ≤ 2t, proved anywhere. This is not evidence of novelty. Baker 1987 was not read.
+**Corrected on 26 December 2026.** An earlier version of this page said NOT FOUND, and said of the text by R. Wang that its abstract claims no such implication. That was based on the abstract alone. The full text does claim it, in Corollary 14.5. A second text, note 000181 in Anthropic's crypto-notes, makes a similar claim in Corollary 1.3(b).
+
+If correct, these would contain the band result. We read the statements and the definitions, not the proofs, and we did not build any Lean code. We do not say that either claim is right or wrong. Wang cites note 000181, so these are not independent proofs.
+
+Apart from these two texts, the search did not see the band, or any all-t result beyond p ≤ 2t, proved anywhere. This is not evidence of novelty. Baker 1987 was not read.
 
 ## Sources
 
@@ -17,11 +21,20 @@ The search did not see the band, or any all-t result beyond p ≤ 2t, proved any
 | Works citing Jeandel | OpenAlex query returned only Jeandel itself for 2x2 SSE since 2025. A web search also showed a Zenodo preprint (record 23029823, 29 Sep 2026) on the polynomial Baker pair over Z+[t]; it states that it does not decide any integer case. | No. | Record metadata read. Semantic Scholar citation list was rate-limited (HTTP 429), so the citing list is **incomplete**. |
 | Boyle–Schmieding, "Symbolic dynamics and the stable algebra of matrices", arXiv 2006.01051v3 (2023) | Theorem 1.11.22 is Baker 1983 (nonnegative determinant). Says that even for 2x2 matrices over Z+ it is not known whether SE-Z+ implies SSE-Z+, with significant partial results cited. | No. | PDF searched by keyword (Baker, Choe, 2×2), not read in full. |
 | arXiv listing, abstracts containing "strong shift equivalence", since Jan 2025 (among the 30 newest) | 2611.26288 (C*-correspondences), 2609.11834 (Leavitt path algebras), 2609.03567 (Jeandel), 2504.11342 (Gelfand–Kirillov dimension three). | Only Jeandel is about 2x2 matrices, going by titles. | Titles only, apart from Jeandel. |
-| hexagonmath.org 2612.08351v1, R. Wang, dated 26 Dec 2026 | **Claims** SSE over Z+ is decidable for square matrices of all sizes, with a polynomial-space procedure and a count of strong classes in a shift equivalence class, plus a zero-knowledge protocol. The page labels it "Primarily AI-generated text"; the author says all statements are proved in Lean and that they have checked the main definition and statement. | No. A decision procedure is not a proof that similar matrices in this band are SSE, and the abstract claims no such implication. **Not relied on.** | Abstract page only; PDF, source and Lean code not read or checked. |
+| R. Wang, [hexagonmath.org 2612.08351v1](https://hexagonmath.org/2612.08351v1), dated 26 Dec 2026 | **Claims** SSE over Z+ is decidable for square matrices of all sizes. [Corollary 14.5, page 79](https://hexagonmath.org/pdf/2612.08351v1#page=79) also **claims**: "Shift equivalence implies strong shift equivalence for a primitive two-state matrix and any primitive partner." The site labels the text "Primarily AI-generated"; the author says all statements are proved in Lean. | **Claimed, not verified.** If correct, it would contain the band result (see below). **Not relied on.** | Read: the statements of Corollaries 14.1 and 14.5 and the definitions they use. Not checked: the proofs. The Lean code was neither read nor built. |
+| Anthropic, crypto-notes, note 000181, at commit `a9d52cd5` (22 Dec 2026) | [Corollary 1.3(b)](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000181-shift-conjugacy-decidable/tex/intro.tex) **claims**: "If A is a primitive 2×2 matrix, or has only positive entries, then every primitive matrix shift equivalent to A defines a conjugate shift." By Williams' theorem, conjugate shifts means SSE over Z+. The [Lean theorem](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000181-shift-conjugacy-decidable/lean/ShiftConjugacy/Corollaries.lean) `conjugate_of_two_by_two_or_positive` has a matching statement. The repository calls its contents "rough notes and working ideas". | **Claimed, not verified.** If correct, it would contain the band result (see below). **Not relied on.** | Read: the corollary, the Lean statement and its definitions. A text search of the Lean sources it imports from that repository found no `sorry` and no added axiom. Not checked: the proofs. The Lean code was not built. |
+
+## Why the two claims would cover the band
+
+Both claims are about primitive matrices that are shift equivalent over Z+. Matrices in the band meet both conditions. Here is the elementary implication; it does not establish the broader claims.
+
+- **Primitive.** Let A = [[a,b],[c,d]] have nonnegative integer entries, t = a + d ≥ 1 and p = -det A > 0. Then bc = ad + p > 0, so b and c are positive, and a or d is positive. So every entry of A² is positive.
+- **Shift equivalent.** Let B = C⁻¹AC with C in GL(2,Z). The largest eigenvalue of A is simple and larger in size than the other one, because the eigenvalues have sum t > 0 and product -p < 0. So Aⁿ, divided by the n-th power of that eigenvalue, tends to a positive column vector times a positive row vector. C turns the row vector into a nonzero multiple of the one for B, and C⁻¹ does the same for the column vector, with the same sign because the pairing of the two transformed vectors is the original positive pairing. So for large n, after replacing C by -C if needed, R = AⁿC and S = C⁻¹Aⁿ have only positive entries. They satisfy AR = RB, SA = BS, RS = A²ⁿ and SR = B²ⁿ.
 
 ## Limits
 
 - 5 web searches and 10 page reads (two of them failed: Baker 1987, Semantic Scholar).
 - English, public, indexed sources only. No MathSciNet or zbMATH, no full citing lists for Baker 1983/1987 or Choe–Shin, no theses, no talks.
 - Full texts of Baker 1983, Baker 1987 and Choe–Shin were not read.
-- NOT FOUND means only that this search did not see it.
+- For everything other than the two claims above, "did not see" means only that this search did not see it.
+- The two claims were read after the original search. Neither text was read in full.

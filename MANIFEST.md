@@ -503,7 +503,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/similar-2x2-implies-sse/verify_sse_chain.py` | 4952 | `6b77786af46facd02e87d36e39dbe840d864e37bd50e0b5a58ff971e01aa3fb1` |
 | `problems/similar-2x2-implies-sse/band-3t-4t.md` | 27178 | `d667802bf96f47b0e60114ca4b69f7f423cc26197d71196cdbd71df1a93f4a9c` |
 | `problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md` | 4441 | `33d40217ffe58c0a752082f5250f189ca558bea2115709ab51f7c79e7acda1d5` |
-| `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 4463 | `af641cf40d4a9d73bce54045b177d26329dd532d0f201c8ed56c65ebf735022d` |
+| `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 7609 | `635ac5781c8d959bc843c6509e9b3f0a7312f647cdbe2e26fd88d74343ef8803` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/README.md` | 4075 | `fd341328d16f5faf6bc8690c1e97c2c23bff79f1a5e56d0c421b687d7eb25eee` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census.py` | 22302 | `a2c4af3a7ebc1431af617c62dd647f837c8548354830b43139dfae8854efaef8` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census_cert.json.gz` | 295445 | `97ffb79f33242c8b1688b61d3acaf146c6a130cda7eb821f1590121e15126d47` |
