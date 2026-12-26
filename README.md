@@ -44,7 +44,13 @@ The bound is below 1, and so says something, only from about d = 10^16.5. No pub
 
 and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0 that the proof does not make explicit. The limit gives no numerical bound at a particular d; the explicit rate above does. Novelty is not established. See its [provenance](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
 
-**Limits.** The order of the limits matters. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
+**All powers together (new, 26 December 2026; paper only, reviewed by AI, not Lean-verified).** A further [note](problems/mo-485413-large-power/uniform-power.md) proves that the probability above tends to 0 uniformly over all powers s >= 2:
+
+    sup (s >= 2) Pr( tr(A^s) < ||A^s||_F^2 ) -> 0 as d -> infinity.
+
+It gives no rate. The theorem excludes s = 1; its behavior is not proved in this note. Novelty is not established. See its [provenance](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
+
+**Limits.** The order of the limits matters, except in the last note. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
 
 ### 2. Ritz-value sine bound, dimension 3
 

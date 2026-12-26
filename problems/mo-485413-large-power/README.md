@@ -8,6 +8,7 @@
 | Paper proof | [WIP manuscript](proof.md) |
 | Explicit rate | [Rate note](rate.md): limsup bound of order (1 + log d) d^(-1/2). **[Lean-verified](lean-rate/README.md)** (bounds C2 and C3), paper-reviewed by AI; [provenance](RATE-PROVENANCE.md) |
 | Exact order | [Sharp rate note](sharp-rate.md): d F(d) tends to an explicit constant, and F(d) is of order 1/d. **[Lean-verified](lean-sharp-rate/README.md)** (Theorem 1 and the Corollary), paper-reviewed by AI; [provenance](SHARP-RATE-PROVENANCE.md) |
+| All powers together | [Uniform-in-the-power note](uniform-power.md): the failure probability tends to 0 uniformly over s >= 2. Paper only, reviewed by AI, **not Lean-verified**; [provenance](UNIFORM-POWER-PROVENANCE.md) |
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |

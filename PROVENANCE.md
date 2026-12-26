@@ -22,6 +22,8 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Sharp rate note (26 December 2026):** the separate [sharp rate note](problems/mo-485413-large-power/sharp-rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required no repair. Its Theorem 1 and Corollary were afterwards [verified in Lean](problems/mo-485413-large-power/lean-sharp-rate/README.md). Details are in its [provenance page](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
 
+**Uniform-in-the-power note (26 December 2026):** the separate [note](problems/mo-485413-large-power/uniform-power.md) was written by Claude and independently reviewed by Gemini 4 Neon, which found no mathematical defect. It is not verified in Lean. Details are in its [provenance page](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
+
 ## Ritz-value sine bound, k = 3
 
 | Check | By | Result | Limit |
