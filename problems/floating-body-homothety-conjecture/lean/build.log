@@ -1,0 +1,77 @@
+$ lake build
+⚠ [8706/8708] Built OMAStatements.S_floating_body_homothety_conjecture (3.4s)
+warning: OMAStatements/S_floating_body_homothety_conjecture.lean:62:8: declaration uses `sorry`
+⚠ [8707/8708] Built B303Plane (27s)
+info: B303Plane.lean:363:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link0.centring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:364:0: centring : Centring
+warning: B303Plane.lean:718:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B303Plane.lean:966:4: This simp argument is unused:
+  F.mm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_left, inner_add_right, real_inner_smul_left, real_inner_smul_right, F.vv, F.mv,
+    F.vm] at hfin
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B303Plane.lean:966:16: This simp argument is unused:
+  F.mv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inner_add_left, inner_add_right, real_inner_smul_left, real_inner_smul_right, F.mm, F.vv,
+    F.vm] at hfin
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: B303Plane.lean:1051:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link1.midpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:1052:0: midpoints : Midpoints
+info: B303Plane.lean:1943:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link3.boundaryExists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:1944:0: boundaryExists : BoundaryExists
+info: B303Plane.lean:2158:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link2.cornersExcluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:2159:0: cornersExcluded : CornersExcluded
+info: B303Plane.lean:2708:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link4a.unimodalOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:2709:0: unimodalOpen : UnimodalOpen
+info: B303Plane.lean:2817:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link4b.unimodalLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:2818:0: unimodalLimit : UnimodalLimit
+info: B303Plane.lean:3216:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link4c.squareUnimodal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:3217:0: squareUnimodal : SquareUnimodal
+info: B303Plane.lean:3612:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link4d.goodSegment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:3613:0: goodSegment : GoodSegment
+info: B303Plane.lean:3763:0: 'OMA.S_floating_body_homothety_conjecture.Plane.Link5.conicIsEllipse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: B303Plane.lean:3764:0: conicIsEllipse : ConicIsEllipse
+Build completed successfully (8708 jobs).
+[exit 0]
+
+$ lake env lean -M 8000 Verify.lean
+B303 : ∀ (K : Set (EuclideanSpace ℝ (Fin 2))),
+  Convex ℝ K →
+    IsCompact K →
+      (interior K).Nonempty →
+        (∃ c, ∀ y ∈ K, 2 • c - y ∈ K) →
+          (∃ t, 0 < t ∧ t < volume K / 2 ∧ ∃ lam, 0 < lam ∧ ∃ x, floatingBody K t = (fun y => x + lam • y) '' K) →
+            ∃ f, K = ⇑f '' Metric.closedBall 0 1
+def OMA.S_floating_body_homothety_conjecture.floatingBody : {n : ℕ} →
+  Set (EuclideanSpace ℝ (Fin n)) → ENNReal → Set (EuclideanSpace ℝ (Fin n)) :=
+fun {n} K t =>
+  {x | ∀ (u : EuclideanSpace ℝ (Fin n)), u ≠ 0 → ∀ (a : ℝ), volume (K ∩ {y | a ≤ inner ℝ y u}) ≤ t → inner ℝ x u ≤ a}
+'B303' depends on axioms: [propext, Classical.choice, Quot.sound]
+'registry_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]

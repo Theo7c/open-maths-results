@@ -1,0 +1,469 @@
+$ lake build
+⚠ [8706/8709] Built OMAStatements.S_mo_485413_large_power (3.4s)
+warning: OMAStatements/S_mo_485413_large_power.lean:83:8: declaration uses `sorry`
+⚠ [8707/8709] Built B301RateSolution (60s)
+warning: B301RateSolution.lean:136:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:151:8: This simp argument is unused:
+  Real.rpow_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sq_abs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:1673:18: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:1847:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:1847:6: Unused tactic linter: `fun_prop` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:1911:25: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: B301RateSolution.lean:1943:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2055:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2099:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2170:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2178:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2177:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:2338:33: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:2627:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: B301RateSolution.lean:2987:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:3024:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:3025:14: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:3227:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:3227:6: Unused tactic linter: `exact (PiLp.continuous_apply 2 (fun _ : Fin d => ℝ) i).comp (continuous_apply a)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:3335:38: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:3658:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:3658:8: Unused tactic linter: `exact PiLp.continuous_apply 2 (fun _ : Fin d => ℝ) i` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:4062:47: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:5121:17: This simp argument is unused:
+  hce
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:5109:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:5121:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:5236:23: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:5236:23: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:5272:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:5272:22: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:5408:48: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, D, pfU, Uoff, Matrix.gram_apply, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:5424:32: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, Matrix.gram_apply, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:5440:17: Variable name `hD₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:5511:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:5655:24: This simp argument is unused:
+  Function.update_of_ne hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, flipCol, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:5772:36: This simp argument is unused:
+  Function.update_of_ne hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [colMat, flipCol, p, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:5892:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:5935:31: This simp argument is unused:
+  Function.update_of_ne hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [colMat, flipCol, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:6031:30: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: B301RateSolution.lean:6021:58: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:6133:8: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+warning: B301RateSolution.lean:6137:15: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+warning: B301RateSolution.lean:6144:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: B301RateSolution.lean:6158:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: B301RateSolution.lean:6348:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:6452:13: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:6468:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: B301RateSolution.lean:6475:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: B301RateSolution.lean:6511:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:6629:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:6660:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:6684:8: `Matrix.spectrum_toEuclideanLin` has been deprecated: Use `Matrix.spectrum_toLpLin` instead
+
+Note: The updated constant has a different type:
+  ∀ {𝕜 : Type u_1} [inst : RCLike 𝕜] {n : Type u_2} [inst_1 : Fintype n] {A : Matrix n n 𝕜} [inst_2 : DecidableEq n]
+    (p : ℝ≥0∞), spectrum 𝕜 ((toLpLin p p) A) = spectrum 𝕜 A
+instead of
+  ∀ {𝕜 : Type u_1} [inst : RCLike 𝕜] {n : Type u_2} [inst_1 : Fintype n] {A : Matrix n n 𝕜} [inst_2 : DecidableEq n],
+    spectrum 𝕜 (toEuclideanLin A) = spectrum 𝕜 A
+warning: B301RateSolution.lean:6749:28: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:6749:28: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:6817:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:6851:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:6855:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: B301RateSolution.lean:6840:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B301RateSolution.lean:6817:71: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:6851:66: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:6855:56: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: B301RateSolution.lean:7200:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:7205:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:7204:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:7502:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:7501:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:8249:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:8253:14: `Finset.sum_sq_le_sum_mul_sum_of_sq_eq_mul` has been deprecated: Use `Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {R : Type u_2} [inst : CommSemiring R] [inst_1 : LinearOrder R] [IsStrictOrderedRing R]
+    [ExistsAddOfLE R] (s : Finset ι) {r f g : ι → R},
+    (∀ i ∈ s, 0 ≤ f i) →
+      (∀ i ∈ s, 0 ≤ g i) → (∀ i ∈ s, r i ^ 2 ≤ f i * g i) → (∑ i ∈ s, r i) ^ 2 ≤ (∑ i ∈ s, f i) * ∑ i ∈ s, g i
+instead of
+  ∀ {ι : Type u_1} {R : Type u_2} [inst : CommSemiring R] [inst_1 : LinearOrder R] [IsStrictOrderedRing R]
+    [ExistsAddOfLE R] (s : Finset ι) {r f g : ι → R},
+    (∀ i ∈ s, 0 ≤ f i) →
+      (∀ i ∈ s, 0 ≤ g i) → (∀ i ∈ s, r i ^ 2 = f i * g i) → (∑ i ∈ s, r i) ^ 2 ≤ (∑ i ∈ s, f i) * ∑ i ∈ s, g i
+warning: B301RateSolution.lean:8319:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:9341:26: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:9711:47: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:10218:30: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:10386:75: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:10439:11: `ProbabilityTheory.noAtoms_gaussianReal` has been deprecated: Use `ProbabilityTheory.nullSingletonClass_gaussianReal` instead
+warning: B301RateSolution.lean:10439:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateSolution.lean:10572:15: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:10615:31: Variable name `hZ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hZ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:10615:44: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: B301RateSolution.lean:10735:17: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B301RateSolution.lean:10830:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8708/8709] Built B301RateHalf (15s)
+warning: B301RateHalf.lean:72:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateHalf.lean:73:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateHalf.lean:164:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: B301RateHalf.lean:853:15: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (8709 jobs).
+[exit 0]
+
+$ lake env lean -M 8000 Verify.lean
+B301Rate.failProb_limsup_rate_half : ∀ (d : ℕ),
+  1 ≤ d → limsup (fun s => failProb d s) atTop ≤ ENNReal.ofReal (4700000 * (1 + Real.log ↑d) * ↑d ^ (-(1 / 2)))
+B301Rate.failProb_limsup_rate_third : ∀ (d : ℕ),
+  1 ≤ d → limsup (fun s => failProb d s) atTop ≤ ENNReal.ofReal (4200 * (1 + Real.log ↑d) ^ (2 / 3) * ↑d ^ (-(1 / 3)))
+def OMA.S_mo_485413_large_power.failProb : ℕ → ℕ → ENNReal :=
+fun d s => (law d) {v | (matA v ^ s).trace < ∑ i, ∑ j, (matA v ^ s) i j ^ 2}
+'rate_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B301Rate.failProb_limsup_rate_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]

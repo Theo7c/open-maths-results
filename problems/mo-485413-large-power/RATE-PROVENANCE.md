@@ -2,7 +2,7 @@
 
 26 December 2026. This page covers [rate.md](rate.md) only.
 
-**Status: paper-reviewed by AI, not fully Lean-verified.** No human mathematician has checked it. Novelty is not established.
+**Status: paper-reviewed by AI; bounds C2 and C3 Lean-verified.** No human mathematician has checked it. Novelty is not established.
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -16,4 +16,4 @@
 
 **The five repaired constants.** 1.2533 → 1.2534, 1.4702 → 1.4703, 0.57735 → 0.57736, 0.7351 → 0.7352, 3.296 → 3.2961.
 
-**Lean.** The limit theorem and facts (S1) to (S5) are [verified](lean/README.md). The rate bounds C1, C2 and C3 are not.
+**Lean.** The limit theorem and facts (S1) to (S5) are [verified](lean/README.md). **Update, 26 December 2026:** the final bounds C2 and C3 were afterwards [verified](lean-rate/README.md). C1 is not separately stated in that package. The note itself is unchanged, so its status lines, which say the rate is not verified, predate this.

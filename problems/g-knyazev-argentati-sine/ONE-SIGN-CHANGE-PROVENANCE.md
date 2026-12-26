@@ -12,4 +12,6 @@
 | Citation check of the conjecture and of reference 3 | Edi | Statements quoted accurately | the title of reference 3 was wrong and was corrected afterwards |
 | Search for earlier work | Claude | No full proof, counterexample or earlier source for the case with both signs found. Known or closely related cases are cited in the note | public sources only |
 
+**Lean update (26 December 2026).** The full-sum case (m = k) of Theorem 1 was afterwards [verified in Lean](lean-one-sign-change/README.md). Selected partial sums (m < k), which the note also covers, were not. The note itself is unchanged, so its status line predates this.
+
 **Changes after the review of the full manuscript.** The pairing in fact (F5)(b) is spelled out. A remark explains why spreads beyond half the dimension do not matter. Textbook references were added, reference 3 was corrected, and a paragraph on earlier work for invariant subspaces and for selections of one sign was added. The text now says that the case k = 3 is covered by a separate proof. The status line was rewritten and private working notes were removed. These edits were not part of the review of the full manuscript. No step of the proof was changed.

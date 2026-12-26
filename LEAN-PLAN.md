@@ -1,6 +1,6 @@
 # Lean formalisation: feasibility and work in progress
 
-The random-projection iterated-limsup registry statement, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. Other work remains partial or at the paper level; the plan does not itself establish a proof.
+The random-projection iterated-limsup registry statement and an explicit rate for it, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum Ritz bound for at most one sign change, and the planar floating-body theorem have been formally verified in Lean. Other work remains partial or at the paper level; the plan does not itself establish a proof.
 
 ## Step 0, before any work: resource and statement check
 
@@ -34,4 +34,4 @@ Completed for size 8 on 26 December 2026: the zero-net matching construction, bo
 
 ## `floating-body-homothety-conjecture` (centrally symmetric planar case)
 
-Paper candidate only, independently AI-reviewed. The registry asks for every dimension. Feasibility review should map the planar floating-body definition and regularity prerequisites, cap-area/chord identities, smooth support parametrization and the osculating-form/Sard argument to Mathlib. No verified Lean proof is claimed.
+**Completed 26 December 2026** for the plane: see the [Lean package](problems/floating-body-homothety-conjecture/lean/README.md). The proof avoids derivatives, so the regularity and Sard steps of the paper were not needed. The registry asks for every dimension; dimension 3 and above is not proved.

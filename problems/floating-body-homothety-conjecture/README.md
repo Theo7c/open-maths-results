@@ -1,6 +1,8 @@
 # Floating-body homothety, centrally symmetric plane
 
-**Status:** Partial, AI-reviewed paper-proof candidate for the centrally symmetric planar single-level case. No claim for dimension three or higher, or for nonsymmetric bodies.
+**Status:** Partial result, Lean-verified, for the centrally symmetric planar single-level case. The planar result says nothing about dimension three or higher, or nonsymmetric bodies.
+
+The table and text below are about that planar result. A second, separate paper note covers [three symmetric classes in dimensions 4 and up](symmetric-classes.md): **paper-reviewed by AI, not Lean-verified**, and for non-smooth bodies conditional on a regularity result in a recent preprint. See its [provenance](PROVENANCE.md#symmetric-classes-note).
 
 **Claim.** Let K be a centrally symmetric planar convex body. If its convex floating body at one cap area strictly between zero and half the area of K is a positive homothet of K, then K is an ellipse. No regularity or extra reflection symmetry is assumed.
 
@@ -12,7 +14,7 @@
 | Review | Original Gemini audit and separate Lemma 2 check; subsequent independent GPT 6.3 Astra full-manuscript review found no proof gap and requested a correction to the half-area remark, applied before release |
 | Human peer review | Not done |
 | Novelty | Unestablished; no priority claimed |
-| Lean formalisation | Not verified |
+| Lean formalisation | [The planar theorem, on the registry's own definitions](lean/README.md) |
 | Upstream proof PR | None by us |
 
-The original Meyer–Reisner article (1991) was checked from indexed full article text; the midpoint and convexity claims match Theorem 3. Earlier work includes affine images of reflection-symmetric bodies and homothety over intervals of cap areas. The proof note explains the difference in scope. See [provenance](PROVENANCE.md) for review limits. The manuscript SHA-256 is `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5`.
+The original Meyer–Reisner article (1991) was checked from indexed full article text; the midpoint and convexity claims match Theorem 3. Earlier work includes affine images of reflection-symmetric bodies and homothety over intervals of cap areas. The proof note explains the difference in scope. See [provenance](PROVENANCE.md) for review limits. The manuscript is unchanged, so its status line, which says it is not Lean-verified, is historical; the Lean proof takes a variant route and does not check every line of it. The manuscript SHA-256 is `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5`.

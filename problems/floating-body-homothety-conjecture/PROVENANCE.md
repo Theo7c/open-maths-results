@@ -10,6 +10,8 @@ The authoring model was Claude (Anthropic); research coordinated by Theo7c. Gemi
 
 The four edits are the release-status line, the distinction from the affine reflection-symmetric cases, a precision edit to the introductory unimodality description, and correction of the half-area remark. The latter distinguishes the degenerate unscaled intersection from a separate rescaled limit. No theorem hypotheses or proof steps changed.
 
+**Lean update (26 December 2026):** the planar theorem was afterwards verified in Lean, by a variant of this argument; see the [Lean package](lean/README.md). The review statements above describe the paper manuscript.
+
 ## Literature and scope
 
 - Meyer and Reisner (1991), [DOI 10.1007/BF00181409](https://doi.org/10.1007/BF00181409), pp. 327–337, were read from the indexed original article text, with imperfect OCR. The independent reviewer also checked pp. 333–335: Theorem 3 supports strict convexity, centroid contact and the stated regularity under its hypotheses. Neither the PDF nor an OCR transcription is redistributed here.
@@ -17,4 +19,18 @@ The four edits are the release-status line, the distinction from the affine refl
 - Bounded independent literature screening on 26 December found no equivalent full symmetric-planar arbitrary-single-level result, but does not establish novelty or priority; unindexed submissions or overlooked sources may exist.
 - The public registry statement was checked on 26 December. It is quantified over all dimensions. The repository had no proof at the corresponding path and the two matching PRs were a problem proposal (#334456) and statement-only PR (#346505), not a solution. This does not guarantee that no related contribution exists.
 
-Only the symmetric planar specialization is claimed in this note. No upstream proof submission has been made by us.
+Only the symmetric planar specialization is claimed in the planar note. No upstream proof submission has been made by us.
+
+## Symmetric classes note
+
+26 December 2026. This part covers [symmetric-classes.md](symmetric-classes.md) only. **Paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Proofs | Claude Opus 5.6 (Anthropic), coordinated by Theo7c; text assembled by Claude Sonnet 5.6 | - | - |
+| Review of Theorem 1 | GPT 6.3 Astra (OpenAI) | holds with repairs; all merged | review of the research note |
+| Review of Theorems A and B and the example | Gemini 4 Neon (Google) | pass, no repair | review of the research note; conditional on the cited regularity |
+| Review of the assembled text: merged proof of Theorem 1, sections 2.1 to 2.3, carry-over in section 6 | Gemini 4 Neon | pass | the cited regularity was not audited |
+| Search for earlier work | Claude | no source found that states these theorems; overlaps are listed in section 2 of the note | public web sources only; no journal database; some originals not opened |
+
+**What it depends on.** For bodies that are not already C^2 with positive curvature, the proofs use section 2 of Stancu, [arXiv:2612.31613v1](https://arxiv.org/abs/2612.31613v1), a recent preprint we have not audited. General convex bodies, and general centrally symmetric bodies in dimension 3 and up, stay open.

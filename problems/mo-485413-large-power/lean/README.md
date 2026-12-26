@@ -1,6 +1,6 @@
 # Lean verification: random projection products
 
-The standalone project was independently rebuilt on 26 December 2026 with Lean v4.33.1 and the exact Mathlib revision in the lockfile. The 8,708-job build reused pinned dependency artifacts and freshly built the local statement and proof. The theorem OMA.solution has the exact type of the registered main for mo-485413-large-power (the iterated limsup), and its only axioms are propext, Classical.choice, and Quot.sound. The original registry statement retains its ordinary placeholder sorry; the checked solution does **not** depend on that placeholder or on sorryAx. The quantitative rate in the paper note has not been formally verified.
+The standalone project was independently rebuilt on 26 December 2026 with Lean v4.33.1 and the exact Mathlib revision in the lockfile. The 8,708-job build reused pinned dependency artifacts and freshly built the local statement and proof. The theorem OMA.solution has the exact type of the registered main for mo-485413-large-power (the iterated limsup), and its only axioms are propext, Classical.choice, and Quot.sound. The original registry statement retains its ordinary placeholder sorry; the checked solution does **not** depend on that placeholder or on sorryAx. This package does not contain a rate; an explicit rate is verified in a [separate package](../lean-rate/README.md).
 
 From this folder, with elan installed and enough disk for Mathlib:
 

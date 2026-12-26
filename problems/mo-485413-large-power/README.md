@@ -1,18 +1,18 @@
 # Random projection products
 
-**Status:** Full registry statement (iterated limsup) formally verified in Lean; the quantitative rate in the paper note is not formally verified.
+**Status:** Full registry statement (iterated limsup) formally verified in Lean, and so is an explicit rate of order (1 + log d) d^(-1/2). The exponent-1/4 rate in the first paper note and the exact order 1/d are not formally verified.
 
 | Field | Status |
 |---|---|
 | Catalogue | [Left to Solve: mo-485413-large-power](https://lefttosolve.com/p/mo-485413-large-power) |
 | Paper proof | [WIP manuscript](proof.md) |
-| Explicit rate | [Rate note](rate.md): limsup bound of order (1 + log d) d^(-1/2). **Paper-reviewed by AI, not fully Lean-verified**; [provenance](RATE-PROVENANCE.md) |
+| Explicit rate | [Rate note](rate.md): limsup bound of order (1 + log d) d^(-1/2). **[Lean-verified](lean-rate/README.md)** (bounds C2 and C3), paper-reviewed by AI; [provenance](RATE-PROVENANCE.md) |
 | Exact order | [Sharp rate note](sharp-rate.md): d F(d) tends to an explicit constant, and F(d) is of order 1/d. **Paper-reviewed by AI, not Lean-verified**; [provenance](SHARP-RATE-PROVENANCE.md) |
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |
 | Lean formalisation | [Complete exact registry statement, independently rebuilt](lean/README.md) |
-| Upstream proof PR | None |
+| Upstream proof PR | None by us. An independent proof by another author, @pankajarm, is in the registry ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)) |
 
 First public version: 25 December 2026. Rate notes added: 26 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).
 

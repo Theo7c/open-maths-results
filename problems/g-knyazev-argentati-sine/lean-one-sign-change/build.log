@@ -1,0 +1,92 @@
+$ lake build
+⚠ [8706/8708] Built OMAStatements.S_g_knyazev_argentati_sine (24s)
+warning: OMAStatements/S_g_knyazev_argentati_sine.lean:51:8: declaration uses `sorry`
+⚠ [8707/8708] Built RitzOneSignChange (32s)
+warning: RitzOneSignChange.lean:606:76: Variable name `hU2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RitzOneSignChange.lean:1577:45: This simp argument is unused:
+  Matrix.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [SI, Matrix.conjTranspose_neg, Matrix.mul_neg, neg_neg, Matrix.mul_smul, Matrix.smul_mul,
+    Matrix.mul_one, Complex.ofReal_neg, neg_smul, smul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzOneSignChange.lean:2064:28: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_mul, Matrix.mul_sub, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzOneSignChange.lean:2068:28: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.sub_mul, Matrix.mul_add, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: RitzOneSignChange.lean:3089:10: Unused tactic linter: `change ρ i * form Yi v - _ ≤ ρ next * (form Yi v - _)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (8708 jobs).
+[exit 0]
+
+$ lake env lean -M 8000 Verify.lean
+ritz_one_sign_change : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ) (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian)
+  (hX : (Xᴴ * A * X).IsHermitian) (hY : (Yᴴ * A * Y).IsHermitian) (hM : ((Xᴴ * Y)ᴴ * (Xᴴ * Y)).IsHermitian),
+  Xᴴ * X = 1 →
+    Yᴴ * Y = 1 →
+      ∀ q ≤ k,
+        ∀ (s : ℝ),
+          s = 1 ∨ s = -1 →
+            (∀ (i : Fin k),
+                ↑i < q → 0 ≤ s * ((eigs (Xᴴ * A * X) hX).getD (↑i) 0 - (eigs (Yᴴ * A * Y) hY).getD (↑i) 0)) →
+              (∀ (i : Fin k),
+                  q ≤ ↑i → s * ((eigs (Xᴴ * A * X) hX).getD (↑i) 0 - (eigs (Yᴴ * A * Y) hY).getD (↑i) 0) ≤ 0) →
+                topSum
+                    (List.map (fun i => |(eigs (Xᴴ * A * X) hX).getD i 0 - (eigs (Yᴴ * A * Y) hY).getD i 0|) do
+                      let a ← List.finRange k
+                      pure ↑a)
+                    k ≤
+                  ∑ j ∈ Finset.range k, spread A hA (j + 1) * (sines X Y hM).getD j 0
+full_sum_one_sign_change : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ) (X Y : Matrix (Fin d) (Fin k) ℂ)
+  (hA : A.IsHermitian) (hX : (Xᴴ * A * X).IsHermitian) (hY : (Yᴴ * A * Y).IsHermitian)
+  (hM : ((Xᴴ * Y)ᴴ * (Xᴴ * Y)).IsHermitian),
+  Xᴴ * X = 1 →
+    Yᴴ * Y = 1 →
+      ∀ q ≤ k,
+        ∀ (s : ℝ),
+          s = 1 ∨ s = -1 →
+            (∀ (i : Fin k),
+                ↑i < q → 0 ≤ s * ((eigs (Xᴴ * A * X) hX).getD (↑i) 0 - (eigs (Yᴴ * A * Y) hY).getD (↑i) 0)) →
+              (∀ (i : Fin k),
+                  q ≤ ↑i → s * ((eigs (Xᴴ * A * X) hX).getD (↑i) 0 - (eigs (Yᴴ * A * Y) hY).getD (↑i) 0) ≤ 0) →
+                topSum
+                    (List.map (fun i => |(eigs (Xᴴ * A * X) hX).getD i 0 - (eigs (Yᴴ * A * Y) hY).getD i 0|) do
+                      let a ← List.finRange k
+                      pure ↑a)
+                    k ≤
+                  ∑ j ∈ Finset.range k, spread A hA (j + 1) * (sines X Y hM).getD j 0
+'OMA.R_g_knyazev_argentati_sine_R1.Endpoint.ritz_one_sign_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'full_sum_one_sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+main : ∀ (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ) (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian)
+  (hX : (Xᴴ * A * X).IsHermitian) (hY : (Yᴴ * A * Y).IsHermitian) (hM : ((Xᴴ * Y)ᴴ * (Xᴴ * Y)).IsHermitian),
+  Xᴴ * X = 1 →
+    Yᴴ * Y = 1 →
+      ∀ m ≤ k,
+        topSum
+            (List.map (fun i => |(eigs (Xᴴ * A * X) hX).getD i 0 - (eigs (Yᴴ * A * Y) hY).getD i 0|) do
+              let a ← List.finRange k
+              pure ↑a)
+            m ≤
+          ∑ j ∈ Finset.range m, spread A hA (j + 1) * (sines X Y hM).getD j 0
+[exit 0]

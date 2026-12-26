@@ -16,9 +16,9 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 | Numerical spot-checks of some identities | Claude | consistent | not a proof |
 | Literature search | Claude | no earlier proof found | many neighbouring papers read only in part; Muirhead's book not opened |
 
-**Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; the standalone build independently reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The paper rate is not formally verified. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
+**Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; the standalone build independently reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The exponent 1/4 rate in the original limit note is not formally verified; the separate explicit-rate package verifies the 1/2 and 1/3 bounds. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
 
-**Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. It is not fully Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
+**Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. Its bounds C2 and C3 were afterwards [verified in Lean](problems/mo-485413-large-power/lean-rate/README.md). Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
 **Sharp rate note (26 December 2026):** the separate [sharp rate note](problems/mo-485413-large-power/sharp-rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required no repair. It is not Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
 
@@ -36,7 +36,7 @@ The first public copy differs from the last private draft only in its status and
 
 **Lean update (26 December 2026):** the exact k = 3 specialization, for all ambient dimensions and all m <= 3, was accepted by Lean. The independent standalone build reproduced it with 8,707 jobs and only the three standard axioms; the original registry definitions were matched by reflexivity. See the [verification package](problems/g-knyazev-argentati-sine/lean/README.md). The unrestricted conjecture is still open.
 
-**One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. It is not Lean-verified and does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
+**One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. Its full-sum case (m = k) was afterwards [verified in Lean](problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md); the rest is not Lean-verified. It does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 
 ## Directed 4-cycles, part size 8
 
@@ -44,7 +44,7 @@ See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-
 
 ## Floating-body homothety, centrally symmetric plane
 
-The original Claude proof, a Gemini review and separate Lemma 2 check, and a full independent GPT 6.3 Astra manuscript review are documented in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md). Meyer–Reisner (1991) was checked from the full indexed article text. The final non-proof endpoint remark was corrected before release; no proof steps changed. This is a partial paper result, not Lean-verified, not human-peer-reviewed and not established as novel.
+The original Claude proof, a Gemini review and separate Lemma 2 check, and a full independent GPT 6.3 Astra manuscript review are documented in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md). Meyer–Reisner (1991) was checked from the full indexed article text. The final non-proof endpoint remark was corrected before release; no proof steps changed. The theorem was afterwards [verified in Lean](problems/floating-body-homothety-conjecture/lean/README.md). This is a partial result, not human-peer-reviewed and not established as novel.
 
 ## Strong shift equivalence: one trace-4 pair
 
@@ -52,7 +52,7 @@ See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for
 
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit and its explicit rate, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 
