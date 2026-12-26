@@ -12,6 +12,7 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 | [Ritz-value sine bound, k = 3](problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**, [Lean-verified](problems/g-knyazev-argentati-sine/lean/README.md): the entry asks for every k |
 | [Directed 4-cycles, part size 8](problems/brualdi-shen-directed-four-cycle-decomposition/README.md) | every Eulerian orientation of K_{8,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**: the entry asks for all m and n |
 | [Floating-body homothety, symmetric plane](problems/floating-body-homothety-conjecture/README.md) | centrally symmetric planar single-level homothety implies ellipse | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**: the entry asks for all dimensions; not verified in Lean |
+| [Strong shift equivalence: one trace-4 pair](problems/similar-2x2-implies-sse/README.md) | explicit ten-step certificate for two nonnegative integer matrices | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **one instance only**, exact integer check and AI-reviewed; not a registry proof or Lean-verified |
 
 The first three entries were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue.
 
@@ -58,6 +59,12 @@ and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0
 **Claim.** A centrally symmetric planar convex body homothetic to its floating body at a single positive cap area below half its area is an ellipse. The proof uses chord midpoints, regularity bootstrapping and an osculating-quadratic-form argument.
 
 **Limits.** This covers only the centrally symmetric planar case. It has been independently AI-reviewed, not human-peer-reviewed or verified in Lean. No novelty or priority is claimed. [Read the note and review provenance](problems/floating-body-homothety-conjecture/README.md).
+
+### 5. Strong shift equivalence: one trace-4 pair
+
+**Claim.** The two matrices `[[1,2],[7,3]]` and `[[2,3],[5,2]]` are strong shift equivalent over the nonnegative integers. The [certificate](problems/similar-2x2-implies-sse/README.md) gives ten elementary factorisation steps, independently checked with exact integer arithmetic and reviewed by Gemini.
+
+**Limits.** One pair only, not a general SSE result or a proof of a registry entry. The exact pair appeared as an unsolved question in the 2000 Copenhagen project; a later database is unavailable, so novelty is not established. Not human-peer-reviewed or Lean-verified.
 
 ## How to review
 

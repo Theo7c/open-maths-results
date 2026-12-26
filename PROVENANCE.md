@@ -44,6 +44,10 @@ See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-
 
 The original Claude proof, a Gemini review and separate Lemma 2 check, and a full independent GPT 6.3 Astra manuscript review are documented in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md). Meyer–Reisner (1991) was checked from the full indexed article text. The final non-proof endpoint remark was corrected before release; no proof steps changed. This is a partial paper result, not Lean-verified, not human-peer-reviewed and not established as novel.
 
+## Strong shift equivalence: one trace-4 pair
+
+See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for the Claude certificate, independent exact replay by Edi, Gemini review and prior-art limitations. The certificate is not Lean-verified and no novelty or priority is claimed.
+
 ## Not done for any complete result
 
 No human mathematician has checked them. The random-projection registry limit, the partial size-8 directed-cycle theorem and the k = 3 Ritz sine bound have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.

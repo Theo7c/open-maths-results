@@ -62,8 +62,12 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 5823 | `9815c479eff2a41ea97d6351c31f3a7add3c74747142c991b7694a7afd903ddf` |
-| `README.md` | 7661 | `6dbe15bf7651a8874252d54a52d9411573b56a1b373364866f5d63f51e86383c` |
+| `PROVENANCE.md` | 6126 | `8ac761164c9b167e1232fd225178f23a31e355013b71b33fbdd1b7342d58f680` |
+| `README.md` | 8630 | `74dd300e16e0becc9068af89f6968cf4f426b4a93609856638ad8f8485d043fa` |
+| `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
+| `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
+| `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
+| `problems/similar-2x2-implies-sse/verify_sse_chain.py` | 4952 | `6b77786af46facd02e87d36e39dbe840d864e37bd50e0b5a58ff971e01aa3fb1` |
 
 ## Original source draft hashes
 
