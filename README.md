@@ -25,7 +25,13 @@ The first three entries were listed as open, with no verified solution, when che
 
 **Verification.** The iterated-limsup conclusion, which matches the full registry statement, is independently [verified in Lean](problems/mo-485413-large-power/lean/README.md). The stronger rate assertion in the paper note is not formally verified.
 
-**Limits.** The order of the limits matters. The constants are large, so the bound says nothing useful for small d, and the exponent is not claimed to be optimal.
+**Explicit rate (new, 26 December 2026; paper-reviewed by AI, not fully Lean-verified).** Write F(d) for the limsup over s of the probability above. A separate [rate note](problems/mo-485413-large-power/rate.md) proves, for every d >= 1,
+
+    F(d) <= 4.7 * 10^6 * (1 + log d) * d^(-1/2).
+
+The bound is below 1, and so says something, only from about d = 10^16.5. No published explicit rate was found, but the search was limited and novelty is not established. See the [rate provenance](problems/mo-485413-large-power/RATE-PROVENANCE.md).
+
+**Limits.** The order of the limits matters. The constants are large, so the bounds say nothing useful for small d, and neither exponent is claimed to be optimal.
 
 ### 2. Ritz-value sine bound, dimension 3
 

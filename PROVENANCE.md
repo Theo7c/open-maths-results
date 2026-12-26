@@ -18,6 +18,8 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; the standalone build independently reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The paper rate is not formally verified. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
 
+**Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. It is not fully Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
+
 ## Ritz-value sine bound, k = 3
 
 | Check | By | Result | Limit |
