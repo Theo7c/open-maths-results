@@ -30,7 +30,9 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 | Proofs | Claude Opus 5.6 (Anthropic), coordinated by Theo7c; text assembled by Claude Sonnet 5.6 | - | - |
 | Review of Theorem 1 | GPT 6.3 Astra (OpenAI) | holds with repairs; all merged | review of the research note |
 | Review of Theorems A and B and the example | Gemini 4 Neon (Google) | pass, no repair | review of the research note; conditional on the cited regularity |
-| Review of the assembled text: merged proof of Theorem 1, sections 2.1 to 2.3, carry-over in section 6 | Gemini 4 Neon | pass | the cited regularity was not audited |
+| Review of the assembled text: merged proof of Theorem 1, sections 2.1 to 2.3, carry-over in section 6 | Gemini 4 Neon | pass | the regularity, then cited from a preprint, was not audited |
+| Proof of the regularity ([companion note](symmetric-classes-regularity.md)) | Claude Opus 5.6 (Anthropic) | - | follows section 2 of Stancu's preprint |
+| Independent review of that proof, and of its fit with sections 3 to 6 | Gemini 4 Neon | pass, no repair | the header, references and changed wording were edited afterwards; no step of the proof was |
 | Search for earlier work | Claude | no source found that states these theorems; overlaps are listed in section 2 of the note | public web sources only; no journal database; some originals not opened |
 
-**What it depends on.** For bodies that are not already C^2 with positive curvature, the proofs use section 2 of Stancu, [arXiv:2612.31613v1](https://arxiv.org/abs/2612.31613v1), a recent preprint we have not audited. General convex bodies, and general centrally symmetric bodies in dimension 3 and up, stay open.
+**What it depends on.** The regularity needed is proved in the [companion note](symmetric-classes-regularity.md) from textbook facts. Its line of proof follows section 2 of Stancu, [arXiv:2612.31613v1](https://arxiv.org/abs/2612.31613v1); an earlier version of the note relied on that preprint. General convex bodies, and general centrally symmetric bodies in dimension 3 and up, stay open.

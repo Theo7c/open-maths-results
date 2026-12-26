@@ -8,7 +8,7 @@
 - **Theorem A:** bodies in the space of real k × 2 matrices invariant under left multiplication by O(k), k ≥ 2;
 - **Theorem B:** bodies in the space of complex k × 2 matrices invariant under left multiplication by U(k), k ≥ 2.
 
-No smoothness or closeness to a ball is assumed. For bodies that are not already C² with positive curvature, the proofs rest on the regularity result in section 2 of a recent preprint of A. Stancu [St], which we have not audited.
+No smoothness or closeness to a ball is assumed. The regularity the proofs need (∂K is C² with positive curvature) is proved in a [companion note](symmetric-classes-regularity.md), following section 2 of a recent preprint of A. Stancu [St].
 
 ## 1. Statements
 
@@ -62,17 +62,17 @@ In the sources we checked we found no statement covering Theorem 1, A or B for o
 
 ## 3. Cited inputs
 
-**[MR] Meyer and Reisner, Theorem 3(a), (b), (d)** (pp. 334–335). Let K be a centrally symmetric convex body in R^n and let t lie strictly between 0 and |K|/2. Then K_t is strictly convex, and each hyperplane cutting volume t from K supports K_t at the centroid of its section of K. *Used for:* the centroid identity (1) below, in all three theorems.
+**[MR] Meyer and Reisner, Theorem 3(a), (b), (d)** (pp. 334–335). Let K be a centrally symmetric convex body in R^n and let t lie strictly between 0 and |K|/2. Then K_t is strictly convex, and each hyperplane cutting volume t from K supports K_t at the centroid of its section of K. *Used for:* the centroid identity (1) below, in all three theorems. For bodies with K_t = λK, what is needed is also proved in the [companion note](symmetric-classes-regularity.md).
 
-**[St] Stancu, arXiv 2612.31613v1, section 2** (2.1–2.3). *Hypotheses, as stated there:* K = −K, 0 < t < |K|/2, any dimension n, and **no** assumption that K is a body of revolution; in 2.3, K_t = λK for one such t. *Conclusion:* ∂K is C^∞ with everywhere positive Gauss curvature. *Used for:* this regularity only. It is a preprint dated 18 December 2026, not yet refereed. We checked its hypotheses and conclusion; we did not audit its proof.
+**[St] Stancu, arXiv 2612.31613v1, section 2** (2.1–2.3). *Hypotheses, as stated there:* K = −K, 0 < t < |K|/2, any dimension n, and **no** assumption that K is a body of revolution; in 2.3, K_t = λK for one such t. *Conclusion:* ∂K is C^∞ with everywhere positive Gauss curvature. *Used for:* the line of proof of this regularity. It is a preprint dated 18 December 2026, not yet refereed. The theorems here do not depend on it: the part needed, that ∂K is C² with positive curvature, is Theorem R of the [companion note](symmetric-classes-regularity.md), proved there from textbook facts in every dimension n ≥ 2.
 
-**What holds without the preprint.** If K is assumed to be C² with positive Gauss curvature, Theorems 1, A and B follow from [MR, Theorem 3] and the arguments below. The Example and the Proposition of 2.1 use neither input.
+**What depends on what.** Theorems 1, A and B follow from Theorem R of the [companion note](symmetric-classes-regularity.md) and the arguments below. The Example and the Proposition of 2.1 do not use it.
 
 Otherwise the note uses standard facts: the divergence theorem, Haar measure on compact groups, the singular value decomposition, and the trace inequality |tr B| ≤ (sum of the singular values of B).
 
 ## 4. Common set-up
 
-Let K = −K with K_t = λK, 0 < λ < 1. By [St, section 2] (or by assumption) ∂K is at least C² with positive curvature. Let h be the support function, N(x) the outer unit normal at x in ∂K, and A(x) the (n−1)-volume of the section of K by the cutting hyperplane with normal N(x). By [MR] and homothety that hyperplane has height λh(N(x)), and
+Let K = −K with K_t = λK, 0 < λ < 1. By Theorem R of the [companion note](symmetric-classes-regularity.md), which follows [St, section 2], ∂K is C² with positive curvature. Let h be the support function, N(x) the outer unit normal at x in ∂K, and A(x) the (n−1)-volume of the section of K by the cutting hyperplane with normal N(x). By [MR] (or Theorem R(a)) and homothety that hyperplane has height λh(N(x)), and
 
     (1)   the centroid of its section is λx.
 
@@ -264,7 +264,7 @@ Floating-point tests only; they prove nothing. For Theorem 1, the kernel was eva
 
 - **Partial result.** The conjecture stays open for general convex bodies, including general centrally symmetric ones, in every dimension n ≥ 3.
 - **Authorship.** AI-assisted work. The proofs were written by Claude Opus 5.6 (Anthropic). This text was assembled from those research notes by Claude Sonnet 5.6 (Anthropic).
-- **Review.** Theorem 1 was reviewed by GPT 6.3 Astra (OpenAI), with the verdict "holds with repairs"; the repairs are merged here. Theorems A and B and the Example were reviewed by Gemini 4 Neon (Google) and passed, conditional on the cited regularity. Those were reviews of the research notes. Gemini 4 Neon then reviewed this assembled text: the merged proof of Theorem 1, the Proposition in 2.1 and the remarks in 2.2 and 2.3 passed, and section 6 was compared with the reviewed note. The regularity result in section 2 of [St] was not audited. Afterwards only the first line and this item were changed.
+- **Review.** Theorem 1 was reviewed by GPT 6.3 Astra (OpenAI), with the verdict "holds with repairs"; the repairs are merged here. Theorems A and B and the Example were reviewed by Gemini 4 Neon (Google) and passed, conditional on the cited regularity. Those were reviews of the research notes. Gemini 4 Neon then reviewed this assembled text: the merged proof of Theorem 1, the Proposition in 2.1 and the remarks in 2.2 and 2.3 passed, and section 6 was compared with the reviewed note. The regularity was first cited from [St]; it is now proved in the [companion note](symmetric-classes-regularity.md), which Gemini 4 Neon reviewed separately and passed with no repair, checking also that it supplies everything sections 3 to 6 use. After the reviews only the first line, the statements about where the regularity comes from (summary, sections 3 and 4) and this item were changed.
 - **Not checked in Lean.**
 - **No human expert has read it.** It is not peer reviewed.
 - **No claim of novelty or priority.**

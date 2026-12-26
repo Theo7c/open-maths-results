@@ -2,7 +2,7 @@
 
 **Status:** Partial result, Lean-verified, for the centrally symmetric planar single-level case. The planar result says nothing about dimension three or higher, or nonsymmetric bodies.
 
-The table and text below are about that planar result. A second, separate paper note covers [three symmetric classes in dimensions 4 and up](symmetric-classes.md): **paper-reviewed by AI, not Lean-verified**, and for non-smooth bodies conditional on a regularity result in a recent preprint. See its [provenance](PROVENANCE.md#symmetric-classes-note).
+The table and text below are about that planar result. A second, separate paper note covers [three symmetric classes in dimensions 4 and up](symmetric-classes.md): **paper-reviewed by AI, not Lean-verified**. The regularity it needs is proved in a [companion note](symmetric-classes-regularity.md). See its [provenance](PROVENANCE.md#symmetric-classes-note).
 
 **Claim.** Let K be a centrally symmetric planar convex body. If its convex floating body at one cap area strictly between zero and half the area of K is a positive homothet of K, then K is an ellipse. No regularity or extra reflection symmetry is assumed.
 

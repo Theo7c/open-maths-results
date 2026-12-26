@@ -34,9 +34,10 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/independent_checker_v2.py` | 55740 | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/verify.py` | 2953 | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
 | `problems/floating-body-homothety-conjecture/proof.md` | 26214 | `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5` |
-| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 4677 | `2d1b3942f233189b4e6f0dbf605a76b518b438213527f960c22a0b11eae17c6a` |
-| `problems/floating-body-homothety-conjecture/README.md` | 2288 | `127d2c88770a928502b061d3b18e6a385586ba809dc8b2bf2c67d5a1d2736b37` |
-| `problems/floating-body-homothety-conjecture/symmetric-classes.md` | 29883 | `d0dc68888e6dcbac90917402c9accce04997e6391932dde15af44bcad9b6b933` |
+| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 5134 | `0de648e476f1a90a01d0a50921a852852d02c67dce7033816d76679a8bb6d008` |
+| `problems/floating-body-homothety-conjecture/README.md` | 2295 | `e372cf3190414372b2d6002c4a0fca6f523e2e0ea5edb2c384edb5ac0f2ac810` |
+| `problems/floating-body-homothety-conjecture/symmetric-classes.md` | 30515 | `a0ce4617893685c480ab8cdd64d0736072027db21a4fc39751402d498413b0dd` |
+| `problems/floating-body-homothety-conjecture/symmetric-classes-regularity.md` | 13696 | `cf5d215fc89c185c0d52dac7829d63ebddc99cf4bb2ec8517cf588edcacdebe4` |
 | `problems/floating-body-homothety-conjecture/lean/B303Plane.lean` | 169028 | `bbf16fd6f8d2e068c76c9734335898e504f287344737fba5be3c681954fac9c6` |
 | `problems/floating-body-homothety-conjecture/lean/lake-manifest.json` | 3237 | `e373739e2824e488aeb01f2f0d8bc7f96ab7d92f9609f5e94ea7fc4fa296a6b8` |
 | `problems/floating-body-homothety-conjecture/lean/lakefile.toml` | 264 | `66c11c1bd7eb784b73256baef2b0e333fdedfb1ebacf1f5591d4aebb069dbdbf` |
@@ -93,7 +94,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
 | `PROVENANCE.md` | 7492 | `a2210ca6ffdf41e4bdbb02432eea1d2c38d1f4c705f672003f8bf3d50b226210` |
-| `README.md` | 12486 | `f02dde91130e45db455f4ea71320321c0ddc06eb89c99ea284fa249449eba9e9` |
+| `README.md` | 12519 | `945f461acd6a7ccff02db4bc1d02305f7add102001b063a8423ddb2baa6d6e12` |
 | `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
