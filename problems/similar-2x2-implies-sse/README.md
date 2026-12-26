@@ -10,6 +10,8 @@ are strong shift equivalent over the nonnegative integers Z+. An explicit chain 
 
 This note covers exactly this one pair. See [Scope](#scope) before quoting it.
 
+A second, separate paper note covers [the band 3t < -det <= 4t for every trace t](band-3t-4t.md): **computer-assisted, paper-reviewed by AI, not Lean-verified** ([provenance](BAND-3T-4T-PROVENANCE.md)). The rest of this page is about the single pair.
+
 **Definition.** Two square matrices C, D over Z+ are *elementary* strong shift equivalent if C = RS and D = SR for some (possibly rectangular) matrices R, S over Z+. *Strong shift equivalence* (SSE) is the existence of a finite chain of such steps.
 
 ## The certificate

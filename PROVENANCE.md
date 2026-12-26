@@ -52,6 +52,10 @@ The original Claude proof, a Gemini review and separate Lemma 2 check, and a ful
 
 See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for the Claude certificate, independent exact replay by Edi, Gemini review and prior-art limitations. The certificate is not Lean-verified and no novelty or priority is claimed.
 
+## Strong shift equivalence, band 3t < -det <= 4t
+
+The working notes behind this band result were written by Claude. GPT 6.2 Sol (OpenAI) reviewed them independently (HOLDS WITH FIX, with four supplied fixes), and Claude folded the fixes into one text. A second independent GPT 6.2 Sol review of that text returned READY AFTER LISTED FIXES; its replacement texts were applied verbatim and not re-reviewed. The census for traces up to 21 is an exact machine check. Standalone check scripts are included, written after the reviews and not reviewed; ten census values rest on the cited Jeandel theorem. It is not Lean-verified, not human-peer-reviewed and not established as novel. Details are in the [problem provenance](problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md) and the bounded [prior-art note](problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md).
+
 ## Discrete Lane–Emden equation, two solutions
 
 The proof was written by Claude as one section of a longer working manuscript. GPT 6.2 Sol (OpenAI) reviewed it twice: the first review found a false step, which was repaired; the second passed the repairs with one added restriction. Gemini 4 Neon (Google) then reviewed the standalone text and found no mathematical gap; its four exposition and citation fixes were applied and not re-reviewed. It is not Lean-verified, not human-peer-reviewed and not established as novel. Details are in the [problem provenance](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) and the bounded [prior-art note](problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md).

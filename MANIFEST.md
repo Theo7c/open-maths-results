@@ -222,12 +222,22 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 8496 | `ed164d805bad610e375ca74a19e3112678cace09a3b5da56e96daca02aca793e` |
-| `README.md` | 15874 | `4de91f845b59854d24d4b9e1b72ffbd1a4be87e2a724fb9197c4fc4c596f3b70` |
-| `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
+| `PROVENANCE.md` | 9367 | `a0e616ba70a2ee404b61ac23810b852013b6fe64c9ce72447a80f8fa467aefae` |
+| `README.md` | 17337 | `c38847c154d10e8361ff82a56831225c2432119e5f8efa8cca247785d032ee9a` |
+| `problems/similar-2x2-implies-sse/README.md` | 10781 | `3cda97187acb40c2e764e61386875690dfea2ce5de6799c1dd20847ffb9d6ca4` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
 | `problems/similar-2x2-implies-sse/verify_sse_chain.py` | 4952 | `6b77786af46facd02e87d36e39dbe840d864e37bd50e0b5a58ff971e01aa3fb1` |
+| `problems/similar-2x2-implies-sse/band-3t-4t.md` | 27178 | `d667802bf96f47b0e60114ca4b69f7f423cc26197d71196cdbd71df1a93f4a9c` |
+| `problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md` | 4441 | `33d40217ffe58c0a752082f5250f189ca558bea2115709ab51f7c79e7acda1d5` |
+| `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 4463 | `af641cf40d4a9d73bce54045b177d26329dd532d0f201c8ed56c65ebf735022d` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/README.md` | 4075 | `fd341328d16f5faf6bc8690c1e97c2c23bff79f1a5e56d0c421b687d7eb25eee` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census.py` | 22302 | `a2c4af3a7ebc1431af617c62dd647f837c8548354830b43139dfae8854efaef8` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census_cert.json.gz` | 295445 | `97ffb79f33242c8b1688b61d3acaf146c6a130cda7eb821f1590121e15126d47` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/found_chains.json` | 4121 | `2092f5007a512d8253d74065fe422fe9a1b641f74adde1727da2c151ac697f6c` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/search_chains.py` | 12105 | `9b0eec9c2da4d2da47fdce37c531d5bf5766dd53ec5e9b2833458a2044b300bc` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/verify_band_census.py` | 9466 | `5b69399ee8c197a3651e60dd1215896c30b5ec5f41369b97086946809b890e06` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/verify_band_runs.py` | 22476 | `4373359a6b41061bdc9d2bb6419dabf9cb943e4a342b006bfbde5322a781ca14` |
 
 ## Original source draft hashes
 
@@ -238,3 +248,4 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/proof.md` | `faff5ff25d53e63ef2b2880a20c362915390abcf6f820ff5bd6ca0c9b283d491` |
 | `problems/floating-body-homothety-conjecture/proof.md` | `509ae69c5513314bfb2f60c31fb3d922f91aa3755376c3918fbe8e6551fa7b41` |
 | `problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md` | `d798544ab451eee61eba9a90b611cc9273211dadf6a16a7085b7bf8bb206fdb6` |
+| `problems/similar-2x2-implies-sse/band-3t-4t.md` | `134ea37933a89992a4061c5ee8b7ba92dd3f65917d027b528dc76c791dc2521e` |
