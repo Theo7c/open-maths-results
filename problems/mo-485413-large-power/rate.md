@@ -25,7 +25,7 @@ The proof gives three bounds. They differ only in the eigenvalue-gap estimate us
 **Limits.**
 
 * A bound above 1 is trivially true. So these bounds say nothing for d below about 10^14, and the main theorem says nothing for d below about 10^16.5. Only the order in d is of interest.
-* We do not claim that the exponent 1/2 is optimal, and the constants are not optimised.
+* The exponent 1/2 is not optimal: the later [sharp rate note](sharp-rate.md), which is also only paper-reviewed by AI, shows that F(d) has exact order 1/d. The constants here are not optimised.
 * The earlier [manuscript](proof.md) gives O(d^(−1/4)(log d)^(1/2)), without explicit constants, for the probability that A has no dominant simple real eigenvalue in (0,1). That probability is an upper bound for F(d). This note states its bounds for F(d) only.
 
 ## 2. Setup and facts used

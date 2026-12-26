@@ -20,6 +20,8 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. It is not fully Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
+**Sharp rate note (26 December 2026):** the separate [sharp rate note](problems/mo-485413-large-power/sharp-rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required no repair. It is not Lean-verified. Details are in its [provenance page](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
+
 ## Ritz-value sine bound, k = 3
 
 | Check | By | Result | Limit |

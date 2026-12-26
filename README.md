@@ -31,7 +31,13 @@ The first three entries were listed as open, with no verified solution, when che
 
 The bound is below 1, and so says something, only from about d = 10^16.5. No published explicit rate was found, but the search was limited and novelty is not established. See the [rate provenance](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
-**Limits.** The order of the limits matters. The constants are large, so the bounds say nothing useful for small d, and neither exponent is claimed to be optimal.
+**Exact asymptotic order (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** A further [note](problems/mo-485413-large-power/sharp-rate.md) proves that, as d -> infinity,
+
+    d * F(d) -> 1/4 - (2/9) sqrt(pi e / 2) erfc(1/sqrt(2)) = 0.10429...
+
+and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0 that the proof does not make explicit. The limit gives no numerical bound at a particular d; the explicit rate above does. Novelty is not established. See its [provenance](problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
+
+**Limits.** The order of the limits matters. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
 
 ### 2. Ritz-value sine bound, dimension 3
 
