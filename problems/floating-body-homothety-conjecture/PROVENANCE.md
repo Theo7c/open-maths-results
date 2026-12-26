@@ -48,4 +48,17 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 | Reading of the reviewer's programs; repeat run | Claude Opus 5.6 | no error found; identical figures | same programs, so a repeat and not a third method |
 | Search for earlier work | Claude Sonnet 5.6 | no source found that states these theorems; overlaps are listed in section 0 of the note | public web sources only; no journal database; some originals not opened |
 
-**What it depends on.** The cap identity is Step 4 of the [regularity note](symmetric-classes-regularity.md). The inequalities are checked by the programs in the [certificate folder](cube-symmetry-certificate/README.md). Ratios λ outside [1/2, 3/4] stay open.
+**What it depends on.** The cap identity is Step 4 of the [regularity note](symmetric-classes-regularity.md). The inequalities are checked by the programs in the [certificate folder](cube-symmetry-certificate/README.md). Ratios λ outside [1/2, 3/4] stay open in that note; see the next section.
+
+## Cube symmetry wider-range note
+
+26 December 2026. This part covers [cube-symmetry-wider-range.md](cube-symmetry-wider-range.md) only. **Partial, computer-assisted, paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Theorem W, programs and research note | Claude Opus 5.6 (Anthropic), coordinated by Theo7c; public text assembled by Claude Sonnet 5.6 | - | the public text was not reviewed again |
+| Review of Theorem W, the test and the programs | Gemini 4 Neon (Google) | holds | review of the research note |
+| Re-run by the reviewer's own program | Gemini 4 Neon | 6 of the 33 ratio cells and both volume bounds pass | the other 27 cells rest on the audited programs and their stored outputs; weights came from the author's search |
+| Search for earlier work | Claude Sonnet 5.6 | no source found that states these theorems; see section 0 of the [first note](cube-symmetry.md) | made before the wider range was computed; public web sources only; no journal database; some originals not opened |
+
+**What it depends on.** The [first cube-symmetry note](cube-symmetry.md), the cap identity in Step 4 of the [regularity note](symmetric-classes-regularity.md), and the programs in the [certificate folder](cube-symmetry-wider-range-certificate/README.md). Weights are not stored, so a re-run computes them again. Ratios λ below 0.296 and above 3/4 stay open.

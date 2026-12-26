@@ -1,0 +1,6 @@
+Y 1600 Z 6400 radii 0.0131 0.0065 9s
+lambda in [490/1000,500/1000] PROVED accepted per level 400/400 least slack 0.00069 102s
+lambda in [480/1000,490/1000] PROVED accepted per level 400/400 least slack 0.00074 110s
+lambda in [470/1000,480/1000] PROVED accepted per level 400/400 least slack 0.00056 120s
+lambda in [460/1000,470/1000] PROVED accepted per level 400/400 least slack 0.00059 131s
+ALL PROVED

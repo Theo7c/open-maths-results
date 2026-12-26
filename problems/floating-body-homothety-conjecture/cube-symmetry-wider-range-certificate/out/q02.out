@@ -1,0 +1,5 @@
+Y 3136 Z 12544 radii 0.0093 0.0047 14s
+lambda in [307/1000,311/1000] PROVED accepted per level 194/196 7/8 4/4 least slack 0.000079 worst open 0.0000 91s
+lambda in [303/1000,307/1000] PROVED accepted per level 193/196 11/12 3/4 4/4 least slack 0.001299 worst open 0.0000 140s
+lambda in [299/1000,303/1000] PROVED accepted per level 192/196 14/16 7/8 4/4 least slack 0.000584 worst open 0.0000 178s
+ALL PROVED

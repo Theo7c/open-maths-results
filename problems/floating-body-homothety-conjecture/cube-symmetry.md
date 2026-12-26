@@ -120,6 +120,8 @@ Both implications are strict and include their end points λ = 3/4 and λ = 1/2;
 
 ## 5. What stays open
 
+**Update, 26 December 2026:** a [later note](cube-symmetry-wider-range.md) covers 0.296 ≤ λ ≤ 1/2 as well. The text below describes what this note alone leaves open.
+
 For λ in (0,1/2) and in (3/4,1): *a cube-symmetric body K with K_t = λK is a ball.* This note does not prove it, and no counterexample is known to us. Numerical experiments, which are not proofs, suggest that the comparison of two directions behind (★) could work between about .33 and .84, and that it fails for some cube-symmetric bodies near the ball outside about [.31, .84]. So a proof for all λ needs more than these two directions. The conjecture for general convex bodies in dimension 3 is untouched.
 
 ## 6. Status
