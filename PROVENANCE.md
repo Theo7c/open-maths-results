@@ -32,11 +32,11 @@ The first public copy differs from the last private draft only in its status and
 
 ## Directed 4-cycles, part size 8
 
-See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md) for the separate Gemini and GPT reviews, certificate checks, independent verifier and exact reproduction runs. The 2002 originating paper was read in full; further sources were searched as documented in the [prior-art note](problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md). The result remains a partial computer-assisted proof candidate.
+See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md) for the separate Gemini and GPT reviews, certificate checks, independent verifier and exact reproduction runs. The 2002 originating paper was read in full; further sources were searched as documented in the [prior-art note](problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md). The partial size-8 theorem is now formally verified in Lean (26 December 2026); see the standalone package and exact build log.
 
 ## Not done for any complete result
 
-No human mathematician has checked them. No Lean formalisation. Novelty is unknown.
+No human mathematician has checked them. Only the partial size-8 directed-cycle theorem has been formally verified in Lean; the other notes remain unformalised. Novelty is unknown.
 
 ## Third-party material
 

@@ -1,6 +1,6 @@
 # Directed 4-cycles in Eulerian orientations of K_{8,n}
 
-**Status:** Partial, computer-assisted paper-proof candidate: one part of size exactly 8, every even n. The full Brualdi-Shen conjecture (all m and n) is not proved here.
+**Status:** Partial theorem verified in Lean: one part of size exactly 8, every even n. The full Brualdi-Shen conjecture (all m and n) is not proved here.
 
 **Claim.** For every even n, the arcs of every Eulerian orientation of K_{8,n} can be partitioned into directed 4-cycles. (For odd n there is no Eulerian orientation.)
 
@@ -13,7 +13,7 @@
 | Review | Two AI reviews, from two model families other than the author's: no error found in the written argument. Neither review reran the 960 cases; see [PROVENANCE](PROVENANCE.md) |
 | Human peer review | Not done |
 | Novelty | Unestablished; see [prior art](PRIOR-ART.md) |
-| Lean formalisation | Not done |
+| Lean formalisation | [Verified, standalone Lean package and build log](lean/README.md); only the size-8 case |
 | Upstream proof PR | None |
 
 ## Run the check

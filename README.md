@@ -2,7 +2,7 @@
 
 An ongoing catalogue of AI-assisted mathematical research. First notes published 25 December 2026.
 
-**Read this first.** These are work-in-progress proof notes produced with AI assistance. They have **not** been checked by a human mathematician, **not** peer reviewed and **not** formally verified in Lean. **Novelty is not established** and no priority is claimed. Errors may remain. Independent review is welcome.
+**Read this first.** These are work-in-progress proof notes produced with AI assistance. They have **not** been checked by a human mathematician, **not** peer reviewed and, except for the size-8 directed-cycle theorem, **not** formally verified in Lean. **Novelty is not established** and no priority is claimed. Errors may remain. Independent review is welcome.
 
 ## Problem catalogue
 
@@ -36,7 +36,7 @@ All three entries were listed as open, with no verified solution, when checked o
 
 **Claim.** Every Eulerian orientation of K_{8,n}, for even n, admits an arc partition into directed 4-cycles. The proof uses a finite invariant checked in 960 exact cases; the supplied certificate and two checkers make this step reproducible. Gemini and GPT separately reviewed the written argument.
 
-**Limits.** This is a computer-assisted paper candidate for one fixed part size only, not the full Brualdi-Shen conjecture; it has not been human-peer-reviewed or fully formalised in Lean. No earlier proof of the all-even-n size-8 case was found in the sources examined, but novelty remains unestablished. See the [note and prior-art record](problems/brualdi-shen-directed-four-cycle-decomposition/README.md).
+**Limits.** This is a computer-assisted paper candidate for one fixed part size only, not the full Brualdi-Shen conjecture; the size-8 theorem has been [formally verified in Lean](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md), but it has not been human-peer-reviewed. No earlier proof of the all-even-n size-8 case was found in the sources examined, but novelty remains unestablished. See the [note and prior-art record](problems/brualdi-shen-directed-four-cycle-decomposition/README.md).
 
 ## How to review
 

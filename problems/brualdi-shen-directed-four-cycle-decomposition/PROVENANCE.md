@@ -30,7 +30,7 @@ The logged run of the original checker, and Runs A, B and C, used Python 3.12.3 
 - Runs A, B and C use one checker, the separate one, in two versions. Only version 2 is supplied here; Run C covers both parts with it.
 - The first attempt at the rebuild, with version 1, stopped with an error. The cause was a fault in the checker, which did not close its working set under all symmetries. Version 2 repairs this. Its opening comment describes the change and mentions version 1, which is not included.
 - Gemini has not seen the output of Runs B and C. GPT read a record of Run B, but has not seen Run C.
-- No human mathematician has checked the note. There is no Lean formalisation. Novelty is unknown.
+- No human mathematician has checked the note. The size-8 theorem has since been formally verified; see below. Novelty is unknown.
 
 ## Changes from the reviewed draft
 
@@ -45,4 +45,8 @@ The text from the title to the end of section 3 of [proof.md](proof.md) is byte-
 
 ## Third-party material
 
-No third-party paper or code is reproduced. Earlier work is cited and summarised in our own words.
+No third-party paper is reproduced. The Lean statement definitions reproduce the Apache-2.0 upstream registry definitions with attribution in the Lean package. Earlier work is cited and summarised in our own words.
+
+## Lean verification (26 December 2026)
+
+The pinned standalone project was compiled from unchanged source in a separate Lake project with cached pinned dependencies. The exact build log records 8,714 jobs, exit 0, and the sole axioms propext, Classical.choice and Quot.sound for the theorem sizeEight. See [the checked source and log](lean/README.md). This checks the size-8 specialization only; no unrestricted conjecture, human review or novelty claim.

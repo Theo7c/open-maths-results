@@ -1,6 +1,6 @@
 # Lean formalisation: feasibility and work in progress
 
-No complete formally verified proof is claimed for any note. Private source drafts and feasibility checks are underway; this public plan is not a proof or a claim that the listed entry has been formally solved.
+A formally verified proof of the partial size-8 directed-cycle theorem is available; no full unrestricted catalogue solution is claimed. Private source drafts and feasibility checks are underway; this public plan is not a proof or a claim that the listed entry has been formally solved.
 
 ## Step 0, before any work: resource and statement check
 
@@ -28,4 +28,4 @@ A k = 3 formalisation would be a useful check but would **not** satisfy the cata
 
 ## `brualdi-shen-directed-four-cycle-decomposition` (part size 8 only)
 
-Formalise the zero-net matching construction, bounded-prefix ordering lemma, signed-permutation invariant and finite certificate checker. Use exact integer arithmetic and a kernel-checkable finite certificate. Any reduced certificate needs its own proof and verification; the paper note uses the original 960-case certificate. This cannot establish the unrestricted catalogue statement.
+Completed for size 8 on 26 December 2026: the zero-net matching construction, bounded-prefix ordering lemma, signed-permutation invariant and finite certificate checker are formally verified. See the [standalone Lean package](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md). Use exact integer arithmetic and a kernel-checkable finite certificate. Any reduced certificate needs its own proof and verification; the paper note uses the original 960-case certificate. This cannot establish the unrestricted catalogue statement.

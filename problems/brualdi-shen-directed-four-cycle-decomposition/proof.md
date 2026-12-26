@@ -1,4 +1,4 @@
-**Work in progress, 25 December 2026. AI-assisted. Not peer reviewed, not checked by a human mathematician, not formally verified in Lean. Novelty is not established and no priority is claimed.** This note covers only the case where one part has exactly 8 vertices; the full Brualdi-Shen conjecture is not proved here. The proof depends on a finite computer check. See [PROVENANCE](PROVENANCE.md) and [PRIOR-ART](PRIOR-ART.md). Left to Solve catalogue ID: `brualdi-shen-directed-four-cycle-decomposition` (that entry asks for all m and n).
+**Work in progress, 25 December 2026. AI-assisted. Not peer reviewed, not checked by a human mathematician, the size-8 theorem is now formally verified in Lean (26 December 2026; see [Lean package](lean/README.md)). Novelty is not established and no priority is claimed.** This note covers only the case where one part has exactly 8 vertices; the full Brualdi-Shen conjecture is not proved here. The proof depends on a finite computer check. See [PROVENANCE](PROVENANCE.md) and [PRIOR-ART](PRIOR-ART.md). Left to Solve catalogue ID: `brualdi-shen-directed-four-cycle-decomposition` (that entry asks for all m and n).
 
 ---
 

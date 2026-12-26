@@ -1,0 +1,57 @@
+✔ [8706/8714] Built B307.Statement (4.4s)
+⚠ [8707/8714] Built B307.Reduction (7.9s)
+warning: B307/Reduction.lean:166:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: B307/Reduction.lean:188:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: B307/Reduction.lean:379:0: automatically included section variable(s) unused in theorem `OMA.S_brualdi_shen_directed_four_cycle_decomposition.no_inl_inl`:
+  [DecidableRel D.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel D.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: B307/Reduction.lean:384:0: automatically included section variable(s) unused in theorem `OMA.S_brualdi_shen_directed_four_cycle_decomposition.no_inr_inr`:
+  [DecidableRel D.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel D.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: B307/Reduction.lean:420:25: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [indegree, outdegree, Finset.card_filter, Fintype.sum_sum_type, no_inr_inr D hO, ↓reduceIte,
+    Finset.sum_const_zero, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B307/Reduction.lean:427:23: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [indegree, outdegree, Finset.card_filter, Fintype.sum_sum_type, no_inl_inl D hO, ↓reduceIte,
+    Finset.sum_const_zero, zero_add] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: B307/Reduction.lean:520:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8708/8714] Built B307.Finite (8.0s)
+warning: B307/Finite.lean:308:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8709/8714] Built B307.Data (18s)
+✔ [8710/8714] Built B307.Checks1 (15s)
+✔ [8711/8714] Built B307.Checks2 (17s)
+✔ [8712/8714] Built B307.Checks3 (21s)
+✔ [8713/8714] Built B307.Checks0 (23s)
+ℹ [8714/8714] Built B307.SizeEight (32s)
+info: B307/SizeEight.lean:106:0: 'OMA.S_brualdi_shen_directed_four_cycle_decomposition.sizeEight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (8714 jobs).
