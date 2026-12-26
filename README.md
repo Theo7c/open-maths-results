@@ -10,11 +10,12 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 |---|---|---|---|
 | [Random projection products](problems/mo-485413-large-power/README.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | **full registry statement, [Lean-verified](problems/mo-485413-large-power/lean/README.md)** |
 | [Ritz-value sine bound, k = 3](problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**, [Lean-verified](problems/g-knyazev-argentati-sine/lean/README.md): the entry asks for every k |
+| [Ritz-value sine bound, at most one sign change](problems/g-knyazev-argentati-sine/one-sign-change.md) | every k, for selected changes that change sign at most once in index order | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**, paper-reviewed by AI, not Lean-verified: the entry asks for every sign pattern |
 | [Directed 4-cycles, part size 8](problems/brualdi-shen-directed-four-cycle-decomposition/README.md) | every Eulerian orientation of K_{8,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**: the entry asks for all m and n |
 | [Floating-body homothety, symmetric plane](problems/floating-body-homothety-conjecture/README.md) | centrally symmetric planar single-level homothety implies ellipse | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**: the entry asks for all dimensions; not verified in Lean |
 | [Strong shift equivalence: one trace-4 pair](problems/similar-2x2-implies-sse/README.md) | explicit ten-step certificate for two nonnegative integer matrices | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **one instance only**, exact integer check and AI-reviewed; not a registry proof or Lean-verified |
 
-The first three entries were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue.
+The first four rows concern three entries that were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue.
 
 ### 1. Random projection products
 
@@ -46,7 +47,9 @@ and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0
 
 **Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
 
-**Verification.** The k = 3 specialization for every ambient dimension and all m <= 3 is independently [verified in Lean](problems/g-knyazev-argentati-sine/lean/README.md). Nothing is claimed for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
+**Verification.** The k = 3 specialization for every ambient dimension and all m <= 3 is independently [verified in Lean](problems/g-knyazev-argentati-sine/lean/README.md). This Lean result claims nothing for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
+
+**Every k, at most one sign change (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** A separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) proves the inequality, for every k, for each selection of Ritz values whose changes, read in index order, change sign at most once. In particular the inequalities for m = 1 and m = 2 hold for every k; the case m = 1 was already known, and the case in which all selected changes have one sign also follows from a lemma in a November 2026 preprint by Y. Fang (cited in the note). For k >= 4 and m >= 3, selections with two or more sign changes stay open, so this does not prove the conjecture. Novelty is not established. See its [provenance](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 
 ### 3. Directed 4-cycle decomposition, part size 8
 

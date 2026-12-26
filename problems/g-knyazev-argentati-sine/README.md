@@ -1,6 +1,8 @@
-# Ritz-value sine bound, dimension 3
+# Ritz-value sine bound
 
-**Status:** Partial Lean-verified result: k = 3 of the sine-bound conjecture only, for every ambient dimension and every m <= 3. No claim for k >= 4.
+**Status:** Two partial results. (1) Lean-verified: k = 3, for every ambient dimension and every m <= 3. (2) Paper-reviewed by AI, not Lean-verified: for every k, the inequalities for selections whose changes, in index order, change sign at most once. The full conjecture is open for k >= 4.
+
+The table and the text below it are about the k = 3 result. The second result has its own [note](one-sign-change.md) and [provenance](ONE-SIGN-CHANGE-PROVENANCE.md).
 
 | Field | Status |
 |---|---|
@@ -11,6 +13,7 @@
 | Novelty | Unestablished |
 | Lean formalisation | [Complete k = 3 specialization, independently rebuilt](lean/README.md) |
 | Upstream proof PR | None |
+| Second result, every k, at most one sign change | [Note](one-sign-change.md), paper-reviewed by AI, no Lean proof |
 
 First public version: 25 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).
 

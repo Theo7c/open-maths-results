@@ -36,6 +36,8 @@ The first public copy differs from the last private draft only in its status and
 
 **Lean update (26 December 2026):** the exact k = 3 specialization, for all ambient dimensions and all m <= 3, was accepted by Lean. The independent standalone build reproduced it with 8,707 jobs and only the three standard axioms; the original registry definitions were matched by reflexivity. See the [verification package](problems/g-knyazev-argentati-sine/lean/README.md). The unrestricted conjecture is still open.
 
+**One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. It is not Lean-verified and does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
+
 ## Directed 4-cycles, part size 8
 
 See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md) for the separate Gemini and GPT reviews, certificate checks, independent verifier and exact reproduction runs. The 2002 originating paper was read in full; further sources were searched as documented in the [prior-art note](problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md). The partial size-8 theorem is now formally verified in Lean (26 December 2026); see the standalone package and exact build log.

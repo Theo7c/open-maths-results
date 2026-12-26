@@ -44,7 +44,9 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/lean/RitzK3Solution.lean` | 629953 | `a69c2b34f02f2bdea1f32599081892336747bc9e20640e77f16f550e9d3df4bb` |
 | `problems/g-knyazev-argentati-sine/lean/Verify.lean` | 2514 | `af2f50b33e0d7bf64d05a52c8cebd24d91c4e007116d8787b77f7c5c0c00a96b` |
 | `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
-| `problems/g-knyazev-argentati-sine/README.md` | 1248 | `28b6f312897486552cf745dfdd0fc78322f75570a9fb5c10e3ef71a3367b1906` |
+| `problems/g-knyazev-argentati-sine/one-sign-change.md` | 36060 | `dc67ce917940b85792cd91c5e62bb83eb56f995ca71cd904c713da60608c6236` |
+| `problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md` | 1833 | `b33bb09f1dddb4b5c93890ee3933d3aaba698f5f0c7bf6ab0653be60b93a7578` |
+| `problems/g-knyazev-argentati-sine/README.md` | 1662 | `b3f550f88fd82246dca44e58379475286ba59f4be1fcf8c248f52562c8dba203` |
 | `problems/mo-485413-large-power/lean/B301Solution.lean` | 378907 | `8e47141212d2128f23c6ab915065a77ff52d67866475bbbfe830627028022c9e` |
 | `problems/mo-485413-large-power/lean/build.log` | 16078 | `21dc7fdd3dc64f83be603cc323daefb8e5ec98ff27608b6cd9b387de8f94ed1e` |
 | `problems/mo-485413-large-power/lean/lake-manifest.json` | 3156 | `f67b6cb70343778ebdca50977382e13805115040cb22e8e8b8810a2922a09306` |
@@ -62,8 +64,8 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 6126 | `8ac761164c9b167e1232fd225178f23a31e355013b71b33fbdd1b7342d58f680` |
-| `README.md` | 8630 | `74dd300e16e0becc9068af89f6968cf4f426b4a93609856638ad8f8485d043fa` |
+| `PROVENANCE.md` | 6580 | `7376d76586a310f875c679bb45166f6df63e2bf19d11997bd935f7e73946d461` |
+| `README.md` | 9810 | `b46595ffe5789583b5d1015dcc7a0da538f9566cc175fb254e32093920a78d55` |
 | `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
