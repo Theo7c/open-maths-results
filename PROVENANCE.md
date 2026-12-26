@@ -52,6 +52,8 @@ The original Claude proof, a Gemini review and separate Lemma 2 check, and a ful
 
 **Three-dimensional range note (26 December 2026):** the separate [note](problems/floating-body-homothety-conjecture/three-dimensional-range.md) was written by Claude and independently reviewed by Gemini 4 Neon, which found it correct after four small program repairs. They were made and all 27 blocks run again. GPT 6.3 Astra independently reviewed the added volume range and found it correct. It is not verified in Lean. Details are in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md#three-dimensional-range-note).
 
+**Three-dimensional wider range note (26 December 2026):** the separate [note](problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md) was written by Claude and independently reviewed by GPT 6.3 Astra, which found it correct after a small repair of one rounding case. The repair was made and every check run again. It is not verified in Lean. Details are in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md#three-dimensional-wider-range-note).
+
 ## Strong shift equivalence: one trace-4 pair
 
 See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for the Claude certificate, independent exact replay by Edi, Gemini review and prior-art limitations. The certificate is not Lean-verified and no novelty or priority is claimed.

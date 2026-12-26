@@ -81,3 +81,18 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 **Changes after the review.** The public text was shortened and its introduction, section 5 and section 7 were rewritten. The cap identity (1) now refers to Step 4 of the [regularity note](symmetric-classes-regularity.md), which proves it. No reviewer has seen this public text.
 
 **Edi release check.** Compared the exact repaired certificate programs with the private versions and checked each of the 27 covered ratio intervals and all 13 distance cells, plus both volume-bound outputs, against the stored results (line endings normalized). Inspected the four certificate repairs and the volume verifier assertion against the reviews, checked the cap identity against Step 4 of the regularity note and the scope of the linked Werner-Ye, Stancu and Roy sources, and confirmed the final theorem retains central symmetry. No additional full rerun, Lean verification or human review.
+
+## Three-dimensional wider range note
+
+26 December 2026. This part covers [three-dimensional-wider-range.md](three-dimensional-wider-range.md) only. **Partial, computer-assisted, paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Proof, programs and research note | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | - | - |
+| Desk check of the argument, `verify_zonal.py` and `taucap.py` | a second Claude session | one rounding point to repair, no other gap found | same model family as the author, so not independent |
+| Independent review of the argument and the programs | GPT 6.3 Astra (OpenAI) | Theorems A and B hold; Theorem C holds with a small repair of one rounding case, whose effect it showed to be covered already | review of the research note and the first program versions; took the first note's results as given |
+| Checks by the reviewer | GPT 6.3 Astra | three certificates re-run; a damaged certificate was rejected; its own evaluation agreed at 12 zonal cells and 18 volume cells | no full re-run |
+| Repairs, and a new run of everything | Claude Opus 5.6 | all 160 certificates, 16 two-direction blocks and both volume bounds pass | repaired programs subsequently inspected by GPT 6.3 Astra, without a full independent rerun |
+| Final read of the assembled package: public text, repaired programs, stored outputs, hashes | GPT 6.3 Astra | mathematical conclusions and stored outputs confirmed; wording corrections and safeguards for re-runs requested, and made | the safeguards and the corrected wording were added after this read |
+
+**Changes after the review.** The public text was assembled from the research note, with a new introduction and shortened sections 4 to 6. GPT 6.3 Astra subsequently reviewed the assembled public text and stored outputs; the corrections it asked for were then made. The search for earlier work described in the part above was not repeated.

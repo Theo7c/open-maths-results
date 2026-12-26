@@ -4,6 +4,8 @@
 
 **Summary.** Let K = -K be a convex body in R³ whose floating body K_t, for one single volume t, is λK. This note shows that K is an ellipsoid if 0.516 ≤ λ ≤ 0.700, or if t is between 9.03% and 14.1% of the volume of K. Unlike our [cube-symmetry notes](cube-symmetry-wider-range.md), it assumes no symmetry beyond K = -K, but the range is shorter. The proof reduces the claim to finitely many inequalities, which a program checks in integers and fractions. The remaining values stay open.
 
+**A [later note](three-dimensional-wider-range.md) widens both ranges.**
+
 ## 0. Result
 
 K = -K is a convex body in Rⁿ, |K| its volume, 0 < t < |K|/2, and K_t is the floating body: the intersection of all closed half-spaces whose complements cut a cap of volume t from K. Suppose K_t is homothetic to K for this one t. Then K_t = λK with 0 < λ < 1.

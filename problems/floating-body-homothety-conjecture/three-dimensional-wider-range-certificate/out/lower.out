@@ -1,0 +1,3 @@
+L 11/25 LP value T=0.18786 a=-0.4283 ball 0.19130
+  exact check T= 0.1869 slack -0.000258 no
+  exact check T= 0.1859 slack 0.000112 PROVED
