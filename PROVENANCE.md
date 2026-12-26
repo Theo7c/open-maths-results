@@ -52,6 +52,10 @@ The original Claude proof, a Gemini review and separate Lemma 2 check, and a ful
 
 See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for the Claude certificate, independent exact replay by Edi, Gemini review and prior-art limitations. The certificate is not Lean-verified and no novelty or priority is claimed.
 
+## Discrete Lane–Emden equation, two solutions
+
+The proof was written by Claude as one section of a longer working manuscript. GPT 6.2 Sol (OpenAI) reviewed it twice: the first review found a false step, which was repaired; the second passed the repairs with one added restriction. Gemini 4 Neon (Google) then reviewed the standalone text and found no mathematical gap; its four exposition and citation fixes were applied and not re-reviewed. It is not Lean-verified, not human-peer-reviewed and not established as novel. Details are in the [problem provenance](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) and the bounded [prior-art note](problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md).
+
 ## Not done for any complete result
 
 No human mathematician has checked them. The random-projection registry limit and its explicit rate, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.

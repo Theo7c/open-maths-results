@@ -33,6 +33,10 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/README.md` | 2288 | `8637f871dff4a3d81d8f6027609b46b947511fe452f990b93917c8dfc3b3b602` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/independent_checker_v2.py` | 55740 | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/verify.py` | 2953 | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
+| `problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md` | 12752 | `7b5782ed058c3c1be320ce834e8ad932d4a71a1ded562856fafcb80e1a3dbf59` |
+| `problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md` | 2940 | `7b56e7f7990dfe9145624ae35f8d19092d35151f158382bb2dc6037deb00cc26` |
+| `problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md` | 3004 | `0f583a5e32fccf1e3e4fe4e2c57bd0d7c481fb8e6da6243e83c68d4e1865ef36` |
+| `problems/discrete-lane-emden-critical-exponent-zd/README.md` | 1861 | `a9afb71c5578571d1906fd5d324f6e25b9319b074ffc9d22689d72170f2fcfa4` |
 | `problems/floating-body-homothety-conjecture/proof.md` | 26214 | `9930489226a2d291bbd13ac9ca836dcf1a45c1296c1d631a1d72c0243fcf1ab5` |
 | `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 5134 | `0de648e476f1a90a01d0a50921a852852d02c67dce7033816d76679a8bb6d008` |
 | `problems/floating-body-homothety-conjecture/README.md` | 2295 | `e372cf3190414372b2d6002c4a0fca6f523e2e0ea5edb2c384edb5ac0f2ac810` |
@@ -93,8 +97,8 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 7492 | `a2210ca6ffdf41e4bdbb02432eea1d2c38d1f4c705f672003f8bf3d50b226210` |
-| `README.md` | 12519 | `945f461acd6a7ccff02db4bc1d02305f7add102001b063a8423ddb2baa6d6e12` |
+| `PROVENANCE.md` | 8220 | `8f63665aedb43d54b01d39e7cdd2ff2eda6e2b3b5db5374bbe5366dc7fa23b2d` |
+| `README.md` | 14108 | `f9813190e2802ab63fb1f6aa36d47ce565509083f22d5d62ba075b0ebfa2c876` |
 | `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
@@ -108,3 +112,4 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/proof.md` | `d194b80c8b508722bed74142f86469451ea19dba4fdd6cab615686676205823b` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/proof.md` | `faff5ff25d53e63ef2b2880a20c362915390abcf6f820ff5bd6ca0c9b283d491` |
 | `problems/floating-body-homothety-conjecture/proof.md` | `509ae69c5513314bfb2f60c31fb3d922f91aa3755376c3918fbe8e6551fa7b41` |
+| `problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md` | `d798544ab451eee61eba9a90b611cc9273211dadf6a16a7085b7bf8bb206fdb6` |

@@ -16,6 +16,7 @@ An ongoing catalogue of AI-assisted mathematical research. First notes published
 | [Floating-body homothety, symmetric plane](problems/floating-body-homothety-conjecture/README.md) | centrally symmetric planar single-level homothety implies ellipse | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, [Lean-verified](problems/floating-body-homothety-conjecture/lean/README.md): the entry asks for all dimensions |
 | [Floating-body homothety, three symmetric classes](problems/floating-body-homothety-conjecture/symmetric-classes.md) | single-level homothety implies ellipsoid for three classes of highly symmetric bodies in dimensions 4 and up | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, paper-reviewed by AI, not Lean-verified; non-smooth bodies depend on a cited preprint |
 | [Strong shift equivalence: one trace-4 pair](problems/similar-2x2-implies-sse/README.md) | explicit ten-step certificate for two nonnegative integer matrices | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **one instance only**, exact integer check and AI-reviewed; not a registry proof or Lean-verified |
+| [Discrete Lane–Emden, two solutions](problems/discrete-lane-emden-critical-exponent-zd/README.md) | at least two positive fast-decaying solutions for exponents just below the Sobolev exponent, d >= 3 | [`discrete-lane-emden-critical-exponent-zd`](https://lefttosolve.com/p/discrete-lane-emden-critical-exponent-zd) | **related partial result**, paper-reviewed by AI, not Lean-verified: the entry asks a different question |
 
 Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue. **Update, 26 December:** an independent proof of the random-projection entry by another author, @pankajarm, has since been merged there ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)); we claim no catalogue credit for it.
 
@@ -74,6 +75,12 @@ and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0
 **Claim.** The two matrices `[[1,2],[7,3]]` and `[[2,3],[5,2]]` are strong shift equivalent over the nonnegative integers. The [certificate](problems/similar-2x2-implies-sse/README.md) gives ten elementary factorisation steps, independently checked with exact integer arithmetic and reviewed by Gemini.
 
 **Limits.** One pair only, not a general SSE result or a proof of a registry entry. The exact pair appeared as an unsolved question in the 2000 Copenhagen project; a later database is unavailable, so novelty is not established. Not human-peer-reviewed or Lean-verified.
+
+### 6. Discrete Lane–Emden equation: two solutions near the Sobolev exponent
+
+**Claim (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** For d >= 3 and every exponent p below p_c = (d+2)/(d-2) and close enough to it, -Lap u = u^p on the lattice Z^d has at least two positive fast-decaying solutions that are not images of each other under lattice symmetries. Garay and Novoa's solutions have supremum tending to zero; the [note](problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md) constructs a second family whose supremum stays bounded below.
+
+**Limits.** Existence just below p_c (Garay–Novoa) and the strict Sobolev-constant comparison used in the proof (He–Ji) are earlier results and are credited. The note does not determine for which exponents solutions exist, so it does not settle the catalogue entry. Two GPT 6.2 Sol reviews and one Gemini 4 Neon review are AI reviews, not human peer review. The [prior-art search](problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md) was bounded and novelty is not established. See its [provenance](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md).
 
 ## How to review
 
