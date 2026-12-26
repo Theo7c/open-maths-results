@@ -36,3 +36,16 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 | Search for earlier work | Claude | no source found that states these theorems; overlaps are listed in section 2 of the note | public web sources only; no journal database; some originals not opened |
 
 **What it depends on.** The regularity needed is proved in the [companion note](symmetric-classes-regularity.md) from textbook facts. Its line of proof follows section 2 of Stancu, [arXiv:2612.31613v1](https://arxiv.org/abs/2612.31613v1); an earlier version of the note relied on that preprint. General convex bodies, and general centrally symmetric bodies in dimension 3 and up, stay open.
+
+## Cube symmetry note
+
+26 December 2026. This part covers [cube-symmetry.md](cube-symmetry.md) only. **Computer-assisted, paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Proof and first numerical check | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | - | the first check was not strictly rounded and is not used |
+| Independent review of the argument, with separately written programs | GPT 6.3 Astra (OpenAI) | pass; repairs of wording and stated constants, merged | review of the research note; the edited text was not reviewed again |
+| Reading of the reviewer's programs; repeat run | Claude Opus 5.6 | no error found; identical figures | same programs, so a repeat and not a third method |
+| Search for earlier work | Claude Sonnet 5.6 | no source found that states these theorems; overlaps are listed in section 0 of the note | public web sources only; no journal database; some originals not opened |
+
+**What it depends on.** The cap identity is Step 4 of the [regularity note](symmetric-classes-regularity.md). The inequalities are checked by the programs in the [certificate folder](cube-symmetry-certificate/README.md). Ratios λ outside [1/2, 3/4] stay open.

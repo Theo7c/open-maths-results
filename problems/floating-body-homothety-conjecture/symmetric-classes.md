@@ -21,7 +21,7 @@ All classes below consist of bodies with K = −K, because −1 belongs to the g
 - (i) m = 2 and k1, k2 ≥ 2; or
 - (ii) m ≥ 3, every block has size at least 4 except possibly one, which has size at least 2.
 
-If K_t is homothetic to K for one t in (0, |K|/2), then K is an ellipsoid. The same holds for invertible affine images of such bodies. The block sizes force n ≥ 4, and every n ≥ 4 occurs. **Dimension 3 is not covered by any theorem in this note.**
+If K_t is homothetic to K for one t in (0, |K|/2), then K is an ellipsoid. The same holds for invertible affine images of such bodies. The block sizes force n ≥ 4, and every n ≥ 4 occurs. **Dimension 3 is not covered by any theorem in this note.** (A [separate note](cube-symmetry.md) treats cube symmetry in dimension 3 for a middle range.)
 
 **Theorem A.** Let k ≥ 2 and let K be a convex body in the space of real k × 2 matrices (dimension n = 2k), invariant under x → gx for all g in O(k). If K_t is homothetic to K for one t in (0, |K|/2), then K is an ellipsoid. The same holds for invertible affine images.
 
