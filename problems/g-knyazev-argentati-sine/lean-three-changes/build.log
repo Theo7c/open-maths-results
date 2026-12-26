@@ -1,0 +1,69 @@
+19:39:36 free disk 48 GB, needed 3 GB
+19:39:41 56 sources verified; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+19:39:41 cache fingerprint before 524ae51c8627ed67
+19:42:33 RitzK3/Statement.lean exit=0 172s
+19:42:43 RitzK3/Foundations.lean exit=0 10s
+19:42:54 RitzK3/Spectral.lean exit=0 11s
+19:43:12 RitzK3/LinksA.lean exit=0 18s
+19:43:30 RitzK3/LinksB.lean exit=0 18s
+19:43:36 RitzEnd/Statement.lean exit=0 6s
+19:43:48 RitzEnd/Transport.lean exit=0 12s
+19:43:56 RitzEnd/Extend.lean exit=0 8s
+19:44:01 RitzEnd/Final.lean exit=0 5s
+19:44:07 RitzEnd/Hinge.lean exit=0 6s
+19:44:17 RitzEnd/Trace.lean exit=0 10s
+19:44:26 RitzEnd/Generic.lean exit=0 9s
+19:44:32 RitzEnd/Index.lean exit=0 6s
+19:44:39 RitzEnd/Forms.lean exit=0 7s
+19:44:48 RitzEnd/Schur.lean exit=0 9s
+19:45:00 RitzEnd/Formula2.lean exit=0 12s
+19:45:07 RitzEnd/Coordinate.lean exit=0 7s
+19:45:25 RitzEnd/Crossing.lean exit=0 18s
+19:45:30 RitzEnd/Assembled.lean exit=0 5s
+19:45:36 RitzThree/Flags.lean exit=0 6s
+19:45:42 RitzThree/Limit.lean exit=0 6s
+19:45:48 RitzThree/SameSign.lean exit=0 6s
+19:45:56 RitzThree/Engine.lean exit=0 8s
+19:46:04 RitzThree/Pair.lean exit=0 8s
+19:46:09 RitzThree/RegistrySmall.lean exit=0 5s
+19:46:16 RitzThree/PlusPlusMinus.lean exit=0 7s
+19:46:22 RitzThree/Mirror.lean exit=0 6s
+19:46:27 RitzThree/Allowed.lean exit=0 5s
+19:46:34 RitzThree/ThreeCert.lean exit=0 7s
+19:46:40 RitzThree/SignTwo.lean exit=0 6s
+19:46:46 RitzThree/EndVectors.lean exit=0 6s
+19:46:53 RitzThree/Alternating.lean exit=0 7s
+19:46:58 RitzThree/RegistryFour.lean exit=0 5s
+19:47:05 RitzK3/Core.lean exit=0 7s
+19:47:13 RitzK3/CoreOneTied.lean exit=0 8s
+19:47:19 RitzK3/CoreTied.lean exit=0 6s
+19:47:27 RitzK3/CoreTiedA.lean exit=0 8s
+19:47:34 RitzK3/CoreBothA.lean exit=0 7s
+19:47:43 RitzK3/CoreBothB.lean exit=0 9s
+19:47:50 RitzK3/CoreTiedB.lean exit=0 7s
+19:48:00 RitzK3/CoreTiedC.lean exit=0 10s
+19:48:06 RitzK3/CoreTiedD.lean exit=0 6s
+19:48:14 RitzK3/CoreBothC.lean exit=0 8s
+19:48:24 RitzK3/MultipliersA.lean exit=0 10s
+19:48:31 RitzK3/MultipliersB.lean exit=0 7s
+19:48:40 RitzK3/MultipliersC.lean exit=0 9s
+19:48:46 RitzK3/MultipliersD.lean exit=0 6s
+19:48:55 RitzK3/MultipliersE.lean exit=0 9s
+19:49:02 RitzK3/MultipliersF.lean exit=0 7s
+19:49:10 RitzK3/Multipliers.lean exit=0 8s
+19:49:14 RitzK3/Final.lean exit=0 4s
+19:49:20 RitzThree/SignChain.lean exit=0 6s
+19:49:27 RitzThree/TwoSphere.lean exit=0 7s
+19:49:46 RitzThree/MidVectors.lean exit=0 19s
+19:49:53 RitzThree/AlternatingAll.lean exit=0 7s
+19:49:58 RitzThree/RegistryThree.lean exit=0 5s
+19:49:58 compiled 56 of 56 files in 617s; peak memory of the unit 9501757440 bytes (includes file cache)
+19:49:58 sources unchanged
+19:49:58 axiom lines: 52 of 52 expected
+19:49:58 only the three standard axioms
+19:49:58 no sorry in any log
+19:49:58 registry_le_three' depends on axioms: [propext,  Classical.choice,  Quot.sound]
+19:49:58 cache fingerprint after 524ae51c8627ed67
+19:49:58 cache UNCHANGED
+RESULT PASS
+ALLEND

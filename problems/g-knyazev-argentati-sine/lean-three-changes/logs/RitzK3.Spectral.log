@@ -1,0 +1,60 @@
+src/RitzK3/Spectral.lean:638:65: warning: Variable name `htau` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+src/RitzK3/Spectral.lean:639:5: warning: Variable name `htau0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htau0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+src/RitzK3/Spectral.lean:766:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_assemble`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:785:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_finrank_map`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:826:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_form_sum`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:896:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_plane`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:1150:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_all`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:1168:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_case_empty`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:1178:0: warning: automatically included section variable(s) unused in theorem `OMA.S_g_knyazev_argentati_sine.K3.sp_transport_cast`:
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/RitzK3/Spectral.lean:1188:45: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

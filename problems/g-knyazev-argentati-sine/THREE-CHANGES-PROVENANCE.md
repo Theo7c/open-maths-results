@@ -2,7 +2,7 @@
 
 26 December 2026. This page covers [three-changes.md](three-changes.md) only.
 
-**Status: paper-reviewed by AI. The bound for m <= 3 is Lean-verified for k <= 4 only.** No human mathematician has checked it. Novelty is not established. It is a partial result: the full conjecture is not proved.
+**Status: paper-reviewed by AI. The bound for m <= 3 and every k is Lean-verified.** No human mathematician has checked it. Novelty is not established. It is a partial result: the full conjecture is not proved.
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -11,7 +11,7 @@
 | Independent review of this text, sections 1 to 8 | Gemini 4 Neon | pass, no required repair | same; sections 9 and 10 were not audited |
 | Search for earlier work | Claude | no earlier proof found in the sources checked; related results are credited in section 10 of the note | public sources only |
 
-**Lean update (26 December 2026).** The conjectured bound for m <= 3 was afterwards [verified in Lean](lean-three-changes-k4/README.md) for k <= 4. That checks the bound, not every sentence of the note. For m = 3 and k >= 5 it is paper only. The note itself is unchanged, so its status line predates this.
+**Lean update (26 December 2026).** The conjectured bound for m <= 3 was afterwards verified in Lean, first [for k <= 4](lean-three-changes-k4/README.md) and then [for every k](lean-three-changes/README.md). That checks the bound, not every sentence of the note. The note itself is unchanged, so its status line predates this.
 
 **What it depends on.** The theorem uses the k = 3 case, which is [verified in Lean](lean/README.md). The corollary also uses Theorem 1 of the [one-sign-change note](one-sign-change.md), which is Lean-verified only for full sums (m = k).
 

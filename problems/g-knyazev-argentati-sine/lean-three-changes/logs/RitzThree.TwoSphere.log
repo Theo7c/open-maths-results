@@ -1,0 +1,14 @@
+src/RitzThree/TwoSphere.lean:586:21: warning: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzThree/TwoSphere.lean:587:21: warning: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzThree/TwoSphere.lean:588:21: warning: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzThree/TwoSphere.lean:589:21: warning: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.two_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.two_proj' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+src/RitzThree/AlternatingAll.lean:262:8: warning: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.mid_alt' depends on axioms: [propext, Classical.choice, Quot.sound]

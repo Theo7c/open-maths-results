@@ -1,0 +1,27 @@
+src/RitzK3/CoreOneTied.lean:91:49: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oneDiag, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/CoreOneTied.lean:92:49: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oneDiag, Matrix.conjTranspose_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/CoreOneTied.lean:125:12: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzK3/CoreOneTied.lean:518:4: warning: Unused tactic linter: `change ((D.H - S) * D.M).trace - ((D.K - S) * D.N).trace = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/RitzK3/CoreOneTied.lean:656:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

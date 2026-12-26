@@ -1,0 +1,16 @@
+src/RitzEnd/Formula2.lean:46:28: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_mul, Matrix.mul_sub, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/RitzEnd/Formula2.lean:50:28: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.sub_mul, Matrix.mul_add, Matrix.one_mul, Matrix.mul_one, Matrix.smul_mul, Matrix.mul_smul,
+    hMM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

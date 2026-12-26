@@ -1,0 +1,7 @@
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.same_sign_principal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.same_sign_partial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

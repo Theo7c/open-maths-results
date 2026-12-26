@@ -4,6 +4,8 @@
 
 **Not new mathematics here.** The [paper note](../three-changes.md) already covers `m ≤ 3` for every `k`. This package is a Lean check of part of that range.
 
+**Later result (26 December 2026):** the [package for every `k`](../lean-three-changes/README.md) contains this range.
+
 ## Statement
 
 ```lean
