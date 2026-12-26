@@ -55,7 +55,9 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
 | `problems/g-knyazev-argentati-sine/one-sign-change.md` | 36060 | `dc67ce917940b85792cd91c5e62bb83eb56f995ca71cd904c713da60608c6236` |
 | `problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md` | 2109 | `7a6a51b248259cdbb5f449f3abd6169e153bf6d8c78d0b8d7c611eeac9481886` |
-| `problems/g-knyazev-argentati-sine/README.md` | 1741 | `4b8aba8d9b093a1253d0ffdabfd96d45755c92169a80bea75af745a205fd3666` |
+| `problems/g-knyazev-argentati-sine/three-changes.md` | 27617 | `fcc24c36b0e037298ca77218de4e664126bef973be0992873f03994194d25d61` |
+| `problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md` | 1340 | `add91ca8fceb688c03ff6f74c47d5316a554a37963757771535cd96bf8deba15` |
+| `problems/g-knyazev-argentati-sine/README.md` | 2145 | `d36180e4609212644ff4eb163d9e5b768932b7cfdb29124abef5c7222dd58c18` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/lake-manifest.json` | 3247 | `aa1632dc11af4e67f7aeee914bb859d3fb94156d19dcec6f28e7189ead96cf84` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/lakefile.toml` | 290 | `90b122ad62e52fcd80ae9e60b86495ec9b8608168dd24362770fc54133e38a77` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/lean-toolchain` | 25 | `3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71` |
@@ -85,13 +87,13 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mo-485413-large-power/lean-rate/lean-toolchain` | 25 | `3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71` |
 | `problems/mo-485413-large-power/lean-rate/Verify.lean` | 487 | `b783f9ec9ae07081fb2d0be5bc97fb65423ae86b7bc7ab7c36f2d66f0ac1fb4c` |
 | `problems/mo-485413-large-power/lean-rate/OMAStatements/S_mo_485413_large_power.lean` | 4861 | `c046e4022f628bf4a85ebb30d939f3cb7a6767ad36bde40e869df5844f8890e5` |
-| `problems/mo-485413-large-power/lean-rate/build.log` | 22883 | `65d642afe314e9bfc10455ebaa149f6e1d30473b902193db9d4211afd6e202c8` |
+| `problems/mo-485413-large-power/lean-rate/build.log` | 22861 | `297f33f1dfd1d43015b731f3659f7761476be03df897e30619bda9cacd9fe125` |
 | `problems/mo-485413-large-power/lean-rate/README.md` | 3500 | `ea619210f7f88692d5007bd606568b66e35764e1bf4fc5fe5b2deb106265b8e0` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
-| `PROVENANCE.md` | 6970 | `a44c4d620226c98fabab2ada103b82a30a44652b5ecd4ad2ad4f0984876801e4` |
-| `README.md` | 11570 | `8478ed9125effd35a9af09f14a1b35be133ca43e04b79e1f0ed7086bd76c6f9e` |
+| `PROVENANCE.md` | 7492 | `a2210ca6ffdf41e4bdbb02432eea1d2c38d1f4c705f672003f8bf3d50b226210` |
+| `README.md` | 12486 | `f02dde91130e45db455f4ea71320321c0ddc06eb89c99ea284fa249449eba9e9` |
 | `problems/similar-2x2-implies-sse/README.md` | 10529 | `4453c727a0e19b3a7de892f85bfc36ac3a61b2d5bb0d2696e2e6656b9232a8b1` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |

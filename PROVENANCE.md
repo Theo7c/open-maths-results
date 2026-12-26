@@ -38,6 +38,8 @@ The first public copy differs from the last private draft only in its status and
 
 **One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. Its full-sum case (m = k) was afterwards [verified in Lean](problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md); the rest is not Lean-verified. It does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 
+**Three-changes note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/three-changes.md) was written by Claude and independently reviewed by Gemini 4 Neon, first as a proof note and then as the released text; no repair was required. It is not Lean-verified and does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md).
+
 ## Directed 4-cycles, part size 8
 
 See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md) for the separate Gemini and GPT reviews, certificate checks, independent verifier and exact reproduction runs. The 2002 originating paper was read in full; further sources were searched as documented in the [prior-art note](problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md). The partial size-8 theorem is now formally verified in Lean (26 December 2026); see the standalone package and exact build log.
