@@ -1,0 +1,3 @@
+U 7/10 LP value T=0.08631 a=-0.3636 ball 0.06075
+  exact check T= 0.0883 slack -0.000170 no
+  exact check T= 0.0903 slack 0.000222 PROVED

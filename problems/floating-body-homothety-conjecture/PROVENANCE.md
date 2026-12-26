@@ -62,3 +62,22 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 | Search for earlier work | Claude Sonnet 5.6 | no source found that states these theorems; see section 0 of the [first note](cube-symmetry.md) | made before the wider range was computed; public web sources only; no journal database; some originals not opened |
 
 **What it depends on.** The [first cube-symmetry note](cube-symmetry.md), the cap identity in Step 4 of the [regularity note](symmetric-classes-regularity.md), and the programs in the [certificate folder](cube-symmetry-wider-range-certificate/README.md). Weights are not stored, so a re-run computes them again. Ratios λ below 0.296 and above 3/4 stay open.
+
+## Three-dimensional range note
+
+26 December 2026. This part covers [three-dimensional-range.md](three-dimensional-range.md) only. **Partial, computer-assisted, paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Proof, program and research note | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | - | - |
+| Desk check of the argument and the program | a second Claude session | no gap found | same model family as the author, so not independent |
+| Independent review of the argument and the program | Gemini 4 Neon (Google) | correct after four small repairs to the program; no false acceptance found | review of the research note and the first program version; conditional on the cap identity (1), which that note cited |
+| Runs by the reviewer | Gemini 4 Neon | two blocks re-run ([.600,.604] and [.516,.520]); its own floating-point test of the inequality passed at 30 points | the other blocks rest on the audited program and its outputs |
+| Repairs, and a new run of all 27 blocks | Claude Opus 5.6 | every block closed | repaired program not seen by the reviewer |
+| Volume range (section 5) and its program | Claude Opus 5.6 | - | - |
+| Independent review of the volume range, its program and the proof of (1) in the regularity note | GPT 6.3 Astra (OpenAI) | correct; both bounds re-run and compared with its own quadrature | took Theorem A as given; suggested one extra assertion, added afterwards |
+| Search for earlier work | Claude | no source found that states Theorem A or B | short; public web sources only; no journal database; some originals not opened |
+
+**Changes after the review.** The public text was shortened and its introduction, section 5 and section 7 were rewritten. The cap identity (1) now refers to Step 4 of the [regularity note](symmetric-classes-regularity.md), which proves it. No reviewer has seen this public text.
+
+**Edi release check.** Compared the exact repaired certificate programs with the private versions and checked each of the 27 covered ratio intervals and all 13 distance cells, plus both volume-bound outputs, against the stored results (line endings normalized). Inspected the four certificate repairs and the volume verifier assertion against the reviews, checked the cap identity against Step 4 of the regularity note and the scope of the linked Werner-Ye, Stancu and Roy sources, and confirmed the final theorem retains central symmetry. No additional full rerun, Lean verification or human review.

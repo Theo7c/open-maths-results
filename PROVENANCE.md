@@ -50,6 +50,8 @@ See the [problem-specific provenance](problems/brualdi-shen-directed-four-cycle-
 
 The original Claude proof, a Gemini review and separate Lemma 2 check, and a full independent GPT 6.3 Astra manuscript review are documented in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md). Meyer–Reisner (1991) was checked from the full indexed article text. The final non-proof endpoint remark was corrected before release; no proof steps changed. The theorem was afterwards [verified in Lean](problems/floating-body-homothety-conjecture/lean/README.md). This is a partial result, not human-peer-reviewed and not established as novel.
 
+**Three-dimensional range note (26 December 2026):** the separate [note](problems/floating-body-homothety-conjecture/three-dimensional-range.md) was written by Claude and independently reviewed by Gemini 4 Neon, which found it correct after four small program repairs. They were made and all 27 blocks run again. GPT 6.3 Astra independently reviewed the added volume range and found it correct. It is not verified in Lean. Details are in the [problem provenance](problems/floating-body-homothety-conjecture/PROVENANCE.md#three-dimensional-range-note).
+
 ## Strong shift equivalence: one trace-4 pair
 
 See the [problem provenance](problems/similar-2x2-implies-sse/PROVENANCE.md) for the Claude certificate, independent exact replay by Edi, Gemini review and prior-art limitations. The certificate is not Lean-verified and no novelty or priority is claimed.

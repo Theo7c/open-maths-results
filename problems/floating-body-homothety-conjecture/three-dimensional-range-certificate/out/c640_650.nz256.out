@@ -1,0 +1,15 @@
+  D [1.0,1.02] bad 0 cells ok 45 calls 45 t 1 []
+  D [1.02,1.05] bad 0 cells ok 85 calls 85 t 2 []
+  D [1.05,1.09] bad 0 cells ok 197 calls 361 t 10 []
+  D [1.09,1.14] bad 0 cells ok 231 calls 395 t 11 []
+  D [1.14,1.2] bad 0 cells ok 268 calls 444 t 13 []
+  D [1.2,1.27] bad 0 cells ok 297 calls 473 t 13 []
+  D [1.27,1.34] bad 0 cells ok 323 calls 499 t 14 []
+  D [1.34,1.42] bad 0 cells ok 348 calls 524 t 14 []
+  D [1.42,1.5] bad 0 cells ok 371 calls 547 t 15 []
+  D [1.5,1.59] bad 0 cells ok 392 calls 568 t 15 []
+  D [1.59,1.68] bad 0 cells ok 412 calls 588 t 16 []
+  D [1.68,1.76] bad 0 cells ok 431 calls 607 t 16 []
+  D [1.76,1.83] bad 0 cells ok 449 calls 625 t 16 []
+parameters NZ 256 LG 14 MAXD 8 LIMIT 150.0
+lam [640,650]/1000: COVERED accepted 449 least margin 0.00017 time 16
