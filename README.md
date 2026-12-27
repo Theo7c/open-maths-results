@@ -51,7 +51,13 @@ and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0
 
 It gives no rate. The theorem excludes s = 1; its behavior is not proved in this note. Novelty is not established. See its [provenance](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
 
-**Limits.** The order of the limits matters, except in the last note. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
+**All powers at once, with a rate (new, 27 December 2026; paper only, reviewed by AI, not Lean-verified).** A further [note](problems/mo-485413-large-power/uniform-power-rate.md) proves that, for some absolute constant C and all sufficiently large d, with probability at least 1 - C/d the same sample satisfies
+
+    tr(A^s) >= ||A^s||_F^2 for every integer s >= 2.
+
+With the asymptotic note above, both the supremum over s >= 2 of the failure probabilities and the probability of a failure at some s >= 2 are of exact order 1/d. The constant C and the starting dimension are not explicit, the limit constant 0.10429... belongs to F(d) only, and nothing is claimed for s = 1. This is not the registry limit, which other authors have already proved there. Novelty is not established. See its [provenance](problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md).
+
+**Limits.** The order of the limits matters, except in the last two notes. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
 
 ### 2. Ritz-value sine bound, dimension 3
 

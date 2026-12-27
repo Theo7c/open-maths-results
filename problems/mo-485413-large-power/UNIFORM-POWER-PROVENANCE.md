@@ -1,5 +1,7 @@
 # Provenance of the uniform-in-the-power note
 
+**Later note (27 December 2026).** The [simultaneous power rate note](uniform-power-rate.md) gives a bound of order 1/d for all powers s >= 2 at once, and does not use C4 or C6. It also points out that one sentence in the proof of Lemma 1 in [the earlier note](uniform-power.md), about deleting columns, is worded the wrong way round; the inequality displayed after it is correct. The earlier proof text is unchanged.
+
 26 December 2026. This page covers [uniform-power.md](uniform-power.md) only.
 
 **Status: paper-reviewed by AI, not Lean-verified.** No human mathematician has checked it. Novelty is not established.

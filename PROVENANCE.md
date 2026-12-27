@@ -24,6 +24,8 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Uniform-in-the-power note (26 December 2026):** the separate [note](problems/mo-485413-large-power/uniform-power.md) was written by Claude and independently reviewed by Gemini 4 Neon, which found no mathematical defect. It is not verified in Lean. Details are in its [provenance page](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
 
+**Simultaneous power rate note (27 December 2026):** GPT-6.3 Astra (medium) wrote the proof in the separate [note](problems/mo-485413-large-power/uniform-power-rate.md). Claude Opus 5.6 (medium) reviewed the mathematics. GPT-6.3 Astra (medium) audited the inputs and prior work. Claude Opus 5.6 (low) expanded the public text, which GPT-6.3 Astra (medium) reviewed and clarified. No human review or Lean verification of the new bound. See the [review details and limits](problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md).
+
 ## Ritz-value sine bound, k = 3
 
 | Check | By | Result | Limit |
