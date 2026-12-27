@@ -68,9 +68,21 @@ The working notes behind this band result were written by Claude. GPT 6.2 Sol (O
 
 The proof was written by Claude as one section of a longer working manuscript. GPT 6.2 Sol (OpenAI) reviewed it twice: the first review found a false step, which was repaired; the second passed the repairs with one added restriction. Gemini 4 Neon (Google) then reviewed the standalone text and found no mathematical gap; its four exposition and citation fixes were applied and not re-reviewed. It is not Lean-verified, not human-peer-reviewed and not established as novel. Details are in the [problem provenance](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) and the bounded [prior-art note](problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md).
 
+## Directed 4-cycles, part size 10
+
+AI-written, reviewed by AI only. The [note](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md) is computer-assisted. Its [Lean package](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) uses `native_decide`, so it trusts Lean's compiler as well as its kernel.
+
+## Floating bodies in dimension 3: one step in Lean
+
+The [two-cap package](problems/floating-body-homothety-conjecture/lean-twocap/README.md) checks one step under stated hypotheses, also with `native_decide`. It is not a verified theorem about floating bodies. See its [provenance](problems/floating-body-homothety-conjecture/lean-twocap/PROVENANCE.md).
+
+## Caputo potential from one spectrum, order 9/5
+
+Written by Claude Opus 5.6, with Claude Sonnet 5.6 as co-author. Reviewed by OpenAI GPT and Google Gemini models, and by Claude Opus 5.6, whose review is not independent. The 19 statements are checked in Lean with the three standard axioms. AIM has not reviewed it. Details are in [VERIFICATION.md](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) and in [the pull request to AIM](https://github.com/MColbrook/AIM/pull/322).
+
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem and the claimed AIM 397 counterexample have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

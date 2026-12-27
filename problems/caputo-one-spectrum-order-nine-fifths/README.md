@@ -2,6 +2,8 @@
 
 **PRELIMINARY release.** This version was prepared to accompany a "Solution claimed" report to AIM. AIM has not accepted or checked it.
 
+**Submitted to AIM on 27 December 2026:** [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322). The pull request has the fuller package: the written proof, the AI review reports and the check logs.
+
 **Status: Solution claimed. Not peer reviewed, not "Lean verified" in AIM's sense, and novelty is not guaranteed.**
 
 **Credit.** AI-generated proof and Lean formalization (documented: Claude Opus 5.6 and Claude Sonnet 5.6). AI reviews by OpenAI GPT (including GPT Astra), Google Gemini (including Gemini 4 Neon) and Claude Opus 5.6; the Opus review is not independent, because Opus also wrote the proof. What each covered is in VERIFICATION.md. Theo Coates: research coordinator and human submitter. No human authorship of the proof is claimed, and no human has checked the mathematics.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-labelledby="t d"><title id="t">Open maths results</title><desc id="d">An ellipse with sixty chords that each cut off the same area. The chords wrap around a smaller copy of the ellipse, its floating body.</desc>
+<g stroke="#c9d1d9" stroke-width="1" fill="none">
+<path d="M1100.3 35.2L1147.8 225.5"/>
+<path d="M1121.5 39.3L1129.0 238.5"/>
+<path d="M1140.9 44.9L1108.5 250.7"/>
+<path d="M1158.4 51.9L1086.4 262.0"/>
+<path d="M1173.8 60.1L1063.0 272.4"/>
+<path d="M1186.9 69.6L1038.5 281.6"/>
+<path d="M1197.6 80.1L1013.2 289.6"/>
+<path d="M1205.7 91.6L987.3 296.3"/>
+<path d="M1211.2 104.0L961.2 301.6"/>
+<path d="M1214.0 117.1L935.2 305.4"/>
+<path d="M1214.0 130.8L909.5 307.8"/>
+<path d="M1211.4 144.9L884.4 308.7"/>
+<path d="M1206.0 159.3L860.1 308.0"/>
+<path d="M1198.0 173.8L837.1 305.8"/>
+<path d="M1187.4 188.3L815.4 302.2"/>
+<path d="M1174.4 202.6L795.4 297.1"/>
+<path d="M1159.2 216.5L777.2 290.6"/>
+<path d="M1141.7 229.9L761.1 282.8"/>
+<path d="M1122.4 242.6L747.2 273.7"/>
+<path d="M1101.3 254.6L735.7 263.5"/>
+<path d="M1078.7 265.6L726.7 252.3"/>
+<path d="M1054.9 275.6L720.3 240.2"/>
+<path d="M1030.1 284.4L716.6 227.3"/>
+<path d="M1004.6 292.0L715.7 213.8"/>
+<path d="M978.6 298.2L717.4 199.8"/>
+<path d="M952.5 303.0L721.9 185.5"/>
+<path d="M926.6 306.4L729.0 171.0"/>
+<path d="M901.0 308.3L738.8 156.5"/>
+<path d="M876.2 308.6L751.0 142.1"/>
+<path d="M852.3 307.5L765.5 128.1"/>
+<path d="M829.7 304.8L782.2 114.5"/>
+<path d="M808.5 300.7L801.0 101.5"/>
+<path d="M789.1 295.1L821.5 89.3"/>
+<path d="M771.6 288.1L843.6 78.0"/>
+<path d="M756.2 279.9L867.0 67.6"/>
+<path d="M743.1 270.4L891.5 58.4"/>
+<path d="M732.4 259.9L916.8 50.4"/>
+<path d="M724.3 248.4L942.7 43.7"/>
+<path d="M718.8 236.0L968.8 38.4"/>
+<path d="M716.0 222.9L994.8 34.6"/>
+<path d="M716.0 209.2L1020.5 32.2"/>
+<path d="M718.6 195.1L1045.6 31.3"/>
+<path d="M724.0 180.7L1069.9 32.0"/>
+<path d="M732.0 166.2L1092.9 34.2"/>
+<path d="M742.6 151.7L1114.6 37.8"/>
+<path d="M755.6 137.4L1134.6 42.9"/>
+<path d="M770.8 123.5L1152.8 49.4"/>
+<path d="M788.3 110.1L1168.9 57.2"/>
+<path d="M807.6 97.4L1182.8 66.3"/>
+<path d="M828.7 85.4L1194.3 76.5"/>
+<path d="M851.3 74.4L1203.3 87.7"/>
+<path d="M875.1 64.4L1209.7 99.8"/>
+<path d="M899.9 55.6L1213.4 112.7"/>
+<path d="M925.4 48.0L1214.3 126.2"/>
+<path d="M951.4 41.8L1212.6 140.2"/>
+<path d="M977.5 37.0L1208.1 154.5"/>
+<path d="M1003.4 33.6L1201.0 169.0"/>
+<path d="M1029.0 31.7L1191.2 183.5"/>
+<path d="M1053.8 31.4L1179.0 197.9"/>
+<path d="M1077.7 32.5L1164.5 211.9"/>
+</g>
+<path d="M843.6 78.0A255 128 -14.0 0 1 1200.6 83.8Z" fill="#b3401f" fill-opacity=".16"/>
+<ellipse cx="965" cy="170" rx="255" ry="128" transform="rotate(-14.0 965 170)" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<ellipse cx="965" cy="170" rx="163.9" ry="82.3" transform="rotate(-14.0 965 170)" fill="none" stroke="#b3401f" stroke-width="2.5"/>
+<path d="M843.6 78.0L1200.6 83.8" stroke="#b3401f" stroke-width="2.5"/><circle cx="1022.1" cy="80.9" r="5" fill="#b3401f"/>
+<text x="8" y="160" font-family="Georgia,'Times New Roman',serif" font-size="68" fill="#1f2328">Open maths results</text>
+<text x="11" y="212" font-family="Georgia,'Times New Roman',serif" font-size="27" font-style="italic" fill="#59636e">AI-written proofs, checked where we can</text></svg>

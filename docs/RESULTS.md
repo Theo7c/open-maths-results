@@ -1,0 +1,122 @@
+# Results in detail
+
+Every note in this repository, with its exact claim, how it was checked and what stays open. For a short overview see the [front page](../README.md).
+
+**No human mathematician has checked any of these notes.** They are AI-assisted and not peer reviewed. Only the statements marked as Lean-verified have been formally checked. Novelty is not established and no priority is claimed.
+
+## All notes
+
+| Note | Claim | Catalogue ID ([Left to Solve](https://lefttosolve.com)) | Relation to the catalogue entry |
+|---|---|---|---|
+| [Random projection products](../problems/mo-485413-large-power/README.md) | ordered limit, below | [`mo-485413-large-power`](https://lefttosolve.com/p/mo-485413-large-power) | **full registry statement, [Lean-verified](../problems/mo-485413-large-power/lean/README.md)** |
+| [Ritz-value sine bound, k = 3](../problems/g-knyazev-argentati-sine/README.md) | sine bound for 3-dimensional subspaces | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**, [Lean-verified](../problems/g-knyazev-argentati-sine/lean/README.md): the entry asks for every k |
+| [Ritz-value sine bound, at most one sign change](../problems/g-knyazev-argentati-sine/one-sign-change.md) | every k, for selected changes that change sign at most once in index order; the full sum (m = k), and m <= 2 without any sign condition, are Lean-verified | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: full sum [Lean-verified](../problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md), sums of the one or two largest changes [Lean-verified](../problems/g-knyazev-argentati-sine/lean-top-two/README.md), other selected partial sums paper-reviewed by AI only; the entry asks for every sign pattern |
+| [Ritz-value sine bound, up to three changes](../problems/g-knyazev-argentati-sine/three-changes.md) | every k: the sum of the m largest changes, for m <= 3 | [`g-knyazev-argentati-sine`](https://lefttosolve.com/p/g-knyazev-argentati-sine) | **partial**: [Lean-verified](../problems/g-knyazev-argentati-sine/lean-three-changes/README.md) for m <= 3 and every k; the entry asks for every m <= k |
+| [Directed 4-cycles, part size 8](../problems/brualdi-shen-directed-four-cycle-decomposition/README.md) | every Eulerian orientation of K_{8,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**: the entry asks for all m and n |
+| [Directed 4-cycles, part size 10](../problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md) | every Eulerian orientation of K_{10,n}, n even, decomposes into directed 4-cycles (computer-assisted) | [`brualdi-shen-directed-four-cycle-decomposition`](https://lefttosolve.com/p/brualdi-shen-directed-four-cycle-decomposition) | **partial**, reviewed by AI only, [formalised in Lean](../problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) using `native_decide`: the entry asks for all m and n |
+| [Floating-body homothety, symmetric plane](../problems/floating-body-homothety-conjecture/README.md) | centrally symmetric planar single-level homothety implies ellipse | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, [Lean-verified](../problems/floating-body-homothety-conjecture/lean/README.md): the entry asks for all dimensions |
+| [Floating-body homothety, three symmetric classes](../problems/floating-body-homothety-conjecture/symmetric-classes.md) | single-level homothety implies ellipsoid for three classes of highly symmetric bodies in dimensions 4 and up | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, paper-reviewed by AI, not Lean-verified |
+| [Floating-body homothety, cube symmetry](../problems/floating-body-homothety-conjecture/cube-symmetry-wider-range.md) | dimension 3: single-level homothety with ratio between 0.296 and 3/4 implies ball for bodies with all symmetries of a cube (computer-assisted) | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, paper-reviewed by AI, not Lean-verified: other ratios stay open |
+| [Floating-body homothety, dimension 3](../problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md) | centrally symmetric bodies, dimension 3: single-level homothety with ratio between 0.440 and 0.722, or cut-off volume between 6.3% and 18.59%, implies ellipsoid (computer-assisted); [extended](../problems/floating-body-homothety-conjecture/three-dimensional-extended-range.md) to ratios 0.390 to 0.760, cut-off volume 6.3% to 21.49% | [`floating-body-homothety-conjecture`](https://lefttosolve.com/p/floating-body-homothety-conjecture) | **partial**, paper-reviewed by AI, not Lean-verified: other ratios and dimensions stay open |
+| [Strong shift equivalence: one trace-4 pair](../problems/similar-2x2-implies-sse/README.md) | explicit ten-step certificate for two nonnegative integer matrices | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **one instance only**, exact integer check and AI-reviewed; not a registry proof or Lean-verified |
+| [Strong shift equivalence, band 3t < -det <= 4t](../problems/similar-2x2-implies-sse/band-3t-4t.md) | for every trace t, similar nonnegative 2x2 integer matrices with 3t < -det <= 4t are SSE (computer-assisted for t <= 21) | [`similar-2x2-implies-sse`](https://lefttosolve.com/p/similar-2x2-implies-sse) | **partial**, paper-reviewed by AI, not Lean-verified: the entry asks for every determinant |
+| [Discrete Lane–Emden, two solutions](../problems/discrete-lane-emden-critical-exponent-zd/README.md) | at least two positive fast-decaying solutions for exponents just below the Sobolev exponent, d >= 3 | [`discrete-lane-emden-critical-exponent-zd`](https://lefttosolve.com/p/discrete-lane-emden-critical-exponent-zd) | **related partial result**, paper-reviewed by AI, not Lean-verified: the entry asks a different question |
+| [Caputo potential from one spectrum, order 9/5](../problems/caputo-one-spectrum-order-nine-fifths/README.md) | a nonzero potential with the same complex Dirichlet spectrum as zero | AIM problem 397 (MColbrook/AIM), not Left to Solve | **preliminary solution claim**, submitted to AIM ([issue 321](https://github.com/MColbrook/AIM/issues/321), [pull request 322](https://github.com/MColbrook/AIM/pull/322)), not accepted or checked by AIM; checked in Lean (see its VERIFICATION.md), reviewed only by AI (GPT, Gemini and Claude Opus 5.6, the last from the same family as the author), not peer reviewed |
+
+Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verified solution, when checked on 25 December 2026. For the floating-body entry, the all-dimensional statement and statement-only PR were checked on 26 December. We have not submitted these notes to that catalogue. Two separate Lean pieces on strong shift equivalence by us were merged there on 26 December: a reduction ([PR 376123](https://github.com/lefttosolve2/open-math-agents/pull/376123)) and a proof of one of its two subproblems ([PR 377416](https://github.com/lefttosolve2/open-math-agents/pull/377416)). Neither settles the entry. **Update, 26 December:** an independent proof of the random-projection entry by another author, @pankajarm, has since been merged there ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)), followed by another by @mjkang-estrella ([PR 373732](https://github.com/lefttosolve2/open-math-agents/pull/373732)); we claim no catalogue credit for it.
+
+## Problem by problem
+
+### 1. Random projection products
+
+**Assumptions.** v_1, ..., v_d are independent, uniformly random unit vectors in real d-dimensional space, and A = (I - v_d v_d^T) ... (I - v_1 v_1^T).
+
+**Claim.** With probability 1 - O(d^(-1/4) (log d)^(1/2)), A has a simple real eigenvalue in (0, 1) strictly larger in modulus than every other eigenvalue. Consequently
+
+    lim (d -> infinity) limsup (s -> infinity) Pr( tr(A^s) < ||A^s||_F^2 ) = 0.
+
+**Verification.** The iterated-limsup conclusion, which matches the full registry statement, is independently [verified in Lean](../problems/mo-485413-large-power/lean/README.md). The rate assertion in that paper note (exponent 1/4, for the eigenvalue statement) is not formally verified; the explicit rate below is.
+
+**Explicit rate (new, 26 December 2026; [Lean-verified](../problems/mo-485413-large-power/lean-rate/README.md)).** Write F(d) for the limsup over s of the probability above. A separate [rate note](../problems/mo-485413-large-power/rate.md) proves, for every d >= 1,
+
+    F(d) <= 4.7 * 10^6 * (1 + log d) * d^(-1/2).
+
+The bound is below 1, and so says something, only from about d = 10^16.5. No published explicit rate was found, but the search was limited and novelty is not established. See the [rate provenance](../problems/mo-485413-large-power/RATE-PROVENANCE.md).
+
+**Exact asymptotic order (new, 26 December 2026; [Lean-verified](../problems/mo-485413-large-power/lean-sharp-rate/README.md)).** A further [note](../problems/mo-485413-large-power/sharp-rate.md) proves that, as d -> infinity,
+
+    d * F(d) -> 1/4 - (2/9) sqrt(pi e / 2) erfc(1/sqrt(2)) = 0.10429...
+
+and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0 that the proof does not make explicit. The limit gives no numerical bound at a particular d; the explicit rate above does. Novelty is not established. See its [provenance](../problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md).
+
+**All powers together (new, 26 December 2026; paper only, reviewed by AI, not Lean-verified).** A further [note](../problems/mo-485413-large-power/uniform-power.md) proves that the probability above tends to 0 uniformly over all powers s >= 2:
+
+    sup (s >= 2) Pr( tr(A^s) < ||A^s||_F^2 ) -> 0 as d -> infinity.
+
+It gives no rate. The theorem excludes s = 1; its behavior is not proved in this note. Novelty is not established. See its [provenance](../problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
+
+**All powers at once, with a rate (new, 27 December 2026; reviewed by AI; the upper bound is [Lean-verified](../problems/mo-485413-large-power/lean-uniform-power-rate/README.md), with a different argument for section 7 of the note).** A further [note](../problems/mo-485413-large-power/uniform-power-rate.md) proves that, for some absolute constant C and all sufficiently large d, with probability at least 1 - C/d the same sample satisfies
+
+    tr(A^s) >= ||A^s||_F^2 for every integer s >= 2.
+
+With the asymptotic note above, both the supremum over s >= 2 of the failure probabilities and the probability of a failure at some s >= 2 are of exact order 1/d. The constant C and the starting dimension are not explicit, the limit constant 0.10429... belongs to F(d) only, and nothing is claimed for s = 1. This is not the registry limit, which other authors have already proved there. Novelty is not established. See its [provenance](../problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md).
+
+**Limits.** The order of the limits matters, except in the last two notes. The explicit constants are large, so the explicit bound says nothing useful for small d. The exponents 1/4 and 1/2 are not optimal, by the asymptotic note.
+
+### 2. Ritz-value sine bound, dimension 3
+
+**Assumptions.** A is a d x d Hermitian matrix with d >= 3; X and Y are 3-dimensional subspaces with principal angles theta_1 >= theta_2 >= theta_3; s_j is the j-th largest minus the j-th smallest eigenvalue of A (zero when j > d/2).
+
+**Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
+
+**Verification.** The k = 3 specialization for every ambient dimension and all m <= 3 is independently [verified in Lean](../problems/g-knyazev-argentati-sine/lean/README.md). This Lean result claims nothing for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
+
+**Every k, at most one sign change (new, 26 December 2026; paper-reviewed by AI; the full sum, m = k, is [Lean-verified](../problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md), selected partial sums are not, apart from the case m <= 2 below).** A separate [note](../problems/g-knyazev-argentati-sine/one-sign-change.md) proves the inequality, for every k, for each selection of Ritz values whose changes, read in index order, change sign at most once. In particular the inequalities for m = 1 and m = 2 hold for every k; the case m = 1 was already known, and the case in which all selected changes have one sign also follows from a lemma in a November 2026 preprint by Y. Fang (cited in the note). That note leaves selections with two or more sign changes open for k >= 4 and m >= 3; the next one settles m = 3. Neither proves the conjecture. Novelty is not established. See its [provenance](../problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
+
+**Every k, the two largest changes, in Lean (new, 26 December 2026).** The bound for m = 1 and m = 2, for every k and every ambient dimension, is now [Lean-verified](../problems/g-knyazev-argentati-sine/lean-top-two/README.md) with no condition on the signs. This checks a range the note above already covers on paper; it is not a new range. It does not prove the conjecture.
+
+**Every k, up to three changes (new, 26 December 2026; paper-reviewed by AI; the bound for m <= 3 is [Lean-verified](../problems/g-knyazev-argentati-sine/lean-three-changes/README.md)).** A further [note](../problems/g-knyazev-argentati-sine/three-changes.md) proves the inequality for three selected changes with alternating signs, for every k, using the k = 3 case. With the one-sign-change note this gives the conjectured bound for m = 1, 2, 3 and every k. Selections of four or more changes with two or more sign changes stay open. Novelty is not established. See its [provenance](../problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md).
+
+### 3. Directed 4-cycle decomposition, part size 8
+
+**Claim.** Every Eulerian orientation of K_{8,n}, for even n, admits an arc partition into directed 4-cycles. The proof uses a finite invariant checked in 960 exact cases; the supplied certificate and two checkers make this step reproducible. Gemini and GPT separately reviewed the written argument.
+
+**Limits.** This is a computer-assisted result for one fixed part size only, not the full Brualdi-Shen conjecture; the size-8 theorem has been [formally verified in Lean](../problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md), but it has not been human-peer-reviewed. No earlier proof of the all-even-n size-8 case was found in the sources examined, but novelty remains unestablished. See the [note and prior-art record](../problems/brualdi-shen-directed-four-cycle-decomposition/README.md).
+
+**Part size 10 (new, 27 December 2026; computer-assisted, reviewed by AI only).** A further [note](../problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md) proves the same for K_{10,n}, n even. It is [formalised in Lean](../problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) using `native_decide`, which trusts Lean's compiler as well as its kernel. Novelty is not established.
+
+### 4. Floating-body homothety, centrally symmetric plane
+
+**Claim.** A centrally symmetric planar convex body homothetic to its floating body at a single positive cap area below half its area is an ellipse. The proof uses chord midpoints, regularity bootstrapping and an osculating-quadratic-form argument. **This is not a new statement:** a proposed proof was already public in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/af7a17066e2aec48f0e4e1a80a6aaf4683909334/research/floating-homothety-higher/PLANAR-ALL.md>) on 14 December 2026, which we found only after release ([details](../problems/floating-body-homothety-conjecture/PROVENANCE.md#earlier-public-work-found-after-release)).
+
+**Three symmetric classes, dimensions 4 and up (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** A separate [note](../problems/floating-body-homothety-conjecture/symmetric-classes.md) proves the same conclusion for bodies invariant under certain products of orthogonal groups (**a statement containing this one was already public** in [the same repository](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>)), and for bodies of real or complex k x 2 matrices invariant under left multiplication by O(k) or U(k). The regularity it needs is proved in a [companion note](../problems/floating-body-homothety-conjecture/symmetric-classes-regularity.md), following a recent preprint by A. Stancu.
+
+**Cube symmetry, dimension 3 (new, 26 December 2026; computer-assisted, paper-reviewed by AI, not Lean-verified).** A [first note](../problems/floating-body-homothety-conjecture/cube-symmetry.md) and a [second one widening its range](../problems/floating-body-homothety-conjecture/cube-symmetry-wider-range.md) together prove that a body in dimension 3 with all symmetries of a cube is a ball if its floating body is a copy scaled by a ratio between 0.296 and 3/4, or if the cut-off volume is between 10.5% and 24% of the whole. Other ratios stay open.
+
+**Dimension 3, no symmetry beyond K = -K (new, 26 December 2026; computer-assisted, paper-reviewed by AI, not Lean-verified).** A [first note](../problems/floating-body-homothety-conjecture/three-dimensional-range.md) and a [second one widening its range](../problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md) together prove that a centrally symmetric body in dimension 3 is an ellipsoid if its floating body, at one cut-off volume, is a copy scaled by a ratio between 0.440 and 0.722, or if the cut-off volume is between 6.3% and 18.59% of the whole. A [third note](../problems/floating-body-homothety-conjecture/three-dimensional-extended-range.md) (27 December 2026) extends this to ratios 0.390 to 0.760 and cut-off volumes 6.3% to 21.49%. Other values stay open. Novelty is not established. See the [provenance](../problems/floating-body-homothety-conjecture/PROVENANCE.md#three-dimensional-wider-range-note).
+
+**One step in Lean (new, 27 December 2026).** A [separate package](../problems/floating-body-homothety-conjecture/lean-twocap/README.md) checks one step used in dimension 3, the two-cap exclusion, for five listed ranges. It takes equal cap volume as a hypothesis and uses `native_decide`, so it trusts Lean's compiler. It is not a verified theorem about floating bodies or ellipsoids, and does not extend the range above.
+
+**Limits.** The planar result covers only the centrally symmetric planar case. The theorem is [verified in Lean](../problems/floating-body-homothety-conjecture/lean/README.md), by a variant of the paper argument. The manuscript has been independently AI-reviewed, not human-peer-reviewed. No novelty or priority is claimed, and an earlier public proposed proof exists. [Read the note and review provenance](../problems/floating-body-homothety-conjecture/README.md).
+
+### 5. Strong shift equivalence: one trace-4 pair
+
+**Claim.** The two matrices `[[1,2],[7,3]]` and `[[2,3],[5,2]]` are strong shift equivalent over the nonnegative integers. The [certificate](../problems/similar-2x2-implies-sse/README.md) gives ten elementary factorisation steps, independently checked with exact integer arithmetic and reviewed by Gemini.
+
+**Limits.** One pair only, not a general SSE result or a proof of a registry entry. The exact pair appeared as an unsolved question in the 2000 Copenhagen project; a later database is unavailable, so novelty is not established. Not human-peer-reviewed or Lean-verified.
+
+**Band 3t < -det <= 4t (new, 26 December 2026; computer-assisted, paper-reviewed by AI, not Lean-verified).** A separate [note](../problems/similar-2x2-implies-sse/band-3t-4t.md) proves that for every trace t >= 1, any two nonnegative 2x2 integer matrices with trace t and 3t < -det <= 4t that are similar over Z are strong shift equivalent over Z+. Traces t >= 22 are handled on paper; t <= 21 by an exact finite computer census. Standalone check scripts are included; ten census values rest on the cited Jeandel theorem. The proof uses the k = 3 case of Jeandel's Theorem 3 and restates inputs from earlier unpublished working notes. It covers one band of determinants only and does not settle the catalogue entry. Two independent GPT 6.2 Sol reviews are AI reviews, not human peer review; the second review's fixes were applied verbatim and not re-reviewed. The [prior-art search](../problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md) was bounded and novelty is not established. See its [provenance](../problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md).
+
+### 6. Discrete Lane–Emden equation: two solutions near the Sobolev exponent
+
+**Claim (new, 26 December 2026; paper-reviewed by AI, not Lean-verified).** For d >= 3 and every exponent p below p_c = (d+2)/(d-2) and close enough to it, -Lap u = u^p on the lattice Z^d has at least two positive fast-decaying solutions that are not images of each other under lattice symmetries. Garay and Novoa's solutions have supremum tending to zero; the [note](../problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md) constructs a second family whose supremum stays bounded below.
+
+**Limits.** Existence just below p_c (Garay–Novoa) and the strict Sobolev-constant comparison used in the proof (He–Ji) are earlier results and are credited. The note does not determine for which exponents solutions exist, so it does not settle the catalogue entry. Two GPT 6.2 Sol reviews and one Gemini 4 Neon review are AI reviews, not human peer review. The [prior-art search](../problems/discrete-lane-emden-critical-exponent-zd/PRIOR-ART.md) was bounded and novelty is not established. See its [provenance](../problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md).
+
+### 7. Caputo potential from one spectrum, order 9/5
+
+**Claim (new, 27 December 2026).** At order 9/5 there is a continuous real potential, not identically zero, with the same complex Dirichlet spectrum as the zero potential, multiplicities included. So one spectrum does not determine the potential for every order between 1 and 2. This is AIM problem 397.
+
+**Verification.** All 19 statements are [checked in Lean](../problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) with the three standard axioms. Reviewed only by AI. Two later AI reviews of the full package found no fault in the proof; both sampled or skipped some files.
+
+**Status and limits.** "Solution claimed", submitted to AIM as [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322), which holds the written proof, the review reports and the check logs. AIM has not accepted or checked it. It is an existence proof: no formula for the potential, and no failure of uniqueness at any other order. Novelty is not established. See the [folder page](../problems/caputo-one-spectrum-order-nine-fifths/README.md).
