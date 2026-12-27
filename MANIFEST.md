@@ -38,7 +38,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md` | 3004 | `0f583a5e32fccf1e3e4fe4e2c57bd0d7c481fb8e6da6243e83c68d4e1865ef36` |
 | `problems/discrete-lane-emden-critical-exponent-zd/README.md` | 1861 | `a9afb71c5578571d1906fd5d324f6e25b9319b074ffc9d22689d72170f2fcfa4` |
 | `problems/floating-body-homothety-conjecture/proof.md` | 26722 | `e1ce2446e07588fbabcfdd4b6083e06605878041829ab71619367b3f233df7e1` |
-| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 16115 | `0ad8af97ced9a37e5d1b3561d2ba5536972573164c4cb72fc271a0e5a3bf88de` |
+| `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 16303 | `8ebbef49e8af0e8edb172dc1454ff0e4c775aa0db1b35fa25bf381f4f988a608` |
 | `problems/floating-body-homothety-conjecture/README.md` | 4274 | `2f866e14c96eb4b6569043682d42ff07d988447a043f3940c00bacd19bbdae2b` |
 | `problems/floating-body-homothety-conjecture/symmetric-classes.md` | 31770 | `bea5da3e8b99fe7a172a0f53189714f2f66903489b511dfc524132dba5a99073` |
 | `problems/floating-body-homothety-conjecture/symmetric-classes-regularity.md` | 13696 | `cf5d215fc89c185c0d52dac7829d63ebddc99cf4bb2ec8517cf588edcacdebe4` |
@@ -573,7 +573,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/Statement.lean` | 4302 | `f363f462d624f704f2294f26088fadc7b5a72d0fbfc55215f2b98b98d721d389` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/Tiling.lean` | 10524 | `93adb36638d9e41bdb76457b931b5ec987e8955d00c3518dd182fa34ebe1f1f5` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/Trees.lean` | 26048 | `d1d26ce56e5ae0ad3ef57dac98c258be19cf6f2e0d1886d05ed7c2d4305635ca` |
-| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/check.sh` | 1488 | `6702d5073a7c9f808b3d258a80d89d3bfbd0a032536afad5443121dfc68f9f1f` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/check.sh` | 1490 | `8a5a43d7b2cd18fcc48db67cde439bfa79ef380c90f6511eeff03ff9944614c4` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/env.sh` | 518 | `90206a294569b11bef77db1c2ee3accdf84e5cbc0e7fc7c82654d5b96d23d8af` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/final-axioms.txt` | 54051 | `b0051d7ca0b7c6c7534e183a89ed37e8f4f6d4d2566006abfe4c5104c3fefb5b` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/gen.py` | 10229 | `d17fe3b19ee3549db02bf948a5d3c9dd846fbfff08124b6c6715719a62422a01` |
@@ -596,7 +596,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/out/zonal_check.out` | 2928 | `5f5767dea8201c3944a7a4d3de315d24140b5ed126c8f3408e3eecad1c517fe1` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/propose_q.js` | 2021 | `8383f058a02df5859426d86b26a65d9fe18a379db2634f825ddfec053e42d3b3` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/run_twocap.sh` | 579 | `529c24a80ce3bf906b130c2146bc9c1089ea0dbb0f624c0d57c6d3668f2b591d` |
-| `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/runall.sh` | 811 | `c6168cdbc98bd327caea1815cbf7066e1e2a7a08e229038d54f2c4868bea2b73` |
+| `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/runall.sh` | 880 | `0dbced1b725598d4800d42ab9557bd9affb69bc577ebad35f54431c46f03d890` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/tau_low.py` | 2257 | `cdebb3137fef02715dbc61552668cbc6a05909162921ee93510d55b842413135` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/twocap2.js` | 3740 | `4edd3f937f414d560acb36a55d85fc6c536b882f1fbbcf0e0fc2d2072bbd85da` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-extended-range-certificate/union.js` | 1189 | `25823659cc9b6a95eab14f147f7b3cbbe9db3a1ceae50f03a3f131ebcc550058` |
