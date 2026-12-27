@@ -110,3 +110,14 @@ These texts describe themselves as proposed proofs pending independent review. O
 | Final read of the assembled package: public text, repaired programs, stored outputs, hashes | GPT 6.3 Astra | mathematical conclusions and stored outputs confirmed; wording corrections and safeguards for re-runs requested, and made | the safeguards and the corrected wording were added after this read |
 
 **Changes after the review.** The public text was assembled from the research note, with a new introduction and shortened sections 4 to 6. GPT 6.3 Astra subsequently reviewed the assembled public text and stored outputs; the corrections it asked for were then made. The search for earlier work described in the part above was not repeated.
+
+## Three-dimensional extended range note
+
+27 December 2026. Covers [three-dimensional-extended-range.md](three-dimensional-extended-range.md). **Computer-assisted, reviewed by AI only, not Lean-verified.** No human mathematician has checked it. Novelty is not established.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Argument, programs, first runs | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | - | the author did not search the literature |
+| Repeat run | Claude Sonnet 5.6 | all checks passed | same programs, same model family |
+| Independent audit of the research version | GPT 6.3 Astra (OpenAI) | holds with fixes (one rounding explanation) | reran one of 26 two-cap blocks; see section 7 of the note |
+| Release wording check | GPT model | see note | - |

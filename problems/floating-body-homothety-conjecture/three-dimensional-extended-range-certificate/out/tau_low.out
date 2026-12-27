@@ -1,0 +1,5 @@
+lambda 39/100 float limit T 0.21694 ball 0.22233
+T 0.2164 a -0.42795 slack -0.000550 no
+T 0.2159 a -0.42866 slack -0.000356 no
+T 0.2154 a -0.42767 slack -0.000162 no
+T 0.2149 a -0.42667 slack 0.000031 PROVED
