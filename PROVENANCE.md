@@ -24,7 +24,7 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 
 **Uniform-in-the-power note (26 December 2026):** the separate [note](problems/mo-485413-large-power/uniform-power.md) was written by Claude and independently reviewed by Gemini 4 Neon, which found no mathematical defect. It is not verified in Lean. Details are in its [provenance page](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
 
-**Simultaneous power rate note (27 December 2026):** GPT-6.3 Astra (medium) wrote the proof in the separate [note](problems/mo-485413-large-power/uniform-power-rate.md). Claude Opus 5.6 (medium) reviewed the mathematics. GPT-6.3 Astra (medium) audited the inputs and prior work. Claude Opus 5.6 (low) expanded the public text, which GPT-6.3 Astra (medium) reviewed and clarified. No human review or Lean verification of the new bound. See the [review details and limits](problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md).
+**Simultaneous power rate note (27 December 2026):** GPT-6.3 Astra (medium) wrote the proof in the separate [note](problems/mo-485413-large-power/uniform-power-rate.md). Claude Opus 5.6 (medium) reviewed the mathematics. GPT-6.3 Astra (medium) audited the inputs and prior work. Claude Opus 5.6 (low) expanded the public text, which GPT-6.3 Astra (medium) reviewed and clarified. No human review. The upper bound was afterwards [verified in Lean](problems/mo-485413-large-power/lean-uniform-power-rate/README.md) by proofs written by Claude, with a source audit by GPT-6.3 Astra (medium). See the [review details and limits](problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md).
 
 ## Ritz-value sine bound, k = 3
 
@@ -70,7 +70,7 @@ The proof was written by Claude as one section of a longer working manuscript. G
 
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate and its exact order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, and the planar floating-body theorem have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

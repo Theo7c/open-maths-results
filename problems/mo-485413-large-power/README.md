@@ -1,6 +1,6 @@
 # Random projection products
 
-**Status:** Full registry statement (iterated limsup) formally verified in Lean, and so is an explicit rate of order (1 + log d) d^(-1/2). So is the exact order 1/d, with its constant. The exponent-1/4 rate in the first paper note is not formally verified.
+**Status:** Full registry statement (iterated limsup) formally verified in Lean, and so is an explicit rate of order (1 + log d) d^(-1/2). So is the exact order 1/d, with its constant, and the upper bound C/d for all powers at once. The exponent-1/4 rate in the first paper note is not formally verified.
 
 | Field | Status |
 |---|---|
@@ -9,7 +9,7 @@
 | Explicit rate | [Rate note](rate.md): limsup bound of order (1 + log d) d^(-1/2). **[Lean-verified](lean-rate/README.md)** (bounds C2 and C3), paper-reviewed by AI; [provenance](RATE-PROVENANCE.md) |
 | Exact order | [Sharp rate note](sharp-rate.md): d F(d) tends to an explicit constant, and F(d) is of order 1/d. **[Lean-verified](lean-sharp-rate/README.md)** (Theorem 1 and the Corollary), paper-reviewed by AI; [provenance](SHARP-RATE-PROVENANCE.md) |
 | All powers together | [Uniform-in-the-power note](uniform-power.md): the failure probability tends to 0 uniformly over s >= 2. Paper only, reviewed by AI, **not Lean-verified**; [provenance](UNIFORM-POWER-PROVENANCE.md) |
-| All powers at once, with a rate | [Simultaneous power rate note](uniform-power-rate.md): for large d, with probability at least 1 - C/d the same sample satisfies the inequality for every s >= 2; no explicit C. Paper only, reviewed by AI, **not Lean-verified**; [provenance](UNIFORM-POWER-RATE-PROVENANCE.md) |
+| All powers at once, with a rate | [Simultaneous power rate note](uniform-power-rate.md): with probability at least 1 - C/d the same sample satisfies the inequality for every s >= 2; no explicit C. **[Upper bound Lean-verified](lean-uniform-power-rate/README.md)** for every d >= 1, with a different argument for section 7; AI review only; [provenance](UNIFORM-POWER-RATE-PROVENANCE.md) |
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |

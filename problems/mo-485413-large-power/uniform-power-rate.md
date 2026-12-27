@@ -1,6 +1,6 @@
 # All powers at once: failure probability of order 1/d
 
-*Work in progress, 27 December 2026. AI-assisted. **Paper-reviewed by AI, not Lean-verified.** Not peer reviewed and not checked by a human mathematician. Novelty is not established and no priority is claimed. See [provenance](UNIFORM-POWER-RATE-PROVENANCE.md). Left to Solve catalogue ID: `mo-485413-large-power`.*
+*Work in progress, 27 December 2026. AI-assisted. **Paper-reviewed by AI. The upper bound is [Lean-verified](lean-uniform-power-rate/README.md), with a different argument for section 7; this text itself is not machine-checked.** Not peer reviewed and not checked by a human mathematician. Novelty is not established and no priority is claimed. See [provenance](UNIFORM-POWER-RATE-PROVENANCE.md). Left to Solve catalogue ID: `mo-485413-large-power`.*
 
 ## 0. Result
 
@@ -19,7 +19,7 @@ F(d) ≤ sup_{s≥2} P(E_s) ≤ P(⋃\_{s≥2} E_s), and d·F(d) → 0.1042934�
 * No value of C is given, and no dimension from which the bound holds.
 * The constant 0.1042934… belongs to F(d) alone. No limit constant is claimed for the other two quantities.
 * Nothing is asserted for s = 1.
-* The upper bound is proved on paper only. The lower comparison uses the limit of d·F(d), whose exact formula is [Lean-verified](lean-sharp-rate/README.md). The decimal is a numerical approximation. The theorem itself is not.
+* The upper bound is [Lean-verified](lean-uniform-power-rate/README.md) for every d ≥ 1, using a different argument for section 7 (so this note's section 7 is not verified). The lower comparison uses the limit of d·F(d), whose exact formula is [Lean-verified](lean-sharp-rate/README.md); the decimal is a numerical approximation. The upper and lower bounds are not combined into one Lean theorem.
 * This is not the catalogue problem, which asks only that F(d) → 0. That limit was already proved in the registry by other authors (section 9).
 
 **Relation to the earlier notes.** The [uniform-in-the-power note](uniform-power.md) proves sup_{s≥2} P(E_s) → 0, with no rate and one power at a time. This note uses its model and several of its lemmas, and gives a rate and one event that serves all powers.

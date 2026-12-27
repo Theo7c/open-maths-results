@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite this repository and credit Theo7c as research coordinator. The proof text is AI-assisted and has not been human peer reviewed."
+title: "Lean verification: all powers at once, failure probability at most C/d, for products of random projections"
+authors:
+  - family-names: "Theo7c"
+    alias: "Theo7c"
+repository-code: "https://github.com/Theo7c/open-maths-results"
+url: "https://github.com/Theo7c/open-maths-results"
+type: software
+abstract: "AI-assisted Lean 4 proof that, for a product of d random projections in dimension d, the trace inequality tr A^s >= ||A^s||_F^2 holds for every power s >= 2 at once, except with probability at most C/d. Upper bound only; C is not explicit. The cited account is the research coordinator, not a claim of sole mathematical authorship. Novelty is unestablished. Not reviewed by a human mathematician."

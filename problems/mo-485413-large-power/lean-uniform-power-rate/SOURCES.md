@@ -1,0 +1,96 @@
+# Source files
+
+Private source commit `31f87e3` of the research repository. Every file is byte-identical to that commit.
+Ported files: SHA-256 of the original in the public package `lean-sharp-rate/src`, repository commit `3dbe196`.
+
+| # | File in `src/` | Path at `31f87e3` (under `research/batch3/work/B3-01/`) | SHA-256 | Ported from (SHA-256 of the public original) |
+|---:|---|---|---|---|
+| 1 | `B301/ProbLaw.lean` | `lean-m3/port/B301/ProbLaw.lean` | `970f3b29abe2d31f43a005cab8776a62864273c4ea2dbf9d28d7930cfa44ef4b` | `577a1dd8648c7f5c56bcec31b3038778dd0b28a623b46c0c57510aeab553119d` |
+| 2 | `B301Rate/NormBound.lean` | `lean-m3/port/B301Rate/NormBound.lean` | `6d953989571a0bc5805faf5959b09d726f4ef9ee176278e73d398a2b305f7911` | `dd959815c8994660d7ee8003f14d7a35d3b239a386938692c141c985212b70a6` |
+| 3 | `B301Sharp/SecularMap.lean` | `lean-m3/port/B301Sharp/SecularMap.lean` | `f2d2eed40caa68b7197e95419d9478caa598973199e662a62562316cbc100a7a` | `5664a6e81d271a1bb615fb9dad82aa358df4e3c81ac1eb00edbda8fdce403327` |
+| 4 | `B301Sharp/DixonAnderson.lean` | `lean-m3/port/B301Sharp/DixonAnderson.lean` | `092fc6a8aecaf221a1f3150db8884e04c189b232ccaa3db049cc3402e99a609e` | `2e47ccaef316f7321967ac095e84d12610c5bcb54826b6584a39609d724e3d84` |
+| 5 | `B301Sharp/RankOne.lean` | `lean-m3/port/B301Sharp/RankOne.lean` | `e4d89da656eb08ed0119122ef9f0e7bd49f8a258f28513a91e13ebd5a4c18cab` | `12b77129023c32392636253ed7ed79747e37a142c5b09003e9938059dd4d7476` |
+| 6 | `B301Sharp/SquareLaw.lean` | `lean-m3/port/B301Sharp/SquareLaw.lean` | `b93d7c1f16b5609791d60e149243275ca74479d2c9922ed96754e44afa61b68d` | `092b5a92ec3ad1a3f23c88339b81714b5ea03dbbd17490c3e2e68d1140c1a638` |
+| 7 | `B301Sharp/DaConst.lean` | `lean-m3/port/B301Sharp/DaConst.lean` | `be192f4c1964fbefd92b100d61092e10c26f203510ef7b6613215982fc548ec7` | `4f18510da00f72d79b7bdbeec4cd0e7ca4ebd40da3d9d4a724c0bf414a03759f` |
+| 8 | `B301Sharp/RowStep.lean` | `lean-m3/port/B301Sharp/RowStep.lean` | `89033f80eabe25ddd3a82eb8a7975d8995d03008f76df73b31ef0b46677ae032` | `6b2a214e9934ae6f95a9e75acc165c869908c82c7af8750408ae61b5e086c192` |
+| 9 | `B301Sharp/Wishart.lean` | `lean-m3/port/B301Sharp/Wishart.lean` | `a7bd9a3df94b5eee5a4c48138c53505a37503a959eb5d131529eb2e6e00da3e1` | `35aa103a772131a1f5836d252e50cd4c0ecaeeb828fc53001b280d88abe2174c` |
+| 10 | `B301Sharp/EigLaw.lean` | `lean-m3/port/B301Sharp/EigLaw.lean` | `d7cc52592e963bd7ddfb7cccfbb9171be6a15cbfcc5ae162c57999f475590d6f` | `062d20a1dd2cca2d82f90e11c8b0271f8187efd0055f14490c1a31818e2df471` |
+| 11 | `B301Sharp/NormTail.lean` | `lean-m3/port/B301Sharp/NormTail.lean` | `0b99e01e4155d090313f5056c881618d94c456cade44a963057451f4a272b037` | `37a7d553b6cc4e260c2a9ec8cce7900a506e75388c59c5771d80a144db83edcc` |
+| 12 | `B301Sharp/Gap.lean` | `lean-m3/port/B301Sharp/Gap.lean` | `dcf80ccdca7ebfb86dd0cfa82a41655d46f3b35d610d5c28cf262677d3b95a3c` | `c38ff2c644c0fb23b33f5e305d073e76255b184441d09446689c87592889b326` |
+| 13 | `B301Sharp/Gap2.lean` | `lean-m3/port/B301Sharp/Gap2.lean` | `9909294916fb7f2d6ccf74fb66cadb3da739cac15b68ac65220ab6bd97843187` | `96a712f0ad9bb036f06a464329b13cb7da9749a79e7666bd03288d6592cf396b` |
+| 14 | `B301Sharp/GapLaw.lean` | `lean-m3/port/B301Sharp/GapLaw.lean` | `710fbd500cd03a7d02e23a13bb21f91f2aed0638410c35c885240beb38a472de` | `707d704950d62d786de4f0f42c915af6ecdacc027b70153255251650ca6315b4` |
+| 15 | `B301Sharp/HaarStep.lean` | `lean-m3/port/B301Sharp/HaarStep.lean` | `cd99bfff310c3f9ff2078f3c59e17a0baa58782fe262e02263b655a52dae263b` | `c1fd0a404b2309df9e58e04bb989f5f0522cf0d792379705a51e8a4770cfc71c` |
+| 16 | `B301Sharp/Model.lean` | `lean-m3/port/B301Sharp/Model.lean` | `449949f4e7faadc3e197c3e18f07319c33345ec6c0b49e4a01dbf2f241c90788` | `dbbd7003e0b37a19d3bfc5b51f8ce547f2a466d070f8860c2a6c928778295e87` |
+| 17 | `B301Sharp/GapCriterion.lean` | `lean-m3/port/B301Sharp/GapCriterion.lean` | `abfac1d73b92813a44e8dfa11991a822c9d9110f6a7ae58929d15a8387c8a1e2` | `d00fe3c1bb0c92f150c951c6086d48c9209ccd1d42805ddafc9332d07d5a4df5` |
+| 18 | `B301Sharp/ChaosFour.lean` | `lean-m3/port/B301Sharp/ChaosFour.lean` | `1fc92feab0e9d751cd90bf96c2820da69c442733e4c035983ec04706148c9275` | `b1f77f0397bc578d38a0f211368a078955261dc7137d090a37e25848b779b5f6` |
+| 19 | `B301Sharp/HaarFour.lean` | `lean-m3/port/B301Sharp/HaarFour.lean` | `f184ed5265fb47c19c55bee7a6765178077f3d8f3df5a3f6ee4dd48f16f5c512` | `e505bf74ec7f074dba01ac3b382f8a22b07b4d0602a7977dd98fa19f876ffc42` |
+| 20 | `B301Sharp/RFour.lean` | `lean-m3/port/B301Sharp/RFour.lean` | `03b88ef74e37f35178c276cab28a7811e69ea9bcbb9479c8a69cb182817910e4` | `d2e5a73c564d2ecf0e85940ee28aa5c4ae89e10dadd7321b11d1ffc1c6764931` |
+| 21 | `B301Sharp/Tilde.lean` | `lean-m3/port/B301Sharp/Tilde.lean` | `7d48cbedc5a96fe0b4ecdda3fc097376c6aea68758b33e5f5a0e5119aaafc3df` | `c49c6d08ea42cb96cc3924cf871d12aba94c69df9317c6020e03e90fb2232acc` |
+| 22 | `B301Sharp/SumMoments.lean` | `lean-m3/port/B301Sharp/SumMoments.lean` | `4c867b46e4418e9853b8b4c4600a7481edc9527b87ca3c31434a27ac8339424e` | `4e81fab853838ad49e8c36f3cecab7317e845ee07606e8d3d9e86937a9fb557d` |
+| 23 | `B301Sharp/F3.lean` | `lean-m3/port/B301Sharp/F3.lean` | `fde1e2b5ff64946662ee1d7d048570d6f2a47a3224241bc5d2206e865bded74a` | `32430a473e972a84a6970b13f648a27a902c54ba3577aeecc9bedfe9ce4b376d` |
+| 24 | `EnergyLemma.lean` | `lean-energy/EnergyLemma.lean` | `4e0533df60f908ae92acb32c2d5c9848d64cb35374c46f7ad618fd1c4b68c4df` | - |
+| 25 | `NashLemma.lean` | `lean-nash/NashLemma.lean` | `247764ed518b5e2e6028ae696dedad25390c202e8815cf579466c88f1dac80c0` | - |
+| 26 | `GaussianTools.lean` | `lean-events/GaussianTools.lean` | `ed01ba159ab7b456abb0af3eb220c3e6b1ddeb596aa3a3b015791bfe2c7031b5` | - |
+| 27 | `GaussianBasic.lean` | `lean-events/GaussianBasic.lean` | `cd7d4620550dfff614d67d1b08efebcfe3a8dfcf5ead466e98ec36c61fa404c9` | - |
+| 28 | `GaussianMart.lean` | `lean-events/GaussianMart.lean` | `104c56b8d997a671eb7d66de52b231c196e634375e54099cde77bd96c6e36ab5` | - |
+| 29 | `GaussianNorm.lean` | `lean-events/GaussianNorm.lean` | `91a371773f90ac02dd5b318bce38986e8ca2f39afcb903bba89abe55d46ec0d5` | - |
+| 30 | `GaussianLower.lean` | `lean-events/GaussianLower.lean` | `6ea797e8512fdd37298d82ca0bd1edd568c11316ca230e3665e53ee2569cb9b9` | - |
+| 31 | `GaussianDiag.lean` | `lean-events/GaussianDiag.lean` | `1077e3d4f1a8640deada5ebdc9da8cd4629cba44f6659ba68a81acd30bb0f595` | - |
+| 32 | `GaussianE1.lean` | `lean-events/GaussianE1.lean` | `061c616f85451b16dc67bd774f9ee69a6e67e0167205bd0605a2a5f92099c1d5` | - |
+| 33 | `SmallBall.lean` | `lean-events/SmallBall.lean` | `c779fc4fbdc9e4ca097106ce88ed5ff4a2f4fc7b5355d870541b3063e9a69aea` | - |
+| 34 | `Greedy.lean` | `lean-events/Greedy.lean` | `6490e215d5e32237e2afee848f498e24007d44a4c705965d55cbfd6ad663df6d` | - |
+| 35 | `GaussianE2.lean` | `lean-events/GaussianE2.lean` | `e729ae1e1b14176029470cb9dd4e85b2d902ca67c49d9b0468d1fb240cc1ebcf` | - |
+| 36 | `Signs.lean` | `lean-events/Signs.lean` | `738da3f42e7a8e9e2a4ce359187552a6bba2aef28606502d95a909112df071e5` | - |
+| 37 | `Rotation.lean` | `lean-events/Rotation.lean` | `679c188ee7acba8b17d012ada822eb2838edcbba0d138eea38b47171ca7eb96a` | - |
+| 38 | `Spread.lean` | `lean-events/Spread.lean` | `7ba54df683964981c28dd5055dd318b55cedccbb789cb680332ffd5c06fbdf88` | - |
+| 39 | `GaussianE2Full.lean` | `lean-events/GaussianE2Full.lean` | `0ec70c621564b5c3558e7defc0ba673a6853162fed2c514c24976b12d5fd2cab` | - |
+| 40 | `Decay.lean` | `lean-key/Decay.lean` | `d1a1f151ac19a1650b4fcdd66d26755362de49bca534ab5bce166afa359ef5a3` | - |
+| 41 | `KeyEstimate.lean` | `lean-key/KeyEstimate.lean` | `21ad4a4b29cfcaf9f9eb1319df941964ea8548a9d4a0ef4cf0a2d32b9e2e5aa9` | - |
+| 42 | `Comparison.lean` | `lean-key/Comparison.lean` | `3e5f2dcb516fa0546c5a410344795890bc451fb988b43a7ea27bd89fb5b37d7f` | - |
+| 43 | `UpperDet.lean` | `lean-key/UpperDet.lean` | `b1eadf7aa9198f7731ff85d88efaf94859099979d5cb2ae4ef942fd9547279aa` | - |
+| 44 | `GaussianE2Upper.lean` | `lean-key/GaussianE2Upper.lean` | `18b01f6d5bba6e9b74efa1992a58a718a0f2c2cc30d8007111830aeb2496f307` | - |
+| 45 | `GaussianE2Tail.lean` | `lean-key/GaussianE2Tail.lean` | `ca68c1e5e68c61c1075e693a3e4579ec5731b970ef9dc8f75bb586cb406bb4ab` | - |
+| 46 | `GaussianKey.lean` | `lean-key/GaussianKey.lean` | `7619022d74caff8bc6b0401e758bffac86f513ea1884ee9323ad2ab9cf934002` | - |
+| 47 | `Orth.lean` | `lean-e3/Orth.lean` | `a44e1616509f01e8193c421ad5954e86727f6edb7f4c4016a9b8dd369b17254a` | - |
+| 48 | `Path.lean` | `lean-e3/Path.lean` | `f9b4a263ce5fd44acdc7ac0b15867d72c501d9fd049573ba9c143c2ca4770c11` | - |
+| 49 | `Struct.lean` | `lean-e3/Struct.lean` | `2406eec19f1420181ccddb5e46f20624324a01f25c360c1c24cff2f356639285` | - |
+| 50 | `Shift.lean` | `lean-e3/Shift.lean` | `ba623f8f7c4780a9c8af840547ed27140464a7c8869d563696f1ad93e2745a50` | - |
+| 51 | `SkewMoment.lean` | `lean-e3/SkewMoment.lean` | `4980da29df3f9f4612d22a25519e3121cf9aa4a2b2336ef3f40586afe6392ad4` | - |
+| 52 | `Average.lean` | `lean-e3/Average.lean` | `a2c5c61f5111a0a267ef4d5dd80bf8470fe0351dc027a1456631acfadfe0863f` | - |
+| 53 | `Tails.lean` | `lean-e3/Tails.lean` | `aef112365c8085ba0f7fe3d087edd0dab22205574f8f17c115f3f34fd144f617` | - |
+| 54 | `GaussianE3.lean` | `lean-e3/GaussianE3.lean` | `2e0066c9745873b6a596f88659a4d4e4607253b117fc4eb1e042983effe30e67` | - |
+| 55 | `PowerDiff.lean` | `lean-blocks/PowerDiff.lean` | `2b08d8fd95ae2e3660ea32183b53bed7dbda1e2129dd65344dcd83841a9bce7b` | - |
+| 56 | `BlockMargin.lean` | `lean-blocks/BlockMargin.lean` | `f9aeec36b710a985ed65424a98e94b406565ad99d483bf1ddb7cb574317ca18e` | - |
+| 57 | `SpectralRatio.lean` | `lean-blocks/SpectralRatio.lean` | `836aadc0b23552dc2f19444ae8d66a52fd02d960b7b1724be0ace208a57cd30f` | - |
+| 58 | `SectionSix.lean` | `lean-blocks/SectionSix.lean` | `57ec15d9504f8648e15ae89ed605cb4e1acd179048c3e1904f7aacba95042cf5` | - |
+| 59 | `GaussianSix.lean` | `lean-blocks/GaussianSix.lean` | `3cfc765d61f9e25d9ab57080747d7a250a214a3258e4a64e7a175b6dbe3fbecd` | - |
+| 60 | `GapProb.lean` | `lean-m3/GapProb.lean` | `42bc50d93f625e9907cbd649ebfe1f17e30cb311e1506e282e52c1f9ad3417d6` | - |
+| 61 | `GapLink.lean` | `lean-m3/GapLink.lean` | `94c217fe2a037f9cdd6ac9f79ff90d1e6621b3e39f6f978912caed08c397f2af` | - |
+| 62 | `GapEvent.lean` | `lean-m3/GapEvent.lean` | `3677f087cba47e1621b3d3ba5e552b7596c937b6526745e9cc0aed2c686e4a09` | - |
+| 63 | `SectionSixProb.lean` | `lean-m3/SectionSixProb.lean` | `b474ac4e4b6128ec000e9f8ba05a8c6e9a86f24b2d7bd3a5b7ff673826e8c422` | - |
+| 64 | `EigProj.lean` | `lean-m2/EigProj.lean` | `41faac29101d268b84b7f2fbed37ecf15baf18e298323a2e93d4180e0ec673f4` | - |
+| 65 | `EntryTail.lean` | `lean-m2/EntryTail.lean` | `29ac90aa263887ec211c6d06c507ac870128f0a4dc6bdb3efd44eae124fc3f5d` | - |
+| 66 | `GaussianM2.lean` | `lean-m2/GaussianM2.lean` | `dd83b85144b9c750ffa2571a94b3b22cd2353aee46ef7277f267c39c25a6ec6c` | - |
+| 67 | `PowerWeighted.lean` | `lean-m2/PowerWeighted.lean` | `3b25aa98b9dd1dc97236b6ee3fe9b504e8504cbd8b319b5ca18d1bfc23a91251` | - |
+| 68 | `PowerCompare.lean` | `lean-m2/PowerCompare.lean` | `13bba99a252677e64b7bf96af8f259857cf9cfdc0bc462fc92e5204a4951022c` | - |
+| 69 | `StrictGap.lean` | `lean-m4m6/StrictGap.lean` | `83c0f7f0429c6cdda9ed6f0e1bca534fd67669c48b585d85b278233885a1cde2` | - |
+| 70 | `Extract.lean` | `lean-m4m6/Extract.lean` | `d916e1256bf4d9dfa80a211df493f94b4d6e13466925e5e8be497294b3ef9e11` | - |
+| 71 | `Resolvent.lean` | `lean-m4m6/Resolvent.lean` | `b548089037d66cf01fc04fa517e1c80c40e24cb4964af8e3a8e73c1486be1539` | - |
+| 72 | `OneStep.lean` | `lean-m4m6/OneStep.lean` | `3fa96035eaddc6bdc349cce19a167c52ba4f79bccd719e97849db83c222d81f5` | - |
+| 73 | `QForm.lean` | `lean-m4m6/QForm.lean` | `8cca8d832c6d15ba4acff3c9b93ea1002a19b3f339196417bf2cc900b84f4dfc` | - |
+| 74 | `Recur.lean` | `lean-m4m6/Recur.lean` | `bef8dfbad9fdebe6e67f766ca6693bc1da932b3f4893cc72dda97c054f3ba408` | - |
+| 75 | `Product.lean` | `lean-m4m6/Product.lean` | `c583fdd164a1a0cfdaab1260a326e29b5381293ae4f039f67f741539e6f737b4` | - |
+| 76 | `Limits.lean` | `lean-m4m6/Limits.lean` | `4b1f995d41ffb2b36c6339c0eb3b59b14db2731f4c213d0162df5b749ab7e6dd` | - |
+| 77 | `PowerLimits.lean` | `lean-m4m6/PowerLimits.lean` | `ed03503d4d7a00a39180b74b55adcb81b9e763a25e9c5be82de6784c20759f19` | - |
+| 78 | `McDiarmid.lean` | `lean-m4m6/McDiarmid.lean` | `2efaa2c1297ad4583d5bb7b673a4bbc477bac9b152c90ca6df89b408bba9a974` | - |
+| 79 | `FixedPowers.lean` | `lean-m4m6/FixedPowers.lean` | `0ec8e999b002893516d4c5796a48fcaa7c56a02f6a74bb5c08ae126852f60149` | - |
+| 80 | `MiddleMargin.lean` | `lean-m4m6/MiddleMargin.lean` | `aabb7c8c3fd9ba0e88d1981179ddaf3f76e1293c5c6a22cf475665e75268100d` | - |
+| 81 | `OMAStatements/S_mo_485413_large_power.lean` | `lean-m9m12/port/OMAStatements/S_mo_485413_large_power.lean` | `95a15a065a9a7cbc17433e394dc8aea8615364dbb025217ecae50b0d43bbcd61` | `c046e4022f628bf4a85ebb30d939f3cb7a6767ad36bde40e869df5844f8890e5` |
+| 82 | `B301/SphereLaw.lean` | `lean-m9m12/port/B301/SphereLaw.lean` | `f607a4f4fb65cbf1c70ecdf981e9113b4f08cffeb0f4333c70f432ea82659261` | part of `B301/ProbLaw.lean` `577a1dd8648c7f5c56bcec31b3038778dd0b28a623b46c0c57510aeab553119d` |
+| 83 | `SlowEnergy.lean` | `lean-m9m12/SlowEnergy.lean` | `c2f8dd76127c0e686b887f66a7ae463c86154244cfc65c5496d221eb648f2d3b` | - |
+| 84 | `BlockIter.lean` | `lean-m9m12/BlockIter.lean` | `f64e3df544a516c121fae06f36b96d84a1ca1d929e23cf6afc655de9f61ff311` | - |
+| 85 | `SlowFast.lean` | `lean-m9m12/SlowFast.lean` | `79f7bfecb1b3b00903136feb5c0fa2306abc9fbe8a1733231e887bb49515b70d` | - |
+| 86 | `SevenCore.lean` | `lean-m9m12/SevenCore.lean` | `308993227cde33b9300966727ceae60d3837b148e7ee3fb6b0c4e68cfc9bbfdc` | - |
+| 87 | `Frame.lean` | `lean-m9m12/Frame.lean` | `f2ed3a8ee840e1731c29caabca2add4b7372ec873ba2c3e98b3c5c0b36693567` | - |
+| 88 | `SectionSeven.lean` | `lean-m9m12/SectionSeven.lean` | `f3884187a7e066d6142dd4d9c772bdee926854b3c407c6bb3014a3a525d926da` | - |
+| 89 | `UniformRate.lean` | `lean-m9m12/UniformRate.lean` | `e7827417cc83696c35a70c9108b13d47dd869e5c9564082b3bc878f81d090521` | - |

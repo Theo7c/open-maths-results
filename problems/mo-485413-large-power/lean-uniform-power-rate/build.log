@@ -1,0 +1,114 @@
+# Build of this package from source, 27 December 2026, in a copy of this folder outside the repository
+# One file at a time, 9 GB memory limit. Lean warnings are omitted.
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+package mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+package plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+package LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+package importGraph e928b72544873815af278d38681b31c0293588e3
+package proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+package aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+package Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+package batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+package Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+90 sources verified
+ok B301/ProbLaw.lean 7s
+ok B301Rate/NormBound.lean 7s
+ok B301Sharp/SecularMap.lean 9s
+ok B301Sharp/DixonAnderson.lean 8s
+ok B301Sharp/RankOne.lean 8s
+ok B301Sharp/SquareLaw.lean 9s
+ok B301Sharp/DaConst.lean 6s
+ok B301Sharp/RowStep.lean 7s
+ok B301Sharp/Wishart.lean 6s
+ok B301Sharp/EigLaw.lean 4s
+ok B301Sharp/NormTail.lean 6s
+ok B301Sharp/Gap.lean 5s
+ok B301Sharp/Gap2.lean 4s
+ok B301Sharp/GapLaw.lean 4s
+ok B301Sharp/HaarStep.lean 4s
+ok B301Sharp/Model.lean 4s
+ok B301Sharp/GapCriterion.lean 5s
+ok B301Sharp/ChaosFour.lean 4s
+ok B301Sharp/HaarFour.lean 9s
+ok B301Sharp/RFour.lean 8s
+ok B301Sharp/Tilde.lean 4s
+ok B301Sharp/SumMoments.lean 4s
+ok B301Sharp/F3.lean 5s
+ok EnergyLemma.lean 12s
+ok NashLemma.lean 8s
+ok GaussianTools.lean 5s
+ok GaussianBasic.lean 4s
+ok GaussianMart.lean 4s
+ok GaussianNorm.lean 5s
+ok GaussianLower.lean 5s
+ok GaussianDiag.lean 4s
+ok GaussianE1.lean 5s
+ok SmallBall.lean 6s
+ok Greedy.lean 5s
+ok GaussianE2.lean 5s
+ok Signs.lean 7s
+ok Rotation.lean 4s
+ok Spread.lean 6s
+ok GaussianE2Full.lean 7s
+ok Decay.lean 8s
+ok KeyEstimate.lean 5s
+ok Comparison.lean 7s
+ok UpperDet.lean 10s
+ok GaussianE2Upper.lean 5s
+ok GaussianE2Tail.lean 8s
+ok GaussianKey.lean 4s
+ok Orth.lean 6s
+ok Path.lean 6s
+ok Struct.lean 11s
+ok Shift.lean 5s
+ok SkewMoment.lean 7s
+ok Average.lean 6s
+ok Tails.lean 6s
+ok GaussianE3.lean 10s
+ok PowerDiff.lean 5s
+ok BlockMargin.lean 7s
+ok SpectralRatio.lean 25s
+ok SectionSix.lean 5s
+ok GaussianSix.lean 4s
+ok GapProb.lean 6s
+ok GapLink.lean 4s
+ok GapEvent.lean 7s
+ok SectionSixProb.lean 5s
+ok EigProj.lean 4s
+ok EntryTail.lean 5s
+ok GaussianM2.lean 5s
+ok PowerWeighted.lean 7s
+ok PowerCompare.lean 7s
+ok StrictGap.lean 11s
+ok Extract.lean 7s
+ok Resolvent.lean 10s
+ok OneStep.lean 12s
+ok QForm.lean 8s
+ok Recur.lean 22s
+ok Product.lean 6s
+ok Limits.lean 7s
+ok PowerLimits.lean 5s
+ok McDiarmid.lean 4s
+ok FixedPowers.lean 5s
+ok MiddleMargin.lean 13s
+ok OMAStatements/S_mo_485413_large_power.lean 3s
+ok B301/SphereLaw.lean 6s
+ok SlowEnergy.lean 4s
+ok BlockIter.lean 8s
+ok SlowFast.lean 27s
+ok SevenCore.lean 40s
+ok Frame.lean 4s
+ok SectionSeven.lean 10s
+ok UniformRate.lean 4s
+ok Verify.lean 4s
+axiom reports: 173, standard axioms only
+@[reducible] def OMA.S_mo_485413_large_power.UnitSphere : ℕ → Type :=
+fun d => ↑(Metric.sphere 0 1)
+def OMA.S_mo_485413_large_power.law : (d : ℕ) → Measure (Fin d → UnitSphere d) :=
+fun d => Measure.pi fun x => uniformSphere d
+def OMA.S_mo_485413_large_power.proj : {d : ℕ} → UnitSphere d → Matrix (Fin d) (Fin d) ℝ :=
+fun {d} x => 1 - Matrix.vecMulVec (fun j => (↑x).ofLp j) fun j => (↑x).ofLp j
+def OMA.S_mo_485413_large_power.matA : {d : ℕ} → (Fin d → UnitSphere d) → Matrix (Fin d) (Fin d) ℝ :=
+fun {d} v => (List.ofFn fun i => proj (v i)).reverse.prod
+'Verify.uniform_power_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED in 651 s

@@ -52,7 +52,7 @@ and that F(d) lies between c/d and C/d for every d >= 3, with constants c, C > 0
 
 It gives no rate. The theorem excludes s = 1; its behavior is not proved in this note. Novelty is not established. See its [provenance](problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md).
 
-**All powers at once, with a rate (new, 27 December 2026; paper only, reviewed by AI, not Lean-verified).** A further [note](problems/mo-485413-large-power/uniform-power-rate.md) proves that, for some absolute constant C and all sufficiently large d, with probability at least 1 - C/d the same sample satisfies
+**All powers at once, with a rate (new, 27 December 2026; reviewed by AI; the upper bound is [Lean-verified](problems/mo-485413-large-power/lean-uniform-power-rate/README.md), with a different argument for section 7 of the note).** A further [note](problems/mo-485413-large-power/uniform-power-rate.md) proves that, for some absolute constant C and all sufficiently large d, with probability at least 1 - C/d the same sample satisfies
 
     tr(A^s) >= ||A^s||_F^2 for every integer s >= 2.
 
