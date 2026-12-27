@@ -53,7 +53,9 @@ The pinned standalone project was compiled from unchanged source in a separate L
 
 ## Ten-row note (27 December 2026)
 
-The reduction, search program and checkers were written with AI assistance (Claude models, coordinated by Theo7c). A GPT model reviewed the reduction, case coverage and checker and returned "holds with fix"; the fix (no resume from saved results) is in `ten-rows/check_all_v3.py`. That review did not run the full 259-file check and did not read the final page text. The full check was run separately and passed. No human review, no Lean verification, no second independent checker, novelty not established.
+The reduction, search program and checkers were written with AI assistance (Claude models, coordinated by Theo7c). A GPT model reviewed the reduction, case coverage and checker and returned "holds with fix"; the fix (no resume from saved results) is in `ten-rows/check_all_v3.py`. That review did not run the full 259-file check and did not read the final page text. The full check was run separately and passed. No human review, no second independent checker, novelty not established.
+
+Later on 27 December a [Lean formalisation](ten-rows/lean-d8/README.md) was written and built by Claude models. Its proof rules use only the three standard axioms; its final theorems also use `native_decide`. A GPT model reviewed the statements, soundness and this wording before release.
 
 | File | SHA-256 |
 |---|---|

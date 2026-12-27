@@ -1,6 +1,6 @@
 # Directed 4-cycles in Eulerian orientations of K_{10,n}
 
-**AI-assisted and computer-assisted work in progress, 27 December 2026. Not checked by a human mathematician, not peer reviewed, not verified in Lean or any proof assistant. Novelty is not established and no priority is claimed.** This is a partial case of the Brualdi-Shen problem; the general case (all m and n) is not proved here.
+**AI-assisted and computer-assisted work in progress, 27 December 2026. Not checked by a human mathematician, not peer reviewed. [Formalised in Lean 4](ten-rows/lean-d8/README.md), but the certificate evaluation there uses `native_decide`, so it trusts Lean's compiler and is not a purely kernel-checked proof. Novelty is not established and no priority is claimed.** This is a partial case of the Brualdi-Shen problem; the general case (all m and n) is not proved here.
 
 ## Claim
 
@@ -57,7 +57,8 @@ Run without `-O`. Success ends with `ALL 259 ROOTS PASS => D(8) VERIFIED for all
 - A full run of all 259 files with the earlier driver (`check_all_v2.py`, fresh, no saved results) passed: 1,022,353 sets checked. The same `check_tree_v2.py` is used by the published driver.
 - One AI review by a different model family (GPT) re-derived the reduction, regenerated the 259 starting sets independently, checked the checker line by line, rejected 20 damaged certificates, and verified a small sample of trees and witnesses. Its verdict was "holds with fix": the earlier driver could trust saved results. `check_all_v3.py` removes that feature. The review did not run the full check, did not verify every tree independently, and did not read the text of this page.
 - A second GPT review then read this page (commit `1137cf1`), re-derived the reduction from eight rows to ten, and ran the released checker on the released files: all 259 passed. Its verdict was "holds with fix" for the page wording only (the rules R and F, how the trees cover all extensions, and the download step). Its replacement wording is now in the text above.
-- There is one checker, not two independent ones. No human review. No proof-assistant formalisation.
+- The [Lean formalisation](ten-rows/lean-d8/README.md) re-implements the checker rules and reads the same certificates. It was written by the same model family (Claude), so it is not an independent human or cross-family implementation. It was built from the released certificates; its final theorems trust Lean's compiler through `native_decide`.
+- No human review.
 
 ## Related work
 

@@ -16,7 +16,7 @@
 | Lean formalisation | [Verified, standalone Lean package and build log](lean/README.md); only the size-8 case |
 | Upstream proof PR | None |
 
-**Part size 10 (27 December 2026).** A separate [ten-row note](ten-rows.md) states the result for every even n. It is computer-assisted, reviewed by AI only and not Lean-verified.
+**Part size 10 (27 December 2026).** A separate [ten-row note](ten-rows.md) states the result for every even n. It is computer-assisted and reviewed by AI only. It has a [Lean formalisation](ten-rows/lean-d8/README.md) that trusts Lean's compiler (`native_decide`), so it is not purely kernel-checked.
 
 ## Run the check
 
