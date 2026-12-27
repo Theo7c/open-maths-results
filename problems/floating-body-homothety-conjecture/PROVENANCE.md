@@ -120,4 +120,4 @@ These texts describe themselves as proposed proofs pending independent review. O
 | Argument, programs, first runs | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | - | the author did not search the literature |
 | Repeat run | Claude Sonnet 5.6 | all checks passed | same programs, same model family |
 | Independent audit of the research version | GPT 6.3 Astra (OpenAI) | holds with fixes (one rounding explanation) | reran one of 26 two-cap blocks; see section 7 of the note |
-| Release wording check | GPT model | see note | - |
+| Release wording check | GPT 6.3 Astra (OpenAI) | Pass with fixes to failure handling | Compared public and audited research versions, checked program and certificate identity and reproduced the exact union. Did not rerun the full cover. |

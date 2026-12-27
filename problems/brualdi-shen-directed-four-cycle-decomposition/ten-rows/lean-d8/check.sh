@@ -4,7 +4,10 @@
 #        sh check.sh full     also every certificate, then the final theorem (needs a fresh D8_OUT; one compile at a time)
 set -eu
 cd "$(dirname "$0")"; . ./env.sh
-if [ "${1:-}" = full ] && [ -e "$OUT/gen" ]; then echo "D8_OUT must be fresh: $OUT/gen exists"; exit 1; fi
+if [ "${1:-}" = full ] && [ -n "$(ls -A "$OUT")" ]; then
+  echo "D8_OUT must be empty: $OUT" >&2
+  exit 1
+fi
 for m in Checker Model Lemmas Trees Statement Tiling Matrix Lift; do echo "== $m"; mod $m; done
 [ "${1:-}" = full ] || exit 0
 C=${D8_CERTS:-$PWD/../certs}; G=$OUT/gen; mkdir -p "$G"
