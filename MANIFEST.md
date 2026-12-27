@@ -29,8 +29,8 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md` | 1391 | `9611f6b6fd996fed4c83309b867a6ec03855878c7483605d7068c6ce223010c2` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md` | 3367 | `2ff09ec286118670a88d97bdb4a2e26c26368799fc8f841a2d72428ada991729` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/proof.md` | 5961 | `e6ae754938fff2b28954d03e11d5d366efbc90b2e30e19ecb138b6ced9266f96` |
-| `problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md` | 4774 | `ba78603e59c840806fa66e2886bc7aec2a15d8271d8021bcdf4c32e8423ccf51` |
-| `problems/brualdi-shen-directed-four-cycle-decomposition/README.md` | 2288 | `8637f871dff4a3d81d8f6027609b46b947511fe452f990b93917c8dfc3b3b602` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md` | 5745 | `00a82fd8c796cb284414d8b35aa9f05aacd78f548d6a159b31655e938caa0598` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/README.md` | 2469 | `07f257ff553e486d018e93b936c33ca18553defea72b889e882ccf5916f32bee` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/independent_checker_v2.py` | 55740 | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/verify/verify.py` | 2953 | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
 | `problems/discrete-lane-emden-critical-exponent-zd/two-solutions.md` | 12752 | `7b5782ed058c3c1be320ce834e8ad932d4a71a1ded562856fafcb80e1a3dbf59` |
@@ -544,7 +544,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |
 | `PROVENANCE.md` | 11521 | `fc2996a28d9c100ed434065cf54e874b06f4454f43f46bd78803dbb268ff436f` |
-| `README.md` | 20736 | `5a6cf1daa0161abe88f460797e98e99062603a18a4086f2217e1d4fdeec12c3f` |
+| `README.md` | 21160 | `73f00a74a890cc8caf618b40e97644addb62f7bb1e63331e6732e01409bf1569` |
 | `problems/similar-2x2-implies-sse/README.md` | 10781 | `3cda97187acb40c2e764e61386875690dfea2ce5de6799c1dd20847ffb9d6ca4` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/certificate.json` | 1695 | `a53625f95e325893b3fd9c9fb673f5f674bc8af876f394013bcf5f0463da0486` |
@@ -559,6 +559,11 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/search_chains.py` | 12105 | `9b0eec9c2da4d2da47fdce37c531d5bf5766dd53ec5e9b2833458a2044b300bc` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/verify_band_census.py` | 9466 | `5b69399ee8c197a3651e60dd1215896c30b5ec5f41369b97086946809b890e06` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/verify_band_runs.py` | 22476 | `4373359a6b41061bdc9d2bb6419dabf9cb943e4a342b006bfbde5322a781ca14` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md` | 7185 | `679f4f5bf013a652e4769c0f7c1d05b6322f6ba4d53c4886591fc1a0ff63da9b` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/check_all_v3.py` | 3303 | `e083c4f0e571108bc411bfbf62cd43592d66f1be86ccae146e2ab5e36022b6a0` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/check_tree_v2.py` | 11728 | `56a7b0089d9f7c580ec81d2970d3a3b71ceccf616838bd6a57ce553b6f7b7ff2` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/certificates.sha256` | 21646 | `6aa74830138aef5b8ef2535fbdd0cc4cd7f9807794b6a9181ee46c0bbcd306e4` |
+| `problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/dfs.rs` | 32811 | `d92d4ffa40e790c60100d7d4088e1211439ec2021027603cce6c117d1e5b69c4` |
 
 ## Original source draft hashes
 

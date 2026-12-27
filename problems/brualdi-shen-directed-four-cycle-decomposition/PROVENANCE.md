@@ -50,3 +50,14 @@ No third-party paper is reproduced. The Lean statement definitions reproduce the
 ## Lean verification (26 December 2026)
 
 The pinned standalone project was compiled from unchanged source in a separate Lake project with cached pinned dependencies. The exact build log records 8,714 jobs, exit 0, and the sole axioms propext, Classical.choice and Quot.sound for the theorem sizeEight. See [the checked source and log](lean/README.md). This checks the size-8 specialization only; no unrestricted conjecture, human review or novelty claim.
+
+## Ten-row note (27 December 2026)
+
+The reduction, search program and checkers were written with AI assistance (Claude models, coordinated by Theo7c). A GPT model reviewed the reduction, case coverage and checker and returned "holds with fix"; the fix (no resume from saved results) is in `ten-rows/check_all_v3.py`. That review did not run the full 259-file check and did not read the final page text. The full check was run separately and passed. No human review, no Lean verification, no second independent checker, novelty not established.
+
+| File | SHA-256 |
+|---|---|
+| `ten-rows/check_tree_v2.py` | `56a7b0089d9f7c580ec81d2970d3a3b71ceccf616838bd6a57ce553b6f7b7ff2` |
+| `ten-rows/check_all_v3.py` | `e083c4f0e571108bc411bfbf62cd43592d66f1be86ccae146e2ab5e36022b6a0` |
+| `ten-rows/dfs.rs` | `d92d4ffa40e790c60100d7d4088e1211439ec2021027603cce6c117d1e5b69c4` |
+| `ten-rows/certificates.sha256` | `6aa74830138aef5b8ef2535fbdd0cc4cd7f9807794b6a9181ee46c0bbcd306e4` |

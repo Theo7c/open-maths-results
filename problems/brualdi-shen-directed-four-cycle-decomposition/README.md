@@ -16,6 +16,8 @@
 | Lean formalisation | [Verified, standalone Lean package and build log](lean/README.md); only the size-8 case |
 | Upstream proof PR | None |
 
+**Part size 10 (27 December 2026).** A separate [ten-row note](ten-rows.md) states the result for every even n. It is computer-assisted, reviewed by AI only and not Lean-verified.
+
 ## Run the check
 
 Python 3, standard library only. From this folder:
