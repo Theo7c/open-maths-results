@@ -1,0 +1,260 @@
+== TStarBall
+   TStarBall: 4.80 s, 6504776 KB, lock wait excluded
+== TStarRay
+TStarRay.lean:40:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+TStarRay.lean:100:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+   TStarRay: 8.53 s, 6529012 KB, lock wait excluded
+== TStar
+   TStar: 4.90 s, 6508260 KB, lock wait excluded
+== TStarSupport
+'TStar.tstar_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.theorem_one_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TStarSupport: 6.41 s, 6528092 KB, lock wait excluded
+== TStarSanity
+'TStar.setting_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.sigma_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TStarSanity: 4.05 s, 6483872 KB, lock wait excluded
+== TwoCapModel
+   TwoCapModel: 0.42 s, 499864 KB, lock wait excluded
+== TwoCapKnots
+   TwoCapKnots: 5.88 s, 6501744 KB, lock wait excluded
+== TwoCapTrig
+   TwoCapTrig: 7.55 s, 6552688 KB, lock wait excluded
+== TwoCapBounds
+   TwoCapBounds: 7.29 s, 6554696 KB, lock wait excluded
+== TwoCapCell
+'TwoCap.cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapCell: 14.20 s, 6550684 KB, lock wait excluded
+== TwoCapSphere
+   TwoCapSphere: 6.62 s, 6529800 KB, lock wait excluded
+== TwoCapSum
+   TwoCapSum: 5.49 s, 6528712 KB, lock wait excluded
+== TwoCapRhs
+   TwoCapRhs: 5.01 s, 6506324 KB, lock wait excluded
+== TwoCapAngles
+TwoCapAngles.lean:108:69: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+   TwoCapAngles: 6.96 s, 6546704 KB, lock wait excluded
+== TwoCapVerify
+'TwoCap.Cert.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapVerify: 9.46 s, 6566592 KB, lock wait excluded
+== TwoCapRotate
+   TwoCapRotate: 5.11 s, 6527424 KB, lock wait excluded
+== TwoCapFast
+   TwoCapFast: 4.36 s, 6522992 KB, lock wait excluded
+== TwoCapBlock
+'TwoCap.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapBlock: 5.48 s, 6528380 KB, lock wait excluded
+== TwoCapSplit
+'TwoCap.Tree.check_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapSplit: 3.95 s, 6487588 KB, lock wait excluded
+== TwoCapHoles
+'TwoCap.block_of_excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Tree.sound_but' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapHoles: 4.02 s, 6509476 KB, lock wait excluded
+== TwoCapQuick
+'TwoCap.Tree.excl_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapQuick: 4.13 s, 6509308 KB, lock wait excluded
+== TwoCapFineMesh
+'TwoCap.mkMesh_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapFineMesh: 7.64 s, 6543020 KB, lock wait excluded
+== TwoCapFine
+'TwoCap.Cert.sound_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Tree.excl_of_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapFine: 7.21 s, 6547500 KB, lock wait excluded
+== TwoCapCell135
+'TwoCap.Cell135.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapCell135: 25.51 s, 6638928 KB, lock wait excluded
+== TwoCapKernel432
+'TwoCap.K432.L137.excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.K432.L138.excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TwoCapKernel432: 45.34 s, 6682748 KB, lock wait excluded
+== TwoCapBlock436
+'TwoCap.Block436.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block436.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block436.cells._native.native_decide.ax_1_1]
+   TwoCapBlock436: 24.63 s, 6498876 KB, lock wait excluded
+== TwoCapBlock432
+'TwoCap.Block432.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block432.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block432.cells._native.native_decide.ax_1_1]
+   TwoCapBlock432: 26.68 s, 6504024 KB, lock wait excluded
+== TwoCapBlock428
+'TwoCap.Block428.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block428.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block428.cells._native.native_decide.ax_1_1]
+   TwoCapBlock428: 33.80 s, 6497028 KB, lock wait excluded
+== TwoCapBlock424
+'TwoCap.Block424.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block424.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block424.cells._native.native_decide.ax_1_1]
+   TwoCapBlock424: 38.13 s, 6497464 KB, lock wait excluded
+== TwoCapBlock420
+'TwoCap.Block420.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block420.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block420.cells._native.native_decide.ax_1_1]
+   TwoCapBlock420: 44.21 s, 6496476 KB, lock wait excluded
+== TwoCapBlock416
+'TwoCap.Block416.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block416.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block416.cells._native.native_decide.ax_1_1]
+   TwoCapBlock416: 47.84 s, 6490536 KB, lock wait excluded
+== TwoCapBlock412
+'TwoCap.Block412.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block412.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block412.cells._native.native_decide.ax_1_1]
+   TwoCapBlock412: 52.61 s, 6499796 KB, lock wait excluded
+== TwoCapBlock722
+'TwoCap.Block722.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block722.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block722.cells._native.native_decide.ax_1_1]
+   TwoCapBlock722: 35.08 s, 6506928 KB, lock wait excluded
+== TwoCapBlock726
+'TwoCap.Block726.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block726.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block726.cells._native.native_decide.ax_1_1]
+   TwoCapBlock726: 42.06 s, 6506624 KB, lock wait excluded
+== TwoCapBlock730
+'TwoCap.Block730.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block730.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block730.cells._native.native_decide.ax_1_1]
+   TwoCapBlock730: 36.24 s, 6507212 KB, lock wait excluded
+== TwoCapBlock734
+'TwoCap.Block734.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block734.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block734.cells._native.native_decide.ax_1_1]
+   TwoCapBlock734: 49.19 s, 6509936 KB, lock wait excluded
+== TwoCapBlock738
+'TwoCap.Block738.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block738.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block738.cells._native.native_decide.ax_1_1]
+   TwoCapBlock738: 61.83 s, 6511676 KB, lock wait excluded
+== TwoCapBlock742
+'TwoCap.Block742.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block742.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block742.cells._native.native_decide.ax_1_1]
+   TwoCapBlock742: 96.42 s, 6523132 KB, lock wait excluded
+== TwoCapBlock746
+'TwoCap.Block746.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block746.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block746.cells._native.native_decide.ax_1_1]
+   TwoCapBlock746: 103.59 s, 6526384 KB, lock wait excluded
+== TwoCapBlock748
+'TwoCap.Block748.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block748.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block748.cells._native.native_decide.ax_1_1]
+   TwoCapBlock748: 110.69 s, 6536152 KB, lock wait excluded
+== TwoCapBlock750
+'TwoCap.Block750.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block750.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block750.cells._native.native_decide.ax_1_1]
+   TwoCapBlock750: 108.66 s, 6526216 KB, lock wait excluded
+== TwoCapBlock752
+'TwoCap.Block752.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block752.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block752.cells._native.native_decide.ax_1_1]
+   TwoCapBlock752: 127.04 s, 6518308 KB, lock wait excluded
+== TwoCapBlock754
+'TwoCap.Block754.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block754.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block754.cells._native.native_decide.ax_1_1]
+   TwoCapBlock754: 142.14 s, 6520572 KB, lock wait excluded
+== TwoCapBlock756
+'TwoCap.Block756.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block756.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block756.cells._native.native_decide.ax_1_1]
+   TwoCapBlock756: 170.52 s, 6527888 KB, lock wait excluded
+== TwoCapBlock758
+'TwoCap.Block758.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block758.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block758.cells._native.native_decide.ax_1_1]
+   TwoCapBlock758: 203.70 s, 6537624 KB, lock wait excluded
+== TwoCapBlock408
+'TwoCap.Block408.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block408.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block408.cells._native.native_decide.ax_1_1]
+   TwoCapBlock408: 157.90 s, 6509236 KB, lock wait excluded
+== TwoCapBlock404
+'TwoCap.Block404.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block404.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block404.cells._native.native_decide.ax_1_1]
+   TwoCapBlock404: 204.00 s, 6509944 KB, lock wait excluded
+== TwoCapBlock400
+'TwoCap.Block400.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block400.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block400.cells._native.native_decide.ax_1_1]
+   TwoCapBlock400: 401.98 s, 6519832 KB, lock wait excluded
+== TwoCapBlock396
+'TwoCap.Block396.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block396.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block396.cells._native.native_decide.ax_1_1]
+   TwoCapBlock396: 129.48 s, 6560192 KB, lock wait excluded
+== TwoCapBlock392
+'TwoCap.Block392.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block392.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block392.cells._native.native_decide.ax_1_1]
+   TwoCapBlock392: 195.68 s, 6588144 KB, lock wait excluded
+== TwoCapBlock390
+'TwoCap.Block390.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block390.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block390.cells._native.native_decide.ax_1_1]
+   TwoCapBlock390: 218.66 s, 6589884 KB, lock wait excluded
+== TwoCapNegative
+   TwoCapNegative: 6.46 s, 6435720 KB, lock wait excluded
+== TwoCapFineNegative
+   TwoCapFineNegative: 9.46 s, 6440244 KB, lock wait excluded
+ALL COMPILED

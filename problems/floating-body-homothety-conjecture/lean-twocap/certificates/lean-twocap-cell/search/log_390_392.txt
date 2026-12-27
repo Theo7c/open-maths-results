@@ -1,0 +1,1 @@
+COVERED lam 390 392 /1000 D 23/20 913/500 accepted 221 empty 70 calls 763 least 6.77e-4 time 30s []

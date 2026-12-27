@@ -1,0 +1,209 @@
+== TStarBall
+== TStarRay
+TStarRay.lean:40:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+TStarRay.lean:100:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== TStar
+== TStarSupport
+'TStar.tstar_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.theorem_one_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TStarSanity
+'TStar.setting_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TStar.sigma_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapModel
+== TwoCapKnots
+== TwoCapTrig
+== TwoCapBounds
+== TwoCapCell
+'TwoCap.cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapSphere
+== TwoCapSum
+== TwoCapRhs
+== TwoCapAngles
+TwoCapAngles.lean:108:69: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+== TwoCapVerify
+'TwoCap.Cert.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapRotate
+== TwoCapFast
+== TwoCapBlock
+'TwoCap.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapSplit
+'TwoCap.Tree.check_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapHoles
+'TwoCap.block_of_excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Tree.sound_but' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapQuick
+'TwoCap.Tree.excl_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapFineMesh
+'TwoCap.mkMesh_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapFine
+'TwoCap.Cert.sound_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Tree.excl_of_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapCell135
+'TwoCap.Cell135.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapKernel432
+'TwoCap.K432.L137.excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.K432.L138.excl' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapBlock436
+'TwoCap.Block436.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block436.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block436.cells._native.native_decide.ax_1_1]
+== TwoCapBlock432
+'TwoCap.Block432.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block432.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block432.cells._native.native_decide.ax_1_1]
+== TwoCapBlock428
+'TwoCap.Block428.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block428.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block428.cells._native.native_decide.ax_1_1]
+== TwoCapBlock424
+'TwoCap.Block424.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block424.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block424.cells._native.native_decide.ax_1_1]
+== TwoCapBlock420
+'TwoCap.Block420.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block420.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block420.cells._native.native_decide.ax_1_1]
+== TwoCapBlock416
+'TwoCap.Block416.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block416.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block416.cells._native.native_decide.ax_1_1]
+== TwoCapBlock412
+'TwoCap.Block412.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block412.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block412.cells._native.native_decide.ax_1_1]
+== TwoCapBlock722
+'TwoCap.Block722.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block722.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block722.cells._native.native_decide.ax_1_1]
+== TwoCapBlock726
+'TwoCap.Block726.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block726.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block726.cells._native.native_decide.ax_1_1]
+== TwoCapBlock730
+'TwoCap.Block730.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block730.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block730.cells._native.native_decide.ax_1_1]
+== TwoCapBlock734
+'TwoCap.Block734.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block734.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block734.cells._native.native_decide.ax_1_1]
+== TwoCapBlock738
+'TwoCap.Block738.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block738.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block738.cells._native.native_decide.ax_1_1]
+== TwoCapBlock742
+'TwoCap.Block742.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block742.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block742.cells._native.native_decide.ax_1_1]
+== TwoCapBlock746
+'TwoCap.Block746.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block746.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block746.cells._native.native_decide.ax_1_1]
+== TwoCapBlock748
+'TwoCap.Block748.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block748.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block748.cells._native.native_decide.ax_1_1]
+== TwoCapBlock750
+'TwoCap.Block750.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block750.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block750.cells._native.native_decide.ax_1_1]
+== TwoCapBlock752
+'TwoCap.Block752.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block752.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block752.cells._native.native_decide.ax_1_1]
+== TwoCapBlock754
+'TwoCap.Block754.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block754.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block754.cells._native.native_decide.ax_1_1]
+== TwoCapBlock756
+'TwoCap.Block756.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block756.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block756.cells._native.native_decide.ax_1_1]
+== TwoCapBlock758
+'TwoCap.Block758.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block758.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block758.cells._native.native_decide.ax_1_1]
+== TwoCapBlock408
+'TwoCap.Block408.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block408.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block408.cells._native.native_decide.ax_1_1]
+== TwoCapBlock404
+'TwoCap.Block404.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block404.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block404.cells._native.native_decide.ax_1_1]
+== TwoCapBlock400
+'TwoCap.Block400.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block400.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block400.cells._native.native_decide.ax_1_1]
+== TwoCapBlock396
+'TwoCap.Block396.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block396.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block396.cells._native.native_decide.ax_1_1]
+== TwoCapBlock392
+'TwoCap.Block392.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block392.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block392.cells._native.native_decide.ax_1_1]
+== TwoCapBlock390
+'TwoCap.Block390.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCap.Block390.excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ TwoCap.Block390.cells._native.native_decide.ax_1_1]
+== TwoCapJoin
+'TwoCap.Join.region_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TwoCapNegative
+== TwoCapFineNegative
+ALL COMPILED

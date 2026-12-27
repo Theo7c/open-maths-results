@@ -1,0 +1,49 @@
+436_440: D >= 6/5, no gap, search: accepted 80, empty 60; Lean: accepted 80, empty 60; least margin 2.22e-03 as searched, 1.23e-05 on the meshes used in Lean, shell steps 9814016
+432_436: D >= 6/5, no gap, search: accepted 83, empty 60; Lean: accepted 83, empty 60; least margin 3.68e-03 as searched, 2.56e-04 on the meshes used in Lean, shell steps 10948608
+   TwoCapBlock432: 74s, waiting for the lock included
+428_432: D >= 6/5, no gap, search: accepted 87, empty 60; Lean: accepted 87, empty 60; least margin 1.29e-02 as searched, 1.69e-04 on the meshes used in Lean, shell steps 13598720
+   TwoCapBlock428: 85s, waiting for the lock included
+424_428: D >= 6/5, no gap, search: accepted 91, empty 60; Lean: accepted 91, empty 60; least margin 1.15e-03 as searched, 1.56e-04 on the meshes used in Lean, shell steps 15486976
+   TwoCapBlock424: 109s, waiting for the lock included
+420_424: D >= 6/5, no gap, search: accepted 95, empty 60; Lean: accepted 95, empty 60; least margin 4.93e-03 as searched, 6.94e-04 on the meshes used in Lean, shell steps 18288640
+   TwoCapBlock420: 140s, waiting for the lock included
+416_420: D >= 6/5, no gap, search: accepted 102, empty 60; Lean: accepted 102, empty 60; least margin 1.62e-03 as searched, 1.22e-04 on the meshes used in Lean, shell steps 20172800
+   TwoCapBlock416: 142s, waiting for the lock included
+412_416: D >= 6/5, no gap, search: accepted 107, empty 60; Lean: accepted 107, empty 60; least margin 7.12e-04 as searched, 5.18e-04 on the meshes used in Lean, shell steps 23359488
+   TwoCapBlock412: 122s, waiting for the lock included
+722_726: D >= 6/5, no gap, search: accepted 171, empty 61; Lean: accepted 171, empty 61; least margin 1.64e-03 as searched, 5.28e-04 on the meshes used in Lean, shell steps 15212544
+   TwoCapBlock722: 101s, waiting for the lock included
+726_730: D >= 6/5, no gap, search: accepted 209, empty 63; Lean: accepted 209, empty 63; least margin 5.24e-04 as searched, 9.19e-04 on the meshes used in Lean, shell steps 19005440
+   TwoCapBlock726: 86s, waiting for the lock included
+730_734: D >= 6/5, no gap, search: accepted 165, empty 63; Lean: accepted 165, empty 63; least margin 8.07e-03 as searched, 1.99e-04 on the meshes used in Lean, shell steps 15810560
+   TwoCapBlock730: 64s, waiting for the lock included
+734_738: D >= 6/5, no gap, search: accepted 194, empty 63; Lean: accepted 194, empty 63; least margin 2.32e-05 as searched, 1.38e-03 on the meshes used in Lean, shell steps 22388736
+   TwoCapBlock734: 118s, waiting for the lock included
+738_742: D >= 6/5, no gap, search: accepted 242, empty 63; Lean: accepted 242, empty 63; least margin 3.45e-04 as searched, 3.45e-04 on the meshes used in Lean, shell steps 28909568
+   TwoCapBlock738: 120s, waiting for the lock included
+742_746: D >= 23/20, no gap, search: accepted 370, empty 68; Lean: accepted 370, empty 68; least margin 1.85e-03 as searched, 3.62e-05 on the meshes used in Lean, shell steps 46075904
+   TwoCapBlock742: 97.98 s, 6354968 KB, lock wait excluded
+746_748: D >= 23/20, no gap, search: accepted 401, empty 68; Lean: accepted 401, empty 68; least margin 9.46e-04 as searched, 7.68e-05 on the meshes used in Lean, shell steps 49571840
+   TwoCapBlock746: 106.26 s, 6358008 KB, lock wait excluded
+748_750: D >= 23/20, no gap, search: accepted 434, empty 69; Lean: accepted 434, empty 69; least margin 1.30e-03 as searched, 1.02e-04 on the meshes used in Lean, shell steps 53485568
+   TwoCapBlock748: 112.59 s, 6366660 KB, lock wait excluded
+750_752: D >= 23/20, no gap, search: accepted 389, empty 68; Lean: accepted 389, empty 68; least margin 2.34e-04 as searched, 1.47e-04 on the meshes used in Lean, shell steps 52146176
+   TwoCapBlock750: 109.28 s, 6357648 KB, lock wait excluded
+752_754: D >= 9/8, no gap, search: accepted 383, empty 75; Lean: accepted 383, empty 75; least margin 4.89e-04 as searched, 7.61e-05 on the meshes used in Lean, shell steps 60024832
+   TwoCapBlock752: 125.66 s, 6364308 KB, lock wait excluded
+754_756: D >= 9/8, no gap, search: accepted 411, empty 76; Lean: accepted 412, empty 76; least margin 1.67e-05 as searched, 7.44e-05 on the meshes used in Lean, shell steps 69453824
+   TwoCapBlock754: 142.88 s, 6362864 KB, lock wait excluded
+756_758: D >= 9/8, no gap, search: accepted 449, empty 76; Lean: accepted 454, empty 76; least margin 1.72e-03 as searched, 1.60e-04 on the meshes used in Lean, shell steps 83062784
+   TwoCapBlock756: 169.49 s, 6366940 KB, lock wait excluded
+758_760: D >= 9/8, no gap, search: accepted 519, empty 77; Lean: accepted 530, empty 77; least margin 8.39e-05 as searched, 8.39e-05 on the meshes used in Lean, shell steps 99188736
+   TwoCapBlock758: 203.11 s, 6372908 KB, lock wait excluded
+408_412: D >= 23/20, no gap, search: accepted 143, empty 66; Lean: accepted 179, empty 66; least margin 2.88e-03 as searched, 7.85e-05 on the meshes used in Lean, shell steps 76955648
+   TwoCapBlock408: 157.68 s, 6346648 KB, lock wait excluded
+404_408: D >= 23/20, no gap, search: accepted 152, empty 65; Lean: accepted 211, empty 65; least margin 3.26e-03 as searched, 4.62e-05 on the meshes used in Lean, shell steps 100876288
+   TwoCapBlock404: 202.10 s, 6354716 KB, lock wait excluded
+400_404: D >= 23/20, no gap, search: accepted 165, empty 65; Lean: accepted 343, empty 65; least margin 6.75e-04 as searched, 8.35e-06 on the meshes used in Lean, shell steps 209387520
+   TwoCapBlock400: 400.93 s, 6366656 KB, lock wait excluded
+396_400: D >= 23/20, no gap, search: accepted 185, empty 68; Lean: accepted 185, empty 68; least margin 3.55e-04 as searched, 3.65e-05 on the meshes used in Lean, shell steps 250601472
+392_396: D >= 23/20, no gap, search: accepted 215, empty 70; Lean: accepted 215, empty 70; least margin 1.41e-04 as searched, 4.23e-05 on the meshes used in Lean, shell steps 384925696
+390_392: D >= 23/20, no gap, search: accepted 221, empty 70; Lean: accepted 221, empty 70; least margin 6.77e-04 as searched, 3.47e-05 on the meshes used in Lean, shell steps 446750720
+   (.390-.400: coarsen_fine.js; compile times in check-fine.out)

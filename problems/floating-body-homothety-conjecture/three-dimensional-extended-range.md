@@ -87,7 +87,7 @@ The wider-range note proves that λ ≥ .722 implies t/|K| < .063. So .063 ≤ t
 - Statements C and D depend on Theorem B of the [wider-range note](three-dimensional-wider-range.md), D also on its bound at λ = .722, and B on its Theorem Z. Those are computer-assisted and reviewed by AI only. Equation (1) is cited from Meyer and Reisner.
 - The ends are not sharp. Stopping here reflects the meshes used, not evidence about the statement.
 - Assumed: JavaScript BigInt and IEEE double arithmetic and floor, and Python integers and fractions, behave correctly.
-- Not checked in Lean. No human expert has read it.
+- Not checked in Lean as a whole. One step, the joined two-cap exclusion, has a separate [partial Lean check](lean-twocap/README.md) that assumes equal cap volume and trusts Lean's compiler (`native_decide`). No human expert has read it.
 
 ## 7. Checks, novelty and earlier work
 

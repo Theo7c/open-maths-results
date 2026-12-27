@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this, please credit Theo7c as research coordinator. The proof text is AI-generated and has not been human peer reviewed."
+title: "Partial Lean check of one step: the joined two-cap exclusion in dimension 3"
+authors:
+  - family-names: "Theo7c"
+    alias: "Theo7c"
+type: software
+abstract: "AI-written Lean 4 proof that no centrally symmetric convex body in R^3, in inertia position with least support 1 and greatest support D <= 1.826, has equal cap volumes at lambda times its support in every direction, for five listed ranges of (lambda, D). Equal cap volume is a hypothesis. The 26 numerical checks use native_decide, so Lean's compiler and runtime are trusted. It does not conclude that a body is an ellipsoid. Novelty is unestablished. Not reviewed by a human mathematician."

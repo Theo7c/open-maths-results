@@ -1,0 +1,4 @@
+COVERED lam 404 408 /1000 D 23/20 913/500 accepted 152 empty 65 calls 433 least 3.26e-3 time 20s []
+coarsen time 5s
+cuts 59 shell steps 100876288 {"128,16":51,"128,12":22,"128,40":8,"128,24":38,"128,20":22,"128,10":11,"64,16":31,"64,20":7,"64,24":3,"64,12":8,"64,10":3,"32,16":3,"32,20":4}
+coarsen time 112s, waiting for the lock included
