@@ -9,3 +9,5 @@ The registry definitions and statement reproduced in the B301 Lean package origi
 The Ritz registry definitions reproduced in the k=3, one-sign-change, top-two and three-changes Lean packages originate from lefttosolve2/open-math-agents, statement contributor @nlhoahiep (PR #355543), Apache-2.0.
 The random-projection definitions are also reproduced in the explicit-rate and sharp-rate Lean packages, with the same source and contributor as for B301.
 The floating-body registry definitions and statement reproduced in the planar Lean package originate from lefttosolve2/open-math-agents, statement contributor @cenyejinxi (PR #346505), Apache-2.0.
+
+The AIM 397 folder (problems/caputo-one-spectrum-order-nine-fifths) is AI-generated proof and Lean formalization; Theo Coates is research coordinator and human submitter. See its NOTICE.md.

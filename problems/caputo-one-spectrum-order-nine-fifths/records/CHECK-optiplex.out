@@ -1,0 +1,97 @@
+frozen files unchanged
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+== AIM397/Definitions
+== AIM397/Foundations
+== AIM397/Isospectral
+== NonrealZero/Defs
+== NonrealZero/GammaLaplace
+== NonrealZero/Kernel
+== NonrealZero/Rect
+== NonrealZero/Phi
+== NonrealZero/Strip
+== NonrealZero/Contour
+== NonrealZero/Numerics
+== NonrealZero/Main
+== Kernels/Defs
+== Kernels/Symbols
+== Kernels/Stieltjes
+== Kernels/Mittag
+== Kernels/NegAxis
+== Kernels/Asymptotic
+== Kernels/Line
+== Kernels/Conv
+== Kernels/Simplex
+== Kernels/Series
+== Kernels/Main
+== AIM397/Interface
+== AIM397/Assembly
+== AIM397/Sanity
+== BridgeS4/Bridge
+== BridgeS4/Basics
+== BridgeS4/TBounded
+== BridgeS4/Powers
+== BridgeS4/Fourier
+== BridgeS4/Ell
+== BridgeS4/Finite
+== BridgeS4/Main
+== S56/Simplex
+== S56/Polar
+== S56/Split
+== S56/Cut
+== S56/Joint
+== S56/Density
+== S56/Laplace
+== S56/Sec5
+== S56/XSpace
+== S56/Omega
+== S56/EMulti
+== S56/Semigroup
+== S56/Series
+== S56/Fourier
+== S56/Solve
+== S56/HalfPeriod
+== S56/Oper
+== S56/Lemma62
+== S56/Lemma61
+== S56/Sec6
+== S78/Eval
+== S78/Fred
+== S78/Dense
+== S78/Trans
+== S78/Ell
+== S78/Compact
+== S78/Main
+== S9/Decay
+== S9/Limits
+== S9/Growth
+== S9/RLaplace
+== S9/NegAxis
+== S9/Compare
+== S9/Main
+== forbidden words (information only; Match.lean enforces the axiom list)
+== Final
+== Challenge (statements only, never imported by Final)
+== AIM397/Challenge
+== Match
+same statement, axioms [propext, Classical.choice, Quot.sound]: gamma_pos
+same statement, axioms [propext, Classical.choice, Quot.sound]: integrand_integrable
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_A
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_A'
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_Q
+same statement, axioms [propext, Classical.choice, Quot.sound]: sanity_series
+same statement, axioms [propext, Classical.choice, Quot.sound]: sanity_shift
+same statement, axioms [propext, Classical.choice, Quot.sound]: sanity_strictMono
+same statement, axioms [propext, Classical.choice, Quot.sound]: sanity_constants
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_B
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_C
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_C_orders
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_D
+same statement, axioms [propext, Classical.choice, Quot.sound]: target_iff_strict
+same statement, axioms [propext, Classical.choice, Quot.sound]: target_iff_Linfty
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_M'
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_M
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_N
+same statement, axioms [propext, Classical.choice, Quot.sound]: theorem_N_not_target
+ALL 19 FROZEN THEOREMS MATCH
+== done
