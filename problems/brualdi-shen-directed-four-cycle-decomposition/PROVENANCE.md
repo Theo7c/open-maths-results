@@ -61,3 +61,5 @@ The reduction, search program and checkers were written with AI assistance (Clau
 | `ten-rows/check_all_v3.py` | `e083c4f0e571108bc411bfbf62cd43592d66f1be86ccae146e2ab5e36022b6a0` |
 | `ten-rows/dfs.rs` | `d92d4ffa40e790c60100d7d4088e1211439ec2021027603cce6c117d1e5b69c4` |
 | `ten-rows/certificates.sha256` | `6aa74830138aef5b8ef2535fbdd0cc4cd7f9807794b6a9181ee46c0bbcd306e4` |
+
+Update, 27 December: a second GPT review read the published page and ran the released checker and files (all 259 passed). It asked for wording fixes to `ten-rows.md` only; its replacement text was applied. Theorem, checker and certificates are unchanged.

@@ -28,20 +28,22 @@ Column order does not matter; the eight ordinary rows can be permuted and all si
 Suppose some balanced multiset A of columns has no solution and take one of least width. The certificate excludes it using:
 
 - **Z.** No proper non-empty part of A sums to zero (otherwise both parts are smaller and balanced).
-- **R.** A contains no part G that can be replaced by a single column t with the same sum whose possible nets are all possible nets of G (the smaller array could be solved and lifted).
-- **F.** A contains no balanced part with a zero-net matching (its complement is smaller).
+- **R.** A contains no submultiset G of more than one column that can be replaced by a single column t with the same sum, where every attainable net of t is also attainable by G. Solve the smaller balanced array and use a matching of G with the net chosen for t.
+- **F.** A contains no balanced submultiset with a zero-net matching. If it is all of A, that matching solves A. Otherwise its balanced complement is smaller and its solution combines with the witness.
 - **S.** If an integer linear functional f is positive on the sum of a part H, then A minus H contains a column with f < 0.
 - **L.** The starting sets below are numbered. Choose the least-numbered one that occurs in A, up to the symmetries; no lower-numbered one occurs anywhere in A.
 
-Starting from one column and extending by rule S, sets of width 1, 2 and 3 are each either excluded by Z or F or extended. This leaves 259 four-column starting sets up to the symmetries. For each there is a finite tree of further extensions, every leaf excluded by one of the rules. Hence no minimal failing array exists.
+Start from a column occurrence of A. At each listed state of width 1, 2 or 3, S requires an extension. The checker verifies that each possible negative type either has a Z or F reason or leads, up to symmetry, to a listed state of the next width or to one of the 259 four-column roots. Thus A contains a listed root. Choose its least root ID as in L.
 
-The search program (`ten-rows/dfs.rs`) only produces certificates. Correctness rests on the checker (`ten-rows/check_tree_v2.py`, `check_all_v3.py`), which verifies every step with exact integer arithmetic, and on the argument above.
+In the tree for that root, each node represents a submultiset H and carries a list of types absent from the remaining columns. Child orbits use row swaps that fix every column of H and preserve the inherited exclusions. If any child orbit occurs among the remaining columns, take the first such orbit and relabel its chosen occurrence to the child representative. The earlier orbits are absent, as required by that child's exclusions. If no child orbit occurs, S requires a negative type outside the inherited exclusions and child orbits, and the checker verifies a Z, R, F or L reason excluding each such type. This closes the leaves and proves by induction that no root tree can occur under its exclusions.
+
+The Rust search program produces certificates. The Python checker validates the certificate steps with integer arithmetic and uses SHA-256 digests to identify shared headers and memoize checked witness records. The proof uses the checker and the argument above.
 
 ## Reproduce
 
 Python 3, standard library only. The 259 certificate files (about 105 MB) are attached to the repository release [`d8-certificates-20261227`](https://github.com/Theo7c/open-maths-results/releases/tag/d8-certificates-20261227) as `d8-certificates.tar`, SHA-256 `d2de234f82e76f09f56087af53f0b3a6d9f15a7022a82031e30b9b06cd6e013e`.
 
-From `ten-rows/`:
+Download `d8-certificates.tar` into `ten-rows/`, check its SHA-256 against the value above, and run the following commands there.
 
     mkdir certs
     tar -xf d8-certificates.tar -C certs
@@ -54,6 +56,7 @@ Run without `-O`. Success ends with `ALL 259 ROOTS PASS => D(8) VERIFIED for all
 
 - A full run of all 259 files with the earlier driver (`check_all_v2.py`, fresh, no saved results) passed: 1,022,353 sets checked. The same `check_tree_v2.py` is used by the published driver.
 - One AI review by a different model family (GPT) re-derived the reduction, regenerated the 259 starting sets independently, checked the checker line by line, rejected 20 damaged certificates, and verified a small sample of trees and witnesses. Its verdict was "holds with fix": the earlier driver could trust saved results. `check_all_v3.py` removes that feature. The review did not run the full check, did not verify every tree independently, and did not read the text of this page.
+- A second GPT review then read this page (commit `1137cf1`), re-derived the reduction from eight rows to ten, and ran the released checker on the released files: all 259 passed. Its verdict was "holds with fix" for the page wording only (the rules R and F, how the trees cover all extensions, and the download step). Its replacement wording is now in the text above.
 - There is one checker, not two independent ones. No human review. No proof-assistant formalisation.
 
 ## Related work
