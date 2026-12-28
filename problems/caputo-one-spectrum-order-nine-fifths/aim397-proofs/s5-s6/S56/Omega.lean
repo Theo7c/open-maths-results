@@ -166,13 +166,9 @@ lemma ww_one {δ : ℝ} (h0 : 0 < δ) (i : Fin (n + 1)) {r : ℝ} (hr : 0 < r) :
 /-- The bound for each `r`-integral. -/
 noncomputable def AA : ℝ := 1 + (∫ r in Ioi (0 : ℝ), a r) + ∫ r in Ioi (0 : ℝ), b r
 
-lemma a_nonneg {r : ℝ} (hr : 0 < r) : 0 ≤ a r := by
-  have := cutKer_nonneg (0 : Fin 2) hr
-  rwa [cutKer, if_neg (by decide)] at this
+lemma a_nonneg {r : ℝ} (hr : 0 < r) : 0 ≤ a r := cutKer_nonneg (0 : Fin 2) hr
 
-lemma b_nonneg {r : ℝ} (hr : 0 < r) : 0 ≤ b r := by
-  have := cutKer_nonneg (1 : Fin 2) hr
-  rwa [cutKer, if_pos (by decide)] at this
+lemma b_nonneg {r : ℝ} (hr : 0 < r) : 0 ≤ b r := NonrealZero.b_nonneg hr.le
 
 lemma cut_ww_le {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) (i : Fin (n + 1)) {r : ℝ} (hr : 0 < r) :
     cutKer i r / (1 + r) * ww δ i r ≤ a r + b r := by

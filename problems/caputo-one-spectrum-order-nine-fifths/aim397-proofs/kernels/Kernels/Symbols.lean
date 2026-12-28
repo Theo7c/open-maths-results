@@ -122,69 +122,13 @@ lemma weight_integrable {t : ℝ} (ht : -(4 / 5) < t) :
           mul_le_mul (hκ.large r hr1.le) h3 (by positivity) (by positivity)
       _ = _ := by ring
 
-lemma sym_norm {r : ℝ} (hr : 0 < r) (s : ℂ) :
-    ‖(κ r : ℂ) * (1 + (r : ℂ)) ^ (-s)‖ = κ r * (1 + r) ^ (-s.re) := by
-  rw [one_add_cpow r, norm_mul, Complex.norm_cpow_eq_rpow_re_of_pos (by linarith),
-    Complex.norm_real, Real.norm_of_nonneg (hκ.nonneg r hr), Complex.neg_re]
-
-lemma sym_meas (s : ℂ) :
-    AEStronglyMeasurable (fun r : ℝ => (κ r : ℂ) * (1 + (r : ℂ)) ^ (-s))
-      (volume.restrict (Ioi 0)) := by
-  refine ContinuousOn.aestronglyMeasurable ?_ measurableSet_Ioi
-  refine (Complex.continuous_ofReal.comp_continuousOn hκ.cont).mul fun r hr => ?_
-  have hr : (0 : ℝ) < r := hr
-  refine ContinuousAt.continuousWithinAt (ContinuousAt.cpow (by fun_prop) (by fun_prop) (Or.inl ?_))
-  simp; linarith
-
 lemma sym_integrable {s : ℂ} (hs : -(4 / 5) < s.re) :
-    IntegrableOn (fun r : ℝ => (κ r : ℂ) * (1 + (r : ℂ)) ^ (-s)) (Ioi 0) := by
-  refine Integrable.mono' (weight_integrable hκ hs) (sym_meas hκ s) ?_
-  exact (ae_restrict_mem measurableSet_Ioi).mono fun r hr => (sym_norm hκ hr s).le
+    IntegrableOn (fun r : ℝ => (κ r : ℂ) * (1 + (r : ℂ)) ^ (-s)) (Ioi 0) :=
+  density_integrable hκ.cont hκ.nonneg (weight_integrable hκ hs)
 
 lemma sym_differentiableAt {s : ℂ} (hs : -(4 / 5) < s.re) : DifferentiableAt ℂ (Sym κ) s := by
-  obtain ⟨t', h1, h2⟩ := exists_between hs
-  obtain ⟨t, h3, h4⟩ := exists_between h1
-  have hU : {w : ℂ | t' < w.re} ∈ 𝓝 s :=
-    (isOpen_lt continuous_const Complex.continuous_re).mem_nhds h2
-  have hlog : ContinuousOn (fun r : ℝ => (-(Real.log (1 + r)) : ℂ)) (Ioi 0) := by
-    intro r hr
-    have hr : (0 : ℝ) < r := hr
-    refine (ContinuousAt.neg (Complex.continuous_ofReal.continuousAt.comp ?_)).continuousWithinAt
-    exact ContinuousAt.log (by fun_prop) (by linarith)
-  refine (hasDerivAt_integral_of_dominated_loc_of_deriv_le
-    (F' := fun (w : ℂ) (r : ℝ) =>
-      (-(Real.log (1 + r)) : ℂ) * ((κ r : ℂ) * (1 + (r : ℂ)) ^ (-w)))
-    (bound := fun r => 1 / (t' - t) * (κ r * (1 + r) ^ (-t)))
-    hU (Eventually.of_forall (sym_meas hκ)) (sym_integrable hκ hs)
-    ((hlog.aestronglyMeasurable measurableSet_Ioi).mul (sym_meas hκ s))
-    ?_ ((weight_integrable hκ h3).const_mul _) ?_).2.differentiableAt
-  · refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr w hw => ?_
-    have hr : (0 : ℝ) < r := hr
-    have hw : t' < w.re := hw
-    have hl0 : 0 ≤ Real.log (1 + r) := Real.log_nonneg (by linarith)
-    have hl : Real.log (1 + r) ≤ (1 + r) ^ (t' - t) / (t' - t) :=
-      Real.log_le_rpow_div (by linarith) (by linarith)
-    have h0 := hκ.nonneg r hr
-    have hp : 0 < 1 + r := by linarith
-    have ht : 0 < t' - t := by linarith
-    rw [norm_mul, sym_norm hκ hr, norm_neg, Complex.norm_real, Real.norm_of_nonneg hl0]
-    have e : (1 + r) ^ (-t) = (1 + r) ^ (t' - t) * (1 + r) ^ (-t') := by
-      rw [← Real.rpow_add hp]; ring_nf
-    rw [e]
-    calc _ ≤ (1 + r) ^ (t' - t) / (t' - t) * (κ r * (1 + r) ^ (-t')) := by
-          refine mul_le_mul hl (mul_le_mul_of_nonneg_left ?_ h0) (by positivity) (by positivity)
-          exact Real.rpow_le_rpow_of_exponent_le (by linarith) (by linarith)
-      _ = _ := by ring
-  · refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr w _ => ?_
-    have hr : (0 : ℝ) < r := hr
-    have h0 : (1 + (r : ℂ)) ≠ 0 := by
-      have : ((1 + r : ℝ) : ℂ) ≠ 0 := Complex.ofReal_ne_zero.2 (by linarith)
-      simpa using this
-    have hl : Complex.log (1 + (r : ℂ)) = (Real.log (1 + r) : ℂ) := by
-      rw [Complex.ofReal_log (by linarith)]; push_cast; rfl
-    have h := (((hasDerivAt_id w).neg).const_cpow (c := 1 + (r : ℂ)) (Or.inl h0)).const_mul (κ r : ℂ)
-    refine h.congr_deriv ?_
-    rw [hl]; simp; ring
+  obtain ⟨t, h1, h2⟩ := exists_between hs
+  exact density_differentiableAt hκ.cont hκ.nonneg (weight_integrable hκ h1) h2
 
 omit hκ in
 lemma sym_ofReal (s : ℝ) :
@@ -284,29 +228,7 @@ theorem T_B_cpow_integrable {s : ℂ} (hs : -(4 / 5) < s.re) {v : ℝ} (hv : 0 <
   IntegrableOn.congr_fun (Integrable.mul_const (N_B_integrable' hs) _)
     (fun _ hr => (dil_cpow.dil_aux _ s hv hr).symm) measurableSet_Ioi
 
-/-! ### The substitution `r = e^y - 1` -/
-
-/-- Substitution `r = e^y - 1` on `(0,∞)`. -/
-lemma subst_exp (g : ℝ → ℂ) :
-    (IntegrableOn g (Ioi 0) ↔ IntegrableOn (fun y => Real.exp y • g (Real.exp y - 1)) (Ioi 0)) ∧
-      ∫ r in Ioi (0 : ℝ), g r = ∫ y in Ioi (0 : ℝ), Real.exp y • g (Real.exp y - 1) := by
-  have hd : ∀ u ∈ Ioi (0 : ℝ),
-      HasDerivWithinAt (fun u : ℝ => Real.exp u - 1) (Real.exp u) (Ioi 0) u :=
-    fun u _ => ((Real.hasDerivAt_exp u).sub_const 1).hasDerivWithinAt
-  have hinj : InjOn (fun u : ℝ => Real.exp u - 1) (Ioi 0) := fun a _ c _ h =>
-    Real.exp_injective (sub_left_inj.1 h)
-  have h1 := integrableOn_image_iff_integrableOn_abs_deriv_smul measurableSet_Ioi hd hinj g
-  have h2 := integral_image_eq_integral_abs_deriv_smul measurableSet_Ioi hd hinj g
-  rw [image_exp] at h1 h2
-  simp only [abs_of_pos (Real.exp_pos _)] at h1 h2
-  exact ⟨h1, h2⟩
-
-lemma cpow_exp (P : ℂ) (y : ℝ) :
-    (1 + ((Real.exp y - 1 : ℝ) : ℂ)) ^ (-P) = Complex.exp (-(P * y)) := by
-  rw [show (1 + ((Real.exp y - 1 : ℝ) : ℂ)) = ((Real.exp y : ℝ) : ℂ) by push_cast; ring,
-    Complex.cpow_def_of_ne_zero (Complex.ofReal_ne_zero.2 (Real.exp_pos y).ne'),
-    ← Complex.ofReal_log (Real.exp_pos y).le, Real.log_exp]
-  congr 1; ring
+/-! ### Laplace representations through `r = e^y - 1` -/
 
 lemma N_A_integrand (P : ℂ) (y : ℝ) :
     Real.exp y • ((a (Real.exp y - 1) : ℂ) * (1 + ((Real.exp y - 1 : ℝ) : ℂ)) ^ (-P)) =

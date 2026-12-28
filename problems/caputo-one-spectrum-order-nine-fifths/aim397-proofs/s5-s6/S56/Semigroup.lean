@@ -15,39 +15,15 @@ lemma beta_int {κ lam u v : ℝ} (hκ : 0 < κ) (hl : 0 < lam) (huv : u < v) :
     ∫ s in Ioo u v, (v - s) ^ (κ - 1) * (s - u) ^ (lam - 1) =
       (v - u) ^ (κ + lam - 1) * (Real.Gamma κ * Real.Gamma lam / Real.Gamma (κ + lam)) := by
   have hx : 0 < v - u := by linarith
-  have hG : (Real.Gamma (κ + lam) : ℂ) ≠ 0 := by
-    exact_mod_cast (Real.Gamma_pos_of_pos (by linarith)).ne'
-  have h1 := Complex.betaIntegral_scaled (lam : ℂ) (κ : ℂ) hx
-  have h2 := Complex.Gamma_mul_Gamma_eq_betaIntegral (s := (lam : ℂ)) (t := (κ : ℂ))
-    (by simpa using hl) (by simpa using hκ)
-  have h3 : Complex.betaIntegral lam κ =
-      ((Real.Gamma κ * Real.Gamma lam / Real.Gamma (κ + lam) : ℝ) : ℂ) := by
-    rw [← Complex.ofReal_add, Complex.Gamma_ofReal, Complex.Gamma_ofReal, Complex.Gamma_ofReal,
-      add_comm lam κ] at h2
-    push_cast
-    rw [eq_div_iff hG, mul_comm (Real.Gamma κ : ℂ), h2]
-    ring
-  have h4 : ∫ s in Ioo u v, (v - s) ^ (κ - 1) * (s - u) ^ (lam - 1) =
-      ∫ t in Ioo 0 (v - u), (v - u - t) ^ (κ - 1) * t ^ (lam - 1) := by
-    rw [← integral_Ioc_eq_integral_Ioo, ← integral_Ioc_eq_integral_Ioo,
-      ← intervalIntegral.integral_of_le huv.le, ← intervalIntegral.integral_of_le hx.le]
-    have := intervalIntegral.integral_comp_sub_right (a := u) (b := v)
-      (fun t => (v - u - t) ^ (κ - 1) * t ^ (lam - 1)) u
-    rw [sub_self] at this
-    rw [← this]
-    refine intervalIntegral.integral_congr fun s _ => ?_
-    congr 2; ring
-  rw [h4]
-  rw [h3, intervalIntegral.integral_of_le hx.le, integral_Ioc_eq_integral_Ioo] at h1
-  apply Complex.ofReal_injective
-  rw [← integral_complex_ofReal, Complex.ofReal_mul, Complex.ofReal_cpow hx.le]
-  convert h1 using 1
-  · refine setIntegral_congr_fun measurableSet_Ioo fun t ht => ?_
-    rw [Complex.ofReal_mul, Complex.ofReal_cpow (by linarith [ht.2]), Complex.ofReal_cpow ht.1.le]
-    push_cast
-    ring
-  · push_cast
-    ring_nf
+  rw [← Foundations.beta_integral_of_pos hκ hl hx, ← integral_Ioc_eq_integral_Ioo,
+    ← integral_Ioc_eq_integral_Ioo, ← intervalIntegral.integral_of_le huv.le,
+    ← intervalIntegral.integral_of_le hx.le]
+  have := intervalIntegral.integral_comp_sub_right (a := u) (b := v)
+    (fun t => (v - u - t) ^ (κ - 1) * t ^ (lam - 1)) u
+  rw [sub_self] at this
+  rw [← this]
+  refine intervalIntegral.integral_congr fun s _ => ?_
+  congr 2; ring
 
 lemma integrable_sub_rpow {κ : ℝ} (hκ : 0 < κ) (v : ℝ) :
     IntegrableOn (fun s => (v - s) ^ (κ - 1)) (Ioo 0 v) := by
@@ -69,8 +45,6 @@ lemma RL_congr {κ v : ℝ} {f g : ℝ → ℝ} (h : EqOn f g (Ioo 0 v)) : RL κ
   unfold RL
   congr 1
   exact setIntegral_congr_fun measurableSet_Ioo fun s hs => by rw [h hs]
-
-lemma RL_zero (κ : ℝ) (f : ℝ → ℝ) : RL κ f 0 = 0 := by simp [RL]
 
 /-- The semigroup law, for bounded continuous `f`. -/
 lemma RL_RL {κ lam : ℝ} (hκ : 0 < κ) (hl : 0 < lam) {f : ℝ → ℝ} (hf : Continuous f) {M : ℝ}

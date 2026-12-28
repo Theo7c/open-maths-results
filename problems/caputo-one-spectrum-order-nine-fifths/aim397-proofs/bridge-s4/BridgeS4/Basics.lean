@@ -1,12 +1,10 @@
-import AIM397.Interface
+import AIM397.Assembly
 import NonrealZero.Kernel
 
 /-!
 # AIM 397, Section 4: basic facts on the coordinate model of `X`
 
-NOT CERTIFIED.  The lemmas from `memLp_weight` to `toFun_injective` repeat those of
-`assembly/AIM397/Assembly.lean`.  They are copied so that this module needs only the definitions of
-the interface.
+The behaviour of `p ∈ X` near `0`, and `T_B` on bounded functions.
 -/
 
 open MeasureTheory Set Filter Topology
@@ -16,103 +14,6 @@ namespace AIM397.BridgeS4
 open AIM397.Assembly
 
 open NonrealZero (alpha c d b N_B)
-
-/-! ## Copied from `Assembly.lean` -/
-
-lemma memLp_weight {δ : ℝ} (h1 : δ < 1 / 2) :
-    MemLp (fun s : ℝ => s ^ (-δ)) 2 (volume.restrict (Ioo (0 : ℝ) 1)) := by
-  rw [memLp_two_iff_integrable_sq (by fun_prop)]
-  have h : IntegrableOn (fun s : ℝ => s ^ (-δ * 2)) (Ioo 0 1) :=
-    (intervalIntegral.integrableOn_Ioo_rpow_iff zero_lt_one).2 (by linarith)
-  refine h.congr_fun (fun s hs => ?_) measurableSet_Ioo
-  change s ^ (-δ * 2) = (s ^ (-δ)) ^ 2
-  rw [Real.rpow_mul hs.1.le]; norm_num
-
-lemma integrable_weight {δ : ℝ} (h1 : δ < 1 / 2) {g : ℝ → ℝ}
-    (hg : MemLp g 2 (volume.restrict (Ioo (0 : ℝ) 1))) :
-    IntervalIntegrable (fun s => s ^ (-δ) * g s) volume 0 1 := by
-  rw [intervalIntegrable_iff_integrableOn_Ioo_of_le zero_le_one]
-  exact (memLp_weight h1).integrable_mul hg
-
-lemma sub_interval {t : ℝ} (ht : t ∈ Icc (0 : ℝ) 1) : uIcc 0 t ⊆ uIcc (0 : ℝ) 1 := by
-  rw [uIcc_of_le ht.1, uIcc_of_le zero_le_one]; exact Icc_subset_Icc_right ht.2
-
-lemma toFun_ac {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
-    AbsolutelyContinuousOnInterval (toFun δ x) 0 1 := by
-  have h := (integrable_weight h1 (Lp.memLp x.2)).absolutelyContinuousOnInterval_intervalIntegral
-    (c := 0) (by simp)
-  have hc : AbsolutelyContinuousOnInterval (fun _ : ℝ => x.1) 0 1 := by
-    simpa [AbsolutelyContinuousOnInterval] using tendsto_const_nhds
-  exact hc.add h
-
-lemma toFun_continuousOn {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
-    ContinuousOn (toFun δ x) (Icc 0 1) := by
-  simpa [uIcc_of_le] using (toFun_ac h1 x).continuousOn
-
-lemma toFun_hasDerivAt {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
-    ∀ᵐ t, t ∈ Ioo (0 : ℝ) 1 → HasDerivAt (toFun δ x) (t ^ (-δ) * x.2 t) t := by
-  filter_upwards [(integrable_weight h1 (Lp.memLp x.2)).ae_hasDerivAt_integral] with t ht h
-  have := ht (by rw [uIcc_of_le zero_le_one]; exact Ioo_subset_Icc_self h) 0 (by simp)
-  exact this.const_add x.1
-
-/-- Two integrands that agree a.e. on `(0,1)` have the same integral over `(0,t)`. -/
-lemma integral_congr_Ioo {f g : ℝ → ℝ} (h : f =ᵐ[volume.restrict (Ioo (0 : ℝ) 1)] g) {t : ℝ}
-    (ht : t ∈ Icc (0 : ℝ) 1) : ∫ s in (0 : ℝ)..t, f s = ∫ s in (0 : ℝ)..t, g s := by
-  apply intervalIntegral.integral_congr_ae
-  have h := ae_restrict_iff' measurableSet_Ioo |>.1 h
-  have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-  filter_upwards [h, hn] with s hs hs1 hst
-  rw [uIoc_of_le ht.1] at hst
-  exact hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩
-
-lemma toFun_add {δ : ℝ} (h1 : δ < 1 / 2) (x y : X) :
-    EqOn (toFun δ (x + y)) (fun t => toFun δ x t + toFun δ y t) (Icc 0 1) := by
-  intro t ht
-  have hx := (integrable_weight h1 (Lp.memLp x.2)).mono_set (sub_interval ht)
-  have hy := (integrable_weight h1 (Lp.memLp y.2)).mono_set (sub_interval ht)
-  have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (x + y).2 s =
-      ∫ s in (0 : ℝ)..t, (s ^ (-δ) * x.2 s + s ^ (-δ) * y.2 s) := by
-    refine integral_congr_Ioo ?_ ht
-    filter_upwards [Lp.coeFn_add x.2 y.2] with s hs
-    rw [Prod.snd_add, hs, Pi.add_apply, mul_add]
-  simp only [toFun, e, intervalIntegral.integral_add hx hy, Prod.fst_add]
-  ring
-
-lemma toFun_smul (δ : ℝ) (c : ℝ) (x : X) :
-    EqOn (toFun δ (c • x)) (fun t => c * toFun δ x t) (Icc 0 1) := by
-  intro t ht
-  have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (c • x).2 s =
-      ∫ s in (0 : ℝ)..t, c * (s ^ (-δ) * x.2 s) := by
-    refine integral_congr_Ioo ?_ ht
-    filter_upwards [Lp.coeFn_smul c x.2] with s hs
-    rw [Prod.smul_snd, hs, Pi.smul_apply, smul_eq_mul]; ring
-  simp only [toFun, e, intervalIntegral.integral_const_mul, Prod.smul_fst, smul_eq_mul]
-  ring
-
-/-- An element of `X` whose function vanishes on `(0,1)` is `0`. -/
-lemma eq_zero_of_toFun {δ : ℝ} (h1 : δ < 1 / 2) {x : X}
-    (h : ∀ t ∈ Ioo (0 : ℝ) 1, toFun δ x t = 0) : x = 0 := by
-  have hcl : EqOn (toFun δ x) (fun _ => 0) (Icc 0 1) := by
-    exact (show EqOn (toFun δ x) (fun _ => 0) (Ioo 0 1) from h).of_subset_closure
-      (toFun_continuousOn h1 x) continuousOn_const Ioo_subset_Icc_self
-      (closure_Ioo (zero_ne_one (α := ℝ))).ge
-  refine Prod.ext (by simpa [toFun] using hcl (x := 0) (by simp)) ?_
-  rw [Prod.snd_zero, Lp.eq_zero_iff_ae_eq_zero]
-  refine (ae_restrict_iff' measurableSet_Ioo).2 ?_
-  filter_upwards [toFun_hasDerivAt h1 x] with t ht hI
-  have h0 : HasDerivAt (toFun δ x) 0 t := by
-    refine (hasDerivAt_const t (0 : ℝ)).congr_of_eventuallyEq ?_
-    filter_upwards [Ioo_mem_nhds hI.1 hI.2] with s hs using h s hs
-  have := (ht hI).unique h0
-  exact (mul_eq_zero.1 this).resolve_left (Real.rpow_pos_of_pos hI.1 _).ne'
-
-/-- Elements of `X` are determined by their functions on `[0,1]`. -/
-lemma toFun_injective {δ : ℝ} (h1 : δ < 1 / 2) {x y : X}
-    (h : EqOn (toFun δ x) (toFun δ y) (Icc 0 1)) : x = y := by
-  rw [← sub_eq_zero, sub_eq_add_neg, ← neg_one_smul ℝ y]
-  refine eq_zero_of_toFun h1 fun t ht => ?_
-  have ht' := Ioo_subset_Icc_self ht
-  rw [toFun_add h1 _ _ ht']; simp only [toFun_smul δ (-1) y ht', h ht']; ring
 
 /-! ## Size near `0` -/
 
@@ -167,9 +68,6 @@ lemma toFun_sub_bound {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
 
 /-! ## `T_B` on bounded functions -/
 
-lemma quot_mem {v r : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) (hr : 0 < r) : v / (1 + r) ∈ Icc (0 : ℝ) 1 :=
-  ⟨div_nonneg hv.1 (by linarith), (div_le_one (by linarith)).2 (by linarith [hv.2])⟩
-
 lemma b_div_integrable : IntegrableOn (fun r => b r / (1 + r)) (Ioi 0) := by
   refine Integrable.mono' NonrealZero.b_integrable ?_ ?_
   · refine (NonrealZero.b_integrable.1).mul (f := b) (g := fun r => (1 + r)⁻¹) ?_ |>.congr ?_
@@ -198,10 +96,5 @@ lemma TB_add {f g : ℝ → ℝ} (hf : ContinuousOn f (Icc 0 1)) (hg : Continuou
 
 lemma TB_const_mul (c : ℝ) (f : ℝ → ℝ) (v : ℝ) : TB (fun t => c * f t) v = c * TB f v := by
   rw [TB, TB, ← integral_const_mul]; simp only [mul_assoc]
-
-lemma TB_congr {f g : ℝ → ℝ} (h : EqOn f g (Icc 0 1)) {v : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) :
-    TB f v = TB g v :=
-  setIntegral_congr_fun measurableSet_Ioi fun r hr => by
-    simp only [h (quot_mem hv hr)]
 
 end AIM397.BridgeS4

@@ -40,9 +40,6 @@ lemma exists_family (l : ℝ → X →L[ℝ] ℝ) {w : ℝ → ℝ} (hw : MemLp 
   change ‖((h2 x).toLp _ : ℝ → ℝ) t‖ ≤ _
   rwa [a2, a3]
 
-lemma aesm_toFun {δ : ℝ} (x : X) (μ : Measure ℝ) : AEStronglyMeasurable (toFun δ x) μ :=
-  (measurable_toFun δ x).aestronglyMeasurable
-
 /-- `G x = β t^{β+δ-1} p + t^β g`, i.e. `t^δ (t^β p)'`. -/
 lemma exists_G {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) : ∃ G : X →L[ℝ] H1, ∀ x, G x =ᵐ[I01]
     fun t => beta * t ^ (beta + δ - 1) * toFun δ x t + t ^ beta * x.2 t := by
@@ -120,15 +117,12 @@ lemma toFun_G {δ : ℝ} (h1 : δ < 1 / 2) {x : X} {g : H1} (hg : g =ᵐ[I01]
     ((toFun_ac h1 x).mono (sub_interval hv))
   rw [Real.zero_rpow hβ.ne', zero_mul, sub_zero] at h
   rw [← h, toFun, zero_add]
-  apply intervalIntegral.integral_congr_ae
-  have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-  filter_upwards [hn, toFun_hasDerivAt h1 x, (ae_restrict_iff' measurableSet_Ioo).1 hg]
-    with s s1 s2 s3 hs
-  rw [uIoc_of_le hv.1] at hs
-  have hs' : s ∈ Ioo (0 : ℝ) 1 := ⟨hs.1, lt_of_le_of_ne (hs.2.trans hv.2) s1⟩
-  rw [(s2 hs').deriv, (Real.hasDerivAt_rpow_const (.inl hs.1.ne')).deriv]
+  refine integral_congr_Ioo ?_ hv
+  filter_upwards [ae_restrict_of_ae (toFun_hasDerivAt h1 x), hg, ae_restrict_mem measurableSet_Ioo]
+    with s s2 s3 hs
+  rw [(s2 hs).deriv, (Real.hasDerivAt_rpow_const (.inl hs.1.ne')).deriv]
   change s ^ (-δ) * g s = _
-  rw [s3 hs']
+  rw [s3]
   have e : s ^ (beta - 1) = s ^ (-δ) * s ^ (beta + δ - 1) := by
     rw [← Real.rpow_add hs.1]; congr 1; ring
   rw [e]; ring

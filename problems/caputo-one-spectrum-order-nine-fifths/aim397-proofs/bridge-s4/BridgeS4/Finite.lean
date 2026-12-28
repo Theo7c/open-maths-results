@@ -6,7 +6,8 @@ import Kernels.Line
 /-!
 # AIM 397, Lemma 4.3: `ker T_B` is finite dimensional
 
-NOT CERTIFIED.  The argument differs from the paper's; see `README.md`.
+NOT CERTIFIED.  The argument differs from the paper's: it composes with an Abel kernel
+(`Ell.lean`) and uses the half-line estimate of `Fourier.lean`.
 -/
 
 open MeasureTheory Set Filter Topology
@@ -34,9 +35,9 @@ lemma mk_expBd {κ' : ℝ} (hκ : 0 < κ') : ExpBd (mk κ') where
 lemma kk_laplace (s : ℂ) :
     ∫ y in Ioi (0 : ℝ), (kk y : ℂ) * Complex.exp (-(s * y)) = N_B (s + 1) := by
   rw [NonrealZero.N_B,
-    (Kernels.subst_exp fun r : ℝ => (b r : ℂ) * (1 + (r : ℂ)) ^ (-(s + 1))).2]
+    (NonrealZero.subst_exp fun r : ℝ => (b r : ℂ) * (1 + (r : ℂ)) ^ (-(s + 1))).2]
   refine setIntegral_congr_fun measurableSet_Ioi fun y _ => ?_
-  rw [Kernels.cpow_exp, kk, Complex.real_smul, Complex.ofReal_exp,
+  rw [NonrealZero.cpow_exp, kk, Complex.real_smul, Complex.ofReal_exp,
     show -((s + 1) * (y : ℂ)) = -(s * y) + -(y : ℂ) by ring, Complex.exp_add]
   have : Complex.exp (y : ℂ) * Complex.exp (-(y : ℂ)) = 1 := by rw [← Complex.exp_add]; simp
   linear_combination (-(b (Real.exp y - 1) : ℂ) * Complex.exp (-(s * y))) * this
@@ -186,7 +187,7 @@ lemma kk_ker {w : ℝ} (hw : 0 ≤ w) : ∫ y in Ioi (0 : ℝ), (kk y : ℂ) * (
   have h := hf.ker _ hv
   have h' := congrArg (fun r : ℝ => (r : ℂ)) h
   simp only [TB, ← integral_complex_ofReal] at h'
-  rw [(Kernels.subst_exp _).2] at h'
+  rw [(NonrealZero.subst_exp _).2] at h'
   rw [Complex.ofReal_zero] at h'
   rw [← h']
   refine setIntegral_congr_fun measurableSet_Ioi fun y (hy : 0 < y) => ?_

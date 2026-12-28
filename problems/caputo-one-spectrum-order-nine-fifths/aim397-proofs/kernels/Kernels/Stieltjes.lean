@@ -79,26 +79,6 @@ theorem box_residue {f : ℂ → ℂ} {x₀ x₁ h : ℝ} {p c L : ℂ}
   rw [e1, e2, e3, e3, sub_add_cancel, zero_add] at H
   exact H
 
-/-- A quotient of holomorphic functions at a simple zero of the denominator. -/
-lemma quotient_pole {N D : ℂ → ℂ} {p : ℂ} {U : Set ℂ} (hU : U ∈ 𝓝 p)
-    (hN : DifferentiableAt ℂ N p) (hD : DifferentiableOn ℂ D U)
-    (h0 : D p = 0) (h1 : deriv D p ≠ 0) :
-    ∃ L, Tendsto (fun y => N y / D y - N p / deriv D p * (y - p)⁻¹) (𝓝[≠] p) (𝓝 L) := by
-  set psi := dslope D p with hpsi
-  have hpsid : DifferentiableAt ℂ psi p :=
-    ((Complex.differentiableOn_dslope hU).2 hD).differentiableAt hU
-  have hpsi1 : psi p = deriv D p := dslope_same _ _
-  have hq : DifferentiableAt ℂ (fun y => N y / psi y) p := hN.div hpsid (by rwa [hpsi1])
-  refine ⟨_, (hasDerivAt_iff_tendsto_slope.1 hq.hasDerivAt).congr' ?_⟩
-  filter_upwards [self_mem_nhdsWithin] with y hy
-  have e : D y = (y - p) * psi y := by
-    have := sub_smul_dslope D p y
-    rw [h0, sub_zero, smul_eq_mul] at this
-    exact this.symm
-  rw [slope_def_field, e, hpsi1]
-  rw [div_eq_mul_inv _ (y - p), div_mul_eq_div_div_swap, div_eq_mul_inv _ (y - p)]
-  ring
-
 /-! ### The integrand in the strip -/
 
 /-- `(e^{αζ} - 1)(e^ζ - p)`. -/
@@ -128,12 +108,8 @@ lemma den_ne_zero {p : ℝ} (hp : 1 < p) {z : ℂ} (h1 : z.im ∈ Icc (-Real.pi)
     have him := congrArg Complex.im hn
     simp only [Complex.re_ofReal_mul, Complex.im_ofReal_mul] at hre him
     simp at hre him
-    have c1 : (-1 : ℝ) < n := by by_contra hc; push Not at hc; nlinarith [h1.1]
-    have c2 : (n : ℝ) < 1 := by by_contra hc; push Not at hc; nlinarith [h1.2]
-    have c1' : (-1 : ℤ) < n := by exact_mod_cast c1
-    have c2' : n < 1 := by exact_mod_cast c2
-    have : n = 0 := by omega
-    subst this
+    obtain rfl : n = 0 := int_eq_zero (by by_contra hc; push Not at hc; nlinarith [h1.1])
+      (by by_contra hc; push Not at hc; nlinarith [h1.2])
     apply Complex.ext
     · simpa using hre
     · simp at him; simpa using him
@@ -143,12 +119,8 @@ lemma den_ne_zero {p : ℝ} (hp : 1 < p) {z : ℂ} (h1 : z.im ∈ Icc (-Real.pi)
     obtain ⟨n, hn⟩ := Complex.exp_eq_exp_iff_exists_int.1 hh
     have him := congrArg Complex.im hn
     simp at him
-    have c1 : (-1 : ℝ) < n := by by_contra hc; push Not at hc; nlinarith [h1.1]
-    have c2 : (n : ℝ) < 1 := by by_contra hc; push Not at hc; nlinarith [h1.2]
-    have c1' : (-1 : ℤ) < n := by exact_mod_cast c1
-    have c2' : n < 1 := by exact_mod_cast c2
-    have : n = 0 := by omega
-    subst this
+    obtain rfl : n = 0 := int_eq_zero (by by_contra hc; push Not at hc; nlinarith [h1.1])
+      (by by_contra hc; push Not at hc; nlinarith [h1.2])
     simpa using hn
 
 lemma GG_diff {m p : ℝ} (hp : 1 < p) {z : ℂ} (h1 : z.im ∈ Icc (-Real.pi) Real.pi) (h2 : z ≠ 0)
@@ -412,6 +384,14 @@ lemma jump_facts {r : ℝ} (hr : 0 < r) :
   rw [d_eq hr.le]; push_cast
   linear_combination (((r ^ (9 / 5 : ℝ) : ℝ) : ℂ)) ^ 2 * h1 + (((r ^ (9 / 5 : ℝ) : ℝ) : ℂ)) * h2
 
+lemma jump_ne {p r : ℝ} (hp : 1 < p) (hr : 0 < r) :
+    ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th 1 + 1 ≠ 0 ∧ ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th (-1) + 1 ≠ 0 ∧
+      (p : ℂ) + (r : ℂ) ≠ 0 := by
+  have hd0 : (d r : ℂ) ≠ 0 := Complex.ofReal_ne_zero.2 (d_pos hr.le).ne'
+  rw [← jump_facts hr] at hd0
+  refine ⟨left_ne_zero_of_mul hd0, right_ne_zero_of_mul hd0, ?_⟩
+  rw [← Complex.ofReal_add]; exact Complex.ofReal_ne_zero.2 (by linarith)
+
 lemma GG_edge {m p : ℝ} {s : ℝ} (hs : s = 1 ∨ s = -1) (x : ℝ) {E : ℂ}
     (hE : Complex.exp ((m : ℂ) * ((x : ℂ) + ((s * Real.pi : ℝ) : ℂ) * Complex.I)) = E) :
     GG m p ((x : ℂ) + ((s * Real.pi : ℝ) : ℂ) * Complex.I) =
@@ -451,14 +431,9 @@ lemma jump_a {p : ℝ} (hp : 1 < p) (x : ℝ) : GG 1 p ((x : ℂ) - (Real.pi : �
       (by rw [Complex.ofReal_one, one_mul, edge_exp (Or.inl rfl)]), a, alpha]
   have hr := Real.exp_pos x
   generalize Real.exp x = r at hr ⊢
-  obtain ⟨h1, h2, h3⟩ := th_facts
+  obtain ⟨-, -, h3⟩ := th_facts
   have hd := jump_facts hr
-  have hd0 : (d r : ℂ) ≠ 0 := Complex.ofReal_ne_zero.2 (d_pos hr.le).ne'
-  have hpr : (p : ℂ) + (r : ℂ) ≠ 0 := by
-    rw [← Complex.ofReal_add]; exact Complex.ofReal_ne_zero.2 (by linarith)
-  have n1 : ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th 1 + 1 ≠ 0 := fun h => hd0 (by rw [← hd, h, zero_mul])
-  have n2 : ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th (-1) + 1 ≠ 0 :=
-    fun h => hd0 (by rw [← hd, h, mul_zero])
+  obtain ⟨n1, n2, hpr⟩ := jump_ne hp hr
   rw [← h3, Complex.real_smul]
   push_cast
   rw [← hd]
@@ -472,14 +447,9 @@ lemma jump_b {p : ℝ} (hp : 1 < p) (x : ℝ) : GG (4 / 5) p ((x : ℂ) - (Real.
     GG_edge (Or.inl rfl) x (edge_exp45 _ x), b, alpha]
   have hr := Real.exp_pos x
   generalize Real.exp x = r at hr ⊢
-  obtain ⟨h1, h2, h3⟩ := th_facts
+  obtain ⟨-, -, h3⟩ := th_facts
   have hd := jump_facts hr
-  have hd0 : (d r : ℂ) ≠ 0 := Complex.ofReal_ne_zero.2 (d_pos hr.le).ne'
-  have hpr : (p : ℂ) + (r : ℂ) ≠ 0 := by
-    rw [← Complex.ofReal_add]; exact Complex.ofReal_ne_zero.2 (by linarith)
-  have n1 : ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th 1 + 1 ≠ 0 := fun h => hd0 (by rw [← hd, h, zero_mul])
-  have n2 : ((r ^ (9 / 5 : ℝ) : ℝ) : ℂ) * th (-1) + 1 ≠ 0 :=
-    fun h => hd0 (by rw [← hd, h, mul_zero])
+  obtain ⟨n1, n2, hpr⟩ := jump_ne hp hr
   have e : r ^ (4 / 5 : ℝ) = r * r ^ (9 / 5 - 2 : ℝ) := by
     nth_rw 2 [← Real.rpow_one r]
     rw [← Real.rpow_add hr]; norm_num

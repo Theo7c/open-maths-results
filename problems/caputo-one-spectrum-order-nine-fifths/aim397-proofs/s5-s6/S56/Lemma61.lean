@@ -15,50 +15,7 @@ open NonrealZero (alpha c d b N_B)
 
 lemma norm_evL_sub {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) {t : ℝ} (ht : t ∈ Ioo (0 : ℝ) 1) :
     ‖evL h1 (1 - t) - evL h1 1‖ ≤ (1 - 2 * δ)⁻¹ ^ (1 / 2 : ℝ) * t ^ (1 / 2 : ℝ) := by
-  have hd : 0 < 1 - 2 * δ := by linarith
-  set f : H1 := (memLp_wt h1 (1 - t)).toLp _ - (memLp_wt h1 1).toLp _ with hf
-  have e1 : evL h1 (1 - t) - evL h1 1 =
-      (innerSL ℝ f).comp (ContinuousLinearMap.snd ℝ ℝ _) := by
-    rw [evL, evL, hf, map_sub, ContinuousLinearMap.sub_comp]; abel
-  have e2 : ‖f‖ ^ 2 ≤ (1 - 2 * δ)⁻¹ * t := by
-    rw [← real_inner_self_eq_norm_sq, L2.inner_def]
-    have : ∫ s, inner ℝ (f s) (f s) ∂I01 =
-        ∫ s in Ioo (0 : ℝ) 1, (Ici (1 - t)).indicator (fun s => s ^ (-δ * 2)) s := by
-      refine integral_congr_ae ?_
-      filter_upwards [Lp.coeFn_sub ((memLp_wt h1 (1 - t)).toLp _) ((memLp_wt h1 1).toLp _),
-        (memLp_wt h1 (1 - t)).coeFn_toLp, (memLp_wt h1 1).coeFn_toLp,
-        ae_restrict_mem measurableSet_Ioo] with s a1 a2 a3 hs
-      have e : s ^ (-δ * 2) = s ^ (-δ) * s ^ (-δ) := by
-        rw [← Real.rpow_add hs.1]; congr 1; ring
-      rw [hf, a1, Pi.sub_apply, a2, a3, indicator_of_mem (mem_Iio.2 hs.2)]
-      by_cases h : s < 1 - t
-      · rw [indicator_of_mem (mem_Iio.2 h), indicator_of_notMem (show s ∉ Ici (1 - t) from not_le.2 h)]; simp
-      · rw [indicator_of_notMem (by simpa using h), indicator_of_mem (mem_Ici.2 (not_lt.1 h)), e]
-        simp; ring
-    rw [this, setIntegral_indicator measurableSet_Ici]
-    have hs : Ioo (0 : ℝ) 1 ∩ Ici (1 - t) = Ico (1 - t) 1 := by
-      ext s; simp only [mem_inter_iff, mem_Ioo, mem_Ici, mem_Ico]
-      constructor
-      · rintro ⟨⟨_, h⟩, h'⟩; exact ⟨h', h⟩
-      · rintro ⟨h', h⟩; exact ⟨⟨by linarith [ht.2], h⟩, h'⟩
-    rw [hs, integral_Ico_eq_integral_Ioo, ← integral_Ioc_eq_integral_Ioo,
-      ← intervalIntegral.integral_of_le (by linarith [ht.1]), integral_rpow (.inl (by linarith)),
-      Real.one_rpow, div_eq_inv_mul]
-    have h3 : -δ * 2 + 1 = 1 - 2 * δ := by ring
-    rw [h3]
-    gcongr
-    have := Real.rpow_le_rpow_of_exponent_ge (x := 1 - t) (by linarith [ht.2])
-      (by linarith [ht.1]) (by linarith : 1 - 2 * δ ≤ 1)
-    rw [Real.rpow_one] at this
-    linarith
-  rw [e1]
-  refine (ContinuousLinearMap.opNorm_comp_le _ _).trans ?_
-  rw [innerSL_apply_norm]
-  have h3 : ‖f‖ ≤ (1 - 2 * δ)⁻¹ ^ (1 / 2 : ℝ) * t ^ (1 / 2 : ℝ) := by
-    rw [← Real.mul_rpow (by positivity) ht.1.le, ← Real.sqrt_eq_rpow]
-    exact Real.le_sqrt_of_sq_le e2
-  calc _ ≤ ‖f‖ * 1 := by gcongr; exact ContinuousLinearMap.norm_snd_le ..
-    _ ≤ _ := by rwa [mul_one]
+  simpa only [evL_eq_ev] using S78.norm_ev_one_sub h0 h1 (Ioo_subset_Icc_self ht)
 
 lemma exists_Q {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) : ∃ Q : X →L[ℝ] H1, ∀ x, Q x =ᵐ[I01]
     fun t => t ^ (δ - 1) * (toFun δ x (1 - t) - toFun δ x 1) := by
@@ -220,9 +177,6 @@ lemma Ker.TA_conv (hk : Ker) {δ : ℝ} (h1 : δ < 1 / 2) {q : ℝ → ℝ} (hq 
 
 /-! ## Constants and continuity -/
 
-lemma div_mem {v r : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) (hr : 0 < r) : v / (1 + r) ∈ Icc (0 : ℝ) 1 :=
-  ⟨div_nonneg hv.1 (by linarith), (div_le_one (by linarith)).2 (by linarith [hv.2])⟩
-
 lemma int_op {k : ℝ → ℝ} (hk : Measurable k) (hk0 : ∀ r, 0 < r → 0 ≤ k r)
     (hi : IntegrableOn k (Ioi 0)) {f : ℝ → ℝ} (hf : Measurable f) {M : ℝ}
     (hM : ∀ t ∈ Icc (0 : ℝ) 1, |f t| ≤ M) {v : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) :
@@ -231,7 +185,7 @@ lemma int_op {k : ℝ → ℝ} (hk : Measurable k) (hk0 : ∀ r, 0 < r → 0 ≤
   refine (hi.const_mul M).mono' hm.aestronglyMeasurable
     ((ae_restrict_iff' measurableSet_Ioi).2 (.of_forall fun r hr => ?_))
   have hr : 0 < r := hr
-  have h1 := hM _ (div_mem hv hr)
+  have h1 := hM _ (quot_mem hv hr)
   rw [norm_mul, Real.norm_eq_abs, Real.norm_of_nonneg (div_nonneg (hk0 r hr) (by linarith))]
   exact mul_le_mul h1 (div_le_self (hk0 r hr) (by linarith)) (div_nonneg (hk0 r hr) (by linarith))
     ((abs_nonneg _).trans h1)
@@ -268,7 +222,7 @@ lemma Ker.TA_cont (hk : Ker) {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
       exact mul_le_mul (hb _) (div_le_self ha (by linarith)) (div_nonneg ha (by linarith)) hB
   refine hW.continuousOn.congr fun v hv => ?_
   refine setIntegral_congr_fun measurableSet_Ioi fun r hr => ?_
-  have h2 := div_mem hv hr
+  have h2 := quot_mem hv hr
   try dsimp only [J, q]
   rw [projIcc_of_mem zero_le_one ⟨by linarith [h2.2], by linarith [h2.1]⟩]
 

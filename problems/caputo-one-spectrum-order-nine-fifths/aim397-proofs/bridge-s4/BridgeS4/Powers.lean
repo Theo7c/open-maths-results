@@ -23,11 +23,11 @@ lemma toFun_mk {δ : ℝ} (c0 : ℝ) {φ : ℝ → ℝ}
     (hφ : MemLp (fun s => s ^ δ * φ s) 2 (volume.restrict (Ioo (0 : ℝ) 1))) :
     EqOn (toFun δ ((c0, hφ.toLp _) : X)) (fun t => c0 + ∫ s in (0 : ℝ)..t, φ s) (Icc 0 1) := by
   intro t ht
-  change c0 + ∫ s in (0 : ℝ)..t, s ^ (-δ) * (hφ.toLp _ : ℝ → ℝ) s = _
+  rw [toFun_toLp δ c0 hφ ht]
   congr 1
   refine integral_congr_Ioo ?_ ht
-  filter_upwards [hφ.coeFn_toLp, ae_restrict_mem measurableSet_Ioo] with s hs hs0
-  rw [hs, ← mul_assoc, ← Real.rpow_add hs0.1]; simp
+  filter_upwards [ae_restrict_mem measurableSet_Ioo] with s hs
+  rw [← mul_assoc, ← Real.rpow_add hs.1]; simp
 
 lemma power_memLp {δ : ℝ} {P : ℂ} (hP : 3 / 2 - δ < P.re) :
     MemLp (fun s : ℝ => ((s ^ δ : ℝ) : ℂ) * ((P - 1) * (s : ℂ) ^ (P - 2))) 2

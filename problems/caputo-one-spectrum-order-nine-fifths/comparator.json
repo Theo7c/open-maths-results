@@ -1,0 +1,31 @@
+{
+  "challenge_module": "AIM397.Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AIM397.gamma_pos",
+    "AIM397.integrand_integrable",
+    "AIM397.theorem_A",
+    "AIM397.theorem_A'",
+    "AIM397.theorem_Q",
+    "AIM397.theorem_B",
+    "AIM397.theorem_C",
+    "AIM397.theorem_C_orders",
+    "AIM397.theorem_D",
+    "AIM397.theorem_M",
+    "AIM397.theorem_M'",
+    "AIM397.theorem_N",
+    "AIM397.theorem_N_not_target",
+    "AIM397.target_iff_strict",
+    "AIM397.target_iff_Linfty",
+    "AIM397.sanity_series",
+    "AIM397.sanity_shift",
+    "AIM397.sanity_strictMono",
+    "AIM397.sanity_constants"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

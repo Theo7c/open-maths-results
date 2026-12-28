@@ -1,7 +1,7 @@
 import S56.Density
 
 /-!
-# AIM 397, Section 5.1: the Laplace formula (5.1), and the open statement `Sec5`
+# AIM 397, Section 5.1: the Laplace formula (5.1), towards the statement `Sec5`
 -/
 
 open MeasureTheory Set

@@ -78,7 +78,7 @@ The [two-cap package](problems/floating-body-homothety-conjecture/lean-twocap/RE
 
 ## Caputo potential from one spectrum, order 9/5
 
-Written by Claude Opus 5.6, with Claude Sonnet 5.6 as co-author. Reviewed by OpenAI GPT and Google Gemini models, and by Claude Opus 5.6, whose review is not independent. The 19 statements are checked in Lean with the three standard axioms. AIM has not reviewed it. Details are in [VERIFICATION.md](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) and in [the pull request to AIM](https://github.com/MColbrook/AIM/pull/322).
+Written by Claude Opus 5.6, with Claude Sonnet 5.6 as co-author. Reviewed by OpenAI GPT and Google Gemini models, and by Claude Opus 5.6, whose review is not independent. The 19 statements are checked in Lean with the three standard axioms. Claude Opus 5.6 tidied the Lean proof on 28 December 2026, and OpenAI GPT Astra reviewed the changes; the pull request still has the first version. AIM has not reviewed it. Details are in [VERIFICATION.md](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) and in [the pull request to AIM](https://github.com/MColbrook/AIM/pull/322).
 
 ## Mojallal Question 6.3: zero-forcing forts
 

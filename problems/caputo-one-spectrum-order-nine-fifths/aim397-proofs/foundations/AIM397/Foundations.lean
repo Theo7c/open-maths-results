@@ -329,17 +329,22 @@ theorem theorem_Q (α : ℝ) (hα₁ : 1 < α) (hα₂ : α < 2) (q q' : ℝ →
 lemma isPotential_const (c : ℝ) : IsPotential fun _ => c :=
   ⟨aemeasurable_const, |c|, Eventually.of_forall fun _ => le_rfl⟩
 
+/-- A function continuous on `[0,1]` is a potential. -/
+lemma isPotential_of_continuousOn {p : ℝ → ℝ} (hp : ContinuousOn p (Icc (0 : ℝ) 1)) :
+    IsPotential p := by
+  obtain ⟨M, hM⟩ := isCompact_Icc.exists_bound_of_continuousOn hp
+  exact ⟨(hp.mono Ioo_subset_Icc_self).aemeasurable measurableSet_Ioo, M,
+    (ae_restrict_mem measurableSet_Ioo).mono fun t ht => hM t (Ioo_subset_Icc_self ht)⟩
+
 /-- Real beta integral on `(0, x)`. -/
-lemma beta_integral {a b x : ℝ} (ha : 1 < a) (hb : 0 < b) (hx : 0 ≤ x) :
+lemma beta_integral_of_pos {a b x : ℝ} (ha : 0 < a) (hb : 0 < b) (hx : 0 < x) :
     ∫ t in Ioo (0 : ℝ) x, (x - t) ^ (a - 1) * t ^ (b - 1) =
       x ^ (a + b - 1) * (Real.Gamma a * Real.Gamma b / Real.Gamma (a + b)) := by
-  rcases hx.eq_or_lt with rfl | hx
-  · simp [Real.zero_rpow (by linarith : a + b - 1 ≠ 0)]
   have hG : (Real.Gamma (a + b) : ℂ) ≠ 0 := by
     exact_mod_cast (Real.Gamma_pos_of_pos (by linarith)).ne'
   have h1 := Complex.betaIntegral_scaled (b : ℂ) (a : ℂ) hx
   have h2 := Complex.Gamma_mul_Gamma_eq_betaIntegral (s := (b : ℂ)) (t := (a : ℂ))
-    (by simpa using hb) (by simp; linarith)
+    (by simpa using hb) (by simpa using ha)
   have h3 : Complex.betaIntegral b a =
       ((Real.Gamma a * Real.Gamma b / Real.Gamma (a + b) : ℝ) : ℂ) := by
     rw [← Complex.ofReal_add, Complex.Gamma_ofReal, Complex.Gamma_ofReal, Complex.Gamma_ofReal,
@@ -357,6 +362,14 @@ lemma beta_integral {a b x : ℝ} (ha : 1 < a) (hb : 0 < b) (hx : 0 ≤ x) :
     ring
   · push_cast
     ring_nf
+
+/-- For `a > 1` the formula also holds at `x = 0`. -/
+lemma beta_integral {a b x : ℝ} (ha : 1 < a) (hb : 0 < b) (hx : 0 ≤ x) :
+    ∫ t in Ioo (0 : ℝ) x, (x - t) ^ (a - 1) * t ^ (b - 1) =
+      x ^ (a + b - 1) * (Real.Gamma a * Real.Gamma b / Real.Gamma (a + b)) := by
+  rcases hx.eq_or_lt with rfl | hx
+  · simp [Real.zero_rpow (by linarith : a + b - 1 ≠ 0)]
+  · exact beta_integral_of_pos (by linarith) hb hx
 
 /-- Coefficients of the series. -/
 noncomputable def coef (α : ℝ) (lam : ℂ) (k : ℕ) : ℂ :=

@@ -50,9 +50,27 @@ lemma resid_eq (P : ℂ) : -(2 * Real.pi * Complex.I * resid P) = R P := by
   push_cast at hs ⊢
   field_simp
 
-/-- `D_P` has at most a simple pole at `y_1`. -/
-lemma DD_pole (P : ℂ) :
-    ∃ L, Tendsto (fun y => DD P y - resid P * (y - y1)⁻¹) (𝓝[≠] y1) (𝓝 L) := by
+/-- A quotient of holomorphic functions at a simple zero of the denominator. -/
+lemma quotient_pole {N D : ℂ → ℂ} {p : ℂ} {U : Set ℂ} (hU : U ∈ 𝓝 p)
+    (hN : DifferentiableAt ℂ N p) (hD : DifferentiableOn ℂ D U)
+    (h0 : D p = 0) (h1 : deriv D p ≠ 0) :
+    ∃ L, Tendsto (fun y => N y / D y - N p / deriv D p * (y - p)⁻¹) (𝓝[≠] p) (𝓝 L) := by
+  set psi := dslope D p with hpsi
+  have hpsid : DifferentiableAt ℂ psi p :=
+    ((Complex.differentiableOn_dslope hU).2 hD).differentiableAt hU
+  have hpsi1 : psi p = deriv D p := dslope_same _ _
+  have hq : DifferentiableAt ℂ (fun y => N y / psi y) p := hN.div hpsid (by rwa [hpsi1])
+  refine ⟨_, (hasDerivAt_iff_tendsto_slope.1 hq.hasDerivAt).congr' ?_⟩
+  filter_upwards [self_mem_nhdsWithin] with y hy
+  have e : D y = (y - p) * psi y := by
+    have := sub_smul_dslope D p y
+    rw [h0, sub_zero, smul_eq_mul] at this
+    exact this.symm
+  rw [slope_def_field, e, hpsi1]
+  rw [div_eq_mul_inv _ (y - p), div_mul_eq_div_div_swap, div_eq_mul_inv _ (y - p)]
+  ring
+
+lemma strip_mem_nhds_y1 : {y | Strip y} ∈ 𝓝 y1 := by
   have hπ := Real.pi_pos
   set U : Set ℂ := {y | 0 < y.re ∧ -(Real.pi / 2) < y.im ∧ y.im < 0} with hU
   have hUo : IsOpen U :=
@@ -63,25 +81,21 @@ lemma DD_pole (P : ℂ) :
     ⟨hy.1.le, hy.2.1.le, hy.2.2.le, fun h => by have := hy.1; simp [h] at this⟩
   have hU1 : U ∈ 𝓝 y1 := hUo.mem_nhds
     ⟨by rw [y1_re]; exact ell_pos, by rw [y1_im]; linarith, by rw [y1_im]; linarith⟩
-  set psi := dslope phi y1 with hpsi
-  have hpsid : DifferentiableAt ℂ psi y1 :=
-    ((Complex.differentiableOn_dslope hU1).2 fun y hy =>
-      (phi_hasDerivAt (hUs y hy)).differentiableAt.differentiableWithinAt).differentiableAt hU1
-  have hpsi1 : psi y1 = deriv phi y1 := dslope_same _ _
-  have hq : DifferentiableAt ℂ (fun y => num P y / psi y) y1 :=
-    (num_diff P y1_strip).div hpsid (by rw [hpsi1]; exact phi_deriv_y1_ne)
-  have ht := (hasDerivAt_iff_tendsto_slope.1 hq.hasDerivAt).sub
-    ((mdl_diff P y1_strip).continuousAt.tendsto.mono_left nhdsWithin_le_nhds)
-  refine ⟨_, ht.congr' ?_⟩
-  filter_upwards [self_mem_nhdsWithin] with y hy
-  have hy : y ≠ y1 := hy
-  have e : phi y = (y - y1) * psi y := by
-    have := sub_smul_dslope phi y1 y
-    rw [phi_y1, sub_zero, smul_eq_mul] at this
-    exact this.symm
-  rw [slope_def_field, DD, e, resid, hpsi1]
-  rw [div_eq_mul_inv _ (y - y1), div_mul_eq_div_div_swap, div_eq_mul_inv _ (y - y1)]
-  ring
+  exact mem_of_superset hU1 hUs
+
+/-- `N/phi` has at most a simple pole at `y_1`. -/
+lemma phi_pole {N : ℂ → ℂ} (hN : DifferentiableAt ℂ N y1) :
+    ∃ L, Tendsto (fun y => N y / phi y - N y1 / deriv phi y1 * (y - y1)⁻¹) (𝓝[≠] y1) (𝓝 L) :=
+  quotient_pole strip_mem_nhds_y1 hN
+    (fun _ hy => (phi_hasDerivAt hy).differentiableAt.differentiableWithinAt) phi_y1 phi_deriv_y1_ne
+
+/-- `D_P` has at most a simple pole at `y_1`. -/
+lemma DD_pole (P : ℂ) :
+    ∃ L, Tendsto (fun y => DD P y - resid P * (y - y1)⁻¹) (𝓝[≠] y1) (𝓝 L) := by
+  obtain ⟨L, hL⟩ := phi_pole (num_diff P y1_strip)
+  refine ⟨_, (hL.sub ((mdl_diff P y1_strip).continuousAt.tendsto.mono_left
+    nhdsWithin_le_nhds)).congr fun y => ?_⟩
+  rw [DD, resid]; ring
 
 /-! ### Norms -/
 

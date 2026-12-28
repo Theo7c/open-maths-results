@@ -1,4 +1,4 @@
-import AIM397.Assembly
+import S78.Eval
 import AIM397.Sanity
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
@@ -16,19 +16,6 @@ open Assembly
 /-- Lebesgue measure on `(0,1)`. -/
 noncomputable abbrev I01 : Measure ℝ := volume.restrict (Ioo (0 : ℝ) 1)
 
-lemma toFun_toLp (δ : ℝ) (a : ℝ) {g : ℝ → ℝ} (hg : MemLp g 2 I01) {t : ℝ}
-    (ht : t ∈ Icc (0 : ℝ) 1) :
-    toFun δ (a, hg.toLp g) t = a + ∫ s in (0 : ℝ)..t, s ^ (-δ) * g s := by
-  have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (hg.toLp _ : ℝ → ℝ) s =
-      ∫ s in (0 : ℝ)..t, s ^ (-δ) * g s := by
-    apply intervalIntegral.integral_congr_ae
-    have h := ae_restrict_iff' measurableSet_Ioo |>.1 hg.coeFn_toLp
-    have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-    filter_upwards [h, hn] with s hs hs1 hst
-    rw [uIoc_of_le ht.1] at hst
-    rw [hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩]
-  simp only [toFun, e]
-
 /-! ## Evaluation -/
 
 lemma memLp_wt {δ : ℝ} (h1 : δ < 1 / 2) (t : ℝ) :
@@ -40,23 +27,17 @@ noncomputable def evL {δ : ℝ} (h1 : δ < 1 / 2) (t : ℝ) : X →L[ℝ] ℝ :
   ContinuousLinearMap.fst ℝ ℝ _ +
     (innerSL ℝ ((memLp_wt h1 t).toLp _)).comp (ContinuousLinearMap.snd ℝ ℝ _)
 
+/-- `evL` and `S78.ev` are the same functional; only the indicator in the representative differs. -/
+lemma evL_eq_ev {δ : ℝ} (h1 : δ < 1 / 2) (t : ℝ) : evL h1 t = S78.ev h1 t := by
+  have : (memLp_wt h1 t).toLp _ = S78.omega h1 t := by
+    refine MemLp.toLp_congr _ _ ?_
+    filter_upwards [ae_restrict_mem measurableSet_Ioo] with s hs
+    simp only [indicator, mem_Iio, mem_Ioo, hs.1, true_and]
+  rw [evL, this, S78.ev]
+
 lemma evL_apply {δ : ℝ} (h1 : δ < 1 / 2) {t : ℝ} (ht : t ∈ Icc (0 : ℝ) 1) (x : X) :
     evL h1 t x = toFun δ x t := by
-  simp only [evL, add_apply, ContinuousLinearMap.coe_fst',
-    ContinuousLinearMap.comp_apply, ContinuousLinearMap.coe_snd', innerSL_apply_apply, toFun]
-  congr 1
-  rw [L2.inner_def, intervalIntegral.integral_of_le ht.1, integral_Ioc_eq_integral_Ioo]
-  have : ∫ s in Ioo 0 t, s ^ (-δ) * x.2 s =
-      ∫ s in Ioo (0 : ℝ) 1, (Iio t).indicator (fun s => s ^ (-δ) * x.2 s) s := by
-    rw [setIntegral_indicator measurableSet_Iio]
-    congr 2
-    ext s; simp only [mem_Ioo, mem_inter_iff, mem_Iio]
-    exact ⟨fun h => ⟨⟨h.1, h.2.trans_le ht.2⟩, h.2⟩, fun h => ⟨h.1.1, h.2⟩⟩
-  rw [this]
-  refine integral_congr_ae ((memLp_wt h1 t).coeFn_toLp.mono fun s hs => ?_)
-  dsimp only
-  rw [hs]
-  by_cases h : s ∈ Iio t <;> simp [h, mul_comm]
+  rw [evL_eq_ev, S78.ev_apply h1 ht]
 
 /-- A constant with `|p(t)| ≤ K ‖p‖`. -/
 noncomputable def KX {δ : ℝ} (h1 : δ < 1 / 2) : ℝ := 1 + ‖(memLp_weight h1).toLp _‖
@@ -147,11 +128,9 @@ lemma InX.mul {δ : ℝ} (h1 : δ < 1 / 2) {f g : ℝ → ℝ} {s d s' d' : ℝ}
       ((toFun_ac h1 y).mono (sub_interval ht))
     have e : ∫ r in (0 : ℝ)..t, r ^ (-δ) * ((fun t => F t * y.2 t) + fun t => G t * x.2 t) r =
         ∫ r in (0 : ℝ)..t, deriv F r * G r + F r * deriv G r := by
-      apply intervalIntegral.integral_congr_ae
-      have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-      filter_upwards [toFun_hasDerivAt h1 x, toFun_hasDerivAt h1 y, hn] with r h2 h3 hr hrt
-      rw [uIoc_of_le ht.1] at hrt
-      have hr : r ∈ Ioo (0 : ℝ) 1 := ⟨hrt.1, lt_of_le_of_ne (hrt.2.trans ht.2) hr⟩
+      refine integral_congr_Ioo ?_ ht
+      filter_upwards [ae_restrict_of_ae (toFun_hasDerivAt h1 x),
+        ae_restrict_of_ae (toFun_hasDerivAt h1 y), ae_restrict_mem measurableSet_Ioo] with r h2 h3 hr
       rw [(h2 hr).deriv, (h3 hr).deriv]
       simp only [Pi.add_apply]; ring
     rw [e, hac]; dsimp only; rw [← hx ht, ← hy ht]; ring

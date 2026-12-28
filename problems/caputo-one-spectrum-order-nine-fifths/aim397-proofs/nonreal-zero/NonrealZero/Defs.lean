@@ -19,8 +19,7 @@ import Mathlib.Tactic
 /-!
 # AIM 397, Section 2: definitions for the nonreal zero of `N_B` at `α = 9/5`
 
-Source: `research/batch3/work/aim397-existence-proof-20261227.md`, conventions and Sections 1.2, 1.3,
-2.1.  Definitions only.  The correspondence with the paper is tabulated in `README.md`.
+Definitions only, from Sections 1.2, 1.3 and 2.1 of the hand proof (not in this folder).
 -/
 
 open MeasureTheory Set

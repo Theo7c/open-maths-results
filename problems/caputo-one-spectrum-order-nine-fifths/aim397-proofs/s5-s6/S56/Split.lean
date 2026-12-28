@@ -20,10 +20,6 @@ noncomputable def jac (S S' : Finset (Fin N)) (w θ : Fin N → ℝ) (v : ℝ) :
   if v * lam S w θ < 1 then
     (∏ i ∈ S, w i) * (v ^ (S.card - 1) * (1 - v * lam S w θ) ^ (S'.card - 1)) else 0
 
-lemma measurable_lam (S : Finset (Fin N)) :
-    Measurable fun z : (Fin N → ℝ) × (Fin N → ℝ) => lam S z.1 z.2 := by
-  unfold lam; fun_prop
-
 lemma measurable_jac (S S' : Finset (Fin N)) :
     Measurable fun z : ((Fin N → ℝ) × (Fin N → ℝ)) × ℝ => jac S S' z.1.1 z.1.2 z.2 := by
   have h1 : Measurable fun z : ((Fin N → ℝ) × (Fin N → ℝ)) × ℝ => z.2 * lam S z.1.1 z.1.2 := by

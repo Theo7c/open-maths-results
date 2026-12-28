@@ -268,10 +268,7 @@ theorem phi_ne_zero {y : ℂ} (h : Strip y) (hy : y ≠ y1) : phi y ≠ 0 := by
     by_contra hc; push Not at hc; nlinarith
   have c2 : (m : ℝ) < 1 := by
     by_contra hc; push Not at hc; nlinarith
-  have c1' : (-1 : ℤ) < m := by exact_mod_cast c1
-  have c2' : m < 1 := by exact_mod_cast c2
-  have : m = 0 := by omega
-  subst this
+  obtain rfl : m = 0 := int_eq_zero c1 c2
   exact hy (by simpa using hm)
 
 lemma rr_hasDerivAt (y : ℂ) : HasDerivAt rr (Complex.exp y) y :=

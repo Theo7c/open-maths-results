@@ -1,3 +1,4 @@
+import BridgeS4.Fourier
 import S78.Eval
 
 /-!
@@ -14,32 +15,6 @@ namespace AIM397.S78
 open AIM397.Assembly
 
 local notation "μ₀" => (volume.restrict (Ioo (0 : ℝ) 1) : Measure ℝ)
-
-/-- The `L²` Fourier transform is given by the integral on `L¹ ∩ L²`. -/
-lemma fourier_toLp {f : ℝ → ℂ} (h1 : Integrable f) (h2 : MemLp f 2) :
-    (𝓕 (h2.toLp f) : Lp (α := ℝ) ℂ 2) =ᵐ[volume] 𝓕 f := by
-  have hc : Continuous (𝓕 f) :=
-    VectorFourier.fourierIntegral_continuous Real.continuous_fourierChar
-      (by exact continuous_inner) h1
-  refine ae_eq_of_integral_contDiff_smul_eq
-    ((Lp.memLp _).locallyIntegrable (by norm_num)) hc.locallyIntegrable fun g hg hgs => ?_
-  let φ : SchwartzMap ℝ ℂ := (hgs.comp_left (g := Complex.ofRealCLM) (map_zero _)).toSchwartzMap
-    (Complex.ofRealCLM.contDiff.comp hg)
-  have hφe : ∀ x, φ x = (g x : ℂ) := fun x => rfl
-  have e := congrArg (fun T => T φ) (Lp.fourier_toTemperedDistribution_eq (h2.toLp f))
-  simp only [TemperedDistribution.fourier_apply, Lp.toTemperedDistribution_apply] at e
-  have e2 : ∫ x, (𝓕 φ) x • (h2.toLp f : ℝ → ℂ) x = ∫ x, (𝓕 (φ : ℝ → ℂ)) x • f x := by
-    refine integral_congr_ae ?_
-    filter_upwards [h2.coeFn_toLp] with x hx
-    rw [hx]; rfl
-  have e3 : ∫ x, (𝓕 (φ : ℝ → ℂ)) x • f x = ∫ x, φ x • (𝓕 f) x := by
-    have := VectorFourier.integral_fourierIntegral_smul_eq_flip (μ := volume) (ν := volume)
-      (L := (innerₗ ℝ : ℝ →ₗ[ℝ] ℝ →ₗ[ℝ] ℝ)) Real.continuous_fourierChar
-      (by exact continuous_inner) φ.integrable h1
-    rw [flip_innerₗ] at this
-    exact this
-  have e4 := e.symm.trans (e2.trans e3)
-  simpa only [hφe, Complex.real_smul, smul_eq_mul] using e4
 
 /-! ## Pulling back by the logarithm -/
 
@@ -207,7 +182,7 @@ lemma parseval {κ : ℝ} (hκ : 0 < κ) (τ : ℝ) {σ : ℝ → ℂ} (hσ : Me
     · simp [indicator_of_notMem hz]
   rw [← e1, ← h]
   refine integral_congr_ae ?_
-  filter_upwards [fourier_toLp (gexp_integrable hκ τ) (gexp_memLp hκ τ), hσ.coeFn_toLp] with ξ a1 a2
+  filter_upwards [BridgeS4.fourier_toLp_ae (gexp_integrable hκ τ) (gexp_memLp hκ τ), hσ.coeFn_toLp] with ξ a1 a2
   rw [a1, a2, fourier_gexp hκ, RCLike.inner_apply, map_div₀, ← Complex.exp_conj]
   have h2 : (starRingEnd ℂ) 2 = 2 := RCLike.conj_ofNat 2
   simp [sub_eq_add_neg, h2]

@@ -53,7 +53,7 @@ theorem sec9 (h1 : Sec1Series) (h5 : Sec5) : Sec9 := by
     have h' : |mean (toFun δ x)| ≤ C * ‖x‖ := by simpa [mean] using h
     rw [lt_div_iff₀ hC] at hx
     linarith
-  obtain ⟨E, hE, -⟩ := AIM397.Foundations.theorem_A' (9 / 5) (by norm_num) (by norm_num) _ (potential_of_cont hc)
+  obtain ⟨E, hE, -⟩ := AIM397.Foundations.theorem_A' (9 / 5) (by norm_num) (by norm_num) _ (Foundations.isPotential_of_continuousOn hc)
   rw [← hcmp _ hc hmean hΦ E D hE hD]
   exact hE
 

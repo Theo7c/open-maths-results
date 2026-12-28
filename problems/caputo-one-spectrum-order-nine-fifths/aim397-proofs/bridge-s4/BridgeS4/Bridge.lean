@@ -124,16 +124,10 @@ lemma fTerm_eq (p : ℝ → ℝ) (n : ℕ) (lam : ℂ) :
 
 /-! ## `Sec1Series` -/
 
-lemma isPotential_of_continuousOn {p : ℝ → ℝ} (hp : ContinuousOn p (Icc (0 : ℝ) 1)) :
-    IsPotential p := by
-  obtain ⟨M, hM⟩ := isCompact_Icc.exists_bound_of_continuousOn hp
-  refine ⟨(hp.mono Ioo_subset_Icc_self).aemeasurable measurableSet_Ioo, M, ?_⟩
-  filter_upwards [ae_restrict_mem measurableSet_Ioo] with t ht using hM t (Ioo_subset_Icc_self ht)
-
 /-- Lemma 1.1, as stated in the interface. -/
 theorem sec1Series : Sec1Series := by
   intro p hp D hD lam
-  have hq := isPotential_of_continuousOn hp
+  have hq := Foundations.isPotential_of_continuousOn hp
   have h1 : (1 : ℝ) < alpha := by norm_num [alpha_eq]
   have h2 : alpha < 2 := by norm_num [alpha_eq]
   have he : (fun n => fTerm p n lam) = fun n => Kernels.fN alpha p n lam :=

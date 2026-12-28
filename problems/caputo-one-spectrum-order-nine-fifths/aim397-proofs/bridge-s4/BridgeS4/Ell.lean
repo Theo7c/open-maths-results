@@ -225,46 +225,12 @@ noncomputable def jk (z : ℝ) : ℝ := Real.exp (-z) * (1 - Real.exp (-z)) ^ (-
 /-- The kernel of `T_B`. -/
 noncomputable def kk (y : ℝ) : ℝ := b (Real.exp y - 1)
 
-lemma jk_measurable : Measurable jk := by unfold jk; fun_prop
-
-lemma kk_measurable : Measurable kk := by
-  have := measurable_b'
-  unfold kk; fun_prop
-
-lemma expneg_deriv (z : ℝ) : HasDerivAt (fun z : ℝ => Real.exp (-z)) (-Real.exp (-z)) z := by
-  simpa using (hasDerivAt_id z).neg.exp
-
-lemma expneg_image : (fun z : ℝ => Real.exp (-z)) '' Ioi 0 = Ioo 0 1 := by
-  ext t; constructor
-  · rintro ⟨z, hz, rfl⟩
-    exact ⟨Real.exp_pos _, Real.exp_lt_one_iff.2 (neg_lt_zero.2 hz)⟩
-  · intro ht
-    refine ⟨-Real.log t, ?_, ?_⟩
-    · exact mem_Ioi.2 (neg_pos.2 (Real.log_neg ht.1 ht.2))
-    · simp only [neg_neg]; exact Real.exp_log ht.1
-
-lemma expneg_inj (S : Set ℝ) : InjOn (fun z : ℝ => Real.exp (-z)) S := fun _ _ _ _ h =>
-  neg_injective (Real.exp_injective h)
-
-/-- Substitution `t = e^{-z}`. -/
-lemma subst_expneg (g : ℝ → ℂ) :
-    (IntegrableOn g (Ioo 0 1) ↔ IntegrableOn (fun z => Real.exp (-z) • g (Real.exp (-z))) (Ioi 0)) ∧
-      ∫ t in Ioo (0 : ℝ) 1, g t = ∫ z in Ioi (0 : ℝ), Real.exp (-z) • g (Real.exp (-z)) := by
-  have hd : ∀ z ∈ Ioi (0 : ℝ), HasDerivWithinAt (fun z : ℝ => Real.exp (-z)) (-Real.exp (-z))
-    (Ioi 0) z := fun z _ => (expneg_deriv z).hasDerivWithinAt
-  have h1 := integrableOn_image_iff_integrableOn_abs_deriv_smul measurableSet_Ioi hd
-    (expneg_inj _) g
-  have h2 := integral_image_eq_integral_abs_deriv_smul measurableSet_Ioi hd (expneg_inj _) g
-  rw [expneg_image] at h1 h2
-  simp only [abs_neg, abs_of_pos (Real.exp_pos _)] at h1 h2
-  exact ⟨h1, h2⟩
-
 /-- The symbol of `j` is a Beta function. -/
 lemma jk_laplace {s : ℂ} (hs : -1 < s.re) :
     IntegrableOn (fun z : ℝ => (jk z : ℂ) * Complex.exp (-(s * z))) (Ioi 0) ∧
       ∫ z in Ioi (0 : ℝ), (jk z : ℂ) * Complex.exp (-(s * z)) =
         Complex.betaIntegral (s + 1) ((1 / 5 : ℝ) : ℂ) := by
-  have h := subst_expneg fun x : ℝ =>
+  have h := NonrealZero.subst_expneg fun x : ℝ =>
     (x : ℂ) ^ (s + 1 - 1) * (1 - (x : ℂ)) ^ (((1 / 5 : ℝ) : ℂ) - 1)
   have e : ∀ z ∈ Ioi (0 : ℝ), Real.exp (-z) • (((Real.exp (-z) : ℝ) : ℂ) ^ (s + 1 - 1) *
       (1 - ((Real.exp (-z) : ℝ) : ℂ)) ^ (((1 / 5 : ℝ) : ℂ) - 1)) =
@@ -292,7 +258,7 @@ lemma jk_integrable : IntegrableOn jk (Ioi 0) := by
   exact h.re
 
 lemma kk_integrable : IntegrableOn kk (Ioi 0) := by
-  have h := (Kernels.subst_exp fun r => ((b r / (1 + r) : ℝ) : ℂ)).1.1 b_div_integrable.ofReal
+  have h := (NonrealZero.subst_exp fun r => ((b r / (1 + r) : ℝ) : ℂ)).1.1 b_div_integrable.ofReal
   have h2 := h.re
   refine IntegrableOn.congr_fun h2 (fun y _ => ?_) measurableSet_Ioi
   have : Real.exp y ≠ 0 := (Real.exp_pos y).ne'
@@ -305,11 +271,11 @@ lemma ell_eq_conv {u : ℝ} (hu : 0 < u) : ell u = ∫ z in Ioo (0 : ℝ) u, jk 
   have hE0 : 0 < E := by have := Real.exp_lt_one_iff.2 (neg_lt_zero.2 hu); linarith
   set φ : ℝ → ℝ := fun z => (Real.exp (-z) - Real.exp (-u)) / E with hφ
   have hd : ∀ z ∈ Ioo (0 : ℝ) u, HasDerivWithinAt φ (-Real.exp (-z) / E) (Ioo 0 u) z :=
-    fun z _ => (((expneg_deriv z).sub_const _).div_const E).hasDerivWithinAt
+    fun z _ => (((NonrealZero.expneg_deriv z).sub_const _).div_const E).hasDerivWithinAt
   have hinj : InjOn φ (Ioo 0 u) := fun x hx y hy h => by
     have h : (Real.exp (-x) - Real.exp (-u)) / E = (Real.exp (-y) - Real.exp (-u)) / E := h
     rw [div_left_inj' hE0.ne', sub_left_inj] at h
-    exact expneg_inj _ hx hy h
+    exact NonrealZero.expneg_inj _ hx hy h
   have him : φ '' Ioo 0 u = Ioo 0 1 := by
     ext s; constructor
     · rintro ⟨z, hz, rfl⟩

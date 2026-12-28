@@ -25,7 +25,7 @@ theorem N_B_lower : ∃ ρ : ℝ, 1 ≤ ρ ∧ ∀ P : ℂ, 1 ≤ P.re → ρ �
     rw [← Real.rpow_add_one hP0.ne']; norm_num
   have h1 := h P hσ
   have h2 := norm_sub_norm_le ((Real.Gamma (4 / 5) : ℂ) * P ^ (-(4 / 5) : ℂ)) (N_B P)
-  rw [norm_sub_rev, norm_mul, cpow45_norm, Complex.norm_real, Real.norm_of_nonneg g45.le] at h2
+  rw [norm_sub_rev, norm_mul, norm_cpow_m45, Complex.norm_real, Real.norm_of_nonneg g45.le] at h2
   rw [e] at h2 ⊢
   nlinarith
 

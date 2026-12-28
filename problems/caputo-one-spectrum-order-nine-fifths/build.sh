@@ -2,7 +2,8 @@
 # Build the proof modules into an empty folder (aim397-boundary/Audit.lean is not built),
 # then compare the proved statements with the fixed ones.
 # usage: PK=/path/to/.lake/packages OUT=/new/folder sh build.sh      (LEAN=... to override)
-# PK must hold exactly the packages in deps.pins, already built (e.g. after `lake exe cache get`).
+# PK must hold exactly the packages in deps.pins, already built.  After `lake exe cache get` in this
+# folder that is .lake/packages.
 set -eu
 cd "$(dirname "$0")"
 H=$PWD
@@ -41,12 +42,13 @@ mods() {
 mods "$H/aim397-boundary" AIM397 Definitions
 mods "$H/aim397-proofs/foundations" AIM397 Foundations
 mods "$H/aim397-proofs/isospectral" AIM397 Isospectral
-mods "$H/aim397-proofs/nonreal-zero" NonrealZero Defs GammaLaplace Kernel Rect Phi Strip Contour Numerics Main
+mods "$H/aim397-proofs/nonreal-zero" NonrealZero Defs Symbol GammaLaplace Kernel Rect Phi Strip Sides Contour Numerics Main
 mods "$H/aim397-proofs/kernels" Kernels Defs Symbols Stieltjes Mittag NegAxis Asymptotic Line Conv Simplex Series Main
 mods "$H/aim397-proofs/assembly" AIM397 Interface Assembly Sanity
 mods "$H/aim397-proofs/bridge-s4" BridgeS4 Bridge Basics TBounded Powers Fourier Ell Finite Main
+mods "$H/aim397-proofs/s7-s8" S78 Eval
 mods "$H/aim397-proofs/s5-s6" S56 Simplex Polar Split Cut Joint Density Laplace Sec5 XSpace Omega EMulti Semigroup Series Fourier Solve HalfPeriod Oper Lemma62 Lemma61 Sec6
-mods "$H/aim397-proofs/s7-s8" S78 Eval Fred Dense Trans Ell Compact Main
+mods "$H/aim397-proofs/s7-s8" S78 Fred Dense Trans Ell Compact Main
 mods "$H/aim397-proofs/s9" S9 Decay Limits Growth RLaplace NegAxis Compare Main
 echo "== Final"
 (cd aim397-proofs/final && run -o "$OUT/Final.olean" Final.lean)

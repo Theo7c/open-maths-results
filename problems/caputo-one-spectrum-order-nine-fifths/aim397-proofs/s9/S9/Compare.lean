@@ -355,9 +355,9 @@ theorem compare (h1 : Assembly.Sec1Series) (h5 : Assembly.Sec5) :
   have hα := alpha_pos
   have h0c : ContinuousOn (fun _ : ℝ => (0 : ℝ)) (Icc 0 1) := continuousOn_const
   have hα2 : alpha < 2 := by norm_num [alpha]
-  have dD : Differentiable ℂ D := char_entire (α := alpha) one_lt_alpha (potential_of_cont hp) hα2 hD
+  have dD : Differentiable ℂ D := char_entire (α := alpha) one_lt_alpha (Foundations.isPotential_of_continuousOn hp) hα2 hD
   have dD₀ : Differentiable ℂ D₀ :=
-    char_entire (α := alpha) one_lt_alpha (potential_of_cont h0c) hα2 hD₀
+    char_entire (α := alpha) one_lt_alpha (Foundations.isPotential_of_continuousOn h0c) hα2 hD₀
   set g : ℂ → ℂ := fun z => D z - D₀ z - GG m z with hg
   have dg : Differentiable ℂ g := (dD.sub dD₀).sub (GG_entire m)
   -- positive axis

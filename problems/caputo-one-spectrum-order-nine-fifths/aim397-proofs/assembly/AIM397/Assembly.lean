@@ -7,7 +7,10 @@ import AIM397.Foundations
 NOT CERTIFIED.
 * `theorem_M'` is proved outright.
 * `theorem_N_of_M` and `theorem_N_not_target_of_M` are CONDITIONAL on `StatementM`.
-* `theorem_M_of_sections` is CONDITIONAL on the open statements it takes as hypotheses.
+* `theorem_M_of_sections` is CONDITIONAL on the section statements it takes as hypotheses.
+
+`Final.lean` supplies all of these hypotheses.  The file also holds the basic facts on `X` that the
+later sections use.
 -/
 
 open MeasureTheory Set Filter Topology
@@ -24,8 +27,7 @@ theorem theorem_M' (p : ℝ → ℝ) (hp : ContinuousOn p (Icc (0 : ℝ) 1))
   obtain ⟨M, hM⟩ := isCompact_Icc.exists_bound_of_continuousOn hp
   have hb : ∀ t ∈ Ioo (0 : ℝ) 1, |p t| ≤ M := fun t ht => hM t (Ioo_subset_Icc_self ht)
   have hc := hp.mono (Ioo_subset_Icc_self (a := (0 : ℝ)) (b := 1))
-  refine ⟨⟨hc.aemeasurable measurableSet_Ioo, M, ?_⟩, ⟨?_, M, hb⟩, ?_⟩
-  · filter_upwards [ae_restrict_mem measurableSet_Ioo] with t ht using hb t ht
+  refine ⟨Foundations.isPotential_of_continuousOn hp, ⟨?_, M, hb⟩, ?_⟩
   · exact (continuousOn_iff_continuous_domRestrict.1 hc).measurable
   · intro h
     obtain ⟨t₀, ht₀, h0⟩ := hne
@@ -86,6 +88,16 @@ lemma toFun_hasDerivAt {δ : ℝ} (h1 : δ < 1 / 2) (x : X) :
   have := ht (by rw [uIcc_of_le zero_le_one]; exact Ioo_subset_Icc_self h) 0 (by simp)
   exact this.const_add x.1
 
+/-- Two integrands that agree a.e. on `(0,1)` have the same integral over `(0,t)`. -/
+lemma integral_congr_Ioo {f g : ℝ → ℝ} (h : f =ᵐ[volume.restrict (Ioo (0 : ℝ) 1)] g) {t : ℝ}
+    (ht : t ∈ Icc (0 : ℝ) 1) : ∫ s in (0 : ℝ)..t, f s = ∫ s in (0 : ℝ)..t, g s := by
+  apply intervalIntegral.integral_congr_ae
+  have h := ae_restrict_iff' measurableSet_Ioo |>.1 h
+  have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
+  filter_upwards [h, hn] with s hs hs1 hst
+  rw [uIoc_of_le ht.1] at hst
+  exact hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩
+
 lemma toFun_add {δ : ℝ} (h1 : δ < 1 / 2) (x y : X) :
     EqOn (toFun δ (x + y)) (fun t => toFun δ x t + toFun δ y t) (Icc 0 1) := by
   intro t ht
@@ -93,48 +105,52 @@ lemma toFun_add {δ : ℝ} (h1 : δ < 1 / 2) (x y : X) :
   have hy := (integrable_weight h1 (Lp.memLp y.2)).mono_set (sub_interval ht)
   have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (x + y).2 s =
       ∫ s in (0 : ℝ)..t, (s ^ (-δ) * x.2 s + s ^ (-δ) * y.2 s) := by
-    apply intervalIntegral.integral_congr_ae
-    have h := ae_restrict_iff' measurableSet_Ioo |>.1 (Lp.coeFn_add x.2 y.2)
-    have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-    filter_upwards [h, hn] with s hs hs1 hst
-    rw [uIoc_of_le ht.1] at hst
-    have := hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩
-    rw [Prod.snd_add, this, Pi.add_apply, mul_add]
+    refine integral_congr_Ioo ?_ ht
+    filter_upwards [Lp.coeFn_add x.2 y.2] with s hs
+    rw [Prod.snd_add, hs, Pi.add_apply, mul_add]
   simp only [toFun, e, intervalIntegral.integral_add hx hy, Prod.fst_add]
   ring
 
-/-- An element of `X` whose function vanishes on `[0,1]` is `0`. -/
+lemma toFun_smul (δ : ℝ) (c : ℝ) (x : X) :
+    EqOn (toFun δ (c • x)) (fun t => c * toFun δ x t) (Icc 0 1) := by
+  intro t ht
+  have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (c • x).2 s =
+      ∫ s in (0 : ℝ)..t, c * (s ^ (-δ) * x.2 s) := by
+    refine integral_congr_Ioo ?_ ht
+    filter_upwards [Lp.coeFn_smul c x.2] with s hs
+    rw [Prod.smul_snd, hs, Pi.smul_apply, smul_eq_mul]; ring
+  simp only [toFun, e, intervalIntegral.integral_const_mul, Prod.smul_fst, smul_eq_mul]
+  ring
+
+lemma toFun_toLp (δ : ℝ) (a : ℝ) {g : ℝ → ℝ} (hg : MemLp g 2 (volume.restrict (Ioo (0 : ℝ) 1)))
+    {t : ℝ} (ht : t ∈ Icc (0 : ℝ) 1) :
+    toFun δ (a, hg.toLp g) t = a + ∫ s in (0 : ℝ)..t, s ^ (-δ) * g s := by
+  rw [toFun, integral_congr_Ioo (hg.coeFn_toLp.mono fun s hs => by rw [hs]) ht]
+
+/-- An element of `X` whose function vanishes on `(0,1)` is `0`. -/
 lemma eq_zero_of_toFun {δ : ℝ} (h1 : δ < 1 / 2) {x : X}
-    (h : ∀ t ∈ Icc (0 : ℝ) 1, toFun δ x t = 0) : x = 0 := by
-  refine Prod.ext (by simpa [toFun] using h 0 (by simp)) ?_
+    (h : ∀ t ∈ Ioo (0 : ℝ) 1, toFun δ x t = 0) : x = 0 := by
+  have hcl : EqOn (toFun δ x) (fun _ => 0) (Icc 0 1) := by
+    exact (show EqOn (toFun δ x) (fun _ => 0) (Ioo 0 1) from h).of_subset_closure
+      (toFun_continuousOn h1 x) continuousOn_const Ioo_subset_Icc_self
+      (closure_Ioo (zero_ne_one (α := ℝ))).ge
+  refine Prod.ext (by simpa [toFun] using hcl (x := 0) (by simp)) ?_
   rw [Prod.snd_zero, Lp.eq_zero_iff_ae_eq_zero]
   refine (ae_restrict_iff' measurableSet_Ioo).2 ?_
   filter_upwards [toFun_hasDerivAt h1 x] with t ht hI
   have h0 : HasDerivAt (toFun δ x) 0 t := by
     refine (hasDerivAt_const t (0 : ℝ)).congr_of_eventuallyEq ?_
-    filter_upwards [Ioo_mem_nhds hI.1 hI.2] with s hs using h s (Ioo_subset_Icc_self hs)
+    filter_upwards [Ioo_mem_nhds hI.1 hI.2] with s hs using h s hs
   have := (ht hI).unique h0
   exact (mul_eq_zero.1 this).resolve_left (Real.rpow_pos_of_pos hI.1 _).ne'
-
-lemma toFun_neg (δ : ℝ) (x : X) : EqOn (toFun δ (-x)) (fun t => -toFun δ x t) (Icc 0 1) := by
-  intro t ht
-  have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (-x).2 s = ∫ s in (0 : ℝ)..t, -(s ^ (-δ) * x.2 s) := by
-    apply intervalIntegral.integral_congr_ae
-    have h := ae_restrict_iff' measurableSet_Ioo |>.1 (Lp.coeFn_neg x.2)
-    have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-    filter_upwards [h, hn] with s hs hs1 hst
-    rw [uIoc_of_le ht.1] at hst
-    have := hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩
-    rw [Prod.snd_neg, this, Pi.neg_apply, mul_neg]
-  simp only [toFun, e, intervalIntegral.integral_neg, Prod.fst_neg]
-  ring
 
 /-- Elements of `X` are determined by their functions on `[0,1]`. -/
 lemma toFun_injective {δ : ℝ} (h1 : δ < 1 / 2) {x y : X}
     (h : EqOn (toFun δ x) (toFun δ y) (Icc 0 1)) : x = y := by
-  rw [← sub_eq_zero, sub_eq_add_neg]
+  rw [← sub_eq_zero, sub_eq_add_neg, ← neg_one_smul ℝ y]
   refine eq_zero_of_toFun h1 fun t ht => ?_
-  rw [toFun_add h1 _ _ ht]; simp only [toFun_neg δ y ht, h ht]; ring
+  have ht' := Ioo_subset_Icc_self ht
+  rw [toFun_add h1 _ _ ht']; simp only [toFun_smul δ (-1) y ht', h ht']; ring
 
 /-- The coordinates describe the paper's space: a function agrees on `[0,1]` with some `toFun δ x`
 iff it is absolutely continuous on `[0,1]` with `t^δ p' ∈ L²(0,1)`. -/
@@ -166,17 +182,21 @@ theorem mem_X_iff {δ : ℝ} (h1 : δ < 1 / 2) (p : ℝ → ℝ) :
     refine ⟨(p 0, hL.toLp _), fun t ht => ?_⟩
     have hF := (hac.mono (sub_interval ht)).integral_deriv_eq_sub
     have e : ∫ s in (0 : ℝ)..t, s ^ (-δ) * (hL.toLp _ : ℝ → ℝ) s = ∫ s in (0 : ℝ)..t, deriv p s := by
-      apply intervalIntegral.integral_congr_ae
-      have h := ae_restrict_iff' measurableSet_Ioo |>.1 hL.coeFn_toLp
-      have hn : ∀ᵐ s : ℝ, s ≠ 1 := by simp [ae_iff, measure_singleton]
-      filter_upwards [h, hn] with s hs hs1 hst
-      rw [uIoc_of_le ht.1] at hst
-      rw [hs ⟨hst.1, lt_of_le_of_ne (hst.2.trans ht.2) hs1⟩, ← mul_assoc,
-        ← Real.rpow_add hst.1]
+      refine integral_congr_Ioo ?_ ht
+      filter_upwards [hL.coeFn_toLp, ae_restrict_mem measurableSet_Ioo] with s hs hs0
+      rw [hs, ← mul_assoc, ← Real.rpow_add hs0.1]
       simp
     simp only [toFun, e, hF]; ring
 
 /-! ## `T_B` and `L` are unique, and `L` exists -/
+
+lemma quot_mem {v r : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) (hr : 0 < r) : v / (1 + r) ∈ Icc (0 : ℝ) 1 :=
+  ⟨div_nonneg hv.1 (by linarith), (div_le_one (by linarith)).2 (by linarith [hv.2])⟩
+
+lemma TB_congr {f g : ℝ → ℝ} (h : EqOn f g (Icc 0 1)) {v : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) :
+    TB f v = TB g v :=
+  setIntegral_congr_fun measurableSet_Ioi fun r hr => by
+    simp only [h (quot_mem hv hr)]
 
 lemma RepTB.unique {δ : ℝ} (h1 : δ < 1 / 2) {T T' : X →L[ℝ] X} (h : RepTB δ T)
     (h' : RepTB δ T') : T = T' :=
@@ -251,7 +271,7 @@ theorem exists_small_zero {V W : Type*} [NormedAddCommGroup V] [NormedSpace ℝ 
   obtain ⟨ν, h1, h2, h3⟩ := (e1.and (e2.and e3)).exists
   exact ⟨ψ ν, h1, h2, h3.trans h0⟩
 
-/-- Section 10.  CONDITIONAL on the open statements `Sec3`, `Sec4`, `Sec6`, `Sec7`, `Sec8`, `Sec9`.
+/-- Section 10.  CONDITIONAL on the statements `Sec3`, `Sec4`, `Sec6`, `Sec7`, `Sec8`, `Sec9`.
 (`Sec1Series`, `Sec1Kernels` and `Sec5` enter only through the proofs of those.) -/
 theorem theorem_M_of_sections (h3 : Sec3) (h4 : Sec4) (h6 : Sec6) (h7 : Sec7) (h8 : Sec8)
     (h9 : Sec9) : StatementM := by
@@ -278,13 +298,13 @@ theorem theorem_M_of_sections (h3 : Sec3) (h4 : Sec4) (h6 : Sec6) (h7 : Sec7) (h
     linarith
   have hne : ∃ t₀ ∈ Icc (0 : ℝ) 1, toFun δ x t₀ ≠ 0 := by
     by_contra! h
-    exact hx0 (eq_zero_of_toFun hδ1 h)
+    exact hx0 (eq_zero_of_toFun hδ1 fun t ht => h t (Ioo_subset_Icc_self ht))
   obtain ⟨D, hD0, -⟩ := Foundations.theorem_A' (9 / 5) (by norm_num) (by norm_num) (fun _ => 0)
     (Foundations.isPotential_const 0)
   exact ⟨toFun δ x, toFun_continuousOn hδ1 x, hne, D,
     h9' x (hxε.trans_le (min_le_right _ _)) hz D hD0, hD0⟩
 
-/-- CONDITIONAL on the same open statements. -/
+/-- CONDITIONAL on the same statements. -/
 theorem theorem_N_of_sections (h3 : Sec3) (h4 : Sec4) (h6 : Sec6) (h7 : Sec7) (h8 : Sec8)
     (h9 : Sec9) : NegTarget397 :=
   theorem_N_of_M (theorem_M_of_sections h3 h4 h6 h7 h8 h9)

@@ -1,7 +1,7 @@
 import S56.Laplace
 
 /-!
-# AIM 397, Section 5: proof of the open statement `Sec5` from `Sec1Kernels`
+# AIM 397, Section 5: proof of `Sec5` from `Sec1Kernels`
 -/
 
 open MeasureTheory Set
@@ -340,7 +340,7 @@ lemma Ker.laplace (h : Ker) {p : ℝ → ℝ} (hp : Continuous p) {M : ℝ} (hM 
 
 /-! ## The theorem -/
 
-/-- **Section 5** (Lemma 5.1, Corollary 5.2, formula (5.5)): the open statement `Sec5` follows
+/-- **Section 5** (Lemma 5.1, Corollary 5.2, formula (5.5)): the statement `Sec5` follows
 from the kernel identities of Section 1. -/
 theorem sec5 (h1 : Sec1Kernels) : Sec5 := by
   intro p M hpc hpM

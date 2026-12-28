@@ -227,11 +227,6 @@ lemma cv_norm_le (lam : ℂ) {h : ℝ → ℂ} {B x : ℝ} (hB : 0 ≤ B) (hx : 
   exact setIntegral_mono_set (e_norm_int lam) (Eventually.of_forall fun _ => norm_nonneg _)
     (Ioo_subset_Ioo_right hx.2).eventuallyLE
 
-lemma potential_of_cont {p : ℝ → ℝ} (hp : ContinuousOn p (Icc 0 1)) : IsPotential p := by
-  obtain ⟨M, hM⟩ := isCompact_Icc.exists_bound_of_continuousOn hp
-  exact ⟨(hp.mono Ioo_subset_Icc_self).aemeasurable measurableSet_Ioo, M,
-    (ae_restrict_mem measurableSet_Ioo).mono fun t ht => hM t (Ioo_subset_Icc_self ht)⟩
-
 /-- `λ (Δ_p(λ) - w(1)) → 0` as `λ → +∞`. -/
 theorem char_limit {p : ℝ → ℝ} (hp : ContinuousOn p (Icc 0 1)) {D : ℂ → ℂ}
     (hD : IsCharFun (9 / 5) p D) :
@@ -248,7 +243,7 @@ theorem char_limit {p : ℝ → ℝ} (hp : ContinuousOn p (Icc 0 1)) {D : ℂ �
     (tendsto_rpow_atTop (by norm_num [alpha] : 0 < alpha)).eventually_ge_atTop (2 * (M * L1))]
     with σ hw hσ hbig
   obtain ⟨u, hu, hu1⟩ := hD (pw σ)
-  obtain ⟨huc, hsol⟩ := (lemma_1_1_equiv one_lt_alpha (pw σ) (potential_of_cont hp) u).1 hu
+  obtain ⟨huc, hsol⟩ := (lemma_1_1_equiv one_lt_alpha (pw σ) (Foundations.isPotential_of_continuousOn hp) u).1 hu
   obtain ⟨x₀, hx₀, hmax⟩ := isCompact_Icc.exists_isMaxOn ⟨0, by simp⟩ huc.norm
   set S := ‖u x₀‖ with hS
   have hS0 : 0 ≤ S := norm_nonneg _

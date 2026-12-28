@@ -162,13 +162,7 @@ noncomputable def FF (P y : ℂ) : ℂ := Complex.exp (-(P * y)) * (Complex.exp 
 
 lemma FF_real (P : ℂ) {u : ℝ} (hu : 0 < u) :
     FF P u = Complex.exp (-(P * u)) * (H1 u : ℂ) := by
-  have hr : 0 < Real.exp u - 1 := by linarith [Real.one_lt_exp_iff.2 hu]
-  have hrr : rr (u : ℂ) = ((Real.exp u - 1 : ℝ) : ℂ) := by rw [rr]; push_cast; rfl
-  have hw : ww (u : ℂ) = (((Real.exp u - 1) ^ (9 / 5 : ℝ) : ℝ) : ℂ) := by
-    rw [ww, hrr, Complex.ofReal_cpow hr.le]; push_cast; rfl
-  have hphi : phi (u : ℂ) = ((d (Real.exp u - 1) : ℝ) : ℂ) := by
-    rw [phi, hw, d_eq hr.le]; push_cast; rfl
-  rw [FF, hphi, hw, H1]; push_cast; ring
+  rw [FF, phi_ofReal hu.le, ww_ofReal hu.le, H1]; push_cast; ring
 
 lemma FF_num_diff (P : ℂ) {y : ℂ} (h : Strip y) :
     DifferentiableAt ℂ (fun y => Complex.exp (-(P * y)) * (Complex.exp y * ww y)) y :=
@@ -204,20 +198,8 @@ noncomputable def resA (P : ℂ) : ℂ :=
   Complex.exp (-(P * y1)) * (Complex.exp y1 * ww y1) / deriv phi y1
 
 lemma FF_pole (P : ℂ) :
-    ∃ L, Tendsto (fun y => FF P y - resA P * (y - y1)⁻¹) (𝓝[≠] y1) (𝓝 L) := by
-  have hπ := Real.pi_pos
-  set U : Set ℂ := {y | 0 < y.re ∧ -(Real.pi / 2) < y.im ∧ y.im < 0} with hU
-  have hUo : IsOpen U :=
-    (isOpen_lt continuous_const Complex.continuous_re).inter
-      ((isOpen_lt continuous_const Complex.continuous_im).inter
-        (isOpen_lt Complex.continuous_im continuous_const))
-  have hUs : ∀ y ∈ U, Strip y := fun y hy =>
-    ⟨hy.1.le, hy.2.1.le, hy.2.2.le, fun h => by have := hy.1; simp [h] at this⟩
-  have hU1 : U ∈ 𝓝 y1 := hUo.mem_nhds
-    ⟨by rw [y1_re]; exact ell_pos, by rw [y1_im]; linarith, by rw [y1_im]; linarith⟩
-  exact quotient_pole hU1 (FF_num_diff P y1_strip)
-    (fun y hy => (phi_hasDerivAt (hUs y hy)).differentiableAt.differentiableWithinAt)
-    phi_y1 phi_deriv_y1_ne
+    ∃ L, Tendsto (fun y => FF P y - resA P * (y - y1)⁻¹) (𝓝[≠] y1) (𝓝 L) :=
+  phi_pole (FF_num_diff P y1_strip)
 
 lemma norm_FF (P y : ℂ) : ‖FF P y‖ =
     Real.exp (-((P.re - 1) * y.re - P.im * y.im)) * ‖rr y‖ ^ (9 / 5 : ℝ) / ‖phi y‖ := by
@@ -228,26 +210,10 @@ lemma norm_FF (P y : ℂ) : ‖FF P y‖ =
 
 lemma FF_seg (P : ℂ) {s : ℝ} (h0 : 0 < s) (h1 : s ≤ Real.pi / 2) :
     ‖FF P (((-s : ℝ) : ℂ) * Complex.I)‖ ≤ s ^ (14 / 5 - 1 : ℝ) * Real.exp (-(P.im * s)) := by
-  have hπ := Real.pi_pos
-  obtain ⟨hq0, hq1, _⟩ := sinc_half h0 h1
-  have hrs := rr_seg h0
+  obtain ⟨hrn, hsec⟩ := seg_geom h0 h1
   set y : ℂ := ((-s : ℝ) : ℂ) * Complex.I with hy
   have yre : y.re = 0 := by simp [hy]
   have yim : y.im = -s := by simp [hy]
-  have ynorm : ‖y‖ = s := by rw [hy]; simp [abs_of_pos h0]
-  have hrn : ‖rr y‖ ≤ s := by
-    have : ‖rr y / y‖ = Real.sin (s / 2) / (s / 2) := by
-      rw [hrs, norm_mul, Complex.norm_exp_ofReal_mul_I, mul_one, Complex.norm_real,
-        Real.norm_of_nonneg hq0.le]
-    rw [norm_div, ynorm, div_eq_iff h0.ne'] at this
-    rw [this]; exact mul_le_of_le_one_left h0.le hq1
-  have hsec : (ww y).re ≤ 0 := by
-    have hsinpos : 0 < Real.sin s := Real.sin_pos_of_pos_of_lt_pi h0 (by linarith)
-    have hcosn : 0 ≤ Real.cos s := Real.cos_nonneg_of_mem_Icc ⟨by linarith, h1⟩
-    refine sector_re ?_ (rr_im_neg (by rw [yim]; linarith) (by rw [yim]; linarith)) ?_
-    · rw [rr_re, yre, yim, Real.exp_zero, one_mul]; linarith [Real.cos_le_one (-s)]
-    · rw [rr_re, rr_im, yre, yim, Real.exp_zero, one_mul, one_mul, Real.cos_neg, Real.sin_neg]
-      nlinarith [Real.sin_sq_add_cos_sq s, Real.sin_le_one s, Real.cos_le_one s]
   obtain ⟨p1, -, -⟩ := quad_bounds hsec
   change 1 ≤ ‖phi y‖ at p1
   rw [norm_FF, yre, yim]
@@ -257,59 +223,25 @@ lemma FF_seg (P : ℂ) {s : ℝ} (h0 : 0 < s) (h1 : s ≤ Real.pi / 2) :
   gcongr
 
 lemma FF_left (P : ℂ) (hτ : 0 < P.im) :
-    ‖∫ y : ℝ in (-(Real.pi / 2))..0, FF P (((0 : ℝ) : ℂ) + (y : ℂ) * Complex.I)‖ ≤
+    ‖∫ s : ℝ in (0 : ℝ)..(Real.pi / 2), FF P (((-s : ℝ) : ℂ) * Complex.I)‖ ≤
       (1 / P.im) ^ (14 / 5 : ℝ) * Real.Gamma (14 / 5) := by
-  have hπ := Real.pi_pos
-  have e : (∫ y : ℝ in (-(Real.pi / 2))..0, FF P (((0 : ℝ) : ℂ) + (y : ℂ) * Complex.I)) =
-      ∫ s : ℝ in (0 : ℝ)..(Real.pi / 2), FF P (((-s : ℝ) : ℂ) * Complex.I) := by
-    have := intervalIntegral.integral_comp_neg (a := 0) (b := Real.pi / 2)
-      (fun y : ℝ => FF P (((0 : ℝ) : ℂ) + (y : ℂ) * Complex.I))
-    rw [neg_zero] at this
-    rw [← this]; simp
-  have hgi := rpow_exp_integrable (s := 14 / 5 - 1) (by norm_num) hτ
-  rw [e, ← Real.integral_rpow_mul_exp_neg_mul_Ioi (by norm_num) hτ,
-    intervalIntegral.integral_of_le (by linarith)]
-  refine (norm_integral_le_of_norm_le (hgi.mono_set Ioc_subset_Ioi_self) ?_).trans ?_
-  · refine (ae_restrict_mem measurableSet_Ioc).mono fun s hs => ?_
-    exact FF_seg P hs.1 hs.2
-  · refine setIntegral_mono_set hgi ?_ Ioc_subset_Ioi_self.eventuallyLE
-    refine (ae_restrict_mem measurableSet_Ioi).mono fun s hs => ?_
-    have hs : (0 : ℝ) < s := hs
-    simp only [Pi.zero_apply]; positivity
+  rw [← Real.integral_rpow_mul_exp_neg_mul_Ioi (by norm_num) hτ]
+  exact norm_integral_le_Ioi (by positivity) (rpow_exp_integrable (by norm_num) hτ)
+    (fun s _ => by positivity) fun s h0 h1 => FF_seg P h0 h1
 
 lemma FF_bottom_pt {P : ℂ} (hσ : 1 ≤ P.re) {u : ℝ} (hu : 0 ≤ u) :
     ‖FF P ((u : ℂ) + ((-(Real.pi / 2) : ℝ) : ℂ) * Complex.I)‖ ≤
       Real.exp (-(P.im * (Real.pi / 2))) * Real.exp (-(9 / 5) * u) := by
-  have hπ := Real.pi_gt_three
   set y : ℂ := (u : ℂ) + ((-(Real.pi / 2) : ℝ) : ℂ) * Complex.I with hy
   have yre : y.re = u := by simp [hy]
   have yim : y.im = -(Real.pi / 2) := by simp [hy]
-  have hrre : (rr y).re = -1 := by rw [rr_re, yim]; simp
-  have hrim : (rr y).im = -Real.exp u := by rw [rr_im, yim, yre]; simp
-  have hrn : Real.exp u ≤ ‖rr y‖ := by
-    have := Complex.abs_im_le_norm (rr y)
-    rwa [hrim, abs_neg, abs_of_pos (Real.exp_pos u)] at this
-  have hrpos : 0 < ‖rr y‖ := (Real.exp_pos u).trans_le hrn
-  have hsec : (ww y).re ≤ 0 := by
-    refine sector_re (by rw [hrre]; norm_num) (by rw [hrim]; linarith [Real.exp_pos u]) ?_
-    rw [hrre, hrim]; linarith [Real.one_le_exp hu]
-  obtain ⟨-, p2, -⟩ := quad_bounds hsec
-  change ‖ww y‖ ^ 2 ≤ ‖phi y‖ at p2
-  have hw2 : ‖ww y‖ ^ 2 = ‖rr y‖ ^ (18 / 5 : ℝ) := by
-    rw [norm_ww, ← Real.rpow_natCast, ← Real.rpow_mul hrpos.le]; norm_num
-  rw [hw2] at p2
-  have hp0 : 0 < ‖rr y‖ ^ (18 / 5 : ℝ) := Real.rpow_pos_of_pos hrpos _
   rw [norm_FF, yre, yim]
   have c1 : Real.exp (-((P.re - 1) * u - P.im * -(Real.pi / 2))) ≤
       Real.exp (-(P.im * (Real.pi / 2))) := by
     apply Real.exp_le_exp.2
     nlinarith [mul_nonneg (by linarith : 0 ≤ P.re - 1) hu]
-  have c2 : ‖rr y‖ ^ (9 / 5 : ℝ) / ‖phi y‖ ≤ Real.exp (-(9 / 5) * u) := by
-    calc _ ≤ ‖rr y‖ ^ (9 / 5 : ℝ) / ‖rr y‖ ^ (18 / 5 : ℝ) := by gcongr
-      _ = ‖rr y‖ ^ (-(9 / 5) : ℝ) := by rw [← Real.rpow_sub hrpos]; norm_num
-      _ ≤ Real.exp u ^ (-(9 / 5) : ℝ) :=
-        Real.rpow_le_rpow_of_nonpos (Real.exp_pos u) hrn (by norm_num)
-      _ = _ := by rw [← Real.exp_mul]; congr 1; ring
+  have c2 : ‖rr y‖ ^ (9 / 5 : ℝ) / ‖phi y‖ ≤ Real.exp (-(9 / 5) * u) :=
+    (bottom_decay hu (by norm_num)).trans_eq (by norm_num)
   rw [mul_div_assoc]; gcongr
 
 lemma FF_bottom {P : ℂ} (hσ : 1 ≤ P.re) {T : ℝ} (hT : 0 ≤ T) :
@@ -318,48 +250,21 @@ lemma FF_bottom {P : ℂ} (hσ : 1 ≤ P.re) {T : ℝ} (hT : 0 ≤ T) :
   have a1 : (-(9 / 5) : ℝ) < 0 := by norm_num
   have hgi : IntegrableOn (fun u : ℝ => Real.exp (-(P.im * (Real.pi / 2))) *
       Real.exp (-(9 / 5) * u)) (Ioi 0) := (integrableOn_exp_mul_Ioi a1 0).const_mul _
-  rw [intervalIntegral.integral_of_le hT]
-  refine (norm_integral_le_of_norm_le (hgi.mono_set Ioc_subset_Ioi_self) ?_).trans ?_
-  · refine (ae_restrict_mem measurableSet_Ioc).mono fun s hs => ?_
-    exact FF_bottom_pt hσ hs.1.le
-  · refine (setIntegral_mono_set hgi ?_ Ioc_subset_Ioi_self.eventuallyLE).trans ?_
-    · refine Eventually.of_forall fun s => ?_
-      simp only [Pi.zero_apply]; positivity
-    · rw [integral_const_mul, integral_exp_mul_Ioi a1]
-      simp only [mul_zero, Real.exp_zero]
-      have := Real.exp_pos (-(P.im * (Real.pi / 2)))
-      linarith
+  refine (norm_integral_le_Ioi hT hgi (fun s _ => by positivity)
+    fun s h0 _ => FF_bottom_pt hσ h0.le).trans ?_
+  rw [integral_const_mul, integral_exp_mul_Ioi a1]
+  simp only [mul_zero, Real.exp_zero]
+  have := Real.exp_pos (-(P.im * (Real.pi / 2)))
+  linarith
 
 lemma FF_right_pt {P : ℂ} (hσ : 1 ≤ P.re) (hτ : 0 < P.im) {T t : ℝ} (hT : 2 ≤ T)
     (h2 : t ≤ 0) : ‖FF P ((T : ℂ) + (t : ℂ) * Complex.I)‖ ≤ 3 * T ^ (-(9 / 5) : ℝ) := by
-  have hG := G_bounds
   set y : ℂ := (T : ℂ) + (t : ℂ) * Complex.I with hy
   have yre : y.re = T := by simp [hy]
   have yim : y.im = t := by simp [hy]
   have hT0 : 0 < T := by linarith
-  have hrn : T ≤ ‖rr y‖ := by
-    have := norm_sub_norm_le (Complex.exp y) 1
-    rw [Complex.norm_exp, norm_one, yre] at this
-    linarith [Real.add_one_le_exp T, show ‖Complex.exp y - 1‖ = ‖rr y‖ from rfl]
-  have hw : 3 ≤ ‖ww y‖ := by
-    rw [norm_ww]
-    calc (3 : ℝ) ≤ 2 ^ (9 / 5 : ℝ) := by
-          have : (3 : ℝ) = (3 ^ 5) ^ (1 / 5 : ℝ) := by
-            rw [← Real.rpow_natCast, ← Real.rpow_mul (by norm_num)]; norm_num
-          rw [this, show (9 / 5 : ℝ) = (9 : ℕ) * (1 / 5) by norm_num, Real.rpow_mul (by norm_num),
-            Real.rpow_natCast]
-          exact Real.rpow_le_rpow (by norm_num) (by norm_num) (by norm_num)
-      _ ≤ _ := Real.rpow_le_rpow (by norm_num) (by linarith) (by norm_num)
-  have hphi : ‖ww y‖ ^ 2 / 3 ≤ ‖phi y‖ := by
-    have e : phi y = ww y * (ww y - G) + 1 := by rw [phi]; ring
-    have h3 : ‖ww y‖ - G ≤ ‖ww y - G‖ := by
-      have := norm_sub_norm_le (ww y) (G : ℂ)
-      rwa [Complex.norm_real, Real.norm_of_nonneg (by linarith)] at this
-    have h4 : ‖ww y * (ww y - G)‖ - 1 ≤ ‖phi y‖ := by
-      have := norm_sub_norm_le (ww y * (ww y - G)) (-1)
-      rwa [sub_neg_eq_add, ← e, norm_neg, norm_one] at this
-    rw [norm_mul] at h4
-    nlinarith
+  obtain ⟨hrn, hw, hphi⟩ := right_geom t hT
+  rw [← hy] at hrn hw hphi
   have hw0 : 0 < ‖ww y‖ := by linarith
   rw [norm_FF, ← norm_ww, yre, yim]
   have c1 : Real.exp (-((P.re - 1) * T - P.im * t)) ≤ 1 := by
@@ -382,53 +287,18 @@ lemma N_A_contour {P : ℂ} (hσ : 1 ≤ P.re) (hτ : 0 < P.im) :
   have hi : IntegrableOn (fun u : ℝ => FF P u) (Ioi 0) := i1.congr_fun hFe measurableSet_Ioi
   have hI : ∫ u in Ioi (0 : ℝ), FF P u = N_A P := by
     rw [e1]; exact (setIntegral_congr_fun measurableSet_Ioi hFe).symm
-  have ht := (intervalIntegral_tendsto_integral_Ioi 0 hi tendsto_id).norm
-  rw [hI] at ht
-  set S := (1 / P.im) ^ (14 / 5 : ℝ) * Real.Gamma (14 / 5) +
-      Real.exp (-(P.im * (Real.pi / 2))) + 2 * Real.pi * ‖resA P‖ with hS
-  have hr0 : Tendsto (fun T : ℝ => S + 3 * T ^ (-(9 / 5) : ℝ) * (Real.pi / 2)) atTop
-      (𝓝 (S + 3 * 0 * (Real.pi / 2))) :=
-    (((tendsto_rpow_neg_atTop (by norm_num : (0 : ℝ) < 9 / 5)).const_mul _).mul_const _).const_add _
-  rw [mul_zero, zero_mul, add_zero] at hr0
-  refine le_of_tendsto_of_tendsto ht hr0 ?_
-  filter_upwards [eventually_ge_atTop (max 2 (ell + 1))] with T hT
-  have hT2 : 2 ≤ T := (le_max_left _ _).trans hT
-  have hTl : ell < T := by linarith [(le_max_right 2 (ell + 1)).trans hT]
   obtain ⟨L, hL⟩ := FF_pole P
-  have H := rect_residue (f := FF P) (T := T) (h := Real.pi / 2) (p := y1) (c := resA P) (L := L)
-    (by rw [y1_re]; exact ell_pos) (by rw [y1_re]; exact hTl) (by rw [y1_im]; linarith)
-    (by rw [y1_im]; linarith)
-    (fun z h1 h2 hz => (FF_cont P h1.1 h2.1 h2.2 hz).continuousWithinAt)
-    (fun z h1 h2 hz => FF_diff P ⟨h1.1.le, h2.1.le, h2.2.le, fun h => by
-      have := h1.1; simp [h] at this⟩ hz) hL
-  have htop : (∫ x : ℝ in (0 : ℝ)..T, FF P ((x : ℂ) + ((0 : ℝ) : ℂ) * Complex.I)) =
-      ∫ x : ℝ in (0 : ℝ)..T, FF P x := by simp
-  rw [htop] at H
-  have hb := FF_bottom hσ (T := T) (by linarith)
-  have hl := FF_left P hτ
-  have hr : ‖∫ y : ℝ in (-(Real.pi / 2))..0, FF P (((T : ℝ) : ℂ) + (y : ℂ) * Complex.I)‖ ≤
-      3 * T ^ (-(9 / 5) : ℝ) * (Real.pi / 2) := by
-    have h := intervalIntegral.norm_integral_le_of_norm_le_const (a := -(Real.pi / 2)) (b := 0)
-      (f := fun y : ℝ => FF P (((T : ℝ) : ℂ) + (y : ℂ) * Complex.I))
-      (C := 3 * T ^ (-(9 / 5) : ℝ)) (fun t ht => by
-        rw [uIoc_of_le (by linarith)] at ht
-        exact FF_right_pt hσ hτ hT2 ht.2)
-    rwa [sub_neg_eq_add, zero_add, abs_of_pos (by linarith)] at h
-  set Bt := ∫ x : ℝ in (0 : ℝ)..T, FF P ((x : ℂ) + ((-(Real.pi / 2) : ℝ) : ℂ) * Complex.I)
-  set Rt := ∫ y : ℝ in (-(Real.pi / 2))..0, FF P (((T : ℝ) : ℂ) + (y : ℂ) * Complex.I)
-  set Lf := ∫ y : ℝ in (-(Real.pi / 2))..0, FF P (((0 : ℝ) : ℂ) + (y : ℂ) * Complex.I)
-  have key : (∫ x : ℝ in (0 : ℝ)..T, FF P x) =
-      Bt + Complex.I * Rt - Complex.I * Lf - 2 * Real.pi * Complex.I * resA P := by
-    linear_combination -H
-  simp only [id]
-  rw [key]
+  have hr0 : Tendsto (fun T : ℝ => 3 * T ^ (-(9 / 5) : ℝ)) atTop (𝓝 0) := by
+    simpa using (tendsto_rpow_neg_atTop (by norm_num : (0 : ℝ) < 9 / 5)).const_mul 3
+  have H := contour_bound (fun z h1 h2 h3 hz => (FF_cont P h1 h2 h3 hz).continuousWithinAt)
+    (fun z => FF_diff P) hL hi (FF_left P hτ) (fun T => FF_bottom hσ)
+    (fun T t => FF_right_pt hσ hτ) hr0
+  rw [hI] at H
   have hn : ‖2 * (Real.pi : ℂ) * Complex.I * resA P‖ = 2 * Real.pi * ‖resA P‖ := by
     simp [abs_of_pos hπ]
-  calc _ ≤ ‖Bt‖ + ‖Complex.I * Rt‖ + ‖Complex.I * Lf‖ + ‖2 * (Real.pi : ℂ) * Complex.I * resA P‖ :=
-        (norm_sub_le _ _).trans (add_le_add_left
-          ((norm_sub_le _ _).trans (add_le_add_left (norm_add_le _ _) _)) _)
-    _ = ‖Bt‖ + ‖Rt‖ + ‖Lf‖ + 2 * Real.pi * ‖resA P‖ := by rw [hn]; simp
-    _ ≤ _ := by rw [hS]; linarith
+  have := norm_sub_le (N_A P + 2 * Real.pi * Complex.I * resA P) (2 * Real.pi * Complex.I * resA P)
+  rw [add_sub_cancel_right, hn] at this
+  linarith
 
 /-! ### Putting the regimes together -/
 
@@ -507,7 +377,7 @@ lemma sym_bdd {κ : ℝ → ℝ} (hκ : Dens κ) {P : ℂ} (hP : 0 ≤ P.re) :
   refine norm_integral_le_of_norm_le hκ.int ?_
   refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr => ?_
   have hr : (0 : ℝ) < r := hr
-  rw [sym_norm hκ hr]
+  rw [density_norm hκ.nonneg hr]
   exact mul_le_of_le_one_right (hκ.nonneg r hr)
     (Real.rpow_le_one_of_one_le_of_nonpos (by linarith) (by linarith))
 
@@ -556,9 +426,6 @@ theorem N_A_asymp : ∃ C, 0 ≤ C ∧ ∀ P : ℂ, 1 ≤ P.re → ‖N_A P‖ �
         _ ≤ Ia * 6 ^ (14 / 5 : ℝ) * P.re ^ (-(14 / 5) : ℝ) :=
           small_range hσ h6 hI0 (by norm_num)
         _ ≤ _ := by gcongr; exact le_add_of_nonneg_left (by positivity)
-
-lemma cpow45_norm (P : ℂ) : ‖P ^ (-(4 / 5) : ℂ)‖ = ‖P‖ ^ (-(4 / 5) : ℝ) := by
-  rw [← Complex.norm_cpow_real]; push_cast; rfl
 
 /-- `|M(P) - Γ(4/5) P^{-4/5}| ≤ Γ(4/5) (Im P)^{-9/5}`. -/
 lemma M_shift {P : ℂ} (hτ : 0 < P.im) :
@@ -711,7 +578,7 @@ theorem N_B_asymp : ∃ C, 0 ≤ C ∧ ∀ P : ℂ, 1 ≤ P.re →
       exact le_add_of_nonneg_right (by positivity)
     · have hPn : 1 ≤ ‖P‖ := hσ.trans ((le_abs_self _).trans (Complex.abs_re_le_norm P))
       have h1 : ‖P ^ (-(4 / 5) : ℂ)‖ ≤ 1 := by
-        rw [cpow45_norm]; exact Real.rpow_le_one_of_one_le_of_nonpos hPn (by norm_num)
+        rw [norm_cpow_m45]; exact Real.rpow_le_one_of_one_le_of_nonpos hPn (by norm_num)
       calc _ ≤ ‖N_B P‖ + ‖(Real.Gamma (4 / 5) : ℂ) * P ^ (-(4 / 5) : ℂ)‖ := norm_sub_le _ _
         _ ≤ Ib + Real.Gamma (4 / 5) * 1 := by
           rw [norm_mul, Complex.norm_real, Real.norm_of_nonneg g45.le]

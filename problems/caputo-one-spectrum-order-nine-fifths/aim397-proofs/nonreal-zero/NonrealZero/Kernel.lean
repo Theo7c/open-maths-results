@@ -1,4 +1,4 @@
-import NonrealZero.Defs
+import NonrealZero.Symbol
 
 /-! Elementary bounds for the denominator `d`, integrability of `b`, and analyticity of `N_B`. -/
 
@@ -92,72 +92,19 @@ lemma b_integrable : IntegrableOn b (Ioi 0) := by
     rw [Real.norm_of_nonneg (b_nonneg hr.le)]
     exact b_le_large hr
 
-lemma one_add_cpow (r : ℝ) (s : ℂ) :
-    (1 + (r : ℂ)) ^ s = (((1 + r : ℝ)) : ℂ) ^ s := by push_cast; rfl
-
-lemma N_B_norm {r : ℝ} (hr : 0 < r) (s : ℂ) :
-    ‖(b r : ℂ) * (1 + (r : ℂ)) ^ (-s)‖ = b r * (1 + r) ^ (-s.re) := by
-  rw [one_add_cpow r, norm_mul, Complex.norm_cpow_eq_rpow_re_of_pos (by linarith),
-    Complex.norm_real, Real.norm_of_nonneg (b_nonneg hr.le), Complex.neg_re]
-
-lemma N_B_meas (s : ℂ) :
-    AEStronglyMeasurable (fun r : ℝ => (b r : ℂ) * (1 + (r : ℂ)) ^ (-s))
-      (volume.restrict (Ioi 0)) := by
-  refine ContinuousOn.aestronglyMeasurable ?_ measurableSet_Ioi
-  refine (Complex.continuous_ofReal.comp_continuousOn b_continuousOn).mul fun r hr => ?_
-  have hr : (0 : ℝ) < r := hr
-  refine ContinuousAt.continuousWithinAt (ContinuousAt.cpow (by fun_prop) (by fun_prop) (Or.inl ?_))
-  simp; linarith
-
 /-- The integral defining `N_B(s)` converges absolutely for `Re s ≥ 0`. -/
 theorem N_B_integrable {s : ℂ} (hs : 0 ≤ s.re) :
     IntegrableOn (fun r : ℝ => (b r : ℂ) * (1 + (r : ℂ)) ^ (-s)) (Ioi 0) := by
-  refine Integrable.mono' b_integrable (N_B_meas s) ?_
-  refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr => ?_
-  have hr : (0 : ℝ) < r := hr
-  rw [N_B_norm hr]
+  have h0 : ∀ r, 0 < r → 0 ≤ b r := fun r hr => b_nonneg hr.le
+  refine Integrable.mono' b_integrable (density_meas b_continuousOn s) ?_
+  refine (ae_restrict_mem measurableSet_Ioi).mono fun r (hr : 0 < r) => ?_
+  rw [density_norm h0 hr]
   exact mul_le_of_le_one_right (b_nonneg hr.le)
     (Real.rpow_le_one_of_one_le_of_nonpos (by linarith) (by linarith))
 
-/-- `N_B` is complex differentiable at every `s` with `Re s > 1`. -/
-theorem N_B_differentiableAt {s : ℂ} (hs : 1 < s.re) : DifferentiableAt ℂ N_B s := by
-  have hU : {w : ℂ | 1 < w.re} ∈ 𝓝 s :=
-    (isOpen_lt continuous_const Complex.continuous_re).mem_nhds hs
-  have hlog : ContinuousOn (fun r : ℝ => (-(Real.log (1 + r)) : ℂ)) (Ioi 0) := by
-    intro r hr
-    have hr : (0 : ℝ) < r := hr
-    refine (ContinuousAt.neg (Complex.continuous_ofReal.continuousAt.comp ?_)).continuousWithinAt
-    exact ContinuousAt.log (by fun_prop) (by linarith)
-  refine (hasDerivAt_integral_of_dominated_loc_of_deriv_le
-    (F' := fun (w : ℂ) (r : ℝ) =>
-      (-(Real.log (1 + r)) : ℂ) * ((b r : ℂ) * (1 + (r : ℂ)) ^ (-w)))
-    (bound := b) hU (Eventually.of_forall N_B_meas) (N_B_integrable (by linarith))
-    ((hlog.aestronglyMeasurable measurableSet_Ioi).mul (N_B_meas s))
-    ?_ b_integrable ?_).2.differentiableAt
-  · refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr w hw => ?_
-    have hr : (0 : ℝ) < r := hr
-    have hw : 1 < w.re := hw
-    have hl0 : 0 ≤ Real.log (1 + r) := Real.log_nonneg (by linarith)
-    have hl : Real.log (1 + r) ≤ 1 + r :=
-      (Real.log_le_sub_one_of_pos (by linarith)).trans (by linarith)
-    rw [norm_mul, N_B_norm hr, norm_neg, Complex.norm_real, Real.norm_of_nonneg hl0]
-    have h1 : (1 + r) ^ (-w.re) ≤ (1 + r)⁻¹ := by
-      rw [← Real.rpow_neg_one]
-      exact Real.rpow_le_rpow_of_exponent_le (by linarith) (by linarith)
-    have h2 : Real.log (1 + r) * (1 + r) ^ (-w.re) ≤ 1 := by
-      calc _ ≤ (1 + r) * (1 + r)⁻¹ := by gcongr
-        _ = 1 := mul_inv_cancel₀ (by linarith)
-    calc _ = b r * (Real.log (1 + r) * (1 + r) ^ (-w.re)) := by ring
-      _ ≤ b r := mul_le_of_le_one_right (b_nonneg hr.le) h2
-  · refine (ae_restrict_mem measurableSet_Ioi).mono fun r hr w _ => ?_
-    have hr : (0 : ℝ) < r := hr
-    have h0 : (1 + (r : ℂ)) ≠ 0 := by
-      have : ((1 + r : ℝ) : ℂ) ≠ 0 := Complex.ofReal_ne_zero.2 (by linarith)
-      simpa using this
-    have hl : Complex.log (1 + (r : ℂ)) = (Real.log (1 + r) : ℂ) := by
-      rw [Complex.ofReal_log (by linarith)]; push_cast; rfl
-    have h := (((hasDerivAt_id w).neg).const_cpow (c := 1 + (r : ℂ)) (Or.inl h0)).const_mul (b r : ℂ)
-    refine h.congr_deriv ?_
-    rw [hl]; simp; ring
+/-- `N_B` is complex differentiable at every `s` with `Re s > 0`. -/
+theorem N_B_differentiableAt {s : ℂ} (hs : 0 < s.re) : DifferentiableAt ℂ N_B s :=
+  density_differentiableAt b_continuousOn (fun _ hr => b_nonneg hr.le)
+    (by simpa using b_integrable) hs
 
 end AIM397.NonrealZero

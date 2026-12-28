@@ -39,6 +39,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** Second version of the [Caputo claim](problems/caputo-one-spectrum-order-nine-fifths/README.md): the same 19 statements with a shorter Lean proof that is easier to rebuild. AIM's Comparator accepted it on our own machine. The version reported to AIM is [archived unchanged](https://github.com/Theo7c/open-maths-results/tree/aim397-v1-20261227/problems/caputo-one-spectrum-order-nine-fifths).
 - **28 December 2026.** Two notes posted as **work in progress**: a [counterexample to the Freitas–Laugesen disc conjecture](problems/robin-disc-conjecture/README.md) for the Robin eigenvalue, with its α = 1 case checked in Lean, and [counterexamples to two conjectures on constant Neumann data](problems/constant-neumann-data-2211-15110/README.md). No human has checked either.
 - **28 December 2026.** Released a [43-vertex counterexample to Mojallal Question 6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md), with kernel-checked Lean proof and reproducibility files. Novelty is not established.
 

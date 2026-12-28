@@ -212,10 +212,6 @@ lemma Ker.DX_add (h : Ker) {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) (hS : S.No
     hz.1.Fm_eq h1 _ hv, MultilinearMap.map_update_add]
   ring
 
-lemma toFun_smul {δ : ℝ} (h1 : δ < 1 / 2) (a : ℝ) (x : X) {t : ℝ} (ht : t ∈ Icc (0 : ℝ) 1) :
-    toFun δ (a • x) t = a * toFun δ x t := by
-  rw [← evL_apply h1 ht, ← evL_apply h1 ht, map_smul, smul_eq_mul]
-
 lemma Ker.DX_smul (h : Ker) {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) (hS : S.Nonempty)
     (hS' : Sᶜ.Nonempty) [DecidableEq (Fin n)] (x : Fin n → X) (i : Fin n) (a : ℝ) (u : X) :
     DX δ S (Function.update x i (a • u)) = a • DX δ S (Function.update x i u) := by
@@ -224,7 +220,9 @@ lemma Ker.DX_smul (h : Ker) {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) (hS : S.N
   refine integral_congr_ae ((h.good_om h0 h1 hS hS').mono fun z hz => ?_)
   refine toFun_injective h1 fun v hv => ?_
   dsimp only
-  rw [toFun_smul h1 _ _ hv, (hz.1.Psi_spec h0 h1 hS hz.2 _).1 hv,
+  rw [toFun_smul δ _ _ hv]
+  dsimp only
+  rw [(hz.1.Psi_spec h0 h1 hS hz.2 _).1 hv,
     (hz.1.Psi_spec h0 h1 hS hz.2 _).1 hv, hz.1.Fm_eq h1 _ hv, hz.1.Fm_eq h1 _ hv,
     MultilinearMap.map_update_smul, smul_eq_mul]
   ring
@@ -294,7 +292,9 @@ theorem Ker.exists_EX (h : Ker) {δ : ℝ} (h0 : 0 < δ) (h1 : δ < 1 / 2) (n : 
     fun x v hv => ?_⟩
   change toFun δ (-(alpha / c) • ∑ S ∈ psets n,
     ((-1) ^ S.card * (alpha ^ Sᶜ.card)⁻¹) • DX δ S fun _ => x) v = _
-  rw [toFun_smul h1 _ _ hv, ← evL_apply h1 hv, map_sum, E]
+  rw [toFun_smul δ _ _ hv]
+  dsimp only
+  rw [← evL_apply h1 hv, map_sum, E]
   congr 1
   refine Finset.sum_congr rfl fun S hS => ?_
   obtain ⟨hS, hS'⟩ := mem_psets.1 hS

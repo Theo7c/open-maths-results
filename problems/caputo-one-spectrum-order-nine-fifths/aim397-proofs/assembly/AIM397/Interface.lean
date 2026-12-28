@@ -5,9 +5,9 @@ import Mathlib
 /-!
 # AIM 397: interface for the proof of Theorem M at `α = 9/5`
 
-NOT CERTIFIED.  Definitions and OPEN statements only; nothing here is a proof.
-Source: `../../aim397-existence-proof-20261227.md` ("the paper"); section numbers refer to it.
-Every `Sec…` below is a `Prop` that some other module has to prove.  See `README.md`.
+NOT CERTIFIED.  Definitions and statements only; nothing here is a proof.
+"The paper" is the hand proof this follows, which is not in this folder; section numbers refer to it.
+Every `Sec…` below is a `Prop` proved in another module; `Final.lean` joins them.
 
 Values that Lean fixes by convention (divergent integral or sum = 0, `1/0 = 0`) are flagged where
 they could occur; each `Sec…` states the convergence it relies on.
@@ -169,7 +169,7 @@ noncomputable def PhiTerm (p : ℝ → ℝ) (m : ℕ) (v : ℝ) : ℝ := RL ((m 
 /-- `Φ(p) = Lp + Σ_{n≥2} I^{(n-1)β}E_n(p)`, formula (5.5), as a function on `(0,1)`. -/
 noncomputable def PhiFun (p : ℝ → ℝ) (v : ℝ) : ℝ := Lfun p v + ∑' m : ℕ, PhiTerm p m v
 
-/-! ## The open statements -/
+/-! ## The section statements -/
 
 /-- Lemma 1.1: `Δ_p = Σ_n f_n`, absolutely.  Stated for continuous `p`, all that is used. -/
 def Sec1Series : Prop :=

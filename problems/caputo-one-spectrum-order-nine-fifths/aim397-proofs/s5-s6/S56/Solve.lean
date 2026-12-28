@@ -1,3 +1,4 @@
+import NonrealZero.Symbol
 import S56.Fourier
 import S56.XSpace
 import Mathlib.MeasureTheory.Function.JacobianOneDim
@@ -19,17 +20,10 @@ abbrev H1 : Type := Lp ℝ 2 I01
 
 /-! ## Null sets and the change of variables `t = e^{-x}` -/
 
-lemma image_exp : (fun x : ℝ => Real.exp (-x)) '' Ioi 0 = Ioo 0 1 := by
-  ext t; constructor
-  · rintro ⟨x, hx, rfl⟩
-    exact ⟨Real.exp_pos _, by simpa using hx⟩
-  · rintro ⟨h0, h1⟩
-    exact ⟨-Real.log t, by simpa using Real.log_neg h0 h1, by simp [Real.exp_log h0]⟩
-
 lemma lintegral_exp (F : ℝ → ENNReal) :
     ∫⁻ t, F t ∂I01 = ∫⁻ x in Ioi (0 : ℝ), ENNReal.ofReal (Real.exp (-x)) * F (Real.exp (-x)) := by
   change ∫⁻ t in Ioo (0 : ℝ) 1, F t = _
-  rw [← image_exp, lintegral_image_eq_lintegral_abs_deriv_mul measurableSet_Ioi
+  rw [← NonrealZero.image_expneg, lintegral_image_eq_lintegral_abs_deriv_mul measurableSet_Ioi
     (f' := fun x => -Real.exp (-x)) (fun x _ => ?_) (fun x _ y _ h => ?_)]
   · simp only [abs_neg, abs_of_pos (Real.exp_pos _)]
   · have h2 : HasDerivAt (fun y : ℝ => Real.exp (-y)) (-Real.exp (-x)) x :=

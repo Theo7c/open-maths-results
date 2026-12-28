@@ -250,6 +250,17 @@ theorem char_zero {D₀ : ℂ → ℂ} (hD : IsCharFun α (fun _ => 0) D₀) (la
 /-! ### Analyticity in `λ` -/
 
 omit hα in
+/-- The points `1/(n+1)` tend to `0` in `ℂ` without reaching it. -/
+lemma tendsto_one_div_punctured :
+    Tendsto (fun n : ℕ => (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)) atTop (𝓝[≠] 0) := by
+  refine tendsto_nhdsWithin_iff.2 ⟨?_, Eventually.of_forall fun n => ?_⟩
+  · have := (Complex.continuous_ofReal.tendsto 0).comp
+      (tendsto_one_div_add_atTop_nhds_zero_nat (𝕜 := ℝ))
+    rwa [Complex.ofReal_zero] at this
+  · have : (0 : ℝ) < 1 / ((n : ℝ) + 1) := by positivity
+    exact Complex.ofReal_ne_zero.2 this.ne'
+
+omit hα in
 /-- A parameter integral over a finite measure of locally bounded entire functions is entire. -/
 lemma entire_integral {X : Type*} [MeasurableSpace X] {μ : Measure X} [IsFiniteMeasure μ]
     {S : Set X} (hS : ∀ᵐ x ∂μ, x ∈ S) {F : ℂ → X → ℂ} (hm : ∀ z, AEStronglyMeasurable (F z) μ)
@@ -259,20 +270,13 @@ lemma entire_integral {X : Type*} [MeasurableSpace X] {μ : Measure X} [IsFinite
   intro z₀
   obtain ⟨C, hC⟩ := hb (‖z₀‖ + 2)
   have hlim : AEStronglyMeasurable (fun x => deriv (fun z => F z x) z₀) μ := by
-    have hs : Tendsto (fun n : ℕ => (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)) atTop (𝓝[≠] 0) := by
-      refine tendsto_nhdsWithin_iff.2 ⟨?_, Eventually.of_forall fun n => ?_⟩
-      · have := (Complex.continuous_ofReal.tendsto 0).comp
-          (tendsto_one_div_add_atTop_nhds_zero_nat (𝕜 := ℝ))
-        rwa [Complex.ofReal_zero] at this
-      · have : (0 : ℝ) < 1 / ((n : ℝ) + 1) := by positivity
-        exact Complex.ofReal_ne_zero.2 this.ne'
     refine aestronglyMeasurable_of_tendsto_ae atTop
       (f := fun (n : ℕ) x => (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)⁻¹ •
         (F (z₀ + (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)) x - F z₀ x))
       (fun n => (((hm (z₀ + (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ))).sub (hm z₀)).const_smul
         (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)⁻¹).congr (Eventually.of_forall fun _ => rfl)) ?_
     refine hS.mono fun x hx => ?_
-    exact ((hd x hx z₀).hasDerivAt.tendsto_slope_zero).comp hs
+    exact ((hd x hx z₀).hasDerivAt.tendsto_slope_zero).comp tendsto_one_div_punctured
   have hball : ∀ z ∈ Metric.ball z₀ 1, ∀ y ∈ Metric.closedBall z 1, ‖y‖ ≤ ‖z₀‖ + 2 := by
     intro z hz y hy
     have h1 : ‖z - z₀‖ < 1 := by simpa [dist_eq_norm] using hz

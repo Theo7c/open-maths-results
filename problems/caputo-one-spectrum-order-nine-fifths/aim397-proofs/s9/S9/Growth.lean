@@ -67,7 +67,7 @@ theorem char_growth {p : ℝ → ℝ} (hp : ContinuousOn p (Icc 0 1)) {D : ℂ �
   have hM0 : 0 < M := lt_of_lt_of_le one_pos (le_max_right _ _)
   refine ⟨2 * Real.exp (2 * M), by positivity, fun lam σ hσ hl => ?_⟩
   obtain ⟨u, hu, hu1⟩ := hD lam
-  obtain ⟨huc, hsol⟩ := (lemma_1_1_equiv one_lt_alpha lam (potential_of_cont hp) u).1 hu
+  obtain ⟨huc, hsol⟩ := (lemma_1_1_equiv one_lt_alpha lam (Foundations.isPotential_of_continuousOn hp) u).1 hu
   obtain ⟨x, hx, hmax⟩ := isCompact_Icc.exists_isMaxOn (s := Icc (0 : ℝ) 1) ⟨0, by simp⟩
     (f := fun y => Real.exp (-((σ + 2 * M) * y)) * ‖u y‖)
     ((by fun_prop : Continuous fun y : ℝ => Real.exp (-((σ + 2 * M) * y))).continuousOn.mul huc.norm)

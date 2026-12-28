@@ -54,19 +54,10 @@ lemma dil_pow_integrable {κ : ℝ → ℝ} (h : IntegrableOn κ (Ioi 0)) (j : �
   rw [div_pow, pow_succ]
   field_simp
 
-lemma dil_mem {v r : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) (hr : 0 < r) : v / (1 + r) ∈ Icc (0 : ℝ) 1 :=
-  ⟨div_nonneg hv.1 (by linarith), (div_le_one (by linarith)).2 (by linarith [hv.2])⟩
-
-lemma TB_congr {f g : ℝ → ℝ} (h : EqOn f g (Icc 0 1)) {v : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) :
-    TB f v = TB g v := by
-  refine setIntegral_congr_fun measurableSet_Ioi fun r (hr : 0 < r) => ?_
-  beta_reduce
-  rw [h (dil_mem hv hr)]
-
 lemma TA_J_congr {f g : ℝ → ℝ} (h : EqOn f g (Icc 0 1)) {v : ℝ} (hv : v ∈ Icc (0 : ℝ) 1) :
     TA (J f) v = TA (J g) v := by
   refine setIntegral_congr_fun measurableSet_Ioi fun r (hr : 0 < r) => ?_
-  have := dil_mem hv hr
+  have := quot_mem hv hr
   simp only [J]
   rw [h ⟨by linarith [this.2], by linarith [this.1]⟩]
 

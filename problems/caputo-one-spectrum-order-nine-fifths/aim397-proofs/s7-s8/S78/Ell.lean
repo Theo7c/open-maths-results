@@ -352,7 +352,7 @@ theorem TB_lam (h1 : Sec1Kernels) (h3 : Sec3) (hδ : Admissible δ)
   rw [← e2, ← e3, TB, ← integral_const_mul]
   refine setIntegral_congr_fun measurableSet_Ioi fun r (hr : 0 < r) => ?_
   have h2 : v / (1 + r) ∈ Ioc (0 : ℝ) 1 :=
-    ⟨div_pos hv.1 (by linarith), (dil_mem ⟨hv.1.le, hv.2⟩ hr).2⟩
+    ⟨div_pos hv.1 (by linarith), (quot_mem ⟨hv.1.le, hv.2⟩ hr).2⟩
   rw [toFun_ell hδ.2.1 hm hs h2, Complex.re_mul_ofReal, ← mul_assoc,
     Real.log_div hv.1.ne' (by linarith)]
   congr 6

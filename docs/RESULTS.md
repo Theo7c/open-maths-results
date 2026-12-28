@@ -120,7 +120,7 @@ With the asymptotic note above, both the supremum over s >= 2 of the failure pro
 
 **Claim (new, 27 December 2026).** At order 9/5 there is a continuous real potential, not identically zero, with the same complex Dirichlet spectrum as the zero potential, multiplicities included. So one spectrum does not determine the potential for every order between 1 and 2. This is AIM problem 397.
 
-**Verification.** All 19 statements are [checked in Lean](../problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) with the three standard axioms. Reviewed only by AI. Two later AI reviews of the full package found no fault in the proof; both sampled or skipped some files.
+**Verification.** All 19 statements are [checked in Lean](../problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) with the three standard axioms. The Lean proof here is a tidied second version of 28 December 2026; AIM's Comparator accepted it on our own machine. Reviewed only by AI. Two AI reviews of the full package sent to AIM, which has the [first version](https://github.com/Theo7c/open-maths-results/tree/aim397-v1-20261227/problems/caputo-one-spectrum-order-nine-fifths), found no fault in the proof; both sampled or skipped some files.
 
 **Status and limits.** "Solution claimed", submitted to AIM as [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322), which holds the written proof, the review reports and the check logs. AIM has not accepted or checked it. It is an existence proof: no formula for the potential, and no failure of uniqueness at any other order. Novelty is not established. See the [folder page](../problems/caputo-one-spectrum-order-nine-fifths/README.md).
 

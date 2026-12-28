@@ -1,0 +1,68 @@
+# Lake project for building with the pinned Mathlib (see README.md, "Reproduce").
+# `lake build` compiles every module and ends with Match, which compares the 19 statements.
+name = "aim397"
+defaultTargets = ["Final"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Boundary"
+srcDir = "aim397-boundary"
+roots = ["AIM397.Definitions", "AIM397.Challenge"]
+
+[[lean_lib]]
+name = "Foundations"
+srcDir = "aim397-proofs/foundations"
+roots = ["AIM397.Foundations"]
+
+[[lean_lib]]
+name = "Isospectral"
+srcDir = "aim397-proofs/isospectral"
+roots = ["AIM397.Isospectral"]
+
+[[lean_lib]]
+name = "NonrealZero"
+srcDir = "aim397-proofs/nonreal-zero"
+roots = ["NonrealZero"]
+
+[[lean_lib]]
+name = "Kernels"
+srcDir = "aim397-proofs/kernels"
+roots = ["Kernels"]
+
+[[lean_lib]]
+name = "Assembly"
+srcDir = "aim397-proofs/assembly"
+roots = ["AIM397.Interface", "AIM397.Assembly", "AIM397.Sanity"]
+
+[[lean_lib]]
+name = "BridgeS4"
+srcDir = "aim397-proofs/bridge-s4"
+roots = ["BridgeS4"]
+
+[[lean_lib]]
+name = "S56"
+srcDir = "aim397-proofs/s5-s6"
+roots = ["S56"]
+
+[[lean_lib]]
+name = "S78"
+srcDir = "aim397-proofs/s7-s8"
+roots = ["S78"]
+
+[[lean_lib]]
+name = "S9"
+srcDir = "aim397-proofs/s9"
+roots = ["S9"]
+
+[[lean_lib]]
+name = "Final"
+srcDir = "aim397-proofs/final"
+roots = ["Final", "Match"]
+
+[[lean_lib]]
+name = "Solution"

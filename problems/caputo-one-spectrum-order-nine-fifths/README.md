@@ -1,8 +1,10 @@
 # AIM 397: a claimed counterexample to uniqueness from one Dirichlet spectrum
 
-**PRELIMINARY release.** This version was prepared to accompany a "Solution claimed" report to AIM. AIM has not accepted or checked it.
+**PRELIMINARY release, second version (28 December 2026).** The same claim and the same 19 statements as the first version, with a shorter Lean proof. AIM has not accepted or checked either version.
 
-**Submitted to AIM on 27 December 2026:** [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322). The pull request has the fuller package: the written proof, the AI review reports and the check logs.
+**First version:** kept unchanged at [tag aim397-v1-20261227](https://github.com/Theo7c/open-maths-results/tree/aim397-v1-20261227/problems/caputo-one-spectrum-order-nine-fifths). It is the version reported to AIM.
+
+**Submitted to AIM on 27 December 2026:** [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322). The pull request has the fuller package for the first version: the written proof, the AI review reports and the check logs. It has not been updated to this version.
 
 **Status: Solution claimed. Not peer reviewed, not "Lean verified" in AIM's sense, and novelty is not guaranteed.**
 
@@ -39,14 +41,33 @@ Here α = 9/5. The idea is to find, near the zero potential, a whole set of pote
 7. **Back to Δ.** A growth argument (Phragmén–Lindelöf and Liouville) shows that small solutions of Φ(p) = 0 really satisfy Δ_p = Δ_0 (`s9`).
 8. **Conclusion.** The implicit function theorem gives a nonzero such p (`assembly`, `final`).
 
-## About the file comments
-The Lean files are unchanged from what was checked. Their comments cite a hand proof, a specification and README files that are not in this folder, and some still say a step is open or unproved. They describe the state when written.
+## About this version
+The proofs were tidied after the first version: repeated lemmas are shared, and the two contour estimates use one argument. `Definitions.lean` and `Challenge.lean` are byte-for-byte the same, no definition elsewhere changed, and the 19 statements are the same. Checks and reviews listed in VERIFICATION.md under "Earlier version" were made on the first version, not on this one.
+
+Comments in the Lean files cite "the paper", a hand proof that is not in this folder.
+
+## Layout
+| Folder | Lean modules | Content |
+|---|---|---|
+| `aim397-boundary` | `AIM397.Definitions`, `AIM397.Challenge` | the fixed definitions and the 19 statements |
+| `aim397-proofs/foundations`, `isospectral` | `AIM397.Foundations`, `AIM397.Isospectral` | the equation, for every order; Theorems A to D |
+| `aim397-proofs/nonreal-zero` | `NonrealZero.*` | the nonreal zero; also general facts on symbols (`Symbol`) and the contour (`Sides`) |
+| `aim397-proofs/kernels` | `Kernels.*` | kernels, `N_A`, `N_B`, series |
+| `aim397-proofs/assembly` | `AIM397.Interface`, `AIM397.Assembly`, `AIM397.Sanity` | statements of the sections, the space X, the implicit function step |
+| `aim397-proofs/bridge-s4`, `s5-s6`, `s7-s8`, `s9` | `BridgeS4.*`, `S56.*`, `S78.*`, `S9.*` | proofs of the sections |
+| `aim397-proofs/final` | `Final`, `Match` | the conclusion, and the comparison with `Challenge` |
+| this folder | `Solution` | the 19 statements under the names used in `Challenge`, for AIM's Comparator (`comparator.json`) |
 
 ## Reproduce
-Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6), Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 and the other packages in `deps.pins`, from the official prebuilt cache. Make a project requiring that Mathlib revision, run `lake update` and `lake exe cache get`, then in this folder:
+Lean 4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6), Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 and the other packages in `deps.pins`; `lakefile.toml` and `lake-manifest.json` pin the same revisions. With [elan](https://github.com/leanprover/elan) installed, in this folder:
 
-    PK=/path/to/that/project/.lake/packages OUT=/new/empty/folder sh build.sh
+    lake exe cache get
+    PK=.lake/packages OUT=/new/empty/folder sh build.sh
 
-Success ends with nineteen "same statement, axioms [propext, Classical.choice, Quot.sound]" lines and `== done`. `SHA256SUMS` fixes the sources.
+The first line fetches the packages and Mathlib's official prebuilt files. `build.sh` checks the sources against `SHA256SUMS` and the packages against `deps.pins`, then compiles one module at a time. Success ends with nineteen "same statement, axioms [propext, Classical.choice, Quot.sound]" lines and `== done`.
+
+`lake build` compiles the same modules, several at once, and prints the same nineteen lines. It does not check `SHA256SUMS`.
+
+To repeat the Comparator check, use [AIM's instructions](https://github.com/MColbrook/AIM/blob/29860350ae22fb3bd104cc0ba0c1051a9219b537/tools/lean/HARNESS.md) on a clone of this repository, with this folder as the project. It needs Linux with user namespaces and took 14 minutes on 4 cores with 16 GB of memory.
 
 See VERIFICATION.md for what was run and its limits, and RELATED-WORK.md for the literature.

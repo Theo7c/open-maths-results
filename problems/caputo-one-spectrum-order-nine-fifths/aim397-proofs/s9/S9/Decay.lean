@@ -295,14 +295,7 @@ lemma continued {t : ℝ} (ht : 0 < t) {τ : ℂ} (hτ : τ ∈ strip) :
     simp only [strip, mem_ofPred_eq, Complex.zero_im, abs_zero, hw]; positivity
   refine (h1.analyticOnNhd strip_open).eqOn_of_preconnected_of_frequently_eq
     (h2.analyticOnNhd strip_open) strip_preconnected h0 ?_ hτ
-  have hs : Tendsto (fun n : ℕ => (((1 : ℝ) / ((n : ℝ) + 1) : ℝ) : ℂ)) atTop (𝓝[≠] 0) := by
-    refine tendsto_nhdsWithin_iff.2 ⟨?_, Eventually.of_forall fun n => ?_⟩
-    · have := (Complex.continuous_ofReal.tendsto 0).comp
-        (tendsto_one_div_add_atTop_nhds_zero_nat (𝕜 := ℝ))
-      rwa [Complex.ofReal_zero] at this
-    · have : (0 : ℝ) < 1 / ((n : ℝ) + 1) := by positivity
-      exact Complex.ofReal_ne_zero.2 this.ne'
-  refine hs.frequently (Frequently.of_forall fun n => ?_)
+  refine tendsto_one_div_punctured.frequently (Frequently.of_forall fun n => ?_)
   generalize (1 : ℝ) / ((n : ℝ) + 1) = s
   have hx : 0 < t * Real.exp s := by positivity
   have h := (lemma_1_2 hx.le).1

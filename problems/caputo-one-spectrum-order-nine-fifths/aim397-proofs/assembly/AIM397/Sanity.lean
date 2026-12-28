@@ -1,4 +1,5 @@
 import AIM397.Interface
+import NonrealZero.Kernel
 
 /-!
 # AIM 397: checks on the definitions of the interface
@@ -49,13 +50,7 @@ lemma measurable_cutKer {n : ℕ} (i : Fin (n + 1)) : Measurable (cutKer i) := b
   exacts [measurable_b, measurable_a]
 
 lemma cutKer_nonneg {n : ℕ} (i : Fin (n + 1)) {r : ℝ} (hr : 0 < r) : 0 ≤ cutKer i r := by
-  have hd : 0 ≤ d r := by
-    have hG : NonrealZero.G ≤ 2 := by
-      unfold NonrealZero.G; linarith [Real.cos_le_one (Real.pi / 5)]
-    have h0 : 0 < r ^ alpha := Real.rpow_pos_of_pos hr _
-    have h2 : r ^ (2 * alpha) = (r ^ alpha) ^ 2 := by
-      rw [mul_comm, Real.rpow_mul hr.le]; norm_num
-    unfold d; rw [h2]; nlinarith [sq_nonneg (r ^ alpha - 1)]
+  have hd : 0 ≤ d r := (NonrealZero.d_pos hr.le).le
   unfold cutKer; split_ifs
   · exact div_nonneg (Real.rpow_nonneg hr.le _) hd
   · exact div_nonneg (Real.rpow_nonneg hr.le _) hd
