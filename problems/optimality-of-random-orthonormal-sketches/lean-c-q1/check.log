@@ -1,0 +1,31 @@
+result SKETCHC commit c8f68d4ac8422f70587ae27a20f5a787177635b6
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+877e69b275815c6894f2ff3867ce6ae214eeba0e450238dd8a118d3d4771652a  ./SKETCHC/Expect.lean
+401bd143898bc6f2060d40f25916880d1139ba4076e96959cad359f6ebf321e5  ./SKETCHC/Main.lean
+c590173df0f17e722fa7fdcf478859583ed5699ce3957093aea589bd0d119faa  ./SKETCHC/Meas.lean
+33ad9a54ee92eecdfe7812c3d02f3885860e9031a4f528efe6459a0f36d8dccd  ./SKETCHC/Nuc.lean
+746c726193bbe2d1db4cb9e9fa62f486a58a3de71d42408ee76b2beb1fd4429a  ./SKETCHC/Scalar.lean
+7637d49d90378ef5f5452eb2fbb14fd7c699965c42df17b0e07aa0a5b829acf1  ./SKETCHC/Tail.lean
+b6e76e585e9d5ad50c1ef8cc65c6db45dc94ff7b29e434c63c7752df4e22862b  ./SKETCHC/Err.lean
+957ece56eca7eca6997b2b5bfd781ab1b68ef79f228d7ad2a346f4dbed4b9d16  ./SKETCHC/Nys.lean
+fb7bf8938ea5607b59de34f685a2da0ff8e234a0fa0832e3b12f97b57b1f06c6  ./SKETCHC/Gauss1.lean
+03a6712df8d7e36b8725c6ed232ade2f7f8bcf30e3659fefe72e748f4f839c87  ./SKETCHC/Gauss2.lean
+1c9233178d4e8519da814f6f14b8ad1744d47b1ab1e66492cd312f48bc9adffc  ./SKETCHC/Defs.lean
+38786ddaed8a2d75cafff9af3dfdff29d1ace31f4d36fd670241cbf50c77f922  ./SKETCHC.lean
+ℹ [8934/8936] Built SKETCHC.Main (6.7s)
+info: SKETCHC/Main.lean:129:0: 'SKETCHC.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8936 jobs).
+lake build exit 0
+kernel replay SKETCHC.Defs exit 0
+kernel replay SKETCHC.Err exit 0
+kernel replay SKETCHC.Expect exit 0
+kernel replay SKETCHC.Gauss1 exit 0
+kernel replay SKETCHC.Gauss2 exit 0
+kernel replay SKETCHC.Main exit 0
+kernel replay SKETCHC.Meas exit 0
+kernel replay SKETCHC.Nuc exit 0
+kernel replay SKETCHC.Nys exit 0
+kernel replay SKETCHC.Scalar exit 0
+kernel replay SKETCHC.Tail exit 0
+overall exit 0

@@ -2,7 +2,7 @@
 
 Source: arXiv:2605.19096v2 (TeX read directly).
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for parts (a) and (b) and one complex counterexample to (c) with q = 0 ([details](lean/README.md)); the rest is not. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for parts (a) and (b) and one complex counterexample to (c) with q = 0 ([details](lean/README.md)), and for one with q = 1 by a different argument ([details](lean-c-q1/README.md)); the rest is not. Not peer reviewed. Novelty and priority are not established.
 
 **Notation.** K = R or C, α = 1 or 0. Haar = invariant law on the orthogonal/unitary group. Π_X = projection onto range X. ‖·‖ is Frobenius or Euclidean, ‖·‖_* nuclear. H/Ω = H − HΩ(Ω*HΩ)⁺Ω*H. "tail" = tail_q = the squared Frobenius error (for A) or trace error (for H) of the best rank-q approximation. ALG is assumed measurable, so that the expectations are defined (they may be infinite); it may also use independent randomness.
 

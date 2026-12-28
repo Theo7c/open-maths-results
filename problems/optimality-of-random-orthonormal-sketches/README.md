@@ -1,6 +1,6 @@
 # Optimality of sketch-and-solve and randomised low-rank approximation
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Parts (a) and (b), and one counterexample to (c) with q = 0 over the complex numbers, are [Lean-verified](lean/README.md); the rest is not. Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. [Parts (a) and (b)](lean/README.md) are Lean-verified, and so are two counterexamples to (c) over the complex numbers, one [with q = 0](lean/README.md) and one [with q = 1](lean-c-q1/README.md); the rest is not. Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -18,6 +18,7 @@ It would be wrong to say "Conjecture 7.1 is false": two of its three parts are t
 
 - [proof.md](proof.md): all four parts
 - [lean/](lean/README.md): Lean proof of parts (a) and (b) and of one counterexample to (c) with q = 0, with what it does not cover
+- [lean-c-q1/](lean-c-q1/README.md): Lean proof of a counterexample to (c) with q = 1, with what it does not cover
 - `checks/`: numerical illustrations with fixed seeds (`python check.py`).
 
 ## Background and credit

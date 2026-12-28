@@ -324,7 +324,7 @@ No human verification or novelty claim. The theorem is also [proved in Lean](pro
 
 ## Work in progress: optimality of random orthonormal sketches, 28 December 2026
 
-[Proof](problems/optimality-of-random-orthonormal-sketches/PROVENANCE.md) and [partial Lean proof](problems/optimality-of-random-orthonormal-sketches/lean/README.md) by Claude; reviewed by GPT 6.2 Sol and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
+[Proof](problems/optimality-of-random-orthonormal-sketches/PROVENANCE.md) and partial Lean proofs ([parts (a), (b) and a case of (c)](problems/optimality-of-random-orthonormal-sketches/lean/README.md); [a second case of (c)](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md)) by Claude; reviewed by GPT 6.2 Sol and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
 
 ## Work in progress: two conjectures of Pinkus on interpolation by matrices, 28 December 2026
 
