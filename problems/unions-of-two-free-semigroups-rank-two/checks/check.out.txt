@@ -1,0 +1,5 @@
+congruence and pieces ok: 115600 pairs
+1 joined by relations of length <= n+1: False | <= n+2: True
+2 joined by relations of length <= n+1: False | <= n+2: True
+3 joined by relations of length <= n+1: False | <= n+2: True
+4 joined by relations of length <= n+1: False | <= n+2: True

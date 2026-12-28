@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 14
-- [Smaller questions](#smaller-questions): 9
+- [Smaller questions](#smaller-questions): 10
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -167,6 +167,7 @@ Recent side questions, short extensions or related results.
 | **[A minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md)** <br>*work in progress* | The set {0, 2, 4, ...} ∪ {−1, −5, −9, ...} has a minimal additive complement and is one itself, but it is in no co-minimal pair. | **Claimed (yes)**, for the third question in Section 6 of Burcroff and Luntzlara, [arXiv:2006.12481v2](https://arxiv.org/abs/2006.12481v2). The journal version (2023) was not read | [![Lean](assets/status-lean.svg)](problems/minimal-complement-no-co-minimal-pair/lean/README.md) |
 | **[Power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md)** <br>*work in progress* | For Lim–Pálfia power means of negative order, P<sub>t</sub>(A<sup>p</sup>)<sup>1/p</sup> grows, in the weak log-majorization order, as p > 0 decreases. | **Claimed**, for the inequality left open in Remark 3.11 of [arXiv:2307.15315v1](https://arxiv.org/abs/2307.15315v1). S. Kim announced the resulting convergence, without a proof, in 2023. The Lean proof and the written proof are different arguments | [![Lean](assets/status-lean.svg)](problems/power-mean-weak-log-majorization/lean/README.md) |
 | **[Nonelementary inclusive variety of bands](problems/nonelementary-inclusive-variety-of-bands/README.md)** <br>*work in progress* | A class of idempotent semigroups, defined by one inclusion with an infinite right-hand side, cannot be described by first-order sentences. | **Claimed**, for Problem 6.7 of *Lyapin's Notebook*, [arXiv:2604.04763v1](https://arxiv.org/abs/2604.04763v1) | [![Lean](assets/status-lean.svg)](problems/nonelementary-inclusive-variety-of-bands/lean/README.md) |
+| **[Unions of two free semigroups of rank 2](problems/unions-of-two-free-semigroups-rank-two/README.md)** <br>*work in progress* | A disjoint union of two copies of the free semigroup of rank 2 need not be finitely presented, but it is always residually finite. | **Claimed**, for both parts of Question 5.2 of Abu-Ghazalh and Ruškuc, [arXiv:1205.6169v2](https://arxiv.org/abs/1205.6169v2). Two related papers (2001 and 2020) were not read in full | [![Lean](assets/status-lean.svg)](problems/unions-of-two-free-semigroups-rank-two/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -195,6 +196,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [unions of two free semigroups of rank 2](problems/unions-of-two-free-semigroups-rank-two/README.md), claimed answers to both parts of a question of Abu-Ghazalh and Ruškuc, with a [Lean proof](problems/unions-of-two-free-semigroups-rank-two/lean/README.md). Two related papers were not read in full. No human has checked the note, or that the formal statements match the question.
 - **28 December 2026.** The note on [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md) now has a [Lean proof](problems/minimal-complement-no-co-minimal-pair/lean/README.md). No human has checked that the formal statement matches the question, and the journal version of the question was not read.
 - **28 December 2026.** The note on [Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md) now has a [Lean proof](problems/flag-matroid-rank-sums-rado/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
 - **28 December 2026.** New note posted as **work in progress**: [atomic algebras of exponential Puiseux monoids](problems/puiseux-monoid-algebras-atomic/README.md), a claimed answer (yes) to a question of Benelmekki, Boulayat and Tamoussit and a claimed proof of a conjecture of Gotti, with a [Lean proof](problems/puiseux-monoid-algebras-atomic/lean/README.md). No human has checked it or that the formal statements match the published ones.

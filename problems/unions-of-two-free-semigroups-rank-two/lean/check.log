@@ -1,0 +1,26 @@
+result UNION2F commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+0744f688cccecd78bff9fc9e27e673f80132f5ebf486f3f7dd374ba5e01ffede  ./UNION2F.lean
+c438a7f29e3bae9c0424c0d0c1e598e6b32157a233d2cd821afaa24881f0eb3e  ./UNION2F/Example.lean
+0630ef5010caaab6bdc27476d47bfa16392b6a2f35c02cac52ddf0ea93f356d7  ./UNION2F/Main.lean
+3361b5fd03469b1519749e48bbf49ad82dfcdaa64ec8fd31bc5d8f030f5294f7  ./UNION2F/LemmaA.lean
+8f1fb3a51be93efb79d9aebc7a9da8e5d46c45095d01e6492689c3ffdc937b33  ./UNION2F/Divisors.lean
+6018f19c8b68c3056dccfe2ad99b573861e5a79f9f1616f409a69e53f0569f80  ./UNION2F/Basic.lean
+a2ae58a3acef289593d6f5a7a24005cbec81ecd5d611927bddb648c261f8ff60  ./UNION2F/Defs.lean
+ℹ [8929/8931] Built UNION2F.Main (5.6s)
+info: UNION2F/Main.lean:40:0: 'UNION2F.partA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UNION2F/Main.lean:41:0: 'UNION2F.partB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UNION2F/Main.lean:42:0: 'UNION2F.residuallyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UNION2F/Main.lean:43:0: 'UNION2F.example_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UNION2F/Main.lean:44:0: 'UNION2F.Ex.ρ_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UNION2F/Main.lean:45:0: 'UNION2F.FinitelyPresented.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8931 jobs).
+lake build exit 0
+kernel replay UNION2F.Basic exit 0
+kernel replay UNION2F.Defs exit 0
+kernel replay UNION2F.Divisors exit 0
+kernel replay UNION2F.Example exit 0
+kernel replay UNION2F.LemmaA exit 0
+kernel replay UNION2F.Main exit 0
+overall exit 0
