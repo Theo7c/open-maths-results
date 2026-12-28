@@ -1,0 +1,18 @@
+audit.py:29: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  T=mp.det(TT); mine=mp.mpf(r)**4*o[4].d.lo[0]/o[1].d.lo[0]; worst=max(worst,float(abs(mine/T-1)))
+A W^2 formula residual zero: True
+A YWY=-W: True
+A det(q-W) identity residual: 0
+B I violations 0 of 120
+B IIA violations 0 of 120
+B IIB violations 0 of 120
+B IICa violations 0 of 120
+B IICn violations 0 of 120
+C P2 Schur det vs 50-digit det T, worst rel err 7.464642396146129e-13
+C P3 Schur det vs 50-digit det T, worst rel err 1.373587377505839e-12
+D perturbed s*0.9:
+IIB low [(0, 0.3), (0, 0.3), (0, 0.5)] proved 136 evals 27937 LEFT 27666 min bound 0.000445 t=3s first open [(0.0, 0.009375), (0.0, 0.0046875), (0.0, 0.00390625)]
+I low [(0, 0.785), (0, 1), (1.2, 1.5)] proved 3260 evals 19875 LEFT 13356 min bound 9.09e-05 t=3s first open [(0.0, 0.012265625), (0.5, 0.53125), (1.425, 1.4343750000000002)]
+E IIB-patch containment (both <=0.3): [[0.298, 0.294], [0.298, 0.2709], [0.298, 0.2493], [0.298, 0.224]]
+E Schur rectangles radius <=0.3: P2 0.25503177966149565 P3 0.292914797500233
+t=15

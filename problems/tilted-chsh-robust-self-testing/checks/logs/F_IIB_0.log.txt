@@ -1,0 +1,2 @@
+IIB low 3 start boxes proved 60 evals 117 LEFT 0 min bound 0.163 t=1s
+RESULT F IIB gamma/third in [0.0, 0.5] LEFT 0

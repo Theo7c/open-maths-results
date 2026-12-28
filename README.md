@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-four open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on twenty-three open problems, written by AI and coor
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 12
+- [Further results of substance](#further-results-of-substance): 13
 - [Smaller questions](#smaller-questions): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -88,6 +88,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **The question.** Yaroslav Bulatov asked about an inequality for products of random projections ([MathOverflow, 2025](https://mathoverflow.net/questions/485413)); does its failure probability vanish in high dimensions?
 - **What is shown.** Yes, and the probability falls like 0.10429…/d.
 - **Limits.** Others have also proved the limit itself; the sharp rate is the further step here.
+
+### [Tilted CHSH robust self-testing](problems/tilted-chsh-robust-self-testing/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/tilted-chsh-robust-self-testing/PROVENANCE.md) · *work in progress*
+
+- **The question.** In a Bell test, a score close to the quantum maximum should mean that the shared quantum state is close to the ideal one. Coopmans, Kaniewski and Schaffner conjectured an explicit linear bound for the tilted CHSH test ([arXiv:1902.00870v4](https://arxiv.org/abs/1902.00870v4), Conjecture 1).
+- **What is shown.** The conjectured bound, for every tilt α in [0, 2).
+- **Limits.** Computer-assisted, using interval arithmetic, and not in Lean. It relies on the supplied programs. The rerun on a second computer used the same programs.
 
 ### [Directional hulls for planes through a line](problems/directional-hulls-planes-through-a-line/README.md)
 
@@ -178,6 +186,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed, computer-assisted proof of [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) of Coopmans, Kaniewski and Schaffner. The calculation was rerun in full on a second computer with the same programs. No human has checked it, and there is no Lean proof.
 - **28 December 2026.** The note on [bipartite graphs of diameter at most 4 in triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md) now has a [Lean proof](problems/bipartite-diameter-four-triangle-free/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
 - **28 December 2026.** One more note posted as **work in progress**: [power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md), a claimed proof of an inequality left open in a 2023 paper. S. Kim, an author of that paper, had announced the resulting convergence without a proof. The inequality is also [proved in Lean](problems/power-mean-weak-log-majorization/lean/README.md), by a different argument from the written one. No human has checked either.
 - **28 December 2026.** One more note posted as **work in progress**: [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md), an explicit set of integers claimed to answer a question of Burcroff and Luntzlara. The journal version of their paper was not read. No human has checked the note, and there is no Lean proof.

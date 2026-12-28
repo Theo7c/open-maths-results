@@ -1,0 +1,2 @@
+P3 r0 0.3 gamma (1.2, 1.5707963267948968) proved 3854 LEFT 0 min lower bounds H11,detH,E11,E22,detE 2.33 5.39 0.731 0.837 0.00185 t=1
+P2 r0 0.3 gamma (1.2, 1.5707963267948968) proved 6947 LEFT 0 min lower bounds H11,detH,E11,E22,detE 2.33 5.4 0.23 0.793 0.000803 t=2

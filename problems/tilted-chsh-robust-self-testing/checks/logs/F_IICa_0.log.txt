@@ -1,0 +1,2 @@
+IICa low 3 start boxes proved 4188 evals 8373 LEFT 0 min bound 7.38e-06 t=2s
+RESULT F IICa gamma/third in [0.0, 0.7] LEFT 0

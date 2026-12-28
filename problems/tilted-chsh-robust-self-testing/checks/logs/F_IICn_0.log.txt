@@ -1,0 +1,2 @@
+IICn low 1 start boxes proved 6 evals 11 LEFT 0 min bound 3.24 t=0s
+RESULT F IICn gamma/third in [0.0, 0.7] LEFT 0

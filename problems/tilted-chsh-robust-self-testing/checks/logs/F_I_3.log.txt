@@ -1,0 +1,2 @@
+I low 14 start boxes proved 48861 evals 97708 LEFT 0 min bound 4.61e-08 t=15s
+RESULT F I gamma/third in [1.45, 1.52] LEFT 0

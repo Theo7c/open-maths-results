@@ -1,0 +1,2 @@
+IIA low 31 start boxes proved 7668 evals 15305 LEFT 0 min bound 5.48e-05 t=3s
+RESULT F IIA gamma/third in [1.2, 1.35] LEFT 0
