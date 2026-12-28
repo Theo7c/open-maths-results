@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on twenty-seven open problems, written by AI and coor
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 14
+- [Further results of substance](#further-results-of-substance): 15
 - [Smaller questions](#smaller-questions): 10
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -129,6 +129,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** Exactly when H is a disjoint union of paths, each on at most 8 vertices.<sup>7</sup>
 - **Limits.** Lean checks only the counterexamples. The longer positive half is a paper proof, and the constants are not computed.
 
+### [Forbidden backedge graphs](problems/backedge-graphs-minimal-tournaments/README.md)
+
+[![Part Lean](assets/status-part.svg)](problems/backedge-graphs-minimal-tournaments/lean/README.md) <sup>8</sup> · *work in progress*
+
+- **The question.** Order the players of a tournament and draw an edge for each game won by the later player. Fix a pattern B on at least three ordered points. Are there infinitely many smallest tournaments that show B in every order? [A 2026 paper](https://arxiv.org/abs/2611.36340v1) conjectured so (Conjecture 6.1).
+- **What is shown.** Yes, for every B.<sup>8</sup>
+- **Limits.** Complete and empty B rest on a theorem cited from another paper. The authors' second conjecture, for unordered graphs, stays open.
+
 ### [Counting bipartite graphs inside triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/bipartite-diameter-four-triangle-free/lean/README.md) · *work in progress*
@@ -186,7 +194,8 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
 <sup>6</sup> Lean checks the bound with the spread of the whole matrix A, as the Left to Solve version states it. Knyazev and Argentati state it with the sharper spread of A compressed to X + Y. The step from one to the other is a [written argument](problems/g-knyazev-argentati-sine/one-sign-change.md), not checked in Lean.<br>
-<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.
+<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.<br>
+<sup>8</sup> Lean checks every B that is neither complete nor empty. Those two cases rest on a theorem cited from another paper.
 
 **What the labels mean**
 
@@ -196,6 +205,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed proof of a conjecture of Rundström, Spirkl, Vitorino and Xing on [forbidden backedge graphs in tournaments](problems/backedge-graphs-minimal-tournaments/README.md), with a [Lean proof](problems/backedge-graphs-minimal-tournaments/lean/README.md) of every case except complete and empty B, which rest on a cited theorem. No human has checked it or that the formal statement matches the published one.
 - **28 December 2026.** One more note posted as **work in progress**: [unions of two free semigroups of rank 2](problems/unions-of-two-free-semigroups-rank-two/README.md), claimed answers to both parts of a question of Abu-Ghazalh and Ruškuc, with a [Lean proof](problems/unions-of-two-free-semigroups-rank-two/lean/README.md). Two related papers were not read in full. No human has checked the note, or that the formal statements match the question.
 - **28 December 2026.** The note on [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md) now has a [Lean proof](problems/minimal-complement-no-co-minimal-pair/lean/README.md). No human has checked that the formal statement matches the question, and the journal version of the question was not read.
 - **28 December 2026.** The note on [Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md) now has a [Lean proof](problems/flag-matroid-rank-sums-rado/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
