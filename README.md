@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-four open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 15
+- [Smaller questions](#smaller-questions): 16
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -181,6 +181,7 @@ Recent side questions, short extensions or related results.
 | **[Varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md)** <br>*work in progress* | Some class of anticommutative algebras has a nilpotent free algebra on n generators, for a given n ≥ 2, yet contains finitely generated algebras that are not nilpotent. | **Claimed**, for Question 4.3 of [arXiv:2209.02770v2](https://arxiv.org/abs/2209.02770v2). Question 4.2 of the same paper stays open | [![Lean](assets/status-lean.svg)](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) |
 | **[Unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md)** <br>*work in progress* | Unique factorisation for products of up to N irreducibles, for any chosen N ≥ 2, does not force unique factorisation in general, even when every element factors. | **Claimed**, for the closing problem of [arXiv:2507.05188v2](https://arxiv.org/abs/2507.05188v2) and Question 5.1 of [arXiv:2610.40688v1](https://arxiv.org/abs/2610.40688v1). The example depends on N | [![Lean](assets/status-lean.svg)](problems/quasi-n-factorial-not-ufd/lean/README.md) |
 | **[Strong inner inverses](problems/strong-inner-inverses-bergman-q11-q12/README.md)** <br>*work in progress* | Bergman listed relations between a ring element and a partial inverse of it, and asked which can hold without the others. The claimed answer is any subset. A second example is given for another of his questions, which [another project](https://github.com/vtejdn/yin-math-research/blob/5372d5b160102561c2f3ee8da614cf7314ed1367/mathematics/claims/Yin_C_A2110_v1.md) answered first. | **Claimed**, for Question 12 of [arXiv:1611.00972v2](https://arxiv.org/abs/1611.00972v2). Question 11 was answered earlier elsewhere, with a stronger example | [![Lean](assets/status-lean.svg)](problems/strong-inner-inverses-bergman-q11-q12/lean/README.md) |
+| **[Doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md)** <br>*work in progress* | For every a ≥ 3 some graph is (a,1)-DP-colourable but not (2a,2)-DP-colourable. For a = 3 it has 121 vertices. | **Claimed (no)**, for Question 4 of Dominik, Kaul and Mudrock, [arXiv:1910.03416v4](https://arxiv.org/abs/1910.03416v4). For a ≥ 11568 the answer already follows from a November 2026 method of Hu and Li | [![Lean](assets/status-lean.svg)](problems/dp-colouring-multiplication-counterexample/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -210,6 +211,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md), a claimed answer (no) to a question of Dominik, Kaul and Mudrock, with a [Lean proof](problems/dp-colouring-multiplication-counterexample/lean/README.md). For large a the answer already follows from a method of Hu and Li. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** The note on [character degrees of unitriangular groups](problems/minimal-degrees-unitriangular-supercharacters/README.md) now has a [Lean proof](problems/minimal-degrees-unitriangular-supercharacters/lean/README.md) of Conjecture 2.16. No human has checked that the formal statement matches the conjecture.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a question of Bergman on [strong inner inverses](problems/strong-inner-inverses-bergman-q11-q12/README.md) (his Question 12), with a [Lean proof](problems/strong-inner-inverses-bergman-q11-q12/lean/README.md). It also gives another example for his Question 11, which [another project](https://github.com/vtejdn/yin-math-research/blob/5372d5b160102561c2f3ee8da614cf7314ed1367/mathematics/claims/Yin_C_A2110_v1.md) had already answered with a stronger one. No human has checked it or that the formal statements match the published ones.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to a problem of Chapman and Coykendall and to a related question on [unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md), with a [Lean proof](problems/quasi-n-factorial-not-ufd/lean/README.md). No human has checked it or that the formal statement matches the published ones.

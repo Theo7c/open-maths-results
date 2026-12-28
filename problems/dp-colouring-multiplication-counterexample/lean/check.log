@@ -1,0 +1,27 @@
+result DPM commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+fb97b6800186322857a985ac3304afc8910597ed0b0b2864596fbbd8c354c05c  ./DPM/Main.lean
+c0f87ea17fdbc176790a7f272f92ef2caf5671748cc72e18e20db3e854f337ca  ./DPM/Small.lean
+2310071f2fde4e2ee00a00191eac5bd413a45cf36c90adde927c1c4a5673bd10  ./DPM/Basic.lean
+c2893af2bd6caf3ddde85116b94ae08c39d142710e965c31c30eab8339741b95  ./DPM/Graph.lean
+97f245509117636716afebf66f5a3789ffeeb47a385cd478df9fc170b4ca5117  ./DPM/Check.lean
+cef97159f1e4bc029a0ca7d98d3b42997412477bcad3f11301ec2f84d8fe04c4  ./DPM/Defs.lean
+75472b3efce915507fe8a36810c0c4cb2d65322190850df6c42b44a959ea9a8f  ./DPM/Gadget.lean
+0d306d38a39a7431bbc01c11d0b33ec179398ae0a7e7ddd5faf45d0457ec0b09  ./DPM.lean
+ℹ [8930/8932] Built DPM.Main (36s)
+info: DPM/Main.lean:27:0: 'DPM.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DPM/Main.lean:28:0: 'DPM.not_erdos2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DPM/Main.lean:29:0: 'DPM.counterexample_121' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DPM/Main.lean:30:0: 'DPM.smallCase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DPM/Main.lean:31:0: 'DPM.coverColorable_iff_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
+lake build exit 0
+kernel replay DPM.Basic exit 0
+kernel replay DPM.Check exit 0
+kernel replay DPM.Defs exit 0
+kernel replay DPM.Gadget exit 0
+kernel replay DPM.Graph exit 0
+kernel replay DPM.Main exit 0
+kernel replay DPM.Small exit 0
+overall exit 0
