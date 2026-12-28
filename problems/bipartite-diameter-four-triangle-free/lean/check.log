@@ -1,0 +1,71 @@
+result TFD4 commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+aff1bd7f99760fd5ec5fefa37b5fae75483852aaebdbdda16fa2ad29a5646cc3  ./TFD4.lean
+41a9b4c6d8e6254773af8fdbc9aa64a5c80377479cede5a20358646b5aefef03  ./TFD4/Star.lean
+a4854fa01526b136f46ad9fb94a7c6aefad532b83839d37669ebb7d521fb1eb9  ./TFD4/Main.lean
+4a1b762c9b306b0b1ebe81b2c50e92b4a38c3819f0b3841e8f6673e4b8ee26bc  ./TFD4/Explore.lean
+08d539fb87c7c289aecee393435dce161a5600fdedc55240d801735a36e8d779  ./TFD4/Compare.lean
+307b5f05245502520b3e180547ebfaff495d14daa0978da978d0cfa76cb2f6d3  ./TFD4/Count.lean
+e0d2a6d50a7939f2de0bb3b9df2b48a3441ab29024744fe2af432377d673954a  ./TFD4/Defs.lean
+⚠ [8925/8931] Built TFD4.Count (7.6s)
+warning: TFD4/Count.lean:13:0: automatically included section variable(s) unused in theorem `TFD4.toSubgraph_adj`:
+  [Fintype W]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TFD4/Count.lean:23:0: automatically included section variable(s) unused in theorem `TFD4.mem_toSubgraph`:
+  [Fintype W]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TFD4/Count.lean:109:0: automatically included section variable(s) unused in theorem `TFD4.free_K3_iff`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TFD4/Count.lean:137:0: automatically included section variable(s) unused in theorem `TFD4.glue_pos`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TFD4/Count.lean:140:0: automatically included section variable(s) unused in theorem `TFD4.glue_neg`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8927/8931] Built TFD4.Compare (27s)
+warning: TFD4/Compare.lean:210:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8929/8931] Built TFD4.Main (7.2s)
+warning: TFD4/Main.lean:16:0: automatically included section variable(s) unused in theorem `TFD4.walk3`:
+  [Fintype W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: TFD4/Main.lean:229:0: 'TFD4.conjecture3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TFD4/Main.lean:230:0: 'TFD4.theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TFD4/Main.lean:231:0: 'TFD4.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8931 jobs).
+lake build exit 0
+kernel replay TFD4.Compare exit 0
+kernel replay TFD4.Count exit 0
+kernel replay TFD4.Defs exit 0
+kernel replay TFD4.Explore exit 0
+kernel replay TFD4.Main exit 0
+kernel replay TFD4.Star exit 0
+overall exit 0

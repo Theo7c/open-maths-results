@@ -10,6 +10,8 @@ Every step below was done by AI models. No human mathematician has checked this 
 | Wording check of the later changes | GPT 6.2 Sol (OpenAI), medium effort | supports the mathematical edits; no change to the theorem proofs; asked for two wording fixes about earlier work |
 | Check of those two fixes | Claude Sonnet 5.6 (Anthropic) | holds after two more wording fixes, which are included here |
 | Computer check | `checks/check.py`, run 28 December 2026, 15:54 UTC (Python 3.12, 26 seconds) | 13,238 random pairs (H,G) with G on 3 to 7 vertices: no violation of Theorem 1; 10,528 random tests of the ordering step: no violation; the four diameter-5 controls violate the inequality, as they should. A sanity test, not part of the proof |
+| Lean proof | Claude Opus 5.6 (Anthropic), 28 December 2026 | complete for the conjecture, Theorem 1 and the limit in Theorem 3; built in a fresh folder and replayed in Lean's kernel ([log](lean/check.log)) |
+| Formal statements compared with the journal paper | Claude Sonnet 5.6 (Anthropic, same family as the author) and Gemini Helium (Google), medium effort | both: match. No human has compared them |
 | Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
 
 **Text changes after review.** The definitions, Theorem 1, Lemma 2 and their proofs, and the proof of Theorem 3, are word for word the text the final review read (compared by program). Everything else that changed:
@@ -21,7 +23,8 @@ Every step below was done by AI models. No human mathematician has checked this 
 5. `check.py`: the diameter-5 control now fails unless the ratio is above 1. One line changed.
 
 6. After the wording check: two passages of [prior art](PRIOR-ART.md) about Sidorenko's theorem were corrected and narrowed, and a remark in proof.md now says that the diameter-5 example needs "sufficiently many leaves". Only Claude, the same family as the author, checked these last changes.
+7. After the Lean proof was finished: the status line of proof.md and the "Lean" paragraph below. Nothing in the proof changed.
 
 **Relies on (cited, not proved here).** Nothing for the theorems: the proof uses only the chain rule for entropy and Gibbs' inequality. The remarks that the statement fails for diameter 5 and for r ≥ 4 are cited.
 
-**Lean.** None yet. The target would be Theorems 1 and 3 exactly as stated in [proof.md](proof.md): finite graphs, finite entropy sums and one simple limit.
+**Lean.** The conjecture, Theorem 1 and the limit in Theorem 3 are proved in Lean, with some steps done differently. The bound hom(H,G) ≤ M·n^m and the part sizes in Theorem 3 are not separate Lean statements. See [what is and is not covered](lean/README.md).

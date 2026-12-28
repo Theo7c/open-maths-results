@@ -1,6 +1,6 @@
 # Bipartite graphs of diameter at most 4 in triangle-free graphs
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The conjecture is [proved in Lean](lean/README.md), with some steps done differently. Not peer reviewed. Novelty and priority are not established.
 
 This proves Conjecture 3 of Grzesik, Győri, Salia and Tompkins, "Subgraph densities in K_r-free graphs", EJC 30(1) (2023), P1.51 (the case r = 3 of Conjecture 2 in arXiv 2205.13455v1): if H is bipartite with diameter at most 4, then ex(n,H,K_3) is asymptotically attained by a complete bipartite graph. For H of radius at most 2 this was already known (their Theorem 4).
 

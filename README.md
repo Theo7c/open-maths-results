@@ -115,11 +115,11 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 
 ### [Counting bipartite graphs inside triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/bipartite-diameter-four-triangle-free/PROVENANCE.md) · *work in progress*
+[![Lean](assets/status-lean.svg)](problems/bipartite-diameter-four-triangle-free/lean/README.md) · *work in progress*
 
 - **The question.** Take a fixed bipartite graph H. Among triangle-free graphs on n vertices, which contain the most copies of H? Grzesik, Győri, Salia and Tompkins conjectured in 2023 ([Electronic Journal of Combinatorics 30(1) (2023), P1.51](https://doi.org/10.37236/11329), Conjecture 3) that complete bipartite graphs do, up to lower-order terms, when no two vertices of H are more than 4 steps apart.
 - **What is shown.** A claimed proof of that conjecture.
-- **Limits.** Paper proof only, reviewed by AI. The authors had already proved it when some vertex of H is within 2 steps of every other, and a 1994 theorem of Sidorenko gives the main step there too. Four older papers by Leontovich and Sidorenko were not read.
+- **Limits.** No human has checked that the Lean statement matches the conjecture. The authors had already proved it when some vertex of H is within 2 steps of every other, and a 1994 theorem of Sidorenko gives the main step there too. Four older papers by Leontovich and Sidorenko were not read.
 
 ### [Uniform witness families, d = 2s − 1](problems/uniform-witness-families-boundary-case/README.md)
 
@@ -178,6 +178,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** The note on [bipartite graphs of diameter at most 4 in triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md) now has a [Lean proof](problems/bipartite-diameter-four-triangle-free/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
 - **28 December 2026.** One more note posted as **work in progress**: [power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md), a claimed proof of an inequality left open in a 2023 paper. S. Kim, an author of that paper, had announced the resulting convergence without a proof. The inequality is also [proved in Lean](problems/power-mean-weak-log-majorization/lean/README.md), by a different argument from the written one. No human has checked either.
 - **28 December 2026.** One more note posted as **work in progress**: [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md), an explicit set of integers claimed to answer a question of Burcroff and Luntzlara. The journal version of their paper was not read. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a question of Ju and Huang on [near optimal colouring](problems/near-optimal-colouring-linear-forests/README.md). Only the counterexamples have a [Lean proof](problems/near-optimal-colouring-linear-forests/lean/README.md); the longer positive half has been read by AI models only. No human has checked it.
