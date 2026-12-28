@@ -71,7 +71,7 @@ instance isoSetoid : Setoid FinTournament where
 def InfinitelyManyObstructions {k : ℕ} (B : SimpleGraph (Fin k)) : Prop :=
   {c : Quotient isoSetoid | ∃ T : FinTournament, ⟦T⟧ = c ∧ IsMinimalObstruction B T.2}.Infinite
 
-/-- The Theorem for `B` neither complete nor empty: the part proved here. -/
+/-- The Theorem for `B` neither complete nor empty: proved in `BACK/Main.lean`. -/
 def MainStatement : Prop :=
   ∀ k : ℕ, 3 ≤ k → ∀ B : SimpleGraph (Fin k), B ≠ ⊤ → B ≠ ⊥ → InfinitelyManyObstructions B
 
@@ -81,11 +81,11 @@ def RemarkStatement : Prop :=
     ∃ (n : ℕ) (T : Tournament (Fin n)), ¬ Orderable B T ∧
       ∀ W : Finset (Fin n), W.card ≤ g → (T.induce (W : Set (Fin n))).DichromaticLE (k - 1)
 
-/-- The complete case, which the paper CITES. Not proved here. -/
+/-- The complete case, which the paper cites. Proved in `BACK/Complete.lean`. -/
 def CitedCompleteCase : Prop :=
   ∀ k : ℕ, 3 ≤ k → InfinitelyManyObstructions (⊤ : SimpleGraph (Fin k))
 
-/-- The paper's full Theorem. Proved here only from `CitedCompleteCase`. -/
+/-- The paper's full Theorem. Proved in `BACK/Complete.lean`. -/
 def FullStatement : Prop :=
   ∀ k : ℕ, 3 ≤ k → ∀ B : SimpleGraph (Fin k), InfinitelyManyObstructions B
 

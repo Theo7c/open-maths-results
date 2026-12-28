@@ -1,36 +1,36 @@
-result BACK commit 148128547c7ac475321263f0e810ea094e16994f
+result BACK, all cases
 Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
 mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-40ad0700be1bff0aadbe488506871396141e3dcaedb50cc93616b534d96735b3  ./BACK/Defs.lean
+cfae07d2b40777ab16cd1934b61bb42854022353b38b9e648197bd98a8a3484a  ./BACK/Main.lean
+0b117d6d9f98c49cdcaf330c2f194d605a9befb2f4db9615171dffe6118c6c31  ./BACK/ErdosSzekeres.lean
+a9e5cc84d9771b70ddb26bfc1d093137dade05846200bd3a4aa2df047058aec5  ./BACK/Complete.lean
 0262769563d90d1998e33eeeade52007ef4ea29457a008fd4d04a0c69e499f99  ./BACK/Sparse.lean
 6f0c7b352fbf302b2952e77e1abc53f47522c8fd0039242297af7c8e1d5ce2ab  ./BACK/Local.lean
-080ace9495f54b82b8c617db7e636f87dda4f6259a9975f83fa83669364c20bd  ./BACK/Main.lean
-0b117d6d9f98c49cdcaf330c2f194d605a9befb2f4db9615171dffe6118c6c31  ./BACK/ErdosSzekeres.lean
 9ea7802200aa3c1119069e78fc063cf6a713ff9dd079c724d8f00d4ab28b5e68  ./BACK/Order.lean
-cc572703d26cb2655d0a336a7ca10393944d3620e5fcd8bfae1197e30c52ee89  ./BACK.lean
-⚠ [8928/8931] Built BACK.Sparse (27s)
+703be4b64ff6d924a64868666405ed6b85edb1e75811cb4cfe9bc38d370952ac  ./BACK/Defs.lean
+feedfa5ef74689e2ddeec53d3b453977cb1a3f29043f325b0f828e6f74ea69ec  ./BACK.lean
+⚠ [8928/8932] Built BACK.Sparse (34s)
 warning: BACK/Sparse.lean:52:63: Variable name `hδ` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hδ
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [8929/8931] Built BACK.Main (5.6s)
+ℹ [8929/8932] Built BACK.Main (7.5s)
 info: BACK/Main.lean:424:0: 'BACK.main' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BACK/Main.lean:425:0: 'BACK.remark_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BACK/Main.lean:426:0: 'BACK.full_of_cited' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (8931 jobs).
+ℹ [8930/8932] Built BACK.Complete (9.6s)
+info: BACK/Complete.lean:524:0: 'BACK.complete_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BACK/Complete.lean:525:0: 'BACK.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
 lake build exit 0
-
+kernel replay BACK.Complete exit 0
 kernel replay BACK.Defs exit 0
-
 kernel replay BACK.ErdosSzekeres exit 0
-
-kernel replay BACK.Main exit 0
-
 kernel replay BACK.Local exit 0
-
+kernel replay BACK.Main exit 0
 kernel replay BACK.Order exit 0
-
 kernel replay BACK.Sparse exit 0
+sorry/native_decide/axiom lines: 0
 overall exit 0

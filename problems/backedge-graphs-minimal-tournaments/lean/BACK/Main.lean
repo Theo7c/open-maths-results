@@ -409,8 +409,8 @@ theorem orderable_top_imp_bot {k : ℕ} {V : Type*} (T : Tournament V) :
       · exact no2 _ _ h' ha
       · exact no2 _ _ h' ha
 
-/-- The full Theorem follows from the cited complete case. (Conditional: the hypothesis is a cited
-theorem that is NOT proved here.) -/
+/-- The full Theorem follows from the complete case. (Conditional; `BACK/Complete.lean` proves the
+hypothesis.) -/
 theorem full_of_cited (h : CitedCompleteCase) : FullStatement := by
   intro k hk B
   by_cases hT : B = ⊤

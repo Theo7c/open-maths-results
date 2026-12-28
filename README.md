@@ -131,11 +131,11 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 
 ### [Forbidden backedge graphs](problems/backedge-graphs-minimal-tournaments/README.md)
 
-[![Part Lean](assets/status-part.svg)](problems/backedge-graphs-minimal-tournaments/lean/README.md) <sup>8</sup> · *work in progress*
+[![Lean](assets/status-lean.svg)](problems/backedge-graphs-minimal-tournaments/lean/README.md) · *work in progress*
 
-- **The question.** Order the players of a tournament and draw an edge for each game won by the later player. Fix a pattern B on at least three ordered points. Are there infinitely many smallest tournaments that show B in every order? [A 2026 paper](https://arxiv.org/abs/2611.36340v1) conjectured so (Conjecture 6.1).
-- **What is shown.** Yes, for every B.<sup>8</sup>
-- **Limits.** Complete and empty B rest on a theorem cited from another paper. The authors' second conjecture, for unordered graphs, stays open.
+- **The question.** Order the players of a tournament and draw an edge for each game won by the later player. Fix a pattern B on at least three ordered points. Are there infinitely many minimal tournaments that show B in every order (minimal: removing any player breaks this)? [A 2026 paper](https://arxiv.org/abs/2611.36340v1) conjectured so (Conjecture 6.1).
+- **What is shown.** Yes, for every B.
+- **Limits.** For complete and empty B the statement was already known. The authors' second conjecture, for unordered graphs, stays open.
 
 ### [Counting bipartite graphs inside triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md)
 
@@ -201,8 +201,7 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
 <sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>
-<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.<br>
-<sup>8</sup> Lean checks every B that is neither complete nor empty. Those two cases rest on a theorem cited from another paper.
+<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.
 
 **What the labels mean**
 
@@ -220,7 +219,7 @@ These are short descriptions. The exact statements, with every assumption and li
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Shestakov and Bittencourt on [varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md), with a [Lean proof](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) that uses a variant of the example. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of the authors of arXiv:2402.10556 on [Jordan algebras containing H₂(F)](problems/h2-algebras-special-and-types/README.md), with a [Lean proof](problems/h2-algebras-special-and-types/lean/README.md). No human has checked it or that the formal statements match the published ones.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Mesyan, Mitchell and Péresse on [topologies on the full transformation monoid](problems/no-perfect-locally-compact-transformation-monoid/README.md), with a [Lean proof](problems/no-perfect-locally-compact-transformation-monoid/lean/README.md). No human has checked it or that the formal statement matches the published question.
-- **28 December 2026.** New note posted as **work in progress**: a claimed proof of a conjecture of Rundström, Spirkl, Vitorino and Xing on [forbidden backedge graphs in tournaments](problems/backedge-graphs-minimal-tournaments/README.md), with a [Lean proof](problems/backedge-graphs-minimal-tournaments/lean/README.md) of every case except complete and empty B, which rest on a cited theorem. No human has checked it or that the formal statement matches the published one.
+- **28 December 2026.** New note posted as **work in progress**: a claimed proof of a conjecture of Rundström, Spirkl, Vitorino and Xing on [forbidden backedge graphs in tournaments](problems/backedge-graphs-minimal-tournaments/README.md), with a [Lean proof](problems/backedge-graphs-minimal-tournaments/lean/README.md) of every case. (Complete and empty B, first cited from another paper, were added to the Lean proof later the same day.) No human has checked it or that the formal statement matches the published one.
 - **28 December 2026.** One more note posted as **work in progress**: [unions of two free semigroups of rank 2](problems/unions-of-two-free-semigroups-rank-two/README.md), claimed answers to both parts of a question of Abu-Ghazalh and Ruškuc, with a [Lean proof](problems/unions-of-two-free-semigroups-rank-two/lean/README.md). Two related papers were not read in full. No human has checked the note, or that the formal statements match the question.
 - **28 December 2026.** The note on [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md) now has a [Lean proof](problems/minimal-complement-no-co-minimal-pair/lean/README.md). No human has checked that the formal statement matches the question, and the journal version of the question was not read.
 - **28 December 2026.** The note on [Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md) now has a [Lean proof](problems/flag-matroid-rank-sums-rado/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.

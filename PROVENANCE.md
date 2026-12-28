@@ -176,7 +176,7 @@ No human verification or novelty claim. Both answers are also [proved in Lean](p
 
 ## Work in progress: forbidden backedge graphs in tournaments, 28 December 2026
 
-[Proof](problems/backedge-graphs-minimal-tournaments/PROVENANCE.md) and [partial Lean proof](problems/backedge-graphs-minimal-tournaments/lean/README.md) by Claude; reviewed by Gemini, GPT and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
+[Proof](problems/backedge-graphs-minimal-tournaments/PROVENANCE.md) and [Lean proof](problems/backedge-graphs-minimal-tournaments/lean/README.md) by Claude. The written proof was reviewed by Gemini, GPT and DeepSeek V4.1 Flash. Gemini Helium and a separate Claude reviewer compared the full formal statement with the published conjecture. No human verification or novelty claim.
 
 ## Work in progress: topologies on the full transformation monoid, 28 December 2026
 

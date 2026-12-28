@@ -2,7 +2,7 @@
 
 Scope: full resolution (affirmative) of the closing conjecture of arXiv:2611.36340v1. Complete/empty B rely on a CITED theorem; every other B is PROVED here. 
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for every B that is neither complete nor empty ([details](lean/README.md)); the other two cases are cited. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for every B ([details](lean/README.md)), including the two cases that are only cited in this text. Not peer reviewed. Novelty and priority are not established.
 
 ## Conventions
 For a tournament T and a linear order σ of V(T), the backedge graph T^σ has an edge uv (u before v) iff v→u. "Contains B" means as an induced ordered subgraph. T is *B-orderable* if some T^σ does not contain B. This is inherited by subtournaments. A *minimal B-obstruction* is a non-B-orderable T all of whose proper subtournaments are B-orderable; these are the tournaments in the conjecture. χ⃗(T) is the least number of transitive sets partitioning V(T). A stable set of T^σ is a transitive set of T.
@@ -58,5 +58,5 @@ Suppose there were only finitely many minimal B-obstructions, all with at most g
 
 ## Remarks
 - The proof gives more: for B neither complete nor empty and any g there is a non-B-orderable tournament whose subtournaments on at most g vertices all have χ⃗ ≤ k−1.
-- It fails for complete and for empty B only because Lemma 5 would then need χ(K_k) ≤ k − 1.
+- This argument fails for complete and for empty B only because Lemma 5 would then need χ(K_k) ≤ k − 1. (Lean proves the same gap for complete B by [another construction](lean/README.md).)
 - Not claimed: the source's remark that the same should hold for *unordered* B. Lemma 1 uses the fixed order of B.
