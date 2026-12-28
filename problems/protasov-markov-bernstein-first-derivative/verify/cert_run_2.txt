@@ -1,0 +1,65 @@
+Excerpt: the PROTASOV part of a longer run log, 28 December 2026. Directory paths and one state-file name are shortened; lines about unrelated work are left out.
+### PROTASOV
+== [protasov] timeout 60 python3 check_note7.py C (16:35:45Z)
+C ok  k-sum at Y=16: 0.497239 <= 0.74
+C ok  (A) ratio, v>=1/2: 63.18 <= 64
+C ok  (A) constant: 1546.24 <= 1550
+C ok  (B) constant: 1478.69 <= 1550
+C ok  (C) ratio: 25.5069 <= 25.6
+C ok  (C) constant/e^{9.2L}: 4732 <= 4800
+C ok  edge 65a(1+a^2) vs 73a, a<=.35: 72.9625 <= 73
+C ok  edge 3.75(1+a^2)^2/a, a>=.35: 15 <= 73
+C ok  arc gamma factor: 3518.9 <= 3520
+C ok  arc sup: 1.92633e+07 <= 2e+07
+C ok  arc L2: 1.41796e+08 <= 1.5e+08
+C ok  segment L2: 2.74259e+07 <= 2.8e+07
+C ok  Hilbert factor: 2.90698 <= 2.92
+C ok  |B|: 17.8143 <= 18.2
+C ok  P norm: 4.66e+08 <= 4.8e+08
+C ok  rho: 1.74258e+10 <= 1.75e+10
+C ok  Thm K' closes: 1.74258e+10 <= 1.98e+10
+C ok  Lemma R main: 859.774 <= 860
+C ok  m^2.5/1.3^m: 22.9386 <= 23.1
+C ok  (6.2): 53.7111 <= 55
+C ok  (6.3): 3.24e+07 <= 3.3e+07
+C ok  14e^L: 9.34815 <= 14
+C ok  log of rho_1 at n_0: -3.02e+12 <= -4.60517
+C ok  log of cost_a at n_0: -1.38e+12 <= -4.60517
+C ok  log of b from D_g at n_0: -1.718e+12 <= -4.60517
+C ok  log of b from rho_1 at n_0: -2.422e+12 <= -4.60517
+C ok  log of b from cost_a at n_0: -7.82e+11 <= -4.60517
+C ok  Lemma R tail: 58.7278 <= 4e+12
+C ok  G <= e^{ell/10}: 1.84e+11 <= 9.99e+11
+exit 0 (16:35:45Z, 0 s)
+== [protasov] timeout 60 python3 check_note7.py A (16:35:45Z)
+A samples 2713; max log|g|+tau(1-tau)L = -9.928e-07 (want <= 0); max log(|g-1|/bound) = -4.358e-01 (want <= 0)
+exit 0 (16:35:47Z, 2 s)
+== [protasov] timeout 60 python3 check_note7.py B (16:35:47Z)
+B n=8 exchange error 6.22e-60; M/N=4.04287 (<= 15); sum|c|-M=-3.24e-59; t_+/N=1.7672 (in (1,2])
+   max |Theta'-a|d/log N at nodes 0.05924 (<= 186)
+   max edge mass/alpha 2.238 (<= 73)
+   max |D_b(iv)| sqrt N/(1+v)^2.5, cut at a=1: 0.7259 (<= 1550; the cut is not at a zero of T here)
+B n=16 exchange error 2.18e-55; M/N=4.01531 (<= 15); sum|c|-M=1.79e-55; t_+/N=1.8566 (in (1,2])
+   max |Theta'-a|d/log N at nodes 0.03813 (<= 186)
+   max edge mass/alpha 2.169 (<= 73)
+   max |D_b(iv)| sqrt N/(1+v)^2.5, cut at a=1: 0.505 (<= 1550; the cut is not at a zero of T here)
+B n=32 exchange error 9.71e-48; M/N=4.00576 (<= 15); sum|c|-M=1.45e-48; t_+/N=1.9104 (in (1,2])
+   max |Theta'-a|d/log N at nodes 0.02726 (<= 186)
+   max edge mass/alpha 1.97 (<= 73)
+   max |D_b(iv)| sqrt N/(1+v)^2.5, cut at a=1: 0.5076 (<= 1550; the cut is not at a zero of T here)
+exit 0 (16:35:56Z, 9 s)
+### PROTASOV cert_torus_iv with mpmath 1.3.0
+mpmath 1.3.0 <lib>/mpmath/__init__.py numpy 2.5.5
+f153b4cfdb15ca2396b43fe53bd71bb48a6f40c62305d95f47de89316d2683d9  <dir>/cert_torus_iv.py
+== [protasov] timeout 120 python3 cert_torus_iv.py run --limit 100 --tube 0.1 --state cert_iv_state.npz (16:35:56Z)
+python 3.14.4 numpy 2.5.5 mpmath 1.3.0 code+tube sha256 e50978e7aa60f43e57d945b8542b33430918514c39fab251adde251f8c568ad7
+nodes a in [0.6103487118402139,0.610348711840214] b in [3.0097059923556815,3.009705992355682] M in [8.468599149770572,8.468599149770574] tube 0.1 (3.6) verified
+level 0: boxes 364, tube 0, certified 0, split 364, max U/M at centres so far 0.982612, 0.1s
+level 1: boxes 2912, tube 0, certified 306, split 2606, max U/M at centres so far 0.995620, 0.4s
+level 2: boxes 19324, tube 0, certified 13460, split 5864, max U/M at centres so far 0.998903, 2.5s
+level 3: boxes 44312, tube 16, certified 44000, split 296, max U/M at centres so far 0.999726, 7.3s
+level 4: boxes 1804, tube 90, certified 1494, split 220, max U/M at centres so far 0.999750, 7.5s
+level 5: boxes 1472, tube 152, certified 1240, split 80, max U/M at centres so far 0.999750, 7.7s
+level 6: boxes 556, tube 202, certified 354, split 0, max U/M at centres so far 0.999750, 7.7s
+CERTIFIED (interval arithmetic): NOTE6 (4.1), n=3, l=1, strict on (bd D)^3 outside sum|h_k-hbar| <= 0.1; boxes certified 60854, in tube 460, split 9430, largest certified bound -2.308e-06, 7.7s
+exit 0 (16:36:04Z, 8 s)

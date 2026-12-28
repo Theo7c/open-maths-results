@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 20
-- [Smaller questions](#smaller-questions): 23
+- [Smaller questions](#smaller-questions): 24
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -229,6 +229,7 @@ Recent side questions, short extensions or related results.
 | **[Images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md)** <br>*work in progress* | Must the set of values of a continuous bilinear map between linearly compact vector spaces be closed? Yes over every finite field. Over every infinite field there is a short counterexample. | **Claimed**, for Question 21 of [arXiv:1007.0223v3](https://arxiv.org/abs/1007.0223v3) (Bergman, 2011) | [![Lean](assets/status-lean.svg)](problems/bilinear-images-linearly-compact-spaces/lean/README.md) |
 | **[Unions of commutative semigroups](problems/unions-of-commutative-semigroups/README.md)** <br>*work in progress* | Every semigroup that is a union of finitely many finitely generated commutative subsemigroups is finitely presented and residually finite. | **Claimed (yes)**, for both parts of Question 5.1 of Abu-Ghazalh and Ruškuc, [arXiv:1205.6169v2](https://arxiv.org/abs/1205.6169v2). The journal version (2013) was not read | [![Lean](assets/status-lean.svg)](problems/unions-of-commutative-semigroups/lean/README.md) |
 | **[Subdirect products with a finite semigroup](problems/subdirect-products-finite-semigroups/README.md)** <br>*work in progress* | Which finite semigroups S have only countably many subdirect products with every finitely generated commutative semigroup? Exactly the left groups and the right groups. Being regular is not enough, even with abelian groups. | **Claimed**, for the first two of the three closing questions of Clayton, Reilly and Ruškuc, [arXiv:2404.18122v1](https://arxiv.org/abs/2404.18122v1). One GitHub code search for earlier work timed out | [![Lean](assets/status-lean.svg)](problems/subdirect-products-finite-semigroups/lean/README.md) |
+| **[Exponential sums with complex exponents: first derivative](problems/protasov-markov-bernstein-first-derivative/README.md)** <br>*work in progress* | How large can the first derivative of a bounded sum of n decaying exponentials be? For very large n (n ≥ e<sup>10<sup>13</sup></sup>), allowing complex exponents does not raise the maximum. The same for n = 3, with computer help. | **Partly**: Conjecture 1 of Protasov, [arXiv:2209.12250v1](https://arxiv.org/abs/2209.12250v1), stays open. Not settled: 4 ≤ n < e<sup>10<sup>13</sup></sup>, and every higher derivative. The case n = 3 relies on an unproved assumption about the accuracy of a software library | [![Paper](assets/status-paper.svg)](problems/protasov-markov-bernstein-first-derivative/PROVENANCE.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -258,6 +259,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [exponential sums with complex exponents](problems/protasov-markov-bernstein-first-derivative/README.md), a claimed partial result on a conjecture of Protasov: the first derivative only, for n = 3 (with computer help) and for extremely large n. The conjecture stays open. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md), a claimed proof, for every real q > 1, of an inequality conjectured by Besenyei and Petz in 2013. The case q = 2 is due to Ileri and Demir (2022). No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [the modified Sherman–Morrison algorithm](problems/modified-sherman-morrison-instability/README.md), claimed examples showing that it is not always stable, a question left open by Hashemi and Nakatsukasa. The algorithm, and numerical signs of failure, go back to Govaerts (1991). No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [symmetric bishuffle algebras](problems/bishuffle-algebras-noetherian/README.md), a claimed proof of a 2026 conjecture of Khoroshkin that they are Noetherian. No human has checked the note, and there is no Lean proof.
