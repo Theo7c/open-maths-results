@@ -1,0 +1,34 @@
+result TORNIL commit de9e24796b67a9d84c44bcd99b87e5ef7e1caa51
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+09bd9d159c621a6c022d796de8d54c048e7e773ae2e530d7c6c91c63ee6b4f2b  ./TORNIL/Jordan.lean
+f183ccf4bfa8ea48083eecbeadf5056cc2e46dee0126a3a12a2a1ef0386421da  ./TORNIL/Killing.lean
+f42fbaafedfaf715ab1e01c61519817778dd4ce3224263ab4c51f6ed1929747f  ./TORNIL/CharZero.lean
+ed36f9669f3f3f94fa86faa05ca550ac30dfe7ca2a753f0afd6311e195289c38  ./TORNIL/CharP.lean
+39d8665ec433fea5a68bac25627777e167d8d0f496a67489c508431dab764939  ./TORNIL/Main.lean
+a163d58ecfcb4dc6901b95a738d538a789d0d553a55eee14a9440e1e4a31d0ef  ./TORNIL/Lengths.lean
+373328fda04f834ebc5f6800bc7020d447cd5b0b5acdd5b56eb192b6097049fe  ./TORNIL/Assembly.lean
+232c6f3a5ce295ac42a203bd5e223289042fc6475c51e85b0aa04a5d4257fef2  ./TORNIL/Glue.lean
+dab3e54f9b6b6b07d0f682cd783bef84b1748580b8daf5dbee19afcd9fa86537  ./TORNIL/Blocks.lean
+f7bdc506079e2411dc57fb548a1ccc202e3eede6848b8a4aefe7ab8161eea8a5  ./TORNIL/Model.lean
+7afffdf3acc253bab9d5de8ceb21c4ec214563b02ad7baa59f562f1b90e8de97  ./TORNIL/Nec.lean
+82b6bd4e0158bd5559531079d1c609c3bbcc3c2f22b76f1b51ab1338c77d17cb  ./TORNIL/Defs.lean
+f8f49f360f184ea838f29cb50e4d9ba3e14ac2e9508fc26437e5811dc118dd23  ./TORNIL.lean
+ℹ [8935/8937] Built TORNIL.Main (7.1s)
+info: TORNIL/Main.lean:90:0: 'TORNIL.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TORNIL/Main.lean:91:0: 'TORNIL.main_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8937 jobs).
+lake build exit 0
+kernel replay TORNIL.Assembly exit 0
+kernel replay TORNIL.Blocks exit 0
+kernel replay TORNIL.CharP exit 0
+kernel replay TORNIL.CharZero exit 0
+kernel replay TORNIL.Defs exit 0
+kernel replay TORNIL.Glue exit 0
+kernel replay TORNIL.Jordan exit 0
+kernel replay TORNIL.Killing exit 0
+kernel replay TORNIL.Lengths exit 0
+kernel replay TORNIL.Main exit 0
+kernel replay TORNIL.Model exit 0
+kernel replay TORNIL.Nec exit 0
+overall exit 0

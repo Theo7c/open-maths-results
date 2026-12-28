@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 24
-- [Smaller questions](#smaller-questions): 21
+- [Smaller questions](#smaller-questions): 22
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -277,6 +277,7 @@ Recent side questions, short extensions or related results.
 | **[The trace of the canonical module](problems/trace-canonical-module-annihilator-ext/README.md)** <br>*work in progress* | For a Cohen–Macaulay local ring, the trace of the canonical module need not be the annihilator of the Ext modules suggested in a published question. There are counterexamples in dimension 1, and normal ones in dimensions 5 and 6. | **Claimed**, for both parts of Question 2.16 of [arXiv:2005.02263v2](https://arxiv.org/abs/2005.02263v2). The smallest dimension of a normal counterexample is not settled | [![Paper](assets/status-paper.svg)](problems/trace-canonical-module-annihilator-ext/PROVENANCE.md) |
 | **[Optimality of random sketches](problems/optimality-of-random-orthonormal-sketches/README.md)** <br>*work in progress* | A published conjecture says that three standard randomised matrix methods have the best possible worst-case error for the data they use. Two of its three parts are true. The third, on Nyström approximation, is false in general, with the exact cases where it holds. | **Claimed**, for Conjecture 7.1 of [arXiv:2605.19096v2](https://arxiv.org/abs/2605.19096v2): partly true, partly false | [![Part Lean](assets/status-part.svg)](problems/optimality-of-random-orthonormal-sketches/lean/README.md) <sup>9</sup> |
 | **[Interpolation by matrices](problems/pinkus-matrix-interpolation/README.md)** <br>*work in progress* | When is there a matrix of a given positive type that sends some given vectors to other given vectors? A 2004 paper conjectured a simple test for two types. For P-matrices the test works for two vectors but not in general. For strictly totally positive matrices its failure was already known; the note lists the cases where it works. | **Claimed**, for the conjectures in Sections 4 and 5 of [Pinkus (2004)](https://doi.org/10.13001/1081-3810.1138): both false in general. For Section 4 that was known before | [![Part Lean](assets/status-part.svg)](problems/pinkus-matrix-interpolation/lean/README.md) <sup>10</sup> |
+| **[Nilpotent matrices as torsion plus nilpotent](problems/nilpotent-as-torsion-plus-nilpotent/README.md)** <br>*work in progress* | A nilpotent n × n matrix over any field is the sum of a matrix of finite order and a matrix N with N<sup>k</sup> = 0 (k ≥ 2) exactly when its rank is at least n/k. | **Claimed (yes)**, for Open Question 2 of [arXiv:2301.06106v2](https://arxiv.org/abs/2301.06106v2). The authors had proved k = 2 and positive characteristic. Older papers on matrix completion (such as Cravo 2009, Takahashi 1996 and Zaballa 1987) were not read and could already contain the rest | [![Lean](assets/status-lean.svg)](problems/nilpotent-as-torsion-plus-nilpotent/lean/README.md) |
 
 ## Small notes
 
@@ -322,6 +323,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [nilpotent matrices as torsion plus nilpotent](problems/nilpotent-as-torsion-plus-nilpotent/README.md), a claimed answer (yes) to a question of Danchev, García and Gómez Lozano. Older papers on matrix completion that could already contain it were not read. It has a [Lean proof](problems/nilpotent-as-torsion-plus-nilpotent/lean/README.md). No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md), a claimed answer (yes) to Problem 5.5 of a survey by Rubin. Three related papers were not read in full. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** The note on [the optimality of random sketches](problems/optimality-of-random-orthonormal-sketches/README.md) now has a second [Lean counterexample](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md) to the third part of the conjecture, over the complex numbers with q = 1. The first one had q = 0, which left a doubt if the source's ranks start at 1. The exact cases where that part holds are still a paper proof. No human has checked that the formal statement matches the published conjecture.
 - **28 December 2026.** New note posted as **work in progress**: a claimed proof of a 1998 conjecture of Murthy, Parthasarathy and Sriparna on [Lipschitzian matrices](problems/lipschitzian-matrices-block-property/README.md), with a [Lean proof](problems/lipschitzian-matrices-block-property/lean/README.md). A [2020 survey](https://doi.org/10.1007/s10479-018-2939-3) that may already record an answer could not be opened. No human has checked the proof or that the formal statement matches the published one.
