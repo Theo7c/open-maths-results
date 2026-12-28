@@ -1,0 +1,5 @@
+'SSEBand.band_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.paper_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.jeandel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.large' depends on axioms: [propext, Classical.choice, Quot.sound]
