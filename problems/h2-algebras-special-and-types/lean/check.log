@@ -1,0 +1,505 @@
+result H2ALG commit c4b800150c9b0030131ce74d0c08972f6547291e
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+44ab8b7e8a4ab109df82e4e74a0f941d3d885d9b90a7d322fcf78f56379387cf  ./H2ALG.lean
+0dc585587706e5034f584e3ba275434d0df94e16824c4603ed9337d98e7637a8  ./H2ALG/ThmA.lean
+0322f0450dad7cd119e9ef1395bc70f929a02265e6345f34dd8d2b5476ce244f  ./H2ALG/PiSurj.lean
+ba25037134ec2557e23a0467e421f469b015b03d07dc0c4d3950dbf03d810a71  ./H2ALG/Defs.lean
+865c266236dd1321c0c1a9154da54e9eab011e28ac21a94d3e2b3c6ad22f7542  ./H2ALG/Obstruction.lean
+00837b7be0923cd938920fdcbcf15394045cd8ef245414fff5787955913fa473  ./H2ALG/HermId.lean
+00a008628c51f31565a0ebb83f0219fae9639ce41fbaad522ba4622317c8b53b  ./H2ALG/ThmB.lean
+3065fb06542f5bdf662c01250d8d37ff5280bb20d6d2b695097c06e1a6783db1  ./H2ALG/Table.lean
+415d3c20f73fde860018129c4d6ad5b9d68bfc143e923f82d04e84b62fec377e  ./H2ALG/PiDef.lean
+a4d022bb4f99ade96c7e3f93a1e855a470638ce592494b84e099225b0dfa1a39  ./H2ALG/Example.lean
+8dcde68322878c10c17b84fe000a2d04d0c26c0388db83a0186bc6fad2644aeb  ./H2ALG/Cross.lean
+ac1fa0a70b08f53cd3cea5623087865a808005c023b224be7248899d8c004f80  ./H2ALG/Lemma3.lean
+1bba93848688c368a93bd325feaf6d241c180ead3a965ea11b59901ea92cb360  ./H2ALG/ExampleProps.lean
+e52a55710d104d981514dd7ef52f500624e11ee574c947ee1400481f0fa234a6  ./H2ALG/NotSpecial.lean
+40897e4f823622367b9ab6c4c77832b9259eba5fefdffc9139bccb0686300485  ./H2ALG/Main.lean
+b767506e38f6674e1d824eacb0bf6027bd0a0de3cfcc35b11127c27ca5867322  ./H2ALG/A16.lean
+3b7b005be326c15c2cb074ee10530e6698a32c3b38f7074c01191729a376bb8c  ./H2ALG/BilSpecial.lean
+78de170ea4529925e0071df1cb2f5ef7bd24d5f4df915da924cca1fa0c5e6600  ./H2ALG/PiMul.lean
+65969485513b9bf5ffeeec3789811ad83114ced2eafa13df903be44d2bf9f583  ./H2ALG/IsH2.lean
+⚠ [8925/8943] Built H2ALG.BilSpecial (6.6s)
+warning: H2ALG/BilSpecial.lean:36:56: This simp argument is unused:
+  LinearMap.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_fst, mul_snd, h2, map_add, map_smul, LinearMap.smul_apply, smul_eq_mul, map_zero,
+    LinearMap.zero_apply, smul_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8927/8943] Built H2ALG.Table (10s)
+warning: H2ALG/Table.lean:118:10: automatically included section variable(s) unused in theorem `H2ALG.JA.mul_comm`:
+  h2
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h2 in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8929/8943] Built H2ALG.HermId (14s)
+warning: H2ALG/HermId.lean:132:0: automatically included section variable(s) unused in theorem `H2ALG.skew_comm`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/HermId.lean:138:7: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: H2ALG/HermId.lean:148:7: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: H2ALG/HermId.lean:149:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8931/8943] Built H2ALG.NotSpecial (38s)
+warning: H2ALG/NotSpecial.lean:23:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:23:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:24:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:24:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:26:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:26:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:27:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:27:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:30:53: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:30:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:31:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:31:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:32:61: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:32:82: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:33:54: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:33:75: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:34:57: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:34:78: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: H2ALG/NotSpecial.lean:23:50: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:23:71: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:24:50: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:24:71: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:26:54: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:26:75: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:27:54: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:27:75: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:30:53: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:30:74: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:31:61: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:31:82: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:32:61: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:32:82: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:33:54: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:33:75: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:34:57: Unused tactic linter: `(field_simp; done)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: H2ALG/NotSpecial.lean:34:78: Unused tactic linter: `(field_simp; ring1)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8932/8943] Built H2ALG.Example (18s)
+warning: H2ALG/Example.lean:121:0: automatically included section variable(s) unused in theorem `H2ALG.del_one`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/Example.lean:158:15: This simp argument is unused:
+  ← cx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply, Matrix.cons_val,
+    Fin.zero_eta, Fin.mk_one, Fin.isValue, mul_add, add_mul, mul_sub, sub_mul, ← cy, hs', ← map_mul, ← Algebra.smul_def,
+    Algebra.algebraMap_eq_smul_one, smul_smul, map_add, map_sub, mul_smul_comm, smul_mul_assoc, mul_one, one_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Example.lean:158:21: This simp argument is unused:
+  ← cy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply, Matrix.cons_val,
+    Fin.zero_eta, Fin.mk_one, Fin.isValue, mul_add, add_mul, mul_sub, sub_mul, ← cx, hs', ← map_mul, ← Algebra.smul_def,
+    Algebra.algebraMap_eq_smul_one, smul_smul, map_add, map_sub, mul_smul_comm, smul_mul_assoc, mul_one, one_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Example.lean:158:32: This simp argument is unused:
+  ← map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply, Matrix.cons_val,
+    Fin.zero_eta, Fin.mk_one, Fin.isValue, mul_add, add_mul, mul_sub, sub_mul, ← cx, ← cy, hs', ← Algebra.smul_def,
+    Algebra.algebraMap_eq_smul_one, smul_smul, map_add, map_sub, mul_smul_comm, smul_mul_assoc, mul_one, one_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Example.lean:158:43: This simp argument is unused:
+  ← Algebra.smul_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply, Matrix.cons_val,
+    Fin.zero_eta, Fin.mk_one, Fin.isValue, mul_add, add_mul, mul_sub, sub_mul, ← cx, ← cy, hs', ← map_mul,
+    Algebra.algebraMap_eq_smul_one, smul_smul, map_add, map_sub, mul_smul_comm, smul_mul_assoc, mul_one, one_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Example.lean:159:6: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.add_apply, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply, Matrix.cons_val,
+    Fin.zero_eta, Fin.mk_one, Fin.isValue, mul_add, add_mul, mul_sub, sub_mul, ← cx, ← cy, hs', ← map_mul,
+    ← Algebra.smul_def, Algebra.algebraMap_eq_smul_one, map_add, map_sub, mul_smul_comm, smul_mul_assoc, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8935/8943] Built H2ALG.ExampleProps (10s)
+warning: H2ALG/ExampleProps.lean:21:14: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sub, Matrix.sub_apply, Herm.mul_apply, off, U, mk_00, mk_01, mk_10, mk_11, map_zero, mul_zero,
+    zero_mul, add_zero, zero_add, mul_neg, neg_mul, mul_one, one_mul, ← neg_add, smul_neg, neg_neg, half_two, sub_self,
+    neg_add_cancel, add_neg_cancel, smul_zero, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:23:0: automatically included section variable(s) unused in theorem `H2ALG.id2`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/ExampleProps.lean:25:68: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, off, H, Z, mk_00, mk_01, mk_10, mk_11, mul_zero, zero_mul, add_zero, zero_add,
+    mul_one, one_mul, s1, smul_zero, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:37:63: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, H, Z, mk_00, mk_01, mk_10, mk_11, mul_zero, zero_mul, add_zero, zero_add, mul_one,
+    one_mul, s1, smul_zero, hb, hb', add_comm (X.val 1 1) (X.val 0 0), half_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:67:63: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, H, Z, mk_00, mk_01, mk_10, mk_11, mul_zero, zero_mul, add_zero, zero_add,
+    smul_zero, mul_one, one_mul, hz, s1, half_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:73:81: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, U, Z, mk_00, mk_01, mk_10, mk_11, map_zero, mul_zero, zero_mul, add_zero, zero_add,
+    smul_zero, mul_one, one_mul, mul_neg, neg_mul, half_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:84:0: automatically included section variable(s) unused in theorem `H2ALG.U_H`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/ExampleProps.lean:86:49: This simp argument is unused:
+  mk_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, U, H, mk_00, mk_01, mk_11, map_zero, mul_zero, zero_mul, add_zero, zero_add,
+    neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:86:63: This simp argument is unused:
+  map_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, U, H, mk_00, mk_01, mk_10, mk_11, mul_zero, zero_mul, add_zero, zero_add, neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:86:83: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Herm.mul_apply, U, H, mk_00, mk_01, mk_10, mk_11, map_zero, mul_zero, add_zero, zero_add, neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/ExampleProps.lean:183:0: automatically included section variable(s) unused in theorem `H2ALG.JP.sym_sq`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/ExampleProps.lean:188:0: automatically included section variable(s) unused in theorem `H2ALG.JP.piR_sq`:
+  [NeZero 2]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero 2] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: H2ALG/ExampleProps.lean:222:55: This simp argument is unused:
+  U1_H1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inc_mul, map_sub, inc_u1, inc_h1, inc_hz, U1_H, H1_H, U1_Z, zero_mul, mul_zero, zero_sub,
+    neg_mul_neg] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8936/8943] Built H2ALG.PiMul (14s)
+warning: H2ALG/PiMul.lean:60:4: This simp argument is unused:
+  inv_4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:11: This simp argument is unused:
+  inv_5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:32: This simp argument is unused:
+  inv_8
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_9, inv_10, inv_11, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:39: This simp argument is unused:
+  inv_9
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_10, inv_11, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:46: This simp argument is unused:
+  inv_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_11, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:54: This simp argument is unused:
+  inv_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_12, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:62: This simp argument is unused:
+  inv_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_13, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:70: This simp argument is unused:
+  inv_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_12, inv_14, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:78: This simp argument is unused:
+  inv_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_12, inv_13, inv_15, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/PiMul.lean:60:86: This simp argument is unused:
+  inv_15
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [JA.mul_p, JA.mul_s, JA.mul_q, JA.mul_r, JA.mk_p, JA.mk_s, JA.mk_q, JA.mk_r, dot₀, dot₁, br₀, br₁,
+    ev, od, Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_eq_mul, Matrix.cons_val, A16.add_apply, A16.smul_apply,
+    mul_0, mul_1, mul_2, mul_3, mul_6, mul_7, mul_8, mul_9, mul_10, mul_11, mul_12, mul_13, mul_14, mul_15, inv_0,
+    inv_1, inv_2, inv_3, inv_4, inv_5, inv_6, inv_7, inv_8, inv_9, inv_10, inv_11, inv_12, inv_13, inv_14, a1, a2, a3,
+    a4, a5, a6, a7, b1, b2, b3, b4, b5, b6, b7, c1, c2, c3, c4, c5, c6, c7, d1, d2, d3, d4, d5, d6, d7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8937/8943] Built H2ALG.Lemma3 (8.7s)
+warning: H2ALG/Lemma3.lean:113:39: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bmul_snd, even, u1, v1, smul_zero, zero_add] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Lemma3.lean:136:6: This simp argument is unused:
+  LinearMap.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bmul_fst, bmul_snd, o1.1, on.1, om.1, ol.1, u1, v1, zero_mul, mul_zero, zero_add, add_zero,
+    zero_smul, smul_zero, map_zero, map_smul, LinearMap.smul_apply, on.2.2, on.2.1, map_add] at h'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Lemma3.lean:136:36: This simp argument is unused:
+  on.2.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bmul_fst, bmul_snd, o1.1, on.1, om.1, ol.1, u1, v1, zero_mul, mul_zero, zero_add, add_zero,
+    zero_smul, smul_zero, map_zero, map_smul, LinearMap.smul_apply, LinearMap.zero_apply, on.2.2, map_add] at h'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H2ALG/Lemma3.lean:136:44: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bmul_fst, bmul_snd, o1.1, on.1, om.1, ol.1, u1, v1, zero_mul, mul_zero, zero_add, add_zero,
+    zero_smul, smul_zero, map_zero, map_smul, LinearMap.smul_apply, LinearMap.zero_apply, on.2.2, on.2.1] at h'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8941/8943] Built H2ALG.Main (7.0s)
+info: H2ALG/Main.lean:13:0: 'H2ALG.main_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H2ALG/Main.lean:14:0: 'H2ALG.main_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8943 jobs).
+lake build exit 0
+
+kernel replay H2ALG.A16 exit 0
+
+kernel replay H2ALG.BilSpecial exit 0
+
+kernel replay H2ALG.Defs exit 0
+
+kernel replay H2ALG.Cross exit 0
+
+kernel replay H2ALG.Example exit 0
+
+kernel replay H2ALG.ExampleProps exit 0
+
+kernel replay H2ALG.HermId exit 0
+
+kernel replay H2ALG.IsH2 exit 0
+
+kernel replay H2ALG.Main exit 0
+
+kernel replay H2ALG.Lemma3 exit 0
+
+kernel replay H2ALG.Obstruction exit 0
+
+kernel replay H2ALG.NotSpecial exit 0
+
+kernel replay H2ALG.PiDef exit 0
+
+kernel replay H2ALG.PiMul exit 0
+
+kernel replay H2ALG.Table exit 0
+
+kernel replay H2ALG.PiSurj exit 0
+
+kernel replay H2ALG.ThmB exit 0
+
+kernel replay H2ALG.ThmA exit 0
+overall exit 0
