@@ -92,6 +92,17 @@ Both notes were written by Claude Opus 5.6 and reviewed by Gemini and GPT 6.3 As
 
 Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol, Kimi K3.1 Pro and GLM-5.4. No human verification, Lean proof or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
 
+## Work in progress: four notes of 28 December 2026
+
+No human verification, Lean proof or novelty claim for any of them.
+
+| Note | Written by | Reviewed by |
+|---|---|---|
+| [Cubic with a three-factor second iterate](problems/newly-reducible-cubic-three-factors/PROVENANCE.md) | GPT 6.3 Astra (example), Claude (proof) | Gemini 4 Neon, Kimi K3.1 Pro |
+| [Stable norms on real matrices](problems/goldberg-stable-norms-real-matrices/PROVENANCE.md) | Claude | GPT 6.2 Sol, Gemini Helium, Kimi K3.1 Pro |
+| [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/PROVENANCE.md) | Claude | GPT 6.3 Astra, Kimi K3.1 Pro |
+| [Uniform witness families, d = 2s − 1](problems/uniform-witness-families-boundary-case/PROVENANCE.md) | Claude | GPT 6.3 Astra, GLM-5.4 |
+
 ## Not done for any complete result
 
 No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, the exact Mojallal Q6.3 counterexample, and the α = 1 Robin disc counterexample have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
