@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on forty-eight open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 21
+- [Further results of substance](#further-results-of-substance): 22
 - [Smaller questions](#smaller-questions): 24
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -169,6 +169,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** Exactly when H is a disjoint union of paths, each on at most 8 vertices.<sup>7</sup>
 - **Limits.** Lean checks only the counterexamples. The longer positive half is a paper proof, and the constants are not computed.
 
+### [Splitting tournaments into trails of chosen lengths](problems/near-regular-tournament-trail-decompositions/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/near-regular-tournament-trail-decompositions/PROVENANCE.md) · *work in progress*
+
+- **The question.** In a tournament every two players meet once, and an arrow points from winner to loser. Suppose the number of players is even and their win counts differ by at most one. Can the arrows always be split into directed trails of any lengths we choose, as long as there are enough trails and the lengths add up? Not always. Beshirov and co-authors asked whether the share of tournaments where it works [tends to 1](https://arxiv.org/abs/2612.36766v1) (Problem 5.2).
+- **What is shown.** A claimed proof that it does: the share of exceptions shrinks exponentially fast in the number of players.
+- **Limits.** Paper proof only, reviewed by AI. The exact rate is not found, and nothing is said about any particular small number of players.
+
 ### [Forbidden backedge graphs](problems/backedge-graphs-minimal-tournaments/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/backedge-graphs-minimal-tournaments/lean/README.md) · *work in progress*
@@ -267,6 +275,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [splitting tournaments into directed trails](problems/near-regular-tournament-trail-decompositions/README.md), a claimed proof that almost all near-regular tournaments of even order split into directed trails of any prescribed lengths, a question of Beshirov and co-authors. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [flat overrings of Krull domains](problems/krull-domain-flat-overrings-class-group/README.md), a claimed answer (no) to a question of Zafrullah: must the class group be torsion when every flat overring of a Krull domain is a localization, with a [Lean proof](problems/krull-domain-flat-overrings-class-group/lean/README.md). Further partial results for Noetherian domains in the same note are not in Lean. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [exponential sums with complex exponents](problems/protasov-markov-bernstein-first-derivative/README.md), a claimed partial result on a conjecture of Protasov: the first derivative only, for n = 3 (with computer help) and for extremely large n. The conjecture stays open. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md), a claimed proof, for every real q > 1, of an inequality conjectured by Besenyei and Petz in 2013. The case q = 2 is due to Ileri and Demir (2022). No human has checked the note, and there is no Lean proof.
