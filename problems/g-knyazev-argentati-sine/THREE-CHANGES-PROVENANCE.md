@@ -13,6 +13,8 @@
 
 **Lean update (26 December 2026).** The conjectured bound for m <= 3 was afterwards verified in Lean, first [for k <= 4](lean-three-changes-k4/README.md) and then [for every k](lean-three-changes/README.md). That checks the bound, not every sentence of the note. The note itself is unchanged, so its status line predates this.
 
+**Lean update (28 December 2026).** The same bound is now also verified with the spread of A compressed to X + Y, the form Knyazev and Argentati use ([details](lean-three-changes/README.md#the-sharper-spread)). Lean proof: Claude Opus 5.6. Statement compared with the conjecture by Gemini Helium (Google), which could not open the paper, and with the paper's source by Claude.
+
 **What it depends on.** The theorem uses the k = 3 case, which is [verified in Lean](lean/README.md). The corollary also uses Theorem 1 of the [one-sign-change note](one-sign-change.md), which is Lean-verified only for full sums (m = k).
 
 **Changes after the last review.** Status wording, links, "one or both may be empty" in section 1.1, and "fix unit vectors in the lines x and y" in section 6. No step of the proof was changed.

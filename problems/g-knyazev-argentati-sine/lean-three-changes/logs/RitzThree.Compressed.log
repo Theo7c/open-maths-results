@@ -1,0 +1,7 @@
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.compressed_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_g_knyazev_argentati_sine.Endpoint.Three.compressed_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RitzThree/Compressed exit 0 lane 2 waited 16s ran 66s

@@ -198,7 +198,7 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>3</sup> Lean checks that the disc is beaten for every α < 0 (not claimed as new) and every 0 < α < 21.28, using smooth trial functions. The exact minimum for small α is a paper proof.<br>
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
-<sup>6</sup> Lean checks the bound with the spread of the whole matrix A, as the Left to Solve version states it. Knyazev and Argentati state it with the sharper spread of A compressed to X + Y. The step from one to the other is a [written argument](problems/g-knyazev-argentati-sine/one-sign-change.md), not checked in Lean.<br>
+<sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>
 <sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.<br>
 <sup>8</sup> Lean checks every B that is neither complete nor empty. Those two cases rest on a theorem cited from another paper.
 

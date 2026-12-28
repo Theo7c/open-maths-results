@@ -14,7 +14,7 @@ The table and the text below it are about the k = 3 result. The second result ha
 | Lean formalisation | [Complete k = 3 specialization, clean rebuild by the same AI workflow](lean/README.md) |
 | Upstream proof PR | None |
 | Second result, every k, at most one sign change | [Note](one-sign-change.md), paper-reviewed by AI; [Lean proof of the full sum, m = k](lean-one-sign-change/README.md); [Lean proof for m <= 2](lean-top-two/README.md) |
-| Third result, every k, sums of up to three changes | [Note](three-changes.md), paper-reviewed by AI; [Lean proof of the bound for m <= 3, every k](lean-three-changes/README.md); [earlier Lean proof for k <= 4](lean-three-changes-k4/README.md) |
+| Third result, every k, sums of up to three changes | [Note](three-changes.md), paper-reviewed by AI; [Lean proof of the bound for m <= 3, every k](lean-three-changes/README.md), also [with the sharper spread of the original conjecture](lean-three-changes/README.md#the-sharper-spread); [earlier Lean proof for k <= 4](lean-three-changes-k4/README.md) |
 
 First public version: 25 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).
 

@@ -1,6 +1,6 @@
 # Ritz-value sine bound, up to three changes in every dimension: Lean proof
 
-**Which spread.** Lean uses the spread of the whole matrix A, as the catalogue statement does. Knyazev and Argentati state the conjecture with the sharper spread of A compressed to X + Y. The two forms are equivalent when taken over all data, by a [written argument](../one-sign-change.md) that is not checked in Lean.
+**Which spread.** Both are checked. `registry_le_three` uses the spread of the whole matrix A, as the catalogue statement does. [`compressed_exists`](#the-sharper-spread) uses the sharper spread of A compressed to X + Y, as Knyazev and Argentati state it.
 
 **Partial result.** Every `d` and every `k`, but only `m ≤ 3` (with `m ≤ k`). The registry asks for every `m ≤ k`. This is **not** a solution of the registry problem.
 
@@ -20,6 +20,31 @@ theorem registry_le_three (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ)
 ```
 
 It is `OMA.S_g_knyazev_argentati_sine.Endpoint.Three.registry_le_three` in [`src/RitzThree/RegistryThree.lean`](src/RitzThree/RegistryThree.lean). In words: for two subspaces of the same dimension `k`, the sum of the `m` largest changes in Ritz values is at most `s₁ sin θ₁ + … + s_m sin θ_m`, for `m` at most 3.
+
+## The sharper spread
+
+Added 28 December 2026, in [`src/RitzThree/Compressed.lean`](src/RitzThree/Compressed.lean):
+
+```lean
+theorem compressed_exists (d k : ℕ) (A : Matrix (Fin d) (Fin d) ℂ)
+    (X Y : Matrix (Fin d) (Fin k) ℂ) (hA : A.IsHermitian)
+    (hX : (Xᴴ * A * X).IsHermitian) (hY : (Yᴴ * A * Y).IsHermitian)
+    (hM : ((Xᴴ * Y)ᴴ * (Xᴴ * Y)).IsHermitian) (hXX : Xᴴ * X = 1) (hYY : Yᴴ * Y = 1) :
+    ∃ (Q : Matrix (Fin d) (Fin (Module.finrank ℂ (rangeSum X Y))) ℂ)
+      (hC : (Qᴴ * A * Q).IsHermitian), IsOrthonormalBasisOf Q (rangeSum X Y) ∧
+      ∀ m ≤ k, m ≤ 3 →
+        topSum ((List.finRange k).map fun i =>
+          |(eigs _ hX).getD i 0 - (eigs _ hY).getD i 0|) m ≤
+          ∑ j ∈ Finset.range m, spread (Qᴴ * A * Q) hC (j + 1) * (sines X Y hM).getD j 0
+```
+
+Here `rangeSum X Y` is the subspace X + Y and the columns of `Q` are an orthonormal basis of it, so `Qᴴ * A * Q` is A compressed to X + Y. `compressed_le_three` in the same file gives the bound for every such `Q`. The proof applies `registry_le_three` to the compressed matrix.
+
+Limits: still only `m ≤ 3`. In Lean, spread entries beyond half the dimension of X + Y are 0. That does not change the bound, because the matching sines are 0 too; this last remark is a [written argument](../one-sign-change.md), not checked in Lean.
+
+**Result, 28 December 2026:** all 57 files (the 56 below and `Compressed.lean`) compiled from source into an empty folder, at most two at a time, on Lean v4.33.1 with the pinned Mathlib, with a 9 GB memory limit per file. All 54 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`. See the [build log](build-57.log) and the [log of the new file](logs/RitzThree.Compressed.log). An earlier attempt with a lower memory limit stopped early for lack of memory.
+
+Statement check: Gemini Helium (Google) compared the Lean statement with the conjecture and found that it matches for `m ≤ 3`, but could not open the paper. Claude then compared it with the paper's source (arXiv:math/0701784v6, Conjecture 2.1). No human has checked it.
 
 ## Match with the registry
 
@@ -57,7 +82,9 @@ From this folder, with elan installed and enough disk for Mathlib:
     lake exe cache get
     bash check.sh
 
-**Result, 26 December 2026:** Lean v4.33.1 with the pinned Mathlib. All 56 files compiled from source into an empty folder, one at a time, in 617 seconds, under a 9 GB memory limit with no swap. All 52 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`; no file uses `sorry`. See the [build log](build.log) and the [log of each file](logs/LOGS-SHA256.txt), all unedited. `check.sh` runs the same compile command as that build, but the script itself was written afterwards for this package and has not been run.
+`check.sh` now compiles 57 files: the 56 described here and `Compressed.lean`, whose build is reported [above](#the-sharper-spread).
+
+**Result, 26 December 2026:** (before `Compressed.lean` was added) Lean v4.33.1 with the pinned Mathlib. All 56 files compiled from source into an empty folder, one at a time, in 617 seconds, under a 9 GB memory limit with no swap. All 52 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`; no file uses `sorry`. See the [build log](build.log) and the [log of each file](logs/LOGS-SHA256.txt), all unedited. `check.sh` runs the same compile command as that build, but the script itself was written afterwards for this package and has not been run.
 
 The source files are exactly the ones that were compiled, so some comments refer to working steps that are not published. File hashes, in compile order: [COMPILE-ORDER.sha256](COMPILE-ORDER.sha256).
 
