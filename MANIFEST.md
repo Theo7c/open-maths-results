@@ -18,7 +18,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
 | `assets/status-paper.svg` | 399 | `8c46ad025ab236dad7644fffcd87a850267dd2152af522fe85a0263feabea804` |
 | `assets/status-part.svg` | 407 | `6f035d491638e65abd5a3f849105e9c7ae393995c14cf4e1f21d8e20031110d0` |
-| `docs/RESULTS.md` | 101869 | `b0407a7535ef40b97447db670d8543e661610f04dd34ccf53d6543b4288f6a1b` |
+| `docs/RESULTS.md` | 101881 | `bc3ed09b6cb442b94b997933b0f45e42fad38e8e6c7a8f5ebdaf19b64d0d8b5a` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PRIOR-ART.md` | 1521 | `40f7d124704d0b0f195dd0a0eb211a112913270d12c78a12feb396861e9fe3a2` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PROVENANCE.md` | 1535 | `d0fde0fbca7af2eeebb795959bc6511409ac10d7d5feb8f7f160790584908069` |
