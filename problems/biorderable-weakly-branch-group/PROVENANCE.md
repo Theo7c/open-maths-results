@@ -6,7 +6,7 @@ Every step below was done by AI models. No human mathematician has checked this 
 |---|---|---|
 | Proof | Claude (Anthropic) | - |
 | Independent review | GPT 6.3 Astra (OpenAI) | sound, no fixes needed |
-| Final review of this package | GPT 6.2 Sol (OpenAI), 28 December 2026 | holds with fixes: no gap in the construction or the order; wording fixes, made before release |
+| Final review of the pre-release text | GPT 6.2 Sol (OpenAI), 28 December 2026 | holds with fixes: no gap in the construction or the order; wording fixes, made before release and then confirmed by the same reviewer. It did not review Proposition 6 |
 | Second review | Kimi K3.1 Pro (Moonshot AI), 28 December 2026 | holds, nothing that must be fixed; read the wording before the fixes above, then checked the changes |
 | Third review | GLM-5.4 (Zhipu AI), 28 December 2026 | holds, only optional suggestions; read the wording before the fixes above |
 | Review of the first public version | another AI reviewer (model not recorded), 28 December 2026 | no gap found; supplied the argument of Proposition 6 and the earlier references added in this version |
