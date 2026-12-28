@@ -1,0 +1,22 @@
+result PINKUS commit 4bc07be58e226886d7610fdafb67ffe2b45b67e3
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+c131fd2eba1a79a2f6c23130773e13f349d0192bebfd79bdb314fbc62371474b  ./PINKUS/Pad.lean
+ad989a90a7cc395e6c0a33e763d00f76565c644b72ff6535a04eab915e0984a7  ./PINKUS/Main.lean
+1c5ffd24fef29f59e9a38186068a4300456f7973c75365c5a28ab40570338250  ./PINKUS/Basic.lean
+35a5124f01f6defc0ad0e803f13e310e8f8a96ef3a01d3d3a78780185e44595a  ./PINKUS/Cert.lean
+c3c04c4c357a348c97f59059fc7a1cfd69f37d331803f13935713b5f3027bf75  ./PINKUS/Defs.lean
+d3619b2b988676b0b606f8a7e1edf0b22c06106a4f6ce86705b971573e28ebb3  ./PINKUS.lean
+ℹ [8928/8930] Built PINKUS.Main (4.3s)
+info: PINKUS/Main.lean:32:0: 'PINKUS.explicit_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PINKUS/Main.lean:33:0: 'PINKUS.sufficiency_fails_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PINKUS/Main.lean:34:0: 'PINKUS.conjecture_fails_for' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PINKUS/Main.lean:35:0: 'PINKUS.pinkus_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8930 jobs).
+lake build exit 0
+kernel replay PINKUS.Basic exit 0
+kernel replay PINKUS.Cert exit 0
+kernel replay PINKUS.Defs exit 0
+kernel replay PINKUS.Main exit 0
+kernel replay PINKUS.Pad exit 0
+overall exit 0
