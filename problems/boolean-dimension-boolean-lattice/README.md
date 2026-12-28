@@ -1,6 +1,6 @@
 # The Boolean dimension of the Boolean lattice is linear in n
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed (by a model of the author's own family, then a cross-family final review by GPT 6.2 Sol). Not peer reviewed. No formal (Lean) proof is claimed. Novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed (by a model of the author's own family, then a cross-family final review by GPT 6.2 Sol). Not peer reviewed. The linear growth and the lower-bound formula are [Lean-verified](lean/README.md); no human has checked that the Lean statements match the question. Novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 **This is a short step from Chattopadhyay, Lovett and Vinyals, ["Equality alone does not simulate randomness"](https://doi.org/10.4230/LIPIcs.CCC.2019.14) (CCC 2019; "CLV").** Their rectangle-area method for Greater-Than (GT) oracles does the real work, and the linear lower bound is theirs in substance. What this note presents is the reduction from Boolean dimension to GT queries, a self-contained write-up, and an explicit constant.
 
@@ -26,6 +26,7 @@ For every n ≥ 1 and every α in (1/2, log₂3 − 1), bdim(B_n) ≥ n(log₂3 
 ## Files
 
 - [proof.md](proof.md): full proof
+- [lean/](lean/README.md): Lean proof of the lower bound and of Θ(n), with what it does not cover
 - [CHANGES-SINCE-REVIEW.md](CHANGES-SINCE-REVIEW.md): every difference from the frozen reviewed text
 - `checks/`: check of the lemmas on the published B_6 orders. Take `orders.in` from the arXiv source of 2307.16671v2 and run `python area_check.py orders.in`. Result: all assertions pass (Lemma 7.2 splits, Lemma 7.3 bound, 2283 monochromatic final rectangles, 3^6 entries covered by 1-rectangles, sizes at most 2^6); best constant 0.01262 at α = 0.5184. Run 28 December 2026, 19:04 UTC, under 1 s, on a second machine, unchanged script, input identical to `orders.in`. At n = 6 the bound itself is vacuous, so this tests the logic, not the strength.
 - The B_6 orders are the authors' data and are not included; they are not ours to relicense.

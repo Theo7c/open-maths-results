@@ -140,11 +140,11 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 ### [Comparing sets with yes-or-no order tests](problems/boolean-dimension-boolean-lattice/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/boolean-dimension-boolean-lattice/PROVENANCE.md) · *work in progress*
+[![Lean](assets/status-lean.svg)](problems/boolean-dimension-boolean-lattice/lean/README.md) · *work in progress*
 
 - **The question.** Rank all subsets of an n-element set in several different orders. How many orders are needed so that, for any two sets, their positions alone decide whether one contains the other? Briański, Hodor, La, Micek and Michno asked in [2023](https://arxiv.org/abs/2307.16671v2) how this number, the Boolean dimension, grows with n. They expected slower than linear growth.
-- **What is shown.** A claimed proof that it grows linearly: at least about 0.0126 n orders are needed, and the authors showed that ⌈5n/6⌉ are enough.
-- **Limits.** Paper proof only, reviewed by AI. It is a short step from a [2019 paper](https://doi.org/10.4230/LIPIcs.CCC.2019.14) by Chattopadhyay, Lovett and Vinyals, whose method does the main work. The exact constant stays open.
+- **What is shown.** It grows linearly: at least about 0.0126 n orders are needed, and the authors showed that ⌈5n/6⌉ are enough.
+- **Limits.** Lean checks the linear growth and the formula behind 0.0126, not the figures 0.0126 and ⌈5n/6⌉. No human has checked the proof, or that the Lean statement matches the question. It is a short step from a [2019 paper](https://doi.org/10.4230/LIPIcs.CCC.2019.14) by Chattopadhyay, Lovett and Vinyals, whose method does the main work. The exact constant stays open.
 
 ### [An entropy inequality for two quantum systems](problems/tsallis-partial-subadditivity/README.md)
 
@@ -298,6 +298,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** The note on [the Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/README.md) now has a [Lean proof](problems/boolean-dimension-boolean-lattice/lean/README.md) that this dimension grows linearly with n. The method is that of Chattopadhyay, Lovett and Vinyals (2019). No human has checked that the formal statement matches the question.
 - **28 December 2026.** The note on [the modified Sherman–Morrison algorithm](problems/modified-sherman-morrison-instability/README.md) now has a [Lean proof](problems/modified-sherman-morrison-instability/lean/README.md) that it is neither forward nor backward stable with Gaussian elimination with partial pivoting. Other solvers stay open. No human has checked that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [three-point planes in rank-4 gammoids](problems/three-point-planes-rank-4-gammoids/README.md), a claimed proof of a 2026 conjecture of Geelen, Gerards and Whittle. It has a [Lean proof](problems/three-point-planes-rank-4-gammoids/lean/README.md). Both main lemmas of the written proof were already known. No human has checked the note, or that the formal statement matches the conjecture.
 - **28 December 2026.** One more note posted as **work in progress**: [splitting tournaments into directed trails](problems/near-regular-tournament-trail-decompositions/README.md), a claimed proof that almost all near-regular tournaments of even order split into directed trails of any prescribed lengths, a question of Beshirov and co-authors. No human has checked the note, and there is no Lean proof.

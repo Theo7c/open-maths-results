@@ -1,6 +1,6 @@
 # A linear lower bound for the Boolean dimension of the Boolean lattice
 
-Status: AI-written proof, checked by one AI reviewer of the author's model family and by a cross-family AI final review (GPT 6.2 Sol, OpenAI), which found it holds; see PROVENANCE.md. Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by one AI reviewer of the author's model family and by a cross-family AI final review (GPT 6.2 Sol, OpenAI), which found it holds; see PROVENANCE.md. Not peer reviewed. Theorem 7.1 and the order of magnitude Θ(n) also have a [Lean proof](lean/README.md). Novelty and priority are not established.
 
 Labels: PROVED / CITED (source and number) / COMPUTED (script and range) / HEURISTIC / GAP. No GAP is known in the proof of Theorem 7.1. Section numbers (3, 6, 7, 8) are those of the reviewed notes; the sections left out are not used in the proof.
 

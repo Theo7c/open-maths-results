@@ -1,6 +1,6 @@
 # Changes since the frozen text
 
-Compared: the text frozen on 28 December 2026, SHA256 2e11209fe2f419acaf140e5141281f6f3b44fa3496f31b7e5fe0b5d34c689a75 (LF line endings), against `proof.md` here. proof.md was built from that text by program; a line-by-line comparison shows no differences other than rows 1-10. **No statement, proof, constant or label in §7 or §8 was changed.** The cross-family final review (GPT 6.2 Sol) read proof.md as of rows 1-9 and found it holds; row 10 lists its requested fixes, applied afterwards.
+Compared: the text frozen on 28 December 2026, SHA256 2e11209fe2f419acaf140e5141281f6f3b44fa3496f31b7e5fe0b5d34c689a75 (LF line endings), against `proof.md` here. proof.md was built from that text by program; a line-by-line comparison shows no differences other than rows 1-11. **No statement, proof, constant or label in §7 or §8 was changed.** The cross-family final review (GPT 6.2 Sol) read proof.md as of rows 1-9 and found it holds; row 10 lists its requested fixes, and row 11 a later change to the status line, both made afterwards.
 
 | # | Place | Change | Kind |
 |---|---|---|---|
@@ -14,6 +14,7 @@ Compared: the text frozen on 28 December 2026, SHA256 2e11209fe2f419acaf140e5141
 | 8 | §8, end | Added: the release rerun result (passed, same figures) | wording |
 | 9 | §7, credit paragraph | The sentence citing Stabbing Planes and real communication "not read here" is replaced by: Gröger-Turán 1991 credited according to the Werby note (unread); Stabbing Planes Thm 20 stated (read: about n^(1/5), weaker than linear); real-communication literature listed as not read; noted that Werby cites Gröger-Turán from its 1990 preliminary report (UIC Report No. 44). See below | wording (credit) |
 | 10 | §3 proof; §7 Remark (a); §8 rerun line; README; §7 credit; PRIOR-ART row 13 | After the final review, as it asked: the strict GT bit and its complement made explicit; a sentence on adaptivity (fixed transcript per rectangle); "1-area 3^6" became "3^6 entries covered by 1-rectangles"; "Our part" rephrased as what the note presents; Gröger-Turán: the 1990 report version read by the final reviewer (not by us) is cited. Checked against the review only, not re-reviewed | wording |
+| 11 | Status line | "not Lean-verified" is replaced by a link to the Lean proof, which was finished after the reviews | wording |
 
 Argument changes: **none.**
 
