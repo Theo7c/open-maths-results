@@ -1,0 +1,14 @@
+result MINCOMP commit 729e801b696b91d495df96e9d1059ea43cbafaee
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+fd6374222ab751adcf5db4e86762eb431232bf6dc4ead46edb413a3034b5d22f  ./MINCOMP.lean
+81819f26ee07ddc85be5b12eca57f0f2e6419c572bbaa2c46ce8da09fcac11c7  ./MINCOMP/Main.lean
+8017755b05d16e64352ef7960cde1acb227c1ff7f3168e957b88ce9eecf8dc18  ./MINCOMP/Defs.lean
+ℹ [3093/3095] Built MINCOMP.Main (8.0s)
+info: MINCOMP/Main.lean:272:0: 'MINCOMP.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MINCOMP/Main.lean:273:0: 'MINCOMP.sourceQuestion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3095 jobs).
+lake build exit 0
+kernel replay MINCOMP.Defs exit 0
+kernel replay MINCOMP.Main exit 0
+overall exit 0

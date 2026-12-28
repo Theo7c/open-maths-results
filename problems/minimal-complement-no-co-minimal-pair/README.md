@@ -1,13 +1,13 @@
 # A set that has, and arises as, a minimal additive complement but lies in no co-minimal pair
 
-*Work in progress. AI-written and AI-reviewed; not peer reviewed, not Lean-verified; novelty not established. Label: **full resolution of Q3 (candidate)**. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md).*
+*Work in progress. AI-written and AI-reviewed; not peer reviewed; novelty not established. The Theorem is [Lean-verified](lean/README.md). Label: **full resolution of Q3 (candidate)**. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md).*
 
 ## Main weaknesses
 
 - **The journal version of the question has not been read.** It could word the question differently or answer it. The source appeared in [J. Number Theory 247 (2023) 15-34](https://doi.org/10.1016/j.jnt.2022.12.001). Only the ScienceDirect preview could be read, so we worked from arXiv version 2.
 - **Several papers from 2025-26 were seen only as previews or titles** (listed in [PRIOR-ART.md](PRIOR-ART.md)). One of them could contain an earlier answer.
 - **Novelty is not established.** We found no earlier answer in the sources listed; that is all.
-- **AI review only.** One review by the same model family as the writer, one by a different family. No human mathematician has checked the proof.
+- **No human check.** The written proof had one review by the same model family as the writer and one by a different family. No human mathematician has checked it, or checked that the Lean statement matches the question.
 
 ## The published question
 
@@ -34,9 +34,10 @@ has a minimal complement and arises as one, **but it is in no co-minimal pair** 
 ## Files
 
 - [proof.md](proof.md): full proof, about a page
+- [lean/](lean/README.md): Lean proof of all three parts, with what it does not cover
 - [PROVENANCE.md](PROVENANCE.md): who did what, reviewed version, changes after review
 - [PRIOR-ART.md](PRIOR-ART.md): the search for earlier work
-- `checks/`: [check.py](checks/check.py) and its [output](checks/check.out.txt). It tests parts 1 and 2 on the integers from -200 to 200 (`python check.py`, plain Python, seconds). **It does not test part 3**, which rests on the written proof.
+- `checks/`: [check.py](checks/check.py) and its [output](checks/check.out.txt). It tests parts 1 and 2 on the integers from -200 to 200 (`python check.py`, plain Python, seconds). **It does not test part 3**, which rests on the written proof and the Lean proof.
 - [SHA256SUMS](SHA256SUMS): checksums of the files above
 
 ## Background and credit

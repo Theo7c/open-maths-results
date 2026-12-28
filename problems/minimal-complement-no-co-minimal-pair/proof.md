@@ -2,8 +2,8 @@
 
 Status: full resolution (candidate), answer YES, of the last co-minimal question in Section 6 of Burcroff-Luntzlara,
 arXiv:2006.12481v2 (called Q3 in this note). The claim is part 3 of the Theorem; parts 1 and 2 are supporting facts that
-overlap earlier work (see Credit at the end). AI-written, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed,
-not Lean-verified. Novelty and priority are not established (see PRIOR-ART.md).
+overlap earlier work (see Credit at the end). AI-written, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed.
+Also proved in Lean, with some steps done differently (see lean/README.md). Novelty and priority are not established (see PRIOR-ART.md).
 
 Conventions. All sets are subsets of Z; N0 = {0,1,2,...}; mN0 = {0,m,2m,...}. C is a *complement* to W if C+W = Z, and a
 *minimal* complement if in addition (C\{c})+W != Z for every c in C. (Same as the source: "no proper subset"; removing
