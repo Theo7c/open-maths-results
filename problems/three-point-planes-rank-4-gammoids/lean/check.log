@@ -1,0 +1,138 @@
+result GAM commit 570fe6ad4136b4c78ac8388b29d3a0b2de405efb
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+4bf255b03f6709fa43b5aff4a1efafb42387e836c3d56413ac199fede3b7b945  ./GAM/Lin.lean
+a3a13238e51f0f8e3b9712a912be830940eeb7fb4f6e7598efd0953212671a58  ./GAM/Weights.lean
+b01549c6262100b3410456ffd433d994ceab08e2b72f5159956f3f740ef0901f  ./GAM/Main.lean
+47fc8e9d2a42981cc56dfef8f1ded64b2cd35d0e63f094f639576aa78dc1faef  ./GAM/Generic.lean
+55b1973fcc1e03b7ef584d2025bfc8a7a7bbeac8e089de0a93b3a1e7f8a86e59  ./GAM/Tests.lean
+1d5b5ff57f9771c2d673458b7511689ff660049829dbce50add8fd0f11d3db78  ./GAM/Geo.lean
+e72ba6405056e970d9ceffb2b71b981d16b2d032374b1a561dd8479507d13142  ./GAM/Tight.lean
+636941ba8479514ec7c8d697fc4f131bdd05d5adc34b4011a1b87b0e6fcafce5  ./GAM/Geo2.lean
+5abafae4dac83390014b0a7f237cd7f4761805e9e89f2b00d943d1493d5485bc  ./GAM/Rel.lean
+9aa83eae5024fe0ec1521f3884e452d93c3e5b9321fdba6ddcd75f97a338de6f  ./GAM/Geo1.lean
+378e51403f722f7db94b254b41264b203b67d77dc082d74da880588b0dff6118  ./GAM/Linking.lean
+64199c831bde8a934461aa7eae0a8f402f47d3b55590057607bffa1620e627bc  ./GAM/Geo3.lean
+4ed64b4930cb699b56cfd73b8ae12be779f2b5371cd3044e4ce2c66edd12553f  ./GAM/Defs.lean
+97a9332f938bd13686df2de983c76fa4e12538dc0f7a73bd5b3e9c3019287a65  ./GAM.lean
+⚠ [8925/8938] Built GAM.Lin (5.7s)
+warning: GAM/Lin.lean:76:0: automatically included section variable(s) unused in theorem `GAM.mem_lines`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Lin.lean:95:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GAM/Lin.lean:96:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8926/8938] Built GAM.Rel (4.1s)
+warning: GAM/Rel.lean:51:0: automatically included section variable(s) unused in theorem `GAM.mem_rows`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8929/8938] Built GAM.Tight (10s)
+warning: GAM/Tight.lean:163:0: automatically included section variable(s) unused in theorem `GAM.rel_contr`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8930/8938] Built GAM.Geo2 (5.9s)
+warning: GAM/Geo2.lean:67:0: automatically included section variable(s) unused in theorem `GAM.exists_other`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8931/8938] Built GAM.Weights (4.9s)
+warning: GAM/Weights.lean:49:0: automatically included section variable(s) unused in theorem `GAM.Gen.ne`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Weights.lean:55:0: automatically included section variable(s) unused in theorem `GAM.Gen.comb`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8932/8938] Built GAM.Geo3 (7.1s)
+warning: GAM/Geo3.lean:11:0: automatically included section variable(s) unused in theorem `GAM.three_on`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8933/8938] Built GAM.Linking (4.9s)
+warning: GAM/Linking.lean:123:0: automatically included section variable(s) unused in theorem `GAM.paths_of_matching`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8935/8938] Built GAM.Main (4.4s)
+warning: GAM/Main.lean:15:0: automatically included section variable(s) unused in theorem `GAM.card_eq_finrank`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Main.lean:46:0: automatically included section variable(s) unused in theorem `GAM.span_fl_le`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Main.lean:61:0: automatically included section variable(s) unused in theorem `GAM.eq_fl`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Main.lean:79:0: automatically included section variable(s) unused in theorem `GAM.exists_reps`:
+  [FiniteDimensional ℝ Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GAM/Main.lean:159:0: automatically included section variable(s) unused in theorem `GAM.back`:
+  [Finite V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: GAM/Main.lean:246:0: 'GAM.gam_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8936/8938] Built GAM.Tests (3.7s)
+warning: GAM/Tests.lean:20:6: Try this: intro i j hij x hx hy
+Build completed successfully (8938 jobs).
+lake build exit 0
+kernel replay GAM.Defs exit 0
+kernel replay GAM.Generic exit 0
+kernel replay GAM.Geo1 exit 0
+kernel replay GAM.Geo2 exit 0
+kernel replay GAM.Geo3 exit 0
+kernel replay GAM.Geo exit 0
+kernel replay GAM.Linking exit 0
+kernel replay GAM.Lin exit 0
+kernel replay GAM.Main exit 0
+kernel replay GAM.Rel exit 0
+kernel replay GAM.Tests exit 0
+kernel replay GAM.Tight exit 0
+kernel replay GAM.Weights exit 0
+overall exit 0

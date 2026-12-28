@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on forty-nine open problems, written by AI and coordi
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 22
+- [Further results of substance](#further-results-of-substance): 23
 - [Smaller questions](#smaller-questions): 24
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -161,6 +161,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** A claimed proof of the conjecture, in characteristic 0 as in the paper.
 - **Limits.** Paper proof only, reviewed by AI. An earlier public note by T. Correia has a partial result on the first open case. Nothing is claimed in positive characteristic.
 
+### [Planes with exactly three points](problems/three-point-planes-rank-4-gammoids/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/three-point-planes-rank-4-gammoids/lean/README.md) · *work in progress*
+
+- **The question.** Take finitely many points in space, not all in one plane. Must some plane contain exactly three of them? Not always: if the points lie on two lines that never meet, with at least three on each, no plane does. Geelen, Gerards and Whittle [guessed](https://arxiv.org/abs/2611.20960v2) (Conjecture 3.2) that this is the only exception when the points come from disjoint paths in a directed network, a structure called a rank-4 gammoid.
+- **What is shown.** The conjecture is true, for finite networks.
+- **Limits.** No human has checked the proof, or that the Lean statement matches the conjecture. The main counting inequality of the written proof was already published by Chen and Li, and its second lemma follows from a 2006 result of Lenchner and Brönnimann. For points in space in general there are other exceptions.
+
 ### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/near-optimal-colouring-linear-forests/lean/README.md) · *work in progress*
@@ -274,6 +282,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [three-point planes in rank-4 gammoids](problems/three-point-planes-rank-4-gammoids/README.md), a claimed proof of a 2026 conjecture of Geelen, Gerards and Whittle. It has a [Lean proof](problems/three-point-planes-rank-4-gammoids/lean/README.md). Both main lemmas of the written proof were already known. No human has checked the note, or that the formal statement matches the conjecture.
 - **28 December 2026.** One more note posted as **work in progress**: [splitting tournaments into directed trails](problems/near-regular-tournament-trail-decompositions/README.md), a claimed proof that almost all near-regular tournaments of even order split into directed trails of any prescribed lengths, a question of Beshirov and co-authors. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [flat overrings of Krull domains](problems/krull-domain-flat-overrings-class-group/README.md), a claimed answer (no) to a question of Zafrullah: must the class group be torsion when every flat overring of a Krull domain is a localization, with a [Lean proof](problems/krull-domain-flat-overrings-class-group/lean/README.md). Further partial results for Noetherian domains in the same note are not in Lean. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [exponential sums with complex exponents](problems/protasov-markov-bernstein-first-derivative/README.md), a claimed partial result on a conjecture of Protasov: the first derivative only, for n = 3 (with computer help) and for extremely large n. The conjecture stays open. No human has checked the note, and there is no Lean proof.
