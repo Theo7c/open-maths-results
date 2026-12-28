@@ -1,0 +1,27 @@
+result BTQ42 commit 1762840f5cfee9d86aeb46ccec6d72cb7d19bd43
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+2aaef1ea5efb733d3755b2572d7c8686189acdaef25458bb795ac29cb71bb5c6  ./BTQ42.lean
+b27d6d86733ea3dc3f364c87ae07009391052409c9d0cd7344a24a8022d425f7  ./BTQ42/Main.lean
+8e6629b764bb8d5132f7de01a9eee6d89f64a841bea9f51c1c5ce983297e6a6b  ./BTQ42/Monoid.lean
+2b2f00b24f9102a18fac30f0b9756d91161a8b7ab94e6edec41ccee743a0031e  ./BTQ42/ThmA.lean
+40ffe25d0b101b920eaf7a259e014de91bd47f6536bf3b14053e6b1e698e5183  ./BTQ42/Chain.lean
+a62e3788203d600053d4d473537d585003173361ad51125d8b0ea7748ed04db4  ./BTQ42/Degree.lean
+130cad07f25631d6c7e96372ba7e786c512eeb9d6448b4d5b62825911e9a12d2  ./BTQ42/Cor.lean
+1fe6f385c0d1e950de8ce8c493019a4d5101e55202910bbfbe022857b8145355  ./BTQ42/Defs.lean
+ℹ [8930/8932] Built BTQ42.Main (4.6s)
+info: BTQ42/Main.lean:54:0: 'BTQ42.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BTQ42/Main.lean:55:0: 'BTQ42.corollaryB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BTQ42/Main.lean:56:0: 'BTQ42.corollaryC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BTQ42/Main.lean:57:0: 'BTQ42.corollaryD' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BTQ42/Main.lean:58:0: 'BTQ42.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
+lake build exit 0
+kernel replay BTQ42.Chain exit 0
+kernel replay BTQ42.Cor exit 0
+kernel replay BTQ42.Defs exit 0
+kernel replay BTQ42.Degree exit 0
+kernel replay BTQ42.Main exit 0
+kernel replay BTQ42.Monoid exit 0
+kernel replay BTQ42.ThmA exit 0
+overall exit 0

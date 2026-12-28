@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on twenty-five open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 13
+- [Further results of substance](#further-results-of-substance): 14
 - [Smaller questions](#smaller-questions): 9
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -105,6 +105,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** Yes, with pieces of degree at most 2.
 - **Limits.** Paper proof only. It does not cover the lamination hull or other sets of directions.
 
+### [Atomic algebras of exponential Puiseux monoids](problems/puiseux-monoid-algebras-atomic/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/puiseux-monoid-algebras-atomic/lean/README.md) · *work in progress*
+
+- **The question.** Take all sums of powers of one positive rational number. If each splits into unsplittable pieces, does the same hold for polynomials with those sums as exponents? Gotti conjectured yes ([arXiv:1801.06779v4](https://arxiv.org/abs/1801.06779v4), Conjecture 4.11). [A 2026 paper](https://arxiv.org/abs/2612.21246v1) proved many cases and asked a related question (Question 4.2).
+- **What is shown.** Yes to both, over every field.
+- **Limits.** The argument is short, so an earlier proof we missed is a real possibility.
+
 ### [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/pt-diamond-free-additive-chromatic-bound/lean/README.md) · *work in progress*
@@ -187,6 +195,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: [atomic algebras of exponential Puiseux monoids](problems/puiseux-monoid-algebras-atomic/README.md), a claimed answer (yes) to a question of Benelmekki, Boulayat and Tamoussit and a claimed proof of a conjecture of Gotti, with a [Lean proof](problems/puiseux-monoid-algebras-atomic/lean/README.md). No human has checked it or that the formal statements match the published ones.
 - **28 December 2026.** New note posted as **work in progress**: a [nonelementary inclusive variety of bands](problems/nonelementary-inclusive-variety-of-bands/README.md), a claimed answer (yes) to Problem 6.7 of *Lyapin's Notebook*, with a [Lean proof](problems/nonelementary-inclusive-variety-of-bands/lean/README.md). No human has checked it or that the formal statement matches the problem.
 - **28 December 2026.** New note posted as **work in progress**: a claimed, computer-assisted proof of [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) of Coopmans, Kaniewski and Schaffner. The calculation was rerun in full on a second computer with the same programs. No human has checked it, and there is no Lean proof.
 - **28 December 2026.** The note on [bipartite graphs of diameter at most 4 in triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md) now has a [Lean proof](problems/bipartite-diameter-four-triangle-free/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
