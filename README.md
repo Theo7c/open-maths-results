@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on twenty open problems, written by AI and coordinate
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 11
+- [Further results of substance](#further-results-of-substance): 12
 - [Smaller questions](#smaller-questions): 6
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -105,6 +105,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** Yes, for every path length. Earlier general bounds multiplied the clique size rather than adding to it.
 - **Limits.** The added constant is enormous, and the best one is unknown.
 
+### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
+
+[![Part Lean](assets/status-part.svg)](problems/near-optimal-colouring-linear-forests/lean/README.md) <sup>7</sup> · *work in progress*
+
+- **The question.** A family of graphs is near optimal colourable if the number of colours needed is at most the largest clique size, or a fixed constant if that is greater. For which forests H does this hold for graphs with no induced H and no induced K<sub>n</sub> minus an edge (n ≥ 4)? Ju and Huang asked this ([arXiv:2303.18003v2](https://arxiv.org/abs/2303.18003v2), Problem 1; [2025 paper](https://doi.org/10.1016/j.dam.2025.01.042), Problem 2).
+- **What is shown.** Exactly when H is a disjoint union of paths, each on at most 8 vertices.<sup>7</sup>
+- **Limits.** Lean checks only the counterexamples. The longer positive half is a paper proof, and the constants are not computed.
+
 ### [Counting bipartite graphs inside triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md)
 
 [![Paper](assets/status-paper.svg)](problems/bipartite-diameter-four-triangle-free/PROVENANCE.md) · *work in progress*
@@ -157,7 +165,8 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>3</sup> Lean checks that the disc is beaten for every α < 0 (not claimed as new) and every 0 < α < 21.28, using smooth trial functions. The exact minimum for small α is a paper proof.<br>
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
-<sup>6</sup> Lean checks the bound with the spread of the whole matrix A, as the Left to Solve version states it. Knyazev and Argentati state it with the sharper spread of A compressed to X + Y. The step from one to the other is a [written argument](problems/g-knyazev-argentati-sine/one-sign-change.md), not checked in Lean.
+<sup>6</sup> Lean checks the bound with the spread of the whole matrix A, as the Left to Solve version states it. Knyazev and Argentati state it with the sharper spread of A compressed to X + Y. The step from one to the other is a [written argument](problems/g-knyazev-argentati-sine/one-sign-change.md), not checked in Lean.<br>
+<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.
 
 **What the labels mean**
 
@@ -167,6 +176,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed answer to a question of Ju and Huang on [near optimal colouring](problems/near-optimal-colouring-linear-forests/README.md). Only the counterexamples have a [Lean proof](problems/near-optimal-colouring-linear-forests/lean/README.md); the longer positive half has been read by AI models only. No human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (yes) to a question of Meroni and Raiță on [directional hulls of finite sets for planes through a line](problems/directional-hulls-planes-through-a-line/README.md). No human has checked it, and there is no Lean proof.
 - **28 December 2026.** Posted as **work in progress**, with a [Lean proof](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md): a [biorderable weakly branch group generated by three elements](problems/finitely-generated-biorderable-weakly-branch-group/README.md). It strengthens our earlier example, which already answered the published question. No human has checked it, and we do not claim that it is new.
 - **28 December 2026.** One more note posted as **work in progress**: [Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md), a claimed proof of a 2026 conjecture that the choice of positive weights does not matter. No human has checked the note, and there is no Lean proof.

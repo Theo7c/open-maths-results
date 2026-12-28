@@ -1,0 +1,19 @@
+result PTDMAX commit d84842ce185bbaf975bfd51e2ee18038d970fa7c
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+388a849aa8dfd1a7967aac35bcc84cb5d208db24c60174ee0e338d2f074cabf6  ./PTDMAX.lean
+8f0d8a02cff774ba4a07b70ca639ef06f38d134f7204dbee1c2a85af0b589d13  ./PTDMAX/Defs.lean
+d0b5252c7102981338067c8c150b89c651d0e648115f06e678d59f5155a7df8a  ./PTDMAX/Main.lean
+ℹ [8925/8927] Built PTDMAX.Main (4.0s)
+info: PTDMAX/Main.lean:322:0: 'PTDMAX.theorem1Explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAX/Main.lean:323:0: 'PTDMAX.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAX/Main.lean:324:0: 'PTDMAX.corollary2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAX/Main.lean:325:0: 'PTDMAX.corollary2General' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAX/Main.lean:326:0: 'PTDMAX.corollary2Forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8927 jobs).
+lake build exit 0
+
+kernel replay PTDMAX.Defs exit 0
+
+kernel replay PTDMAX.Main exit 0
+overall exit 0
