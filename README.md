@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seven open-problem entries, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on eight open-problem entries, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,6 +15,7 @@ Proofs and partial results on seven open-problem entries, written by AI and coor
 | Problem | What is shown | Answers the question? | Checked by |
 | :--- | :--- | :--- | :--- |
 | **[Random projection products](problems/mo-485413-large-power/README.md)** | The limit asked for is 0. The failure probability F(d) falls like 0.10429…/d. | **Yes, in full.** Others have also proved it | [![Lean](assets/status-lean.svg)](problems/mo-485413-large-power/lean/README.md) |
+| **[Zero-forcing forts, Mojallal Q6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md)** | A 43-vertex graph has Z = Z* = 3 and fort number 1, strictly below Z/2. | **Yes, a counterexample to the stated universal question.** Novelty not established | [![Lean](assets/status-lean.svg)](problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Main.lean) |
 | **[Caputo potential from one spectrum](problems/caputo-one-spectrum-order-nine-fifths/README.md)** | One spectrum is not enough: at order 9/5 a nonzero potential has the same spectrum as zero. | **Claimed.** [Submitted to AIM](https://github.com/MColbrook/AIM/pull/322), awaiting review | [![Lean](assets/status-lean.svg)](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) |
 | **[Ritz-value sine bound](problems/g-knyazev-argentati-sine/README.md)** | The conjectured bound for the three largest changes, in every dimension. | Partly: four or more changes stay open in general | [![Lean](assets/status-lean.svg)](problems/g-knyazev-argentati-sine/lean-three-changes/README.md) |
 | **[Directed 4-cycles](problems/brualdi-shen-directed-four-cycle-decomposition/README.md)** | Every Eulerian orientation of K<sub>8,n</sub> and [K<sub>10,n</sub>](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md), n even, splits into directed 4-cycles. | Partly: two sizes only | [![Lean](assets/status-lean.svg)](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md) <sup>1</sup> |
@@ -34,6 +35,8 @@ These are short descriptions. The exact statements, with every assumption and li
 - **Paper**: a written proof, some with computer calculations, reviewed by other AI models.
 
 ## Latest
+
+- **28 December 2026.** Released a [43-vertex counterexample to Mojallal Question 6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md), with kernel-checked Lean proof and reproducibility files. Novelty is not established.
 
 - **27 December 2026.** The Caputo claim went to AIM as [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322), with the full Lean package.
 - **27 December 2026.** New: K<sub>10,n</sub> in Lean, a wider 3D floating-body range, and one bound for all powers in the random projection problem.
@@ -58,6 +61,6 @@ A gap, a counterexample or an earlier paper we missed are all useful. [Open an i
 
 ## Credit and licence
 
-The proofs were generated and reviewed by AI models from Anthropic, OpenAI and Google. Theo Coates ([Theo7c](https://github.com/Theo7c)) coordinated the research and does not claim human authorship of the proofs. The problems come from [Left to Solve](https://lefttosolve.com) and [AIM](https://github.com/MColbrook/AIM).
+The proofs were generated and reviewed by AI models from Anthropic, OpenAI and Google. Theo Coates ([Theo7c](https://github.com/Theo7c)) coordinated the research and does not claim human authorship of the proofs. The problems come from [Left to Solve](https://lefttosolve.com), [AIM](https://github.com/MColbrook/AIM), and published mathematical questions.
 
 Text is under CC BY 4.0 and code under Apache 2.0. See [LICENSE.md](LICENSE.md), [NOTICE.md](NOTICE.md) and [CITATION.cff](CITATION.cff).

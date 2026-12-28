@@ -80,9 +80,13 @@ The [two-cap package](problems/floating-body-homothety-conjecture/lean-twocap/RE
 
 Written by Claude Opus 5.6, with Claude Sonnet 5.6 as co-author. Reviewed by OpenAI GPT and Google Gemini models, and by Claude Opus 5.6, whose review is not independent. The 19 statements are checked in Lean with the three standard axioms. AIM has not reviewed it. Details are in [VERIFICATION.md](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) and in [the pull request to AIM](https://github.com/MColbrook/AIM/pull/322).
 
+## Mojallal Question 6.3: zero-forcing forts
+
+The explicit 43-vertex counterexample was found and written by Claude Opus 5.6, with packaging by Sonnet 5.6. GPT independently checked the certificate and the Lean statement against the original source; GPT and Gemini checked the release wording and credit. The [core Lean proof](problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Main.lean) uses only the three standard axioms, no native compiler trust. See [provenance and limits](problems/mojallal-2026-q63-zero-forcing-forts/PROVENANCE.md) and the package README for the bounded prior-art search and attribution. No human verification or novelty claim.
+
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem and the claimed AIM 397 counterexample have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, and the exact Mojallal Q6.3 counterexample have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 
