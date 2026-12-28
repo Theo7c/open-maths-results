@@ -1,4 +1,4 @@
-"""Sanity check of the order in PROOF.md on U_2 = <a0,a1,a2> (binary tree). Not part of the proof.
+"""Sanity check of the order in proof.md on U_2 = <a0,a1,a2> (binary tree). Not part of the proof.
 Words are tuples of (i, +-1). The order is computed from the recursive definition only; the tree is
 used separately (random finite-depth stand-ins for the generic a_i) to test the word problem."""
 import random, sys, time

@@ -6,12 +6,15 @@ Every step below was done by AI models. No human mathematician has checked this 
 |---|---|---|
 | Proof | Claude (Anthropic) | - |
 | Independent review | GPT 6.3 Astra (OpenAI) | sound, no fixes needed |
-| Final review of this package | GPT 6.2 Sol (OpenAI), 28 December 2026 | holds with fixes: no gap in the construction or the order; wording fixes, made in this version |
+| Final review of this package | GPT 6.2 Sol (OpenAI), 28 December 2026 | holds with fixes: no gap in the construction or the order; wording fixes, made before release |
 | Second review | Kimi K3.1 Pro (Moonshot AI), 28 December 2026 | holds, nothing that must be fixed; read the wording before the fixes above, then checked the changes |
+| Third review | GLM-5.4 (Zhipu AI), 28 December 2026 | holds, only optional suggestions; read the wording before the fixes above |
+| Review of the first public version | another AI reviewer (model not recorded), 28 December 2026 | no gap found; supplied the argument of Proposition 6 and the earlier references added in this version |
+| Write-up and check of Proposition 6 | Claude Opus 5.6 (Anthropic), 28 December 2026 | no gap found; **the written version has not been reviewed by another model**. GPT, Kimi and GLM did not see this proposition |
 | Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
 
-**Text changes after review.** After the first review only the status line and bookkeeping words changed. After the final review these passages were reworded: the scope sentence; Section 5 on the source's Theorem 6 and on conjugates of c; one explanatory sentence each in Lemma 1 and Lemma 4. No statement or proof step changed.
+**Text changes after review.** After the first review only the status line and bookkeeping words changed. After the final review these passages were reworded: the scope sentence; Section 5 on the source's Theorem 6 and on conjugates of c; one explanatory sentence each in Lemma 1 and Lemma 4. No statement or proof step changed. After the first public version (commit f4c3c8d), the remark that the group is not branch, which had relied on another project, was replaced by a direct proof (Proposition 6), and credits were added. The theorem and its proof did not change.
 
-**Relies on (cited, not proved here).** Nothing in the theorem. The remark that the group is not branch uses the repository above, whose proof was not checked here.
+**Relies on (cited, not proved here).** Nothing beyond standard facts (Baire's theorem, free products, the Magnus map). The result that no branch group is biorderable, credited to another project, is not used.
 
 **Lean.** No Lean proof yet. An attempt started on 28 December 2026.

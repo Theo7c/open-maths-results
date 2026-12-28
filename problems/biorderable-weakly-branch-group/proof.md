@@ -6,7 +6,7 @@ Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not 
 
 **Scope.** G is **not finitely generated**. The source's definition of weakly branch does not ask for finite generation, so this answers "Does there exist a biorderable branch or weakly branch group?" with yes, through the weakly branch case. This proof gives no finitely generated example, and our bounded search found none. The a_n below are obtained by a Baire category argument, not by formulas.
 
-**The branch half is not ours.** That no *branch* group is biorderable is proved in `adjacent-math/rfrs-branch-groups/paper/BranchGroupsGeneralizedTorsion.md` of the GitHub repository Infinilux/xiaoti-kuangzuo (commit 7009d1b0f, 2026-12-26). That file says its argument does not exclude all weakly branch groups. We use it only for the remark that G is not branch; the theorem does not depend on it.
+**The branch half is not ours.** That no *branch* group is biorderable is proved in `adjacent-math/rfrs-branch-groups/paper/BranchGroupsGeneralizedTorsion.md` of the GitHub repository Infinilux/xiaoti-kuangzuo (commit 7009d1b0f, 2026-12-26). That file says its argument does not exclude all weakly branch groups. Nothing below depends on it: that our G is not branch is proved directly in Proposition 6.
 
 ## 0. Conventions
 
@@ -91,7 +91,13 @@ and f J_{n+1} = f' J_{n+1} iff f_{v_n} = f'_{v_n}. Under this identification H a
 
 **End of the proof of the Theorem (PROVED).** C = ∪ C(U_n) is a positive cone in G = ∪ U_n: by the compatibility in (ii), C ∩ U_n = C(U_n), so each axiom can be checked inside one U_n. So G is biorderable, and G is weakly branch by Lemma 3. ∎
 
-**Remark (CITED: Infinilux file above).** G is not a branch group, because it is biorderable.
+**Proposition 6 (not used in the Theorem; added after the reviews of the Theorem, see PROVENANCE.md).** G is not a branch group: Rist_G(1) has infinite index in G.
+
+*Proof.* By Lemma 2(c) there is a retraction π_n: U_n → U_{n-1} with kernel N_n, for every n ≥ 1. It is the identity on U_{n-1}, so the composites U_n → U_{n-1} → ... → U_0 are compatible and define a homomorphism τ from G onto U_0 = ⟨a_0⟩ ≅ Z.
+
+Let g in G fix T_{v_1}. Take n ≥ 1 with g in U_n. Then g fixes T_{v_{n+1}}, so g is in J_{n+1}. By Lemma 2(e), π_n(J_{n+1}) = J_n; repeating this, τ(g) is in J_1, the set of elements of U_0 that fix T_{v_1}. As U_0 = Q_0 is TF, J_1 = 1. So τ(g) = 1. If g fixes T_w for another vertex w of level 1, write w = hv_1 with h in G (Lemma 3). Then h^-1 g h fixes T_{v_1}, and since U_0 is abelian, τ(g) = τ(h^-1 g h) = 1.
+
+Let v be a vertex of level 1. Since d_0 ≥ 2 there is a vertex w ≠ v of level 1, and every element of rist_G(v) fixes T_w. So rist_G(v) ≤ ker τ for every such v, hence Rist_G(1) ≤ ker τ, which has infinite index in G. A branch group (source, Section 2) has Rist_G(n) of finite index for every n. ∎
 
 ## 5. The first groups by hand
 

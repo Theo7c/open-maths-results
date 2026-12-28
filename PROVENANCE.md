@@ -90,7 +90,7 @@ Both notes were written by Claude Opus 5.6 and reviewed by Gemini and GPT 6.3 As
 
 ## Work in progress: biorderable weakly branch group
 
-Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol and Kimi K3.1 Pro. No human verification, Lean proof or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
+Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol, Kimi K3.1 Pro and GLM-5.4. No human verification, Lean proof or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
 
 ## Not done for any complete result
 
