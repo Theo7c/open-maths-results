@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on forty open problems, written by AI and coordinated
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 16
+- [Further results of substance](#further-results-of-substance): 17
 - [Smaller questions](#smaller-questions): 21
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -121,6 +121,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **What is shown.** Yes: it is at most 16 times larger, and pathwidth is at most 4 times larger.
 - **Limits.** Graphs must have at least one vertex. The constants are not optimised. No human has checked the proof, or that the Lean statement matches the question. One GitHub code search for earlier work timed out and could not be run.
 
+### [Comparing sets with yes-or-no order tests](problems/boolean-dimension-boolean-lattice/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/boolean-dimension-boolean-lattice/PROVENANCE.md) · *work in progress*
+
+- **The question.** Rank all subsets of an n-element set in several different orders. How many orders are needed so that, for any two sets, their positions alone decide whether one contains the other? Briański, Hodor, La, Micek and Michno asked in [2023](https://arxiv.org/abs/2307.16671v2) how this number, the Boolean dimension, grows with n. They expected slower than linear growth.
+- **What is shown.** A claimed proof that it grows linearly: at least about 0.0126 n orders are needed, and the authors showed that ⌈5n/6⌉ are enough.
+- **Limits.** Paper proof only, reviewed by AI. It is a short step from a [2019 paper](https://doi.org/10.4230/LIPIcs.CCC.2019.14) by Chattopadhyay, Lovett and Vinyals, whose method does the main work. The exact constant stays open.
+
 ### [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/pt-diamond-free-additive-chromatic-bound/lean/README.md) · *work in progress*
@@ -224,6 +232,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [the Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/README.md), a claimed answer (linear growth) to a 2023 question of Briański, Hodor, La, Micek and Michno. It is a short step from a 2019 method of Chattopadhyay, Lovett and Vinyals. No human has checked the note, and no formal (Lean) proof is claimed.
 - **28 December 2026.** One more note posted as **work in progress**: [treewidth of strong and Cartesian products](problems/treewidth-strong-versus-cartesian-products/README.md), a claimed answer (yes) to a question asked by Hickingbotham and Wood in 2021 and again by Kaul in 2026, with a [Lean proof](problems/treewidth-strong-versus-cartesian-products/lean/README.md). No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a 2011 question of Bergman on [images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md) (yes over finite fields, no over infinite ones), with a [Lean proof](problems/bilinear-images-linearly-compact-spaces/lean/README.md). A further theorem on algebras in the same note is not in Lean. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed proof of one part, (3′), of a conjecture of Lam and Pylyavskyy on [recovering the conductances of cylindrical networks](problems/cylindrical-networks-conductance-recovery/README.md). No human has checked it, and there is no Lean proof.
