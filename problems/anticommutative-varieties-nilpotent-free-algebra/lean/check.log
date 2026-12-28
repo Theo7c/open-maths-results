@@ -1,0 +1,30 @@
+result SHEST42 commit ea53536ed1008b9f37750f00cc378c0cdf4e70dc
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+9d5dd58d2676f585961541434d5d14ad059814118b13db9f6a4097f46f828631  ./SHEST42/FreeVar.lean
+d875718c6344e1e0b840b994ea963134332338874a61283bf1a635299fa27498  ./SHEST42/Main.lean
+9a20a6a4c9b572cc835fad67e6dc39b12619dee55e35cf065e49b183123d6f51  ./SHEST42/Ops.lean
+c678815aa3d3204870e5786edc9c7ff946b1d7f965939c82da7c7ad05da82969  ./SHEST42/Defs.lean
+eada76069a28625a6c3e521cd632627293b7fa66967ca440338751f123067ebb  ./SHEST42.lean
+⚠ [8926/8929] Built SHEST42.FreeVar (10s)
+warning: SHEST42/FreeVar.lean:67:0: automatically included section variable(s) unused in theorem `SHEST42.exists_factor`:
+  [IsScalarTower F A A]
+  [SMulCommClass F A A]
+  [IsScalarTower F B B]
+  [SMulCommClass F B B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsScalarTower F A A] [SMulCommClass F A A] [IsScalarTower F B B] [SMulCommClass F B B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: SHEST42/FreeVar.lean:84:4: Unused tactic linter: `change ψ _ = ψ _ * ψ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [8927/8929] Built SHEST42.Main (10s)
+info: SHEST42/Main.lean:160:0: 'SHEST42.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8929 jobs).
+lake build exit 0
+kernel replay SHEST42.Defs exit 0
+kernel replay SHEST42.FreeVar exit 0
+kernel replay SHEST42.Main exit 0
+kernel replay SHEST42.Ops exit 0
+overall exit 0
