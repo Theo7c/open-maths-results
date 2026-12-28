@@ -1,0 +1,25 @@
+widom_numeric.py (sha256 1b564eb8a757d05d69caddeea434e21bb36c8791eff99b7a13df7bcb1d12648c), second computer, 2026-12-28 16:45Z, numpy 2.5.5, exit 0.
+
+c=0.09 mu=0.200000 proved: W_n >= 1 + 9.0820e-07
+points 8192, max |psi^2+c-psi(w^2)| = 5.6e-16, max |psi-w| = 0.100
+n= 1  W_n lower 1.0413753144  upper(grid) 1.0440237272  gap 2.6e-03  lower-1 4.1375e-02  above proved bound by 4.137e-02
+n= 2  W_n lower 1.0413541128  upper(grid) 1.0440217253  gap 2.7e-03  lower-1 4.1354e-02  above proved bound by 4.135e-02
+n= 3  W_n lower 1.0656085709  upper(grid) 1.0683644806  gap 2.8e-03  lower-1 6.5609e-02  above proved bound by 6.561e-02
+n= 4  W_n lower 1.0413121861  upper(grid) 1.0440004647  gap 2.7e-03  lower-1 4.1312e-02  above proved bound by 4.131e-02
+n= 5  W_n lower 1.0555872838  upper(grid) 1.0589307527  gap 3.3e-03  lower-1 5.5587e-02  above proved bound by 5.559e-02
+n= 6  W_n lower 1.0655462428  upper(grid) 1.0683307413  gap 2.8e-03  lower-1 6.5546e-02  above proved bound by 6.555e-02
+n= 7  W_n lower 1.0785519904  upper(grid) 1.0814006241  gap 2.8e-03  lower-1 7.8552e-02  above proved bound by 7.855e-02
+n= 8  W_n lower 1.0412297843  upper(grid) 1.0439917398  gap 2.8e-03  lower-1 4.1230e-02  above proved bound by 4.123e-02
+n= 9  W_n lower 1.0494527999  upper(grid) 1.0528427484  gap 3.4e-03  lower-1 4.9453e-02  above proved bound by 4.945e-02
+n=10  W_n lower 1.0554854861  upper(grid) 1.0589211025  gap 3.4e-03  lower-1 5.5485e-02  above proved bound by 5.548e-02
+n=11  W_n lower 1.0642461557  upper(grid) 1.0672743681  gap 3.0e-03  lower-1 6.4246e-02  above proved bound by 6.425e-02
+n=12  W_n lower 1.0654240596  upper(grid) 1.0683194907  gap 2.9e-03  lower-1 6.5424e-02  above proved bound by 6.542e-02
+n=13  W_n lower 1.0719214737  upper(grid) 1.0753599034  gap 3.4e-03  lower-1 7.1921e-02  above proved bound by 7.192e-02
+n=14  W_n lower 1.0784095886  upper(grid) 1.0813891034  gap 3.0e-03  lower-1 7.8410e-02  above proved bound by 7.841e-02
+n=15  W_n lower 1.0852181323  upper(grid) 1.0882522309  gap 3.0e-03  lower-1 8.5218e-02  above proved bound by 8.522e-02
+n=16  W_n lower 1.0410690047  upper(grid) 1.0438990565  gap 2.8e-03  lower-1 4.1069e-02  above proved bound by 4.107e-02
+n=17  W_n lower 1.0459630059  upper(grid) 1.0498431417  gap 3.9e-03  lower-1 4.5963e-02  above proved bound by 4.596e-02
+n=18  W_n lower 1.0492733164  upper(grid) 1.0527388094  gap 3.5e-03  lower-1 4.9273e-02  above proved bound by 4.927e-02
+n=19  W_n lower 1.0539282298  upper(grid) 1.0576170423  gap 3.7e-03  lower-1 5.3928e-02  above proved bound by 5.393e-02
+n=20  W_n lower 1.0552865603  upper(grid) 1.0588013146  gap 3.5e-03  lower-1 5.5287e-02  above proved bound by 5.529e-02
+ALL ABOVE THE PROVED BOUND

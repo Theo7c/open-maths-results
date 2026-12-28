@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on fifty-six open problems, written by AI and coordin
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 23
+- [Further results of substance](#further-results-of-substance): 24
 - [Smaller questions](#smaller-questions): 21
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -186,6 +186,14 @@ These are the four we would most like a mathematician or physicist to check. Thr
 - **What is shown.** The conjecture is true, for finite networks.
 - **Limits.** No human has checked the proof, or that the Lean statement matches the conjecture. The main counting inequality of the written proof was already published by Chen and Li, and its second lemma follows from a 2006 result of Lenchner and Brönnimann. For points in space in general there are other exceptions.
 
+### [A curve that polynomials never fit perfectly](problems/jordan-curve-widom-factors-above-one/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) · *work in progress*
+
+- **The question.** Take a closed curve in the plane and, for each degree, the polynomial with leading coefficient 1 that stays smallest on it. The *Widom factor* compares its size with the least value any set of that size allows, so it is never below 1. For smooth curves it tends to 1. Is there a closed curve without self-crossings on which it stays above 1 by a fixed amount for all large degrees? Rubin asked this in a survey ([arXiv:2411.14175v2](https://arxiv.org/abs/2411.14175v2), Problem 5.5).
+- **What is shown.** A claimed proof that there is: the Julia set of z² + c, for every c with 0 < |c| ≤ 0.096.
+- **Limits.** Paper proof only, reviewed by AI. The proved gap above 1 is tiny, about 0.00001 at best. The first version of the survey said that such curves were known; the second dropped this. Three papers on polynomials for Julia sets were not read in full, so an earlier answer could be there.
+
 ### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/near-optimal-colouring-linear-forests/lean/README.md) · *work in progress*
@@ -314,6 +322,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md), a claimed answer (yes) to Problem 5.5 of a survey by Rubin. Three related papers were not read in full. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** The note on [the optimality of random sketches](problems/optimality-of-random-orthonormal-sketches/README.md) now has a second [Lean counterexample](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md) to the third part of the conjecture, over the complex numbers with q = 1. The first one had q = 0, which left a doubt if the source's ranks start at 1. The exact cases where that part holds are still a paper proof. No human has checked that the formal statement matches the published conjecture.
 - **28 December 2026.** New note posted as **work in progress**: a claimed proof of a 1998 conjecture of Murthy, Parthasarathy and Sriparna on [Lipschitzian matrices](problems/lipschitzian-matrices-block-property/README.md), with a [Lean proof](problems/lipschitzian-matrices-block-property/lean/README.md). A [2020 survey](https://doi.org/10.1007/s10479-018-2939-3) that may already record an answer could not be opened. No human has checked the proof or that the formal statement matches the published one.
 - **28 December 2026.** The note on [initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md) now has a [Lean proof](problems/symbolic-powers-initial-degrees/lean-theorem-a/README.md) with the constant claimed, max(1, N − 1), the same for all nonzero proper graded ideals over a perfect field. In characteristic 0 the answer was already known, from the source paper. The counterexamples were already in Lean; one corollary is not. No human has checked that the formal statements match the questions.
