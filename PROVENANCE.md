@@ -1,10 +1,10 @@
 # Provenance and verification status
 
-25 December 2026.
+First written 25 December 2026; updated 28 December 2026.
 
 ## How the notes were made
 
-The arguments and text were produced by Claude, an AI model made by Anthropic, under the research coordination of Theo7c. Gemini, an AI model made by Google, was used as a reviewer from a different model family. AI review is not human peer review.
+Most arguments and text were produced by Claude, an AI model made by Anthropic, under the research coordination of Theo7c. There are exceptions, such as the simultaneous power rate proof and the cubic example, both by GPT-6.3 Astra; each entry below or its problem provenance says who did what. Reviewers included models from other families, such as Gemini and GPT. AI review is not human peer review.
 
 ## Random projection products
 
@@ -16,7 +16,7 @@ The arguments and text were produced by Claude, an AI model made by Anthropic, u
 | Numerical spot-checks of some identities | Claude | consistent | not a proof |
 | Literature search | Claude | no earlier proof found | many neighbouring papers read only in part; Muirhead's book not opened |
 
-**Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; the standalone build independently reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The exponent 1/4 rate in the original limit note is not formally verified; the separate explicit-rate package verifies the 1/2 and 1/3 bounds. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
+**Lean update (26 December 2026):** a complete proof of the exact iterated-limsup registry statement was accepted by Lean; a clean standalone build by the same AI workflow reproduced it with 8,708 jobs and only the three standard axioms. See the [verification package](problems/mo-485413-large-power/lean/README.md). The exponent 1/4 rate in the original limit note is not formally verified; the separate explicit-rate package verifies the 1/2 and 1/3 bounds. The first public copy differs from the last private draft only in its status line. Its complete published proof bytes were independently rechecked on 25 December 2026; the proof is unchanged here.
 
 **Rate note (26 December 2026):** the separate [rate note](problems/mo-485413-large-power/rate.md) was written by Claude and independently reviewed by Gemini 4 Neon, which required five intermediate constants to be rounded up; that was done. Its bounds C2 and C3 were afterwards [verified in Lean](problems/mo-485413-large-power/lean-rate/README.md). Details are in its [provenance page](problems/mo-485413-large-power/RATE-PROVENANCE.md).
 
@@ -38,7 +38,7 @@ The first public copy differs from the last private draft only in its status and
 
 **Correction (25 December 2026):** GPT 6.3 Astra independently reviewed the k=3 argument and found a false supporting assertion about domination of the positive spectral part in section 3.1. The theorem and later argument stand with the replacement dimension argument: the difference is nonpositive on the kernel of its positive-semidefinite summand, whose codimension is at most m. The authoring master separately checked this repair. This correction was a paper review, not human or Lean verification.
 
-**Lean update (26 December 2026):** the exact k = 3 specialization, for all ambient dimensions and all m <= 3, was accepted by Lean. The independent standalone build reproduced it with 8,707 jobs and only the three standard axioms; the original registry definitions were matched by reflexivity. See the [verification package](problems/g-knyazev-argentati-sine/lean/README.md). The unrestricted conjecture is still open.
+**Lean update (26 December 2026):** the exact k = 3 specialization, for all ambient dimensions and all m <= 3, was accepted by Lean. A clean standalone build by the same AI workflow reproduced it with 8,707 jobs and only the three standard axioms; the original registry definitions were matched by reflexivity. See the [verification package](problems/g-knyazev-argentati-sine/lean/README.md). The unrestricted conjecture is still open.
 
 **One-sign-change note (26 December 2026):** the separate [note](problems/g-knyazev-argentati-sine/one-sign-change.md) for every k was written by Claude. Gemini reviewed an earlier version, and Edi, an OpenAI assistant, reviewed the full manuscript; neither found a gap in its main theorem. Its full-sum case (m = k) was afterwards [verified in Lean](problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md), and so was its corollary for m = 1 and m = 2, [by a different argument](problems/g-knyazev-argentati-sine/lean-top-two/README.md); the rest is not Lean-verified. It does not prove the conjecture. Details are in its [provenance page](problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 
@@ -112,9 +112,9 @@ No human verification, Lean proof or novelty claim for either of them.
 | [Algebras generated by two given ones](problems/embedding-algebras-two-generating-subalgebras/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol |
 | [Character degrees of unitriangular groups](problems/minimal-degrees-unitriangular-supercharacters/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (an earlier version of the text) |
 
-## Not done for any complete result
+## Human review and formal verification
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, the exact Mojallal Q6.3 counterexample, the Robin disc counterexamples for α < 0 and 0 < α < α* (with C¹ trial functions), the existence of a biorderable weakly branch group, the cubic with a three-factor second iterate, the characterisation of stable norms on real matrices, the additive colouring bound for graphs with no long induced path or diamond, and the exact maximum for uniform witness families with d = 2s − 1 and n large have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem, the claimed AIM 397 counterexample, the strong shift equivalence band 3t < -det <= 4t, the exact Mojallal Q6.3 counterexample, the Robin disc counterexamples for α < 0 and 0 < α < α* (with C¹ trial functions), the existence of a biorderable weakly branch group, the cubic with a three-factor second iterate, the characterisation of stable norms on real matrices, the additive colouring bound for graphs with no long induced path or diamond, and the exact maximum for uniform witness families with d = 2s − 1 and n large have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

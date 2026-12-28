@@ -45,7 +45,7 @@ Rows 1, 2, 3 and 5 concern three entries that were listed as open, with no verif
 
     lim (d -> infinity) limsup (s -> infinity) Pr( tr(A^s) < ||A^s||_F^2 ) = 0.
 
-**Verification.** The iterated-limsup conclusion, which matches the full registry statement, is independently [verified in Lean](../problems/mo-485413-large-power/lean/README.md). The rate assertion in that paper note (exponent 1/4, for the eigenvalue statement) is not formally verified; the explicit rate below is.
+**Verification.** The iterated-limsup conclusion, which matches the full registry statement, is [verified in Lean](../problems/mo-485413-large-power/lean/README.md). The rate assertion in that paper note (exponent 1/4, for the eigenvalue statement) is not formally verified; the explicit rate below is.
 
 **Explicit rate (new, 26 December 2026; [Lean-verified](../problems/mo-485413-large-power/lean-rate/README.md)).** Write F(d) for the limsup over s of the probability above. A separate [rate note](../problems/mo-485413-large-power/rate.md) proves, for every d >= 1,
 
@@ -79,7 +79,7 @@ With the asymptotic note above, both the supremum over s >= 2 of the failure pro
 
 **Claim.** For m = 1, 2, 3, the sum of the m largest absolute changes in the Ritz values of A is at most s_1 sin theta_1 + ... + s_m sin theta_m.
 
-**Verification.** The k = 3 specialization for every ambient dimension and all m <= 3 is independently [verified in Lean](../problems/g-knyazev-argentati-sine/lean/README.md). This Lean result claims nothing for k >= 4. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
+**Verification.** The k = 3 specialization for every ambient dimension and all m <= 3 is [verified in Lean](../problems/g-knyazev-argentati-sine/lean/README.md). This Lean result claims nothing for k >= 4. It uses the spread of the whole matrix A; the paper's form, with the spread of A compressed to X + Y, follows by a [written argument](../problems/g-knyazev-argentati-sine/one-sign-change.md) that is not in Lean. This is one case of a conjecture of Knyazev and Argentati. Relevant chapters of Zhu's 2012 dissertation have now been checked; we did not find this exact k=3 case. The literature search is not exhaustive and novelty remains unestablished; see the note for precise references.
 
 **Every k, at most one sign change (new, 26 December 2026; paper-reviewed by AI; the full sum, m = k, is [Lean-verified](../problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md), selected partial sums are not, apart from the case m <= 2 below).** A separate [note](../problems/g-knyazev-argentati-sine/one-sign-change.md) proves the inequality, for every k, for each selection of Ritz values whose changes, read in index order, change sign at most once. In particular the inequalities for m = 1 and m = 2 hold for every k; the case m = 1 was already known, and the case in which all selected changes have one sign also follows from a lemma in a November 2026 preprint by Y. Fang (cited in the note). That note leaves selections with two or more sign changes open for k >= 4 and m >= 3; the next one settles m = 3. Neither proves the conjecture. Novelty is not established. See its [provenance](../problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md).
 

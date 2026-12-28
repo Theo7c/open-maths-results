@@ -13,7 +13,7 @@
 | Review | AI cross-family review of the core and release wording passed |
 | Human peer review | Not done |
 | Novelty | Unestablished |
-| Lean formalisation | [Complete exact registry statement, independently rebuilt](lean/README.md) |
+| Lean formalisation | [Complete exact registry statement, clean rebuild by the same AI workflow](lean/README.md) |
 | Upstream proof PR | None by us. Independent proofs by other authors were merged into the registry: @pankajarm ([PR 375137](https://github.com/lefttosolve2/open-math-agents/pull/375137)) and @mjkang-estrella ([PR 373732](https://github.com/lefttosolve2/open-math-agents/pull/373732)) |
 
 First public version: 25 December 2026. Rate notes added: 26 December 2026. Simultaneous power rate note added: 27 December 2026. Read the [provenance and limitations](../../PROVENANCE.md) before relying on the proof. See [formalisation roadmap](../../LEAN-PLAN.md).

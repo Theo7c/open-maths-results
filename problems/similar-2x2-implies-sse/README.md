@@ -1,6 +1,16 @@
-# A strong shift equivalence between [[1,2],[7,3]] and [[2,3],[5,2]]
+# Strong shift equivalence of 2 × 2 matrices: a determinant band, and one explicit pair
 
-*Work in progress, 26 December 2026. AI-assisted; independently AI-reviewed and checked by exact integer arithmetic. Not peer-reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [licensing](../../LICENSE.md).*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer-reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [licensing](../../LICENSE.md).*
+
+## Main result: the band 3t < -det <= 4t
+
+For every trace t >= 1, two nonnegative 2 × 2 integer matrices with trace t and 3t < -det <= 4t that are similar over Z are strong shift equivalent over Z+. See the [note](band-3t-4t.md), the [Lean proof](lean-band/README.md) (AI-written, not yet independently reviewed), its [provenance](BAND-3T-4T-PROVENANCE.md) and the [prior art](BAND-3T-4T-PRIOR-ART.md).
+
+This is one band only. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full primitive 2 × 2 problem awaits review of its statement; if confirmed, it covers this band.
+
+## One explicit pair
+
+*26 December 2026. AI-assisted; independently AI-reviewed and checked by exact integer arithmetic. Not Lean-verified. See [provenance](PROVENANCE.md).*
 
 **Statement.** The matrices
 
@@ -8,9 +18,7 @@
 
 are strong shift equivalent over the nonnegative integers Z+. An explicit chain of 10 elementary steps is given below.
 
-This note covers exactly this one pair. See [Scope](#scope) before quoting it.
-
-A second, separate paper note covers [the band 3t < -det <= 4t for every trace t](band-3t-4t.md): **[Lean-verified](lean-band/README.md)** (the Lean proof is AI-written and not yet independently reviewed; [provenance](BAND-3T-4T-PROVENANCE.md)). The rest of this page is about the single pair.
+This part covers exactly this one pair. See [Scope](#scope) before quoting it.
 
 **Definition.** Two square matrices C, D over Z+ are *elementary* strong shift equivalent if C = RS and D = SR for some (possibly rectangular) matrices R, S over Z+. *Strong shift equivalence* (SSE) is the existence of a finite chain of such steps.
 

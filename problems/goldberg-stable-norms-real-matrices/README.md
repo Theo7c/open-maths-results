@@ -4,7 +4,7 @@
 
 ## The published question
 
-M. Goldberg, *Stable norms – from theory to applications and back* and related papers; stated in Electronic Journal of Linear Algebra 17 (2008) 359–375, Section 3: "We conjecture that, just like in the complex case, a norm on R^{n×n} is stable if and only if it is spectrally dominant." The conjecture goes back to Goldberg, Guralnick and Luxemburg (2003).
+M. Goldberg, *Stable subnorms on finite-dimensional power-associative algebras*, [Electronic Journal of Linear Algebra 17 (2008) 359–375](https://doi.org/10.13001/1081-3810.1269), Section 3: "We conjecture that, just like in the complex case, a norm on R^{n×n} is stable if and only if it is spectrally dominant." The conjecture goes back to Goldberg, Guralnick and Luxemburg (2003).
 
 ## What is claimed
 

@@ -1,5 +1,7 @@
 # Ritz-value sine bound, up to three changes in every dimension: Lean proof
 
+**Which spread.** Lean uses the spread of the whole matrix A, as the catalogue statement does. Knyazev and Argentati state the conjecture with the sharper spread of A compressed to X + Y. The two forms are equivalent when taken over all data, by a [written argument](../one-sign-change.md) that is not checked in Lean.
+
 **Partial result.** Every `d` and every `k`, but only `m ≤ 3` (with `m ≤ k`). The registry asks for every `m ≤ k`. This is **not** a solution of the registry problem.
 
 **The bound is not new here.** The [paper note](../three-changes.md) already covers `m ≤ 3` for every `k`. This package is a Lean proof of the same bound.

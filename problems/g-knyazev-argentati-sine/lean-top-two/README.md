@@ -1,5 +1,7 @@
 # Ritz-value sine bound, the two largest changes: Lean proof
 
+**Which spread.** Lean uses the spread of the whole matrix A, as the catalogue statement does. Knyazev and Argentati state the conjecture with the sharper spread of A compressed to X + Y. The two forms are equivalent when taken over all data, by a [written argument](../one-sign-change.md) that is not checked in Lean.
+
 **Partial result.** Every `d` and every `k`, but only `m ≤ 2`. The registry asks for every `m ≤ k`. This is **not** a solution of the registry problem.
 
 ## Statement

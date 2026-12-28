@@ -56,7 +56,7 @@ Not checked: Semantic Scholar citations (rate limited today; 0 on 27 December), 
 ## Attribution
 - Question, Theorem 2.5 and Lemma 2.2: S. A. Mojallal. The fort number ft and the fractional parameter Z\*: Cameron, Hogben, Kenter, Mojallal and Schuerger, as cited in that paper.
 - The certificate strategy (three-vertex forcing set plus fractional fort packing plus no disjoint forts) was also proposed publicly in [trureturing issue 43849](https://github.com/the-omega-institute/trureturing/issues/43849). The graph, the certificate and the proofs here are our own.
-- Construction, proof, search code and Lean: found by an AI solver (Claude Opus 5.6); review by GPT. Any release must say so.
+- Construction, proof, search code and Lean: found by an AI solver (Claude Opus 5.6); review by GPT.
 
 ## Not claimed
 43 is not claimed to be minimal. Whether Z\* = Z forces ft ≥ cZ for some constant c > 0 is not settled. Only the statement above is in this package; extensions in the lab notes (other orders, disjoint unions, a Z = 4 computation) are left out.

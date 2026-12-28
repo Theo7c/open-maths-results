@@ -1,5 +1,7 @@
 # Lean verification: Ritz-value sine bound, full sum, at most one sign change
 
+**Which spread.** Lean uses the spread of the whole matrix A, as the catalogue statement does. Knyazev and Argentati state the conjecture with the sharper spread of A compressed to X + Y. The two forms are equivalent when taken over all data, by a [written argument](../one-sign-change.md) that is not checked in Lean.
+
 **Partial result.** For every ambient dimension `d` and every subspace dimension `k`, but only:
 
 1. the full sum, `m = k` (the registry asks for every `m <= k`), and
