@@ -1,0 +1,34 @@
+result TWCS commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+6a16631e0b69e072412c224a6234ac4e9c1336f63ad054b26bd3a0753eab40d2  ./TWCS.lean
+8856896023bec126e56e247f98f0d3bcd6933e9dc9dd3313bc7d176c727eb59e  ./TWCS/Main.lean
+1d5bdb0e02e0dd1251e2a91772ed7357180227448374d779588cc85fdb4514b1  ./TWCS/Matching.lean
+d8d11b6599cbc36ec8e21a454f341ef8c860479e3a65f793a2f0c52b6503c6a2  ./TWCS/Join.lean
+c2f4060006f24461c4e5edc428f9036853ec5a294390ff6fe7661279ffa9c4a9  ./TWCS/Entropy.lean
+7ee349278ab7f2a7492b563ddb64b44d96d20e4b2b4cacf0f1391e86c4e5da2e  ./TWCS/Basic.lean
+a161aa29bbd5ce15ba3554ad4fc80ac6e9d6839baa64e4c2985db3ecc77d881f  ./TWCS/Balance.lean
+fba4967df249da4f2ab03fd2e11c68b69faded68f84685544f3431f9110c4fdb  ./TWCS/Hall.lean
+1f84bea7b6b991ee08b4ac8b4c14890068a3acbda48947e8298c585a8dd2bcaf  ./TWCS/Path.lean
+5c23b113b6ff9a064c39ad67e5b2351a1a70da238904f1165ba2deef65cf70d3  ./TWCS/Defs.lean
+e2f0e3c7d1e79d8cfed97a90fb7ec7247ff5ee19aafa539f1e4248f38dd6c5a9  ./TWCS/Sep.lean
+⚠ [8927/8935] Built TWCS.Matching (10s)
+warning: TWCS/Matching.lean:233:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TWCS/Matching.lean:233:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ℹ [8933/8935] Built TWCS.Main (5.6s)
+info: TWCS/Main.lean:71:0: 'TWCS.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TWCS/Main.lean:72:0: 'TWCS.question' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TWCS/Main.lean:73:0: 'TWCS.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8935 jobs).
+lake build exit 0
+kernel replay TWCS.Balance exit 0
+kernel replay TWCS.Basic exit 0
+kernel replay TWCS.Defs exit 0
+kernel replay TWCS.Entropy exit 0
+kernel replay TWCS.Hall exit 0
+kernel replay TWCS.Join exit 0
+kernel replay TWCS.Main exit 0
+kernel replay TWCS.Matching exit 0
+kernel replay TWCS.Path exit 0
+kernel replay TWCS.Sep exit 0
+overall exit 0

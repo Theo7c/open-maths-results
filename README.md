@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on thirty-nine open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 15
+- [Further results of substance](#further-results-of-substance): 16
 - [Smaller questions](#smaller-questions): 21
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -112,6 +112,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **The question.** Take all sums of powers of one positive rational number. If each splits into unsplittable pieces, does the same hold for polynomials with those sums as exponents? Gotti conjectured yes ([arXiv:1801.06779v4](https://arxiv.org/abs/1801.06779v4), Conjecture 4.11). [A 2026 paper](https://arxiv.org/abs/2612.21246v1) proved many cases and asked a related question (Question 4.2).
 - **What is shown.** Yes to both, over every field.
 - **Limits.** The argument is short, so an earlier proof we missed is a real possibility.
+
+### [Treewidth of two graph products](problems/treewidth-strong-versus-cartesian-products/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/treewidth-strong-versus-cartesian-products/lean/README.md) · *work in progress*
+
+- **The question.** Treewidth measures how far a graph is from being a tree. The strong product of two graphs has all the edges of their Cartesian product, and more. Can its treewidth still be only a constant factor larger? Hickingbotham and Wood asked this in [2021](https://arxiv.org/abs/2110.00721v1), and Kaul asked it again in [2026](https://arxiv.org/abs/2607.16778v1).
+- **What is shown.** Yes: it is at most 16 times larger, and pathwidth is at most 4 times larger.
+- **Limits.** Graphs must have at least one vertex. The constants are not optimised. No human has checked the proof, or that the Lean statement matches the question. One GitHub code search for earlier work timed out and could not be run.
 
 ### [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)
 
@@ -216,6 +224,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [treewidth of strong and Cartesian products](problems/treewidth-strong-versus-cartesian-products/README.md), a claimed answer (yes) to a question asked by Hickingbotham and Wood in 2021 and again by Kaul in 2026, with a [Lean proof](problems/treewidth-strong-versus-cartesian-products/lean/README.md). No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a 2011 question of Bergman on [images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md) (yes over finite fields, no over infinite ones), with a [Lean proof](problems/bilinear-images-linearly-compact-spaces/lean/README.md). A further theorem on algebras in the same note is not in Lean. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed proof of one part, (3′), of a conjecture of Lam and Pylyavskyy on [recovering the conductances of cylindrical networks](problems/cylindrical-networks-conductance-recovery/README.md). No human has checked it, and there is no Lean proof.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of Nguyen on [initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md). The [counterexamples](problems/symbolic-powers-initial-degrees/lean/README.md) and the [answer yes to Question 4.7](problems/symbolic-powers-initial-degrees/lean-question-4-7/README.md) have Lean proofs, the second with a weaker constant than the one claimed; the sharp constant has been read by AI models only. No human has checked it.
