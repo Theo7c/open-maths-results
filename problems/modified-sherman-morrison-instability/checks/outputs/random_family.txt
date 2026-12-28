@@ -1,0 +1,5 @@
+p=30: median eps*kappa_F 0.17; median (relative error)/(eps*kappa_F): column 8.66, row 8.66, column fused 2.52
+p=53: median eps*kappa_F 0.0059; median (relative error)/(eps*kappa_F): column 74.8, row 74.8, column fused 59.7
+p=80: median eps*kappa_F 0.00017; median (relative error)/(eps*kappa_F): column 4.68e+03, row 4.68e+03, column fused 3.5e+03
+p=113: median eps*kappa_F 1.4e-06; median (relative error)/(eps*kappa_F): column 7.22e+05, row 7.22e+05, column fused 1.8e+05
+p=200: median eps*kappa_F 9.7e-12; median (relative error)/(eps*kappa_F): column 9.8e+10, row 9.8e+10, column fused 5.36e+10

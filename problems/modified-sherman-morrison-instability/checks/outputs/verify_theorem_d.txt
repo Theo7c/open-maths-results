@@ -1,0 +1,20 @@
+exact emulation, p = 20 to 140: all 1276 cases pass
+Steps 7 and 8 fused, column order, p = 20 to 140: all 1276 cases pass (half of them with every other multiply-add fused too); smallest |r2|/R = 9
+Steps 7 and 8 fused, p=53 k=21: relative forward error 19.15
+p=20 k=8: eps*kappa_F(B) = 1.53 (not small: B is well conditioned only for large p)
+p=24 k=9: relative forward error 5.254, eps*kappa_F(B) 0.348, ratio 15.09
+    column loop [ 0.9975813 -3.715126   3.7151337]
+    LAPACK getrs [ 0.9975813 -3.715126   3.7151337]
+    BLAS trsv [ 0.9975813 -3.715126   3.7151337]
+p=53 k=18: relative forward error 0.0005827, eps*kappa_F(B) 0.000165, ratio 3.53
+    column loop [ 9.99999999e-01 -4.12006165e-04  4.12006165e-04]
+    LAPACK getrs [ 9.99999999e-01 -4.12006165e-04  4.12006165e-04]
+    BLAS trsv [ 9.99999999e-01 -4.12006165e-04  4.12006165e-04]
+p=53 k=20: relative forward error 0.5971, eps*kappa_F(B) 0.00264, ratio 226
+    column loop [ 0.99999987 -0.42218416  0.42218416]
+    LAPACK getrs [ 0.99999987 -0.42218416  0.42218416]
+    BLAS trsv [ 0.99999987 -0.42218416  0.42218416]
+p=53 k=21: relative forward error 19.15, eps*kappa_F(B) 0.0106, ratio 1811
+    column loop [  0.99999785 -13.53963785  13.53963785]
+    LAPACK getrs [  0.99999785 -13.53963785  13.53963785]
+    BLAS trsv [  0.99999785 -13.53963785  13.53963785]

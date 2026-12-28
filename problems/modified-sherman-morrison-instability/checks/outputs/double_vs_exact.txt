@@ -1,0 +1,7 @@
+p = 53, k = 21
+exact solution           ['1', '0', '0']
+MSM in double precision  [0.9999978479325208, -13.53963785486485, 13.539637854866669]
+relative forward error   19.15
+eps * kappa_F(B)         0.01057   (at least eps * kappa_2(B))
+ratio                    1811   (forward stability would need a bounded ratio)
+backward error / eps     at least 180.7
