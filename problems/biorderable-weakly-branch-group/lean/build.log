@@ -1,40 +1,43 @@
-✔ [8924/8939] Built BIWB7.Defs (4.3s)
-✔ [8925/8939] Built BIWB7.Basic (4.9s)
-✔ [8926/8939] Built BIWB7.Interfaces (7.0s)
-⚠ [8927/8939] Built BIWB7.Bridge (8.3s)
+✔ [8924/8940] Built BIWB7.Defs (49s)
+✔ [8925/8940] Built BIWB7.Basic (51s)
+✔ [8926/8940] Built BIWB7.Interfaces (29s)
+⚠ [8927/8940] Built BIWB7.Bridge (29s)
 warning: BIWB7/Bridge.lean:14:30: `dif_pos` has been deprecated: Use `dite_eq_left` instead
-ℹ [8928/8939] Built BIWB7.FreeConj (36s)
-info: BIWB7/FreeConj.lean:45:0: 'BIWB7.freeConj' depends on axioms: [propext, Quot.sound]
-ℹ [8929/8939] Built BIWB7.Final (35s)
-info: BIWB7/Final.lean:207:0: 'BIWB7.main_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [8930/8939] Built BIWB7.Lemma1 (36s)
+⚠ [8928/8940] Built BIWB7.Lemma1 (57s)
 warning: BIWB7/Lemma1.lean:117:87: `if_pos` has been deprecated: Use `ite_eq_left` instead
 warning: BIWB7/Lemma1.lean:118:62: `if_neg` has been deprecated: Use `ite_eq_right` instead
 info: BIWB7/Lemma1.lean:209:0: 'BIWB7.lemma1_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [8931/8939] Built BIWB7.Magnus (36s)
+✔ [8929/8940] Built BIWB7.StepA (57s)
+ℹ [8930/8940] Built BIWB7.FreeConj (66s)
+info: BIWB7/FreeConj.lean:45:0: 'BIWB7.freeConj' depends on axioms: [propext, Quot.sound]
+ℹ [8931/8940] Built BIWB7.Magnus (66s)
 info: BIWB7/Magnus.lean:608:0: 'BIWB7.lemma4' depends on axioms: [propext, choice, Quot.sound]
-✔ [8932/8939] Built BIWB7.StepA (37s)
-ℹ [8933/8939] Built BIWB7.Density (37s)
+ℹ [8932/8940] Built BIWB7.Final (59s)
+info: BIWB7/Final.lean:385:0: 'BIWB7.full_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8933/8940] Built BIWB7.Density (60s)
 info: BIWB7/Density.lean:417:0: 'BIWB7.density' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [8934/8939] Built BIWB7.Sanity (9.5s)
+ℹ [8934/8940] Built BIWB7.Sanity (51s)
 info: BIWB7/Sanity.lean:101:0: 'BIWB7.levelTransitive_top' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BIWB7/Sanity.lean:102:0: 'BIWB7.not_biorderable_of_involution' depends on axioms: [propext]
-⚠ [8935/8939] Built BIWB7.StepB (11s)
+⚠ [8935/8940] Built BIWB7.StepB (53s)
 warning: BIWB7/StepB.lean:52:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
 warning: BIWB7/StepB.lean:52:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
 warning: BIWB7/StepB.lean:64:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
 warning: BIWB7/StepB.lean:67:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
 warning: BIWB7/StepB.lean:131:34: `dif_pos` has been deprecated: Use `dite_eq_left` instead
-⚠ [8936/8939] Built BIWB7.StepC (6.6s)
-warning: BIWB7/StepC.lean:250:32: Variable name `ht` is not explicitly referenced.
+ℹ [8936/8940] Built BIWB7.SanityBranch (37s)
+info: BIWB7/SanityBranch.lean:141:0: 'BIWB7.branch_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8937/8940] Built BIWB7.StepC (36s)
+warning: BIWB7/StepC.lean:255:32: Variable name `ht` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _ht
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [8937/8939] Built BIWB7.Main (3.7s)
-info: BIWB7/Main.lean:23:0: 'BIWB7.exists_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: BIWB7/Main.lean:24:0: 'BIWB7.exists_biorderable_weaklyBranch_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [8938/8939] Built BIWB7 (3.4s)
-Build completed successfully (8939 jobs).
-exit 0
+warning: BIWB7/StepC.lean:328:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+ℹ [8938/8940] Built BIWB7.Main (21s)
+info: BIWB7/Main.lean:31:0: 'BIWB7.exists_biorderable_weaklyBranch_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BIWB7/Main.lean:32:0: 'BIWB7.exists_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BIWB7/Main.lean:33:0: 'BIWB7.exists_biorderable_weaklyBranch_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8939/8940] Built BIWB7 (9.8s)
+Build completed successfully (8940 jobs).

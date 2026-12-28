@@ -1,6 +1,6 @@
 # A biorderable weakly branch group
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. The existence theorem is [checked in Lean](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The existence theorem, and that the group is neither finitely generated nor branch, are [checked in Lean](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -17,7 +17,7 @@ The group is **not finitely generated**; the source does not ask for that. We ha
 ## Files
 
 - [proof.md](proof.md): full proof
-- [lean/](lean/README.md): Lean proof that the group exists, with the exact statement and how to check it. It does not cover "not finitely generated" or "not branch"
+- [lean/](lean/README.md): Lean proof that the group exists and is neither finitely generated nor branch, with the exact statement and how to check it
 - `checks/`: random test of the order on the first groups of the construction (`python check.py`, usually a few seconds, at most about 40).
 
 ## Background and credit

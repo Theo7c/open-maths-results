@@ -39,8 +39,9 @@ theorem mem_UU {a : A d} {ha : a ∈ H n v} {g : A d} :
 theorem U_le_UU (a : A d) (ha : a ∈ H n v) : U ≤ UU U n v a ha :=
   fun u hu => ⟨1, Subgroup.one_mem _, ⟨u, hu⟩, by simp⟩
 
-theorem a_mem_UU (a : A d) (ha : a ∈ H n v) : a ∈ UU U n v a ha := by
-  refine ⟨Pi.mulSingle (res n v) (FreeGroup.of (QuotientGroup.mk (1 : U))), ?_, 1, ?_⟩
+theorem a_eq (a : A d) (ha : a ∈ H n v) :
+    ∃ f ∈ CC U n v, a = EE a ha f * ((1 : U) : A d) := by
+  refine ⟨Pi.mulSingle (res n v) (FreeGroup.of (QuotientGroup.mk (1 : U))), ?_, ?_⟩
   · intro w
     by_cases h : w = res n v
     · subst h
@@ -52,6 +53,10 @@ theorem a_mem_UU (a : A d) (ha : a ∈ H n v) : a ∈ UU U n v a ha := by
     by_cases h : res n x = res n v
     · rw [h, Pi.mulSingle_eq_same, ev, FreeGroup.lift_apply_of, bb_mk]; simp
     · rw [Pi.mulSingle_eq_of_ne h, map_one, ha x (fun hx => h (res_eq.2 hx.symm))]; rfl
+
+theorem a_mem_UU (a : A d) (ha : a ∈ H n v) : a ∈ UU U n v a ha :=
+  let ⟨f, hf, h⟩ := a_eq (U := U) a ha
+  ⟨f, hf, 1, h⟩
 
 theorem UU_countable (hU : Countable U) (a : A d) (ha : a ∈ H n v) : Countable (UU U n v a ha) := by
   have : Countable (Om U n v) := Quotient.countable
@@ -309,6 +314,47 @@ theorem Q2_rel {Q : Set (A d)} (hQ : IsRelCone U (fixer U n v) Q) {a : A d} {ha 
         rwa [← Pi.mulSingle_inv] at h1
     · exact Or.inr (Or.inr ⟨_, tw_mem _ (Subgroup.inv_mem _ hf), _, EE_inv a ha f u, Or.inl h⟩)
 
+/-! ## The retraction `U_n → U_{n-1}` -/
+
+/-- The `U_{n-1}`-part of an element of `U_n = N_n ⋊ U_{n-1}`. -/
+noncomputable def retr (a : A d) (ha : a ∈ H n v) (g : A d) : A d :=
+  if h : g ∈ UU U n v a ha then ((mem_UU.1 h).choose_spec.2.choose : U) else 1
+
+theorem retr_eq {a : A d} {ha : a ∈ H n v} (hK : KProp (U := U) a ha)
+    (ht : ∀ x y : X d, ∃ g ∈ U, Pref n y (g x))
+    {f : Lv d n → FreeGroup (Om U n v)} (hf : f ∈ CC U n v) (u : U) :
+    retr (U := U) a ha (EE a ha f * (u : A d)) = u := by
+  have h : EE a ha f * (u : A d) ∈ UU U n v a ha := ⟨f, hf, u, rfl⟩
+  rw [retr, dif_pos h]
+  have h1 := (mem_UU.1 h).choose_spec
+  exact congrArg _ (EE_inj hK ht hf h1.1 h1.2.choose_spec).2.symm
+
+theorem retr_isRetr {a : A d} {ha : a ∈ H n v} (hK : KProp (U := U) a ha)
+    (ht : ∀ x y : X d, ∃ g ∈ U, Pref n y (g x)) :
+    IsRetr U (UU U n v a ha) n v (retr (U := U) a ha) where
+  mem := by
+    rintro _ ⟨f, hf, u, rfl⟩
+    rw [retr_eq hK ht hf]; exact u.2
+  mul := by
+    rintro _ ⟨f, hf, u, rfl⟩ _ ⟨g, hg, k, rfl⟩
+    rw [EE_mul_mul, retr_eq hK ht (Subgroup.mul_mem _ hf (tw_mem u hg)), retr_eq hK ht hf,
+      retr_eq hK ht hg]
+    rfl
+  id := by
+    intro u hu
+    have := retr_eq hK ht (Subgroup.one_mem (CC U n v)) ⟨u, hu⟩
+    rwa [map_one, one_mul] at this
+  fix := by
+    rintro _ ⟨f, hf, u, rfl⟩ h
+    rw [retr_eq hK ht hf]
+    exact ((mem_fixer2 hK hf).1 ⟨⟨f, hf, u, rfl⟩, h⟩).2.2
+
+theorem fixes_down {a : A d} {ha : a ∈ H n v} (hK : KProp (U := U) a ha) :
+    ∀ g ∈ UU U n v a ha, Fixes g (n + 1) v → Fixes g n v := by
+  rintro _ ⟨f, hf, u, rfl⟩ h x hx
+  obtain ⟨h1, h2⟩ := (mem_fixer2 hK hf).1 ⟨⟨f, hf, u, rfl⟩, h⟩
+  rw [mul_app, h2.2 x hx, EE_app, ← res_eq.2 hx, h1, map_one]; rfl
+
 /-! ## Assembly -/
 
 theorem step_of (h1 : Lemma1) (hF : FreeConj) (h4 : Lemma4) : StepStatement := by
@@ -322,10 +368,24 @@ theorem step_of (h1 : Lemma1) (hF : FreeConj) (h4 : Lemma4) : StepStatement := b
     let s : Om U n v ≃o Om U n v := StrictMono.orderIsoOfSurjective (sl u)
       (fun x y h => (sl_lt S.rel u x y).2 h) (sl u).surjective
     exact hDe s (tl v n (u : A d)) (fun ω => col_sl u ω) f hf
+  have hne : a ≠ 1 := by
+    rintro h
+    refine hw (Monoid.Coprod.inr (Multiplicative.ofAdd 1)) ?_ n v le_rfl (Pref.refl _ _) ?_
+    · intro h
+      have := congrArg (Monoid.Coprod.snd) h
+      simp at this
+    · intro x _
+      simp [evalAt, h]
+  have hnU : a ∉ U := by
+    intro h
+    obtain ⟨f, hf, h1⟩ := a_eq (U := U) a ha
+    have h2 := retr_eq hK S.trans hf 1
+    rw [← h1, (retr_isRetr hK S.trans).id a h] at h2
+    exact hne h2
   refine ⟨UU U n v a ha, C2 C a ha D, Q2 Q a ha D,
     ⟨UU_countable S.countable a ha, ?_, ?_, C2_cone S.cone hK S.trans hD hDt,
       Q2_rel S.rel hK S.trans hD hDt⟩, U_le_UU a ha, C2_inter hK S.trans hD,
-    a, a_mem_UU a ha, ?_, ha⟩
+    ⟨a, a_mem_UU a ha, hne, ha, hnU⟩, fixes_down hK, _, retr_isRetr hK S.trans⟩
   · intro x y
     obtain ⟨g, hg, hgx⟩ := S.trans x v
     obtain ⟨k, hk, hky⟩ := S.trans y v
@@ -361,12 +421,5 @@ theorem step_of (h1 : Lemma1) (hF : FreeConj) (h4 : Lemma4) : StepStatement := b
     have hs : Stab (EE a ha f * (u : A d)) n v := Pref.mono n.le_succ hs
     have := keyK' hK hf hs (n.le_succ.trans hm) (hz.mono n.le_succ) hx
     exact ((mem_fixer2 hK hf).2 this).2
-  · rintro h
-    refine hw (Monoid.Coprod.inr (Multiplicative.ofAdd 1)) ?_ n v le_rfl (Pref.refl _ _) ?_
-    · intro h
-      have := congrArg (Monoid.Coprod.snd) h
-      simp at this
-    · intro x _
-      simp [evalAt, h]
 
 end BIWB7

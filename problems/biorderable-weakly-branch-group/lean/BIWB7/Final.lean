@@ -107,6 +107,79 @@ theorem biorderable_of_equiv {G H : Type*} [Group G] [Group H] (e : G ≃* H) (h
   rw [← map_mul, ← map_mul, ← map_mul, ← map_mul] at this
   exact this
 
+/-- The union of a strictly increasing chain of subgroups is not finitely generated. -/
+theorem not_fg_of_chain {G : Type*} [Group G] (M : ℕ → Subgroup G) (hm : Monotone M)
+    (hs : ∀ n, ∃ x ∈ M (n + 1), x ∉ M n) : ¬ (⨆ n, M n).FG := by
+  rintro ⟨S, hS⟩
+  have h : ∀ x ∈ S, ∃ n, x ∈ M n := fun x hx =>
+    (Subgroup.mem_iSup_of_directed hm.directed_le).1 (hS ▸ Subgroup.subset_closure hx)
+  choose! f hf using h
+  obtain ⟨x, hx, hx'⟩ := hs (S.sup f)
+  apply hx'
+  have hle : (⨆ n, M n) ≤ M (S.sup f) := by
+    rw [← hS, Subgroup.closure_le]
+    exact fun y hy => hm (Finset.le_sup hy) (hf y hy)
+  exact hle (le_iSup M _ hx)
+
+/-- A non-trivial subgroup with a positive cone lies in no finite set. -/
+theorem infinite_of_cone {G : Type*} [Group G] {U : Subgroup G} {C : Set G} (h : IsCone U C)
+    {a : G} (ha : a ∈ U) (h1 : a ≠ 1) {F : Set G} (hF : F.Finite) (hU : (U : Set G) ⊆ F) :
+    False := by
+  obtain ⟨x, hx⟩ : ∃ x, x ∈ C := by
+    rcases h.tri a ha with h | h | h
+    · exact ⟨_, h⟩
+    · exact absurd h h1
+    · exact ⟨_, h⟩
+  have hp : ∀ k : ℕ, x ^ (k + 1) ∈ C := by
+    intro k
+    induction k with
+    | zero => simpa using hx
+    | succ k ih => rw [pow_succ]; exact h.mul _ ih _ hx
+  have hinj : Function.Injective fun k : ℕ => x ^ k := by
+    have key : ∀ i j : ℕ, i < j → x ^ i ≠ x ^ j := by
+      intro i j hij e
+      obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_lt hij
+      rw [add_assoc, pow_add] at e
+      exact h.one ((left_eq_mul.1 e) ▸ hp k)
+    intro i j e
+    rcases lt_trichotomy i j with hij | hij | hij
+    · exact absurd e (key i j hij)
+    · exact hij
+    · exact absurd e.symm (key j i hij)
+  exact Set.infinite_of_injective_forall_mem hinj
+    (fun k => hU (U.pow_mem (h.sub hx) k)) hF
+
+theorem parent_iter' (x : X d) (k j : ℕ) : Vertex.parent^[j] (vert x k) = vert x (k - j) := by
+  induction j with
+  | zero => rfl
+  | succ j ih =>
+    rw [Function.iterate_succ_apply', ih, ← Nat.sub_sub]
+    cases k - j <;> rfl
+
+/-- An element that is trivial outside the subtree of a vertex `w` of level 1 fixes the subtree of
+any other vertex of level 1. -/
+theorem fixes_of_rist (hd : ∀ n, 2 ≤ d n) {g : A d} {w : Vertex d} (hw : w.level = 1)
+    (hg : ∀ u, ¬ w.InSubtree u → (β hd g : Equiv.Perm (Vertex d)) u = u) {y : X d}
+    (hy : vert y 1 ≠ w) : Fixes g 1 y := by
+  intro x hx
+  refine Pref.eq fun k => ?_
+  have : ¬ w.InSubtree (vert x k) := by
+    rintro ⟨j, hj⟩
+    rw [parent_iter'] at hj
+    have h1 : k - j = 1 := by rw [← hj] at hw; exact hw
+    rw [h1] at hj
+    exact hy ((vert_eq_iff.2 hx).trans hj)
+  have h := hg _ this
+  rw [β_vert] at h
+  exact vert_eq_iff.1 h
+
+theorem exists_other (hd : ∀ n, 2 ≤ d n) (w : Vertex d) : ∃ y : X d, vert y 1 ≠ w := by
+  by_contra h
+  push Not at h
+  have h1 := vert_eq_iff.1 ((h fun i => ⟨0, by have := hd i; omega⟩).trans
+    (h fun i => ⟨1, by have := hd i; omega⟩).symm) 0 one_pos
+  simp at h1
+
 /-- A stage of the induction, bundled. -/
 structure St (v : X d) (n : ℕ) where
   U : Subgroup (A d)
@@ -127,15 +200,16 @@ theorem stage_zero (v : X d) : Stage v 0 ⊥ ∅ ∅ := by
       fun _ _ _ h => h.elim, fun _ h => h.elim, fun u hu => Or.inr (Or.inl ?_)⟩
     rw [hb u hu]; exact Subgroup.one_mem _
 
-theorem main_of_step : StepStatement → MainStatement := by
+theorem full_of_step : StepStatement → FullStatement := by
   intro step d hd
   let v : X d := fun i => ⟨0, lt_of_lt_of_le two_pos (hd i)⟩
   have nxt : ∀ n (s : St v n), ∃ t : St v (n + 1), s.U ≤ t.U ∧ (∀ u ∈ s.U, u ∈ t.C ↔ u ∈ s.C) ∧
-      ∃ a ∈ t.U, a ≠ 1 ∧ Supp a n v := by
+      (∃ a ∈ t.U, a ≠ 1 ∧ Supp a n v ∧ a ∉ s.U) ∧
+      (∀ g ∈ t.U, Fixes g (n + 1) v → Fixes g n v) ∧ ∃ p, IsRetr s.U t.U n v p := by
     intro n s
     obtain ⟨U', C', Q', h, h1, h2, h3⟩ := step d hd v n s.U s.C s.Q s.h
     exact ⟨⟨U', C', Q', h⟩, h1, h2, h3⟩
-  choose f hU hC ha using nxt
+  choose f hU hC ha hdown p hp using nxt
   let s : ∀ n, St v n := fun n => Nat.rec ⟨⊥, ∅, ∅, stage_zero v⟩ f n
   have hs : ∀ n, s (n + 1) = f n (s n) := fun _ => rfl
   have monoU : Monotone fun n => (s n).U :=
@@ -177,7 +251,111 @@ theorem main_of_step : StepStatement → MainStatement := by
       ext x; simp [memG]
     rw [this]
     exact Set.countable_iUnion fun n => Set.countable_coe_iff.1 (s n).h.countable
-  refine ⟨G'.map (β hd), ?_, ?_, ?_, ?_⟩
+  -- `T k` is the composed retraction of `U_{k+1}` onto `U_1`.
+  let T : ℕ → A d → A d := fun k => Nat.rec (fun g => g) (fun k t g => t (p (k + 1) (s (k + 1)) g)) k
+  have hT : ∀ k g, T (k + 1) g = T k (p (k + 1) (s (k + 1)) g) := fun _ _ => rfl
+  have hR : ∀ k, IsRetr (s k).U (s (k + 1)).U k v (p k (s k)) := fun k => hp k (s k)
+  have Tmul : ∀ k, ∀ g ∈ (s (k + 1)).U, ∀ h ∈ (s (k + 1)).U, T k (g * h) = T k g * T k h := by
+    intro k
+    induction k with
+    | zero => intro g _ h _; rfl
+    | succ k ih =>
+      intro g hg h hh
+      rw [hT, hT, hT, (hR (k + 1)).mul g hg h hh]
+      exact ih _ ((hR (k + 1)).mem g hg) _ ((hR (k + 1)).mem h hh)
+  have Tid : ∀ k, ∀ u ∈ (s 1).U, T k u = u := by
+    intro k
+    induction k with
+    | zero => intro u _; rfl
+    | succ k ih =>
+      intro u hu
+      rw [hT, (hR (k + 1)).id u (monoU (Nat.le_add_left 1 k) hu)]
+      exact ih u hu
+  have Tcomp : ∀ k m, k ≤ m → ∀ g ∈ (s (k + 1)).U, T m g = T k g := by
+    intro k m hkm
+    induction m, hkm using Nat.le_induction with
+    | base => intro g _; rfl
+    | succ m hkm ih =>
+      intro g hg
+      rw [hT, (hR (m + 1)).id g (monoU (Nat.succ_le_succ hkm) hg)]
+      exact ih g hg
+  have Tfix : ∀ k, ∀ g ∈ (s (k + 1)).U, Fixes g (k + 1) v → T k g = 1 := by
+    intro k
+    induction k with
+    | zero =>
+      intro g hg h
+      have h0 : Fixes g 0 v := hdown 0 (s 0) g hg h
+      exact A.ext fun x => h0 x fun i hi => absurd hi (Nat.not_lt_zero i)
+    | succ k ih =>
+      intro g hg h
+      rw [hT]
+      exact ih _ ((hR (k + 1)).mem g hg) ((hR (k + 1)).fix g hg h)
+  have memG1 : ∀ x : G', ∃ k, (x : A d) ∈ (s (k + 1)).U := fun x =>
+    let ⟨n, hn⟩ := (memG x).1 x.2
+    ⟨n, monoU n.le_succ hn⟩
+  choose κ hκ using memG1
+  have τeq : ∀ (x : G') k, (x : A d) ∈ (s (k + 1)).U → T (κ x) x = T k x := by
+    intro x k hk
+    rw [← Tcomp _ _ (le_max_left (κ x) k) _ (hκ x), Tcomp _ _ (le_max_right (κ x) k) _ hk]
+  -- The retraction of `G` onto `U_1`.
+  let τ : G' →* A d := MonoidHom.mk' (fun x => T (κ x) x) (by
+    intro x y
+    have hx := monoU (Nat.succ_le_succ (le_max_left (κ x) (κ y))) (hκ x)
+    have hy := monoU (Nat.succ_le_succ (le_max_right (κ x) (κ y))) (hκ y)
+    rw [τeq _ _ hx, τeq _ _ hy, τeq _ _ (Subgroup.mul_mem _ hx hy)]
+    exact Tmul _ _ hx _ hy)
+  have τfix : ∀ g : G', Fixes (g : A d) 1 v → τ g = 1 := fun g hg =>
+    Tfix _ _ (hκ g) fun x hx => hg x (hx.mono (Nat.le_add_left 1 _))
+  have τrist : ∀ (g : G') (y : X d), Fixes (g : A d) 1 y → τ g = 1 := by
+    intro g y hg
+    obtain ⟨h, hh, hy⟩ := (s 1).h.trans v y
+    let h' : G' := ⟨h, leG 1 hh⟩
+    have h1 : τ (h'⁻¹ * g * h') = 1 := by
+      apply τfix
+      intro x hx
+      change h⁻¹ ((g : A d) (h x)) = x
+      rw [hg (h x) (hy.trans ((app_pref h).2 hx)), inv_app_self]
+    rw [map_mul, map_mul, map_inv] at h1
+    have h2 := congrArg (fun z => τ h' * z * (τ h')⁻¹) h1
+    simpa [mul_assoc] using h2
+  let G : Subgroup (AutT d) := G'.map (β hd)
+  let e : G' ≃* G := G'.equivMapOfInjective (β hd) (β_injective hd)
+  let φ : G →* A d := τ.comp e.symm.toMonoidHom
+  have hφ : ∀ w : Vertex d, w.level = 1 → rist G w ≤ φ.ker.map G.subtype := by
+    intro w hw x hx
+    obtain ⟨g, hg, rfl⟩ := hx.1
+    refine ⟨e ⟨g, hg⟩, ?_, rfl⟩
+    obtain ⟨y, hy⟩ := exists_other hd w
+    change τ (e.symm (e ⟨g, hg⟩)) = 1
+    rw [MulEquiv.symm_apply_apply]
+    exact τrist _ y (fixes_of_rist hd hw hx.2 hy)
+  have notBranch : ¬ Branch G := by
+    intro hB
+    have h1 := hB.2 1
+    have hle : (ristLevel G 1).subgroupOf G ≤ φ.ker := by
+      intro x hx
+      have h2 : ristLevel G 1 ≤ φ.ker.map G.subtype := iSup_le fun w => hφ w.1 w.2
+      obtain ⟨y, hy, hxy⟩ := h2 (Subgroup.mem_subgroupOf.1 hx)
+      rwa [← Subtype.ext hxy]
+    have h3 : φ.ker.FiniteIndex := Subgroup.finiteIndex_of_le hle
+    have h4 : Finite (G ⧸ φ.ker) := inferInstance
+    have h5 : Finite φ.range := Finite.of_equiv _ (QuotientGroup.quotientKerEquivRange φ).toEquiv
+    obtain ⟨a, haU, ha1, -⟩ := ha 0 (s 0)
+    refine infinite_of_cone (s 1).h.cone haU ha1 (Set.toFinite (φ.range : Set (A d))) ?_
+    intro u hu
+    refine ⟨e ⟨u, leG 1 hu⟩, ?_⟩
+    change τ (e.symm (e ⟨u, leG 1 hu⟩)) = u
+    rw [MulEquiv.symm_apply_apply]
+    exact Tid _ u hu
+  have notFG : ¬ G.FG := by
+    have h1 : G = ⨆ n, (s n).U.map (β hd) := Subgroup.map_iSup _ _
+    rw [h1]
+    refine not_fg_of_chain _ (fun i j hij => Subgroup.map_mono (monoU hij)) fun n => ?_
+    obtain ⟨a, haU, -, -, hn⟩ := ha n (s n)
+    refine ⟨β hd a, Subgroup.mem_map_of_mem _ haU, ?_⟩
+    rintro ⟨b, hb, hab⟩
+    exact hn (β_injective hd hab ▸ hb)
+  refine ⟨G, ?_, ?_, ⟨?_, ?_⟩, notFG, notBranch⟩
   · have : ((G'.map (β hd) : Subgroup (AutT d)) : Set (AutT d)).Countable := by
       rw [Subgroup.coe_map]; exact cnt.image _
     exact this.to_subtype
@@ -193,7 +371,7 @@ theorem main_of_step : StepStatement → MainStatement := by
     rw [← vert_ext0 hd ⟨n, u⟩, ← vert_ext0 hd ⟨n, u'⟩, β_vert]
     exact vert_eq_iff.2 h.symm
   · intro n hbot
-    obtain ⟨a, haU, ha1, hsupp⟩ := ha n (s n)
+    obtain ⟨a, haU, ha1, hsupp, -⟩ := ha n (s n)
     have h1 : β hd a ∈ rist (G'.map (β hd)) (vert v n) :=
       ⟨Subgroup.mem_map_of_mem _ (leG (n + 1) haU), β_supp hd hsupp⟩
     have h2 : β hd a ∈ ristLevel (G'.map (β hd)) n :=
@@ -204,4 +382,4 @@ theorem main_of_step : StepStatement → MainStatement := by
 
 end BIWB7
 
-#print axioms BIWB7.main_of_step
+#print axioms BIWB7.full_of_step

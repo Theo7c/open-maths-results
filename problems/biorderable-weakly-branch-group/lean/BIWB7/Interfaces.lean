@@ -4,6 +4,8 @@ import BIWB7.Defs
 /-! Lemma statements handed out to the workers (as `Prop`s, so nothing here is assumed). -/
 namespace BIWB7
 
+variable {d : ℕ → ℕ}
+
 /-- Lemma 1 (genericity). -/
 def Lemma1 : Prop := ∀ (d : ℕ → ℕ), (∀ n, 2 ≤ d n) → ∀ (n : ℕ) (v : X d) (P : Subgroup (A d)),
   Countable P → P ≤ H n v → TF P n v →
@@ -36,10 +38,19 @@ def Lemma4 : Prop := ∀ (Ω V : Type) [LinearOrder Ω] [Finite V] (c : Ω → V
     ∀ (s : Ω ≃o Ω) (t : Equiv.Perm V), (∀ ω, c (s ω) = t (c ω)) →
       ∀ f ∈ C, (fun v => FreeGroup.map s (f (t.symm v))) ∈ C
 
+/-- `p` restricts to a retraction of `U'` onto `U` that maps the fixer of (`v`, `n+1`) into the
+fixer of (`v`, `n`) (Lemma 2 (c) and (e)). -/
+structure IsRetr (U U' : Subgroup (A d)) (n : ℕ) (v : X d) (p : A d → A d) : Prop where
+  mem : ∀ g ∈ U', p g ∈ U
+  mul : ∀ g ∈ U', ∀ h ∈ U', p (g * h) = p g * p h
+  id : ∀ u ∈ U, p u = u
+  fix : ∀ g ∈ U', Fixes g (n + 1) v → Fixes (p g) n v
+
 /-- The induction step (`U_{n-1}` to `U_n`). -/
 def StepStatement : Prop := ∀ (d : ℕ → ℕ), (∀ n, 2 ≤ d n) → ∀ (v : X d) (n : ℕ)
   (U : Subgroup (A d)) (C Q : Set (A d)), Stage v n U C Q →
   ∃ (U' : Subgroup (A d)) (C' Q' : Set (A d)), Stage v (n + 1) U' C' Q' ∧ U ≤ U' ∧
-    (∀ u ∈ U, u ∈ C' ↔ u ∈ C) ∧ ∃ a ∈ U', a ≠ 1 ∧ Supp a n v
+    (∀ u ∈ U, u ∈ C' ↔ u ∈ C) ∧ (∃ a ∈ U', a ≠ 1 ∧ Supp a n v ∧ a ∉ U) ∧
+    (∀ g ∈ U', Fixes g (n + 1) v → Fixes g n v) ∧ ∃ p, IsRetr U U' n v p
 
 end BIWB7

@@ -1,6 +1,6 @@
 # A biorderable weakly branch group (arXiv:2612.40770v1, Question 7)
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The Theorem is checked in Lean (see lean/README.md); Proposition 6 and "not finitely generated" are not. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The Theorem, "not finitely generated" and "not branch" (the first statement of Proposition 6) are checked in Lean (see lean/README.md). Not peer reviewed. Novelty and priority are not established.
 
 **Theorem.** Let T be a rooted tree in which every vertex of level n has the same finite number d_n ≥ 2 of children (for example the binary tree). There is a countable, biorderable, weakly branch subgroup G ≤ Aut T.
 

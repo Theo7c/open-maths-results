@@ -62,6 +62,10 @@ def ristLevel {d : ℕ → ℕ} (G : Subgroup (AutT d)) (n : ℕ) : Subgroup (Au
 def WeaklyBranch {d : ℕ → ℕ} (G : Subgroup (AutT d)) : Prop :=
   LevelTransitive G ∧ ∀ n, ristLevel G n ≠ ⊥
 
+/-- Branch: level-transitive with all rigid level stabilisers of finite index in `G`. -/
+def Branch {d : ℕ → ℕ} (G : Subgroup (AutT d)) : Prop :=
+  LevelTransitive G ∧ ∀ n, ((ristLevel G n).subgroupOf G).FiniteIndex
+
 /-- Biorderable: there is a total order invariant under left and right multiplication. -/
 def Biorderable (G : Type*) [Group G] : Prop :=
   ∃ _ : LinearOrder G, ∀ a b c : G, a < b → c * a < c * b ∧ a * c < b * c
@@ -70,5 +74,10 @@ def Biorderable (G : Type*) [Group G] : Prop :=
 def MainStatement : Prop :=
   ∀ d : ℕ → ℕ, (∀ n, 2 ≤ d n) →
     ∃ G : Subgroup (AutT d), Countable G ∧ Biorderable G ∧ WeaklyBranch G
+
+/-- The theorem together with the two side statements, for one and the same group. -/
+def FullStatement : Prop :=
+  ∀ d : ℕ → ℕ, (∀ n, 2 ≤ d n) →
+    ∃ G : Subgroup (AutT d), Countable G ∧ Biorderable G ∧ WeaklyBranch G ∧ ¬ G.FG ∧ ¬ Branch G
 
 end BIWB7

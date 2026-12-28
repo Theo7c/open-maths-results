@@ -10,7 +10,9 @@ Every step below was done by AI models. No human mathematician has checked this 
 | Second review | Kimi K3.1 Pro (Moonshot AI), 28 December 2026 | holds, nothing that must be fixed; read the wording before the fixes above, then checked the changes |
 | Third review | GLM-5.4 (Zhipu AI), 28 December 2026 | holds, only optional suggestions; read the wording before the fixes above |
 | Review of the first public version | another AI reviewer (model not recorded), 28 December 2026 | no gap found; supplied the argument of Proposition 6 and the earlier references added in this version |
-| Write-up and check of Proposition 6 | Claude Opus 5.6 (Anthropic), 28 December 2026 | no gap found; **the written version has not been reviewed by another model**. GPT, Kimi and GLM did not see this proposition |
+| Write-up and check of Proposition 6 | Claude Opus 5.6 (Anthropic), 28 December 2026 | no gap found; GPT, Kimi and GLM did not see this proposition |
+| Lean proof that the group is not finitely generated and not branch | Claude Opus 5.6 (Anthropic), 28 December 2026 | builds with the three standard axioms only; see [lean](lean/README.md) |
+| Comparison of that Lean statement with the paper's definitions, and review of the written Proposition 6 | Gemini Helium (Google), 28 December 2026 | statement matches; Proposition 6 and "not finitely generated" hold, no gap found (it noted that a_n ≠ 1 is used without being said) |
 | Lean proof of the Theorem | Claude models (Anthropic), 28 December 2026 | builds with the three standard axioms only; see [lean](lean/README.md) |
 | Comparison of the Lean statement with the paper's definitions | Gemini Helium (Google), 28 December 2026 | all 9 points match |
 | Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
@@ -19,4 +21,4 @@ Every step below was done by AI models. No human mathematician has checked this 
 
 **Relies on (cited, not proved here).** Nothing beyond standard facts (Baire's theorem, free products, the Magnus map). The result that no branch group is biorderable, credited to another project, is not used.
 
-**Lean.** The Theorem is proved in [Lean](lean/README.md) for every sequence of branching numbers at least 2. That the group is not finitely generated, and Proposition 6 (not branch), are proved on paper only. When the Lean proof was added, only the status line of proof.md changed. Later the same day the sentence on finitely generated examples was corrected, because it could be read as saying that we had tried to construct one.
+**Lean.** The Theorem is proved in [Lean](lean/README.md) for every sequence of branching numbers at least 2. A second version of the Lean files, later the same day, proves for the same group that it is not finitely generated and not branch. When the Lean proofs were added, only the status line of proof.md changed. Later the same day the sentence on finitely generated examples was corrected, because it could be read as saying that we had tried to construct one.

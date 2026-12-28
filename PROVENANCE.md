@@ -90,7 +90,7 @@ Both notes were written by Claude Opus 5.6 and reviewed by Gemini and GPT 6.3 As
 
 ## Work in progress: biorderable weakly branch group
 
-Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol, Kimi K3.1 Pro and GLM-5.4. The existence theorem is [proved in Lean](problems/biorderable-weakly-branch-group/lean/README.md), and Gemini Helium compared the formal statement with the paper. No human verification or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
+Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol, Kimi K3.1 Pro and GLM-5.4. The existence theorem, and that the group is neither finitely generated nor branch, are [proved in Lean](problems/biorderable-weakly-branch-group/lean/README.md), and Gemini Helium compared the formal statements with the paper. No human verification or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
 
 ## Work in progress: four notes of 28 December 2026
 

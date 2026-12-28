@@ -1,14 +1,35 @@
-Defs exit 0
-Basic exit 0
-Interfaces exit 0
-Density exit 0
-Magnus exit 0
-FreeConj exit 0
-Lemma1 exit 0
-StepA exit 0
-StepB exit 0
-StepC exit 0
-Bridge exit 0
-Final exit 0
-Main exit 0
-Sanity exit 0
+Mon 28 Dec 15:21:37 UTC 2026
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+688b9f2a48cb4d56755cb893088dfde742e058ac0b9a9d89ac6060d0444163c8  BIWB7.lean
+53c23b133580fe81de884cf0305816e834ba6c4e345ea8f3f7bb3015faa11c8f  BIWB7/Basic.lean
+6680e16aa44ad03a9783c471609c3f3c15163fd0623a67d8dd6bbe89f061d4f4  BIWB7/Bridge.lean
+b26629034e51589a063a126492e824b26371648f4a1e94029702d071d11fe98e  BIWB7/Defs.lean
+8ede542e814d7e45ddd7c9a27097036d0e5dfdbccefc5d979da5b37e8e8a1e9e  BIWB7/Density.lean
+34dc494ec63944ee7be150d9982a124f744d316bb24d4cb178b77731ae375b4a  BIWB7/Final.lean
+f1c1485904f69976f01c829f84f7005ac6b25807cfdd8b4619bf0a98523006ba  BIWB7/FreeConj.lean
+e6ff817de82e32fdd6e01ddb2bdf15c1cb633b4fdbcba1e09f07ed6fdcfec950  BIWB7/Interfaces.lean
+1dedd1d26bc203f71931ef6fdd216ffc495bf171dbe9b0d775e55244fb861767  BIWB7/Lemma1.lean
+7baf3129f04ea5724a9702ebc6130f49ecf516d30939195617abe51bb0b8dc09  BIWB7/Magnus.lean
+bd8a2da41c271b8c449b69c9159f58c1f3fba8bd89cc525abafd42430bd92eae  BIWB7/Main.lean
+6d547f33ec52412ea5225185961ce210c11c828e562e307160769fce017f67bb  BIWB7/SanityBranch.lean
+004aeaf69625883ea8c016ea69ada755b4a55181ab7acb078a4ec66e12da69ec  BIWB7/Sanity.lean
+cac52f7fc041a7c68c9b5dbf485b923edfd9bcdf72418fe34d4bdfee460077b7  BIWB7/StepA.lean
+8c134a810125bbcef5ef919085e2a19438bbcf8e4b42898c3f08a568268b03bc  BIWB7/StepB.lean
+af007e59194f164d6b135510bd601a4f6ed78e618d821763f56eab054d829f7e  BIWB7/StepC.lean
+lake build exit 0
+BIWB7.Basic: leanchecker exit 0 
+BIWB7.Bridge: leanchecker exit 0 
+BIWB7.Defs: leanchecker exit 0 
+BIWB7.Density: leanchecker exit 0 
+BIWB7.FreeConj: leanchecker exit 0 
+BIWB7.Final: leanchecker exit 0 
+BIWB7.Interfaces: leanchecker exit 0 
+BIWB7.Lemma1: leanchecker exit 0 
+BIWB7.Main: leanchecker exit 0 
+BIWB7.Magnus: leanchecker exit 0 
+BIWB7.SanityBranch: leanchecker exit 0 
+BIWB7.Sanity: leanchecker exit 0 
+BIWB7.StepB: leanchecker exit 0 
+BIWB7.StepA: leanchecker exit 0 
+BIWB7.StepC: leanchecker exit 0 
