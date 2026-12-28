@@ -120,6 +120,14 @@ No human verification, Lean proof or novelty claim. The case of radius at most 2
 |---|---|---|
 | [Bipartite graphs of diameter at most 4 in triangle-free graphs](problems/bipartite-diameter-four-triangle-free/PROVENANCE.md) | Claude | Claude, GPT 6.2 Sol (an earlier version of the text, then its later changes) |
 
+## Work in progress: flag matroids, 28 December 2026
+
+No human verification, Lean proof or novelty claim.
+
+| Note | Written by | Reviewed by |
+|---|---|---|
+| [Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/PROVENANCE.md) | Claude | Gemini 4 Neon, Claude, GPT 6.2 Sol |
+
 ## Human review and formal verification
 
 No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem, the claimed AIM 397 counterexample, the strong shift equivalence band 3t < -det <= 4t, the exact Mojallal Q6.3 counterexample, the Robin disc counterexamples for α < 0 and 0 < α < α* (with C¹ trial functions), the existence of a biorderable weakly branch group, the cubic with a three-factor second iterate, the characterisation of stable norms on real matrices, the additive colouring bound for graphs with no long induced path or diamond, and the exact maximum for uniform witness families with d = 2s − 1 and n large have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
