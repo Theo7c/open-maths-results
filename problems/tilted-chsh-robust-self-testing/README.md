@@ -17,7 +17,7 @@ Computer-assisted: the proof relies on the supplied programs and on the interval
 ## Files
 
 - [proof.md](proof.md): exact algebra, treatment of the zeros, and what the programs certify
-- `checks/`: the interval programs (Python with numpy and mpmath; `audit.py` also needs sympy), their logs, and `check_logs.py`, which confirms that the logged boxes cover the whole region with nothing left over. `test_ffun.py`, `audit.py` and `check_formula.py` compare the programs with separate high-precision evaluations at random points; `killscan.py` is the reference formula used by the first two. [RERUN.md](checks/RERUN.md) records a full rerun on a second computer.
+- `checks/`: the interval programs (Python with numpy and mpmath; `audit.py` also needs sympy), their logs, and `check_logs.py`, which confirms from the logs that no run left an unproved box and that the runs cover the full range of the third coordinate in each chart. It does not check the other two coordinates; that split is made in `plan_boxes.py`. `test_ffun.py`, `audit.py` and `check_formula.py` compare the programs with separate high-precision evaluations at random points; `killscan.py` is the reference formula used by the first two. [RERUN.md](checks/RERUN.md) records a full rerun on a second computer.
 
 ## Background and credit
 

@@ -61,6 +61,6 @@ From this folder, with elan installed and enough disk for Mathlib:
 
 **Result, 26 December 2026:** Lean v4.33.1 with the pinned Mathlib. All 52 files compiled from source into an empty folder, one at a time, in 567 seconds, under a 9 GB memory limit with no swap. All 46 axiom reports list only `propext`, `Classical.choice` and `Quot.sound`; no file uses `sorry`. See the [build log](build.log) and the [log of each file](logs/LOGS-SHA256.txt), all unedited. `check.sh` runs the same compile command as that build, but the script itself was written afterwards for this package and has not been run.
 
-The source files are exactly the ones that were compiled, so some comments refer to working steps that are not published. File hashes, in compile order: [COMPILE-ORDER.sha256](COMPILE-ORDER.sha256).
+The source files are exactly the ones that were compiled, so some comments refer to working steps that are not published. The opening comments of `RitzK3/Core.lean` and `RitzK3/Spectral.lean`, which say "uncompiled" (and, in the second, "NOT A VERIFIED RESULT"), are out of date: both files were compiled in the build above. File hashes, in compile order: [COMPILE-ORDER.sha256](COMPILE-ORDER.sha256).
 
 AI-assisted code here is under Apache-2.0; see [licence](../../../LICENSE.md) and [notice](../../../NOTICE.md).

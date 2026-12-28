@@ -37,7 +37,7 @@ These are the four we would most like a mathematician or physicist to check. Thr
 [![Paper](assets/status-paper.svg)](problems/tilted-chsh-robust-self-testing/PROVENANCE.md) · *work in progress*
 
 - **The question.** In a Bell test, a score close to the quantum maximum should mean that the shared quantum state is close to the ideal one. Coopmans, Kaniewski and Schaffner conjectured an explicit linear bound for the tilted CHSH test ([arXiv:1902.00870v4](https://arxiv.org/abs/1902.00870v4), Conjecture 1).
-- **What is shown.** The conjectured bound, for every tilt α in [0, 2).
+- **What is claimed.** The conjectured bound, for every tilt α in [0, 2). We prove the operator inequality behind it; the final step from there to the conjecture is cited from the source paper (Section III), not re-proved here.
 - **Limits.** Computer-assisted, using interval arithmetic, and not in Lean. It relies on the supplied programs. The rerun on a second computer used the same programs.
 
 ### [Ritz-value sine bound](problems/g-knyazev-argentati-sine/README.md)
