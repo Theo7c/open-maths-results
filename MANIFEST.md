@@ -12,7 +12,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 1812 | `8e5f6388abc741b50cd467f0b649f3c5c110f2ec8b4b76484dbc1d5ca7165939` |
 | `PROVENANCE.md` | 17540 | `31fcde67ddd9c716af407df2e6e0b5cbf585828f67193226fecbb3f21df8e912` |
-| `README.md` | 15913 | `48f4c9b098301f0243b62658e998a386fcf7cc329d44e7ab30eb6a7e87db31a3` |
+| `README.md` | 15995 | `cd9112b5b64c29c59ce50298dfa9be75068b117007947196b76ae8adb952947f` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
@@ -799,7 +799,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/one-sign-change.md` | 36060 | `dc67ce917940b85792cd91c5e62bb83eb56f995ca71cd904c713da60608c6236` |
 | `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
 | `problems/g-knyazev-argentati-sine/three-changes.md` | 27617 | `fcc24c36b0e037298ca77218de4e664126bef973be0992873f03994194d25d61` |
-| `problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md` | 1616 | `f468717fe8c99c50edf624a5cefb89d114c429995b3ddce8b66973d8cacd5619` |
+| `problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md` | 1892 | `893cbdd92681a61a94e88e6af67274d71ee33fef6e7d47a97334cb02a213485f` |
 | `problems/goldberg-stable-norms-real-matrices/PROVENANCE.md` | 1342 | `1fe02d9fddea52bffb08d3f41b445b4c1250f8138b6561b005b4b0fadc46081b` |
 | `problems/goldberg-stable-norms-real-matrices/README.md` | 1800 | `4bd40727cfd37362ffe3b30728007509cae62024cb660061f9d3797fc0a3aba8` |
 | `problems/goldberg-stable-norms-real-matrices/checks/check.py` | 3852 | `5fe8fe3e93d00642289f6fd141f1e99c31f800609fd6ac26828e4413344d3a1e` |
@@ -1068,7 +1068,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mojallal-2026-q63-zero-forcing-forts/verify/verifierB.py` | 2745 | `60c26d52c72317a22987644ec61375841aae368d9e3f039e064ae79b0da0b47f` |
 | `problems/newly-reducible-cubic-three-factors/PRIOR-ART.md` | 1214 | `48906e46c9f456645d5c27bb05e938d5ba18675d2c7c993cbc8aec66c2d5694c` |
 | `problems/newly-reducible-cubic-three-factors/PROVENANCE.md` | 1378 | `34a91689a05460ea6371e3b050e91a47db32b824f199158338b6cc8f9cc24570` |
-| `problems/newly-reducible-cubic-three-factors/README.md` | 1937 | `d936a5ae5931cf114606d5a0b2cdeeb9952c1d73d9ffb3ccc2be8cbd59c579ca` |
+| `problems/newly-reducible-cubic-three-factors/README.md` | 1937 | `9ff93af4631519400c73c8fab283411d501909a29ba1e08dfd2d7f6d70c14431` |
 | `problems/newly-reducible-cubic-three-factors/checks/verify_example.py` | 971 | `df46fe75b8023b0c5494b4ab7cd4233568b779515b8e7e36a8b6bb3089e050b5` |
 | `problems/newly-reducible-cubic-three-factors/checks/verify_independent.py` | 3816 | `46eda348b197930d92b3bf76b5c3c8f2b39230972db62bbd21c9a174abe9d0d8` |
 | `problems/newly-reducible-cubic-three-factors/lean/CUBIT16.lean` | 21 | `eefd36cd5bf3474ebd6ea6eaf49551ab2bb40a1ebec4e43dd5bf356cf9a43a15` |

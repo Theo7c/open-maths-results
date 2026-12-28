@@ -12,6 +12,7 @@
 | Goldberg–Luxemburg, Pacific J. Math. 215 (2004), Section 3 | states the same conjecture ("Unable to prove this conjecture"); proves it for quasimonotone norms |
 | Rodríguez Palacios, J. Algebra (2000), doi 10.1006/jabr.2000.8390 | a criterion for finite-dimensional complex algebras; only its zbMATH review read |
 | Friedland–Zenger (1984) | the complex case; the method needs complex rotations |
+| Friedland, *Stable convex sets of matrices*, Linear Multilinear Algebra 16 (1984) 285-294, [doi](https://doi.org/10.1080/03081088408817631) | publisher abstract read: bounded convex circular sets in complex matrix spaces; full text not read; see also [proof.md](proof.md) |
 | [arXiv:math/0212075](https://arxiv.org/abs/math/0212075) | a different boundedness question in real normed algebras |
 | Goldberg–Laffey ([arXiv:1505.01670](https://arxiv.org/abs/1505.01670)); Goldberg ([arXiv:1511.02732](https://arxiv.org/abs/1511.02732)), 2015 | later papers citing the 2008 paper, searched by keyword; Cayley–Dickson algebras and the radius, not this conjecture |
 

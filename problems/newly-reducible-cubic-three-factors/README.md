@@ -4,7 +4,7 @@
 
 ## The published question
 
-J. Illig, R. Jones, E. Orvis, Y. Segawa and N. Spinale, *Newly reducible polynomial iterates*, [arXiv:2008.01222v1](https://arxiv.org/abs/2008.01222) (Int. J. Number Theory 17 (2021)), Question 1.9: "Does there exist f ∈ Q[x] such that deg f = 3 and f² is newly reducible with three distinct factors, each of degree 3?" (f² is the second iterate; newly reducible means f itself is irreducible.)
+P. Illig, R. Jones, E. Orvis, Y. Segawa and N. Spinale, *Newly reducible polynomial iterates*, [arXiv:2008.01222v1](https://arxiv.org/abs/2008.01222) (Int. J. Number Theory 17 (2021)), Question 1.9: "Does there exist f ∈ Q[x] such that deg f = 3 and f² is newly reducible with three distinct factors, each of degree 3?" (f² is the second iterate; newly reducible means f itself is irreducible.)
 
 ## What is claimed
 
