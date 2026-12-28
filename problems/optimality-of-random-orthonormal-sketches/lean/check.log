@@ -1,0 +1,64 @@
+result SKETCH commit a521edaf86a85496dda48c62f2330294d71db6ce
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+9838dde2efe013ab8ab42f3836287e66d300c328f1d31b76efc627c76f1ecb0a  ./SKETCH/PartB2.lean
+be2da4a4415f764d0efb5ba59f69cdd6679f53eb0c7021a9172c82154b236fe2  ./SKETCH/Common.lean
+5b8176a33a64a2f09f0c81e44dc22abbda5d5004f2125c52d4170e992c3b4b10  ./SKETCH/CounterC.lean
+0d493e9fedfa4ef9c5f65ae1639e8bd0382e513c6987b6c8cb03f7b773ba25d3  ./SKETCH/Defs.lean
+e95f1650efd272b23ce49b88dee8c94bd5af0094d4775b80e5ff9d996282497e  ./SKETCH/PartA.lean
+a2af03283f734cd64084dd0ab3c9b6627cfeb0a85ceb25082ad36c3c5b458200  ./SKETCH/Mat.lean
+5e9675ced6efb18a61885691b5a90d0b2d1cfbce33fa9580c89c4b0be2b186f8  ./SKETCH/PartB1.lean
+be968200a2ac3b7024a3bb1ab5ec4307f82b770f86cb1e7d5381c2fe6f428895  ./SKETCH/Meas.lean
+12e6fda685c2c615f1731d9069fa4baac6812c10a151705091dd613c873c0cc2  ./SKETCH/Gauss1.lean
+2af718f2682f715ac27ce93375348fc1ed856c7623f582bc407f66c3247fb861  ./SKETCH/Sanity.lean
+6d67fb0c8f073cef63e6a44355b20805d7189c087f60c81c3bcde1e5b71b1cee  ./SKETCH/PartA2.lean
+323e1e87fe5c69d7ba6dcf6cc767bf190706bb7edff2c3d6af5841f24fb3d4a9  ./SKETCH/PartB.lean
+08b0ea0e32c5ecf44630410d75deb80e92b4cd248943ceee4b568248900cfd4b  ./SKETCH/Gauss2.lean
+a866e0ddf2d80c41948a9cff7c1e033bc33ce36d8d42b648ba6a41064eafdb44  ./SKETCH/Haar.lean
+10dd67a090577313cb4c28734b09fb52d8c156755e35e0c8a2d9375b20206836  ./SKETCH/Gauss3.lean
+a4f02c0a6fe6f97024c162b7fd62c6805650238bc8924467fd29e3b6626675b8  ./SKETCH/Main.lean
+d92d88b49ceaea0ccc6db3ca1f145ef4f951613c8dee878f9e6e9863a231f6a1  ./SKETCH/PartA1.lean
+19a6f9a8cfdc346760b2df98c25a9fcd61e939ab07fe18e65e25099a709d8e5f  ./SKETCH.lean
+ℹ [8940/8942] Built SKETCH.Main (3.9s)
+info: SKETCH/Main.lean:23:0: 'SKETCH.partA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SKETCH/Main.lean:24:0: 'SKETCH.partB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SKETCH/Main.lean:25:0: 'SKETCH.partC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SKETCH/Main.lean:26:0: 'SKETCH.lsq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SKETCH/Main.lean:27:0: 'SKETCH.tailSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8942 jobs).
+lake build exit 0
+
+kernel replay SKETCH.Common exit 0
+
+kernel replay SKETCH.CounterC exit 0
+
+kernel replay SKETCH.Defs exit 0
+
+kernel replay SKETCH.Gauss1 exit 0
+
+kernel replay SKETCH.Gauss2 exit 0
+
+kernel replay SKETCH.Gauss3 exit 0
+
+kernel replay SKETCH.Haar exit 0
+
+kernel replay SKETCH.Main exit 0
+
+kernel replay SKETCH.Mat exit 0
+
+kernel replay SKETCH.Meas exit 0
+
+kernel replay SKETCH.PartA exit 0
+
+kernel replay SKETCH.PartA1 exit 0
+
+kernel replay SKETCH.PartA2 exit 0
+
+kernel replay SKETCH.PartB exit 0
+
+kernel replay SKETCH.PartB1 exit 0
+
+kernel replay SKETCH.PartB2 exit 0
+
+kernel replay SKETCH.Sanity exit 0
+overall exit 0
