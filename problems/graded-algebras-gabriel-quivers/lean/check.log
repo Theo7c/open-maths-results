@@ -1,0 +1,39 @@
+result GQ65 commit 34e6dc8803d466995f5429badd9f8f68707d1e30
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+f1daf7816545576798f14627cfd87b44fd6f75b4489106fd6f50eb236d64771a  ./GQ65/Defs.lean
+bb8b2291666ee34c040cc6451ea64a18ef9324851449b0e95b0e9486161a03e5  ./GQ65/ExtLink.lean
+5e5b6ece8e98f44b6c5f310d43e61a2dcbd89b319d6e2b55f69df6ab5b71da2c  ./GQ65/Rank.lean
+a56656aecf28bc2fb84d916b86c67865345574d7b03a672769f78828998104ff  ./GQ65/Sanity.lean
+12ec85a916898509bc08d18eedd3147dc35292d08dacc670474e468f4f7ffd72  ./GQ65/Degen.lean
+4d659077a18dfa2efc842f66838ba93b95a2568243b9c777bd3b1f0f532646c7  ./GQ65/Der.lean
+150a11a1aa868837db9c17a3561d7829971a80140ef0744eb1dda3b94ff1493a  ./GQ65/ExtDer.lean
+3756c569bc869cd0d26c0acb981c7bd4fc21c7bfe0c118ef823bd0219041a188  ./GQ65/Lemma2.lean
+39b6140728f8c1c9c4887e7d7391486ceb84d4a23556b541824a12816359750c  ./GQ65/Main.lean
+179e3eb12453dfbb2cf4e018a779221e6865b2589b832bb082b6301bcf16bec3  ./GQ65/Idem.lean
+39a637834e1ffcec463daf40367648a1c2645cd4d6267c1ff8ddde5e7328b100  ./GQ65.lean
+ℹ [8932/8935] Built GQ65.Main (7.1s)
+info: GQ65/Main.lean:119:0: 'GQ65.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8935 jobs).
+lake build exit 0
+
+kernel replay GQ65.Defs exit 0
+
+kernel replay GQ65.Degen exit 0
+
+kernel replay GQ65.Der exit 0
+
+kernel replay GQ65.ExtDer exit 0
+
+kernel replay GQ65.ExtLink exit 0
+
+kernel replay GQ65.Idem exit 0
+
+kernel replay GQ65.Lemma2 exit 0
+
+kernel replay GQ65.Main exit 0
+
+kernel replay GQ65.Rank exit 0
+
+kernel replay GQ65.Sanity exit 0
+overall exit 0

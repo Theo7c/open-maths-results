@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 17
+- [Smaller questions](#smaller-questions): 18
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -183,6 +183,7 @@ Recent side questions, short extensions or related results.
 | **[Strong inner inverses](problems/strong-inner-inverses-bergman-q11-q12/README.md)** <br>*work in progress* | Bergman listed relations between a ring element and a partial inverse of it, and asked which can hold without the others. The claimed answer is any subset. A second example is given for another of his questions, which [another project](https://github.com/vtejdn/yin-math-research/blob/5372d5b160102561c2f3ee8da614cf7314ed1367/mathematics/claims/Yin_C_A2110_v1.md) answered first. | **Claimed**, for Question 12 of [arXiv:1611.00972v2](https://arxiv.org/abs/1611.00972v2). Question 11 was answered earlier elsewhere, with a stronger example | [![Lean](assets/status-lean.svg)](problems/strong-inner-inverses-bergman-q11-q12/lean/README.md) |
 | **[Doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md)** <br>*work in progress* | For every a ≥ 3 some graph is (a,1)-DP-colourable but not (2a,2)-DP-colourable. For a = 3 it has 121 vertices. | **Claimed (no)**, for Question 4 of Dominik, Kaul and Mudrock, [arXiv:1910.03416v4](https://arxiv.org/abs/1910.03416v4). For a ≥ 11568 the answer already follows from a November 2026 method of Hu and Li | [![Lean](assets/status-lean.svg)](problems/dp-colouring-multiplication-counterexample/lean/README.md) |
 | **[Maximal common divisors in IDF-domains](problems/idf-domain-d-property-not-mcd-finite/README.md)** <br>*work in progress* | A ring can have few irreducible divisors and good divisibility behaviour, yet three of its elements can have infinitely many different maximal common divisors. | **Claimed**, for Question 6.4 of [arXiv:2611.41221v1](https://arxiv.org/abs/2611.41221v1). The example has no irreducible elements at all | [![Lean](assets/status-lean.svg)](problems/idf-domain-d-property-not-mcd-finite/lean/README.md) |
+| **[Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md)** <br>*work in progress* | If two algebras are the same apart from their gradings, then the quivers (arrow diagrams) of their parts in degrees 0 and 1 agree too. | **Claimed**, for Question 6.5 of [arXiv:2609.03288v1](https://arxiv.org/abs/2609.03288v1). Known before when the degree 0 part is semisimple | [![Lean](assets/status-lean.svg)](problems/graded-algebras-gabriel-quivers/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -211,6 +212,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed answer (yes) to a question of Dramburg on [Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md), with a [Lean proof](problems/graded-algebras-gabriel-quivers/lean/README.md). No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a published question on [maximal common divisors in IDF-domains](problems/idf-domain-d-property-not-mcd-finite/README.md), with a [Lean proof](problems/idf-domain-d-property-not-mcd-finite/lean/README.md) that uses a close variant of the example. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** One more note posted as **work in progress**: [doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md), a claimed answer (no) to a question of Dominik, Kaul and Mudrock, with a [Lean proof](problems/dp-colouring-multiplication-counterexample/lean/README.md). For large a the answer already follows from a method of Hu and Li. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** The note on [character degrees of unitriangular groups](problems/minimal-degrees-unitriangular-supercharacters/README.md) now has a [Lean proof](problems/minimal-degrees-unitriangular-supercharacters/lean/README.md) of Conjecture 2.16. No human has checked that the formal statement matches the conjecture.
