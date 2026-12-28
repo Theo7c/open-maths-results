@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-four open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 13
-- [Smaller questions](#smaller-questions): 8
+- [Smaller questions](#smaller-questions): 9
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -158,6 +158,7 @@ Recent side questions, short extensions or related results.
 | **[Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md)** <br>*work in progress* | If a weighted sum of the rank functions of a flag matroid is a Rado valuation for one choice of positive weights, it is one for every choice. | **Claimed**, for Conjecture 3.18 of N. Vaduthala, [arXiv:2611.18989v1](https://arxiv.org/abs/2611.18989v1) | [![Paper](assets/status-paper.svg)](problems/flag-matroid-rank-sums-rado/PROVENANCE.md) |
 | **[A minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md)** <br>*work in progress* | The set {0, 2, 4, ...} ∪ {−1, −5, −9, ...} has a minimal additive complement and is one itself, but it is in no co-minimal pair. | **Claimed (yes)**, for the third question in Section 6 of Burcroff and Luntzlara, [arXiv:2006.12481v2](https://arxiv.org/abs/2006.12481v2). The journal version (2023) was not read | [![Paper](assets/status-paper.svg)](problems/minimal-complement-no-co-minimal-pair/PROVENANCE.md) |
 | **[Power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md)** <br>*work in progress* | For Lim–Pálfia power means of negative order, P<sub>t</sub>(A<sup>p</sup>)<sup>1/p</sup> grows, in the weak log-majorization order, as p > 0 decreases. | **Claimed**, for the inequality left open in Remark 3.11 of [arXiv:2307.15315v1](https://arxiv.org/abs/2307.15315v1). S. Kim announced the resulting convergence, without a proof, in 2023. The Lean proof and the written proof are different arguments | [![Lean](assets/status-lean.svg)](problems/power-mean-weak-log-majorization/lean/README.md) |
+| **[Nonelementary inclusive variety of bands](problems/nonelementary-inclusive-variety-of-bands/README.md)** <br>*work in progress* | A class of idempotent semigroups, defined by one inclusion with an infinite right-hand side, cannot be described by first-order sentences. | **Claimed**, for Problem 6.7 of *Lyapin's Notebook*, [arXiv:2604.04763v1](https://arxiv.org/abs/2604.04763v1) | [![Lean](assets/status-lean.svg)](problems/nonelementary-inclusive-variety-of-bands/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -186,6 +187,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a [nonelementary inclusive variety of bands](problems/nonelementary-inclusive-variety-of-bands/README.md), a claimed answer (yes) to Problem 6.7 of *Lyapin's Notebook*, with a [Lean proof](problems/nonelementary-inclusive-variety-of-bands/lean/README.md). No human has checked it or that the formal statement matches the problem.
 - **28 December 2026.** New note posted as **work in progress**: a claimed, computer-assisted proof of [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) of Coopmans, Kaniewski and Schaffner. The calculation was rerun in full on a second computer with the same programs. No human has checked it, and there is no Lean proof.
 - **28 December 2026.** The note on [bipartite graphs of diameter at most 4 in triangle-free graphs](problems/bipartite-diameter-four-triangle-free/README.md) now has a [Lean proof](problems/bipartite-diameter-four-triangle-free/lean/README.md) of the conjecture. No human has checked that the formal statement matches it.
 - **28 December 2026.** One more note posted as **work in progress**: [power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md), a claimed proof of an inequality left open in a 2023 paper. S. Kim, an author of that paper, had announced the resulting convergence without a proof. The inequality is also [proved in Lean](problems/power-mean-weak-log-majorization/lean/README.md), by a different argument from the written one. No human has checked either.

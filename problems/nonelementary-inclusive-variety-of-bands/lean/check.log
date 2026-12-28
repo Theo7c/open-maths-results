@@ -1,0 +1,53 @@
+result BAND67 commit dc0a9146031b80dab3a54515d67edd07aa8d4878
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+ba76276edac19ddd3c3a4210fce3e496885799d1006400488a45586ee7673525  ./BAND67/Finite.lean
+cfcc5f87269ad320c979058b17a1782d2cc228fec79da95e4059957441d0339c  ./BAND67/Defs.lean
+2ff95528dbae97a4b24a856b0e7be93401875e93e0cd760c5f32eaed12bd0b62  ./BAND67/Ultra.lean
+e361c67c72499839f83642030d92557cc354a9c65afad5f09666a111cd41ce64  ./BAND67/Band.lean
+15f16664aa46eaad96597c56f170ca12a7dbceb26962f249dd92fcd1f3f283e7  ./BAND67/Core.lean
+31c0a71b91fff5b7e92713b1e5882be1240ed44623796461f1dc1918157a71c8  ./BAND67/LocFin.lean
+74d36760b23df52e8045969c61a68f5f36b9489ca2957b687b894674ccb8a181  ./BAND67/Main.lean
+982b5449d433c375b7c2a2cef201bf07adac97405457ea24fb6cf6fde89533ef  ./BAND67/Letters.lean
+42c3fe98491869c39dbebf3084702062a5a06c960a6725096dfba7136001c284  ./BAND67.lean
+⚠ [8925/8933] Built BAND67.Defs (19s)
+warning: BAND67/Defs.lean:102:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8929/8933] Built BAND67.Ultra (15s)
+warning: BAND67/Ultra.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ℹ [8931/8933] Built BAND67.Main (8.6s)
+info: BAND67/Main.lean:58:0: 'BAND67.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BAND67/Main.lean:59:0: 'BAND67.not_axiomatizable_among_magmas' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BAND67/Main.lean:60:0: 'BAND67.T_eq_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8933 jobs).
+lake build exit 0
+
+kernel replay BAND67.Band exit 0
+
+kernel replay BAND67.Core exit 0
+
+kernel replay BAND67.Defs exit 0
+
+kernel replay BAND67.Finite exit 0
+
+kernel replay BAND67.LocFin exit 0
+
+kernel replay BAND67.Letters exit 0
+
+kernel replay BAND67.Ultra exit 0
+
+kernel replay BAND67.Main exit 0
+overall exit 0
