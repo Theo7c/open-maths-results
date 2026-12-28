@@ -14,7 +14,7 @@ B. Hashemi and Y. Nakatsukasa, *Error bounds for the Sherman-Morrison formula an
 
 These are worst-case examples. They say nothing about how MSM behaves on typical problems.
 
-*Status, 28 December 2026: work in progress, a candidate answer. Written by AI. Theorem D has been reviewed by Claude, the model family that wrote it, and once by another family (GPT Sol), which found that the theorem and its corollary on fused operations hold, with wording fixes; those fixes have not been re-reviewed. No human check, no Lean. We do not claim it is new: the algorithm itself goes back to Govaerts (1991), who already reported large numerical errors for it. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0.*
+*Status, 28 December 2026: work in progress, a candidate answer. Written by AI. Theorem D has been reviewed by Claude, the model family that wrote it, and once by another family (GPT Sol), which found that the theorem and its corollary on fused operations hold, with wording fixes; those fixes have not been re-reviewed. Theorem D, its corollary and the failure of both kinds of stability with GEPP are [Lean-verified](lean/README.md); Theorems A to C are not. No human has checked the work, or that the Lean statement matches the question. We do not claim it is new: the algorithm itself goes back to Govaerts (1991), who already reported large numerical errors for it. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0.*
 
 ## What the paper means by stable
 
@@ -79,6 +79,7 @@ The relative error is about 19, while ε_M κ₂(B) is at most about 0.011.
 ## Files
 
 - [proof.md](proof.md): the four theorems and proofs.
+- [lean/](lean/README.md): Lean proof of Theorem D and its corollary, with what it does not cover.
 - [checks/](checks/README.md): scripts and their printed output.
 - [PRIOR-ART.md](PRIOR-ART.md), [PROVENANCE.md](PROVENANCE.md).
 

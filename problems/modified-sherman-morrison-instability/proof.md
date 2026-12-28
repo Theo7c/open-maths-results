@@ -2,7 +2,7 @@
 
 **Main result: Theorem D (section 6).** MSM with GEPP is neither forward nor backward stable, whatever the order of back substitution, and whether or not Steps 7 and 8 are fused into one multiply-add (corollary there). Theorems A to C came first and are kept.
 
-*Candidate. AI-written and AI-reviewed; not peer reviewed, no Lean, novelty not established. Status of each theorem: [provenance](PROVENANCE.md).*
+*Candidate. AI-written and AI-reviewed; not peer reviewed, novelty not established. Theorem D and its corollary also have a [Lean proof](lean/README.md); Theorems A to C do not. Status of each theorem: [provenance](PROVENANCE.md).*
 
 Source for all definitions: [arXiv:2609.12266v1](https://arxiv.org/abs/2609.12266v1).
 

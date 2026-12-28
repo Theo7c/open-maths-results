@@ -203,11 +203,11 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 
 ### [Solving a linear system after a small change](problems/modified-sherman-morrison-instability/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/modified-sherman-morrison-instability/PROVENANCE.md) · *work in progress*
+[![Lean](assets/status-lean.svg)](problems/modified-sherman-morrison-instability/lean/README.md) · *work in progress*
 
 - **The question.** The Sherman–Morrison formula updates the solution of a linear system when the matrix changes by a rank-one term, but rounding errors can spoil it. Hashemi and Nakatsukasa studied a modified version that did well in all their tests. Is it always stable? [Their 2026 paper](https://arxiv.org/abs/2609.12266v1) leaves both forward and backward stability open.
-- **What is shown.** A claimed answer (no) for the usual solver, Gaussian elimination with partial pivoting: 3×3 examples where both kinds of stability fail.
-- **Limits.** Worst-case examples, not typical ones. Paper proof only, reviewed by AI. The algorithm goes back to Govaerts (1991), who already saw large errors in numerical tests, and [a closely related 1990 paper](problems/modified-sherman-morrison-instability/PRIOR-ART.md) has not been read. Other solvers stay open.
+- **What is shown.** No, for the usual solver, Gaussian elimination with partial pivoting: 3×3 examples where both kinds of stability fail.
+- **Limits.** Worst-case examples, not typical ones. No human has checked the proof, or that the Lean statement matches the question. The algorithm goes back to Govaerts (1991), who already saw large errors in numerical tests, and [a closely related 1990 paper](problems/modified-sherman-morrison-instability/PRIOR-ART.md) has not been read. Other solvers stay open.
 
 ### [Uniform witness families, d = 2s − 1](problems/uniform-witness-families-boundary-case/README.md)
 
@@ -282,6 +282,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** The note on [the modified Sherman–Morrison algorithm](problems/modified-sherman-morrison-instability/README.md) now has a [Lean proof](problems/modified-sherman-morrison-instability/lean/README.md) that it is neither forward nor backward stable with Gaussian elimination with partial pivoting. Other solvers stay open. No human has checked that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [three-point planes in rank-4 gammoids](problems/three-point-planes-rank-4-gammoids/README.md), a claimed proof of a 2026 conjecture of Geelen, Gerards and Whittle. It has a [Lean proof](problems/three-point-planes-rank-4-gammoids/lean/README.md). Both main lemmas of the written proof were already known. No human has checked the note, or that the formal statement matches the conjecture.
 - **28 December 2026.** One more note posted as **work in progress**: [splitting tournaments into directed trails](problems/near-regular-tournament-trail-decompositions/README.md), a claimed proof that almost all near-regular tournaments of even order split into directed trails of any prescribed lengths, a question of Beshirov and co-authors. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [flat overrings of Krull domains](problems/krull-domain-flat-overrings-class-group/README.md), a claimed answer (no) to a question of Zafrullah: must the class group be torsion when every flat overring of a Krull domain is a localization, with a [Lean proof](problems/krull-domain-flat-overrings-class-group/lean/README.md). Further partial results for Noetherian domains in the same note are not in Lean. No human has checked the note, or that the formal statement matches the question.

@@ -1,0 +1,39 @@
+result MSM commit 30a1c5c072fc741d22ad46c77905614cd2654959
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+2320581566b3304d7ea3c2d7bfdf62d5bba41d7d9493b03cccbe611259b9aaa9  ./MSM/Norms.lean
+83dd9861a94e22aea6865cca5df77ea2ec066e2dbc56cf8fdc71c2f7e3108c95  ./MSM/Runs.lean
+cd5d1ff0672982cca16009b241c8ef2c775903cf867f54fe3efd648f85ac0ad5  ./MSM/Main.lean
+3d57065fe5bce76c654367ec47211c051142ad426a6136813127ce422994990b  ./MSM/Tests.lean
+94ad57d68899ba6fb682d9a3822a6d4f676a0c9bba5f4b9425d6f9350db2234c  ./MSM/Fl.lean
+c373fa3b86332ae06377a0442b422f3a29ce769b8789b89be2e2819646fdc3d2  ./MSM/Est.lean
+8d5ddb6aedc74e5c4225d1271be8eda345fe4b2e82cf82a931449bad8de7ebfc  ./MSM/Sum.lean
+365bf3f9418ccbd7ee83f5743a9b3f75200c77ed72c7052a18a0371780e96def  ./MSM/Solves.lean
+9bf2fe89836be5ad9d4f659c7ad52434e3acc48068d7af793d96c900b4e93019  ./MSM/Final.lean
+853d1c57fcdb3a8c8762a9f80fe8ee9c72ccefd4d80e0e2447976096be8d5f21  ./MSM/Bounds.lean
+ca3609f0ca3cfed733387e3cfb6ccc5fd21247a20296dbc153125d8959448137  ./MSM/Defs.lean
+50fb17abc342eafbbef344f5dc6265ceb02715e80fa12a86ee394ccdf94e6bed  ./MSM/Data.lean
+b5c96075f73c6d7e7a6a8a8fb3383069d5da61994bd05ee4186bf7a3be9a5e4c  ./MSM/Trace.lean
+56bb4f0dd5df54e34272264cb145e368b95ca2d96762badccf6494f43436ed66  ./MSM/Params.lean
+c14fb5bde0d6abc21cf5cc109646e28631af80c468c6889a24daade064abcccd  ./MSM.lean
+⚠ [8924/8939] Built MSM.Defs (4.7s)
+warning: MSM/Defs.lean:202:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ℹ [8937/8939] Built MSM.Main (4.1s)
+info: MSM/Main.lean:59:0: 'MSM.msm_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8939 jobs).
+lake build exit 0
+kernel replay MSM.Bounds exit 0
+kernel replay MSM.Data exit 0
+kernel replay MSM.Defs exit 0
+kernel replay MSM.Est exit 0
+kernel replay MSM.Final exit 0
+kernel replay MSM.Fl exit 0
+kernel replay MSM.Main exit 0
+kernel replay MSM.Norms exit 0
+kernel replay MSM.Params exit 0
+kernel replay MSM.Runs exit 0
+kernel replay MSM.Solves exit 0
+kernel replay MSM.Sum exit 0
+kernel replay MSM.Tests exit 0
+kernel replay MSM.Trace exit 0
+overall exit 0
