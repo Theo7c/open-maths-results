@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on forty-seven open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 2 results
-- [Further results of substance](#further-results-of-substance): 20
+- [Further results of substance](#further-results-of-substance): 21
 - [Smaller questions](#smaller-questions): 24
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -112,6 +112,14 @@ Each claims to settle a conjecture that has stood for more than a decade. These 
 - **The question.** Take all sums of powers of one positive rational number. If each splits into unsplittable pieces, does the same hold for polynomials with those sums as exponents? Gotti conjectured yes ([arXiv:1801.06779v4](https://arxiv.org/abs/1801.06779v4), Conjecture 4.11). [A 2026 paper](https://arxiv.org/abs/2612.21246v1) proved many cases and asked a related question (Question 4.2).
 - **What is shown.** Yes to both, over every field.
 - **Limits.** The argument is short, so an earlier proof we missed is a real possibility.
+
+### [When flat overrings are only localizations](problems/krull-domain-flat-overrings-class-group/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/krull-domain-flat-overrings-class-group/lean/README.md) · *work in progress*
+
+- **The question.** A Krull domain is a ring with a well-behaved theory of divisors, and its class group measures how far it is from unique factorisation. If every element of that group has finite order, then every flat overring comes from simply inverting some elements. Is the reverse true? Epstein and Shapiro raised this converse in [2015](https://arxiv.org/abs/1501.03411v4), and [Zafrullah asked it](https://lohar.com/researchpdf/Flat%2004.pdf) for all Krull domains in a later note.
+- **What is shown.** No. Over every field there is a Krull domain with class group ℤ in which every flat overring is a localization.
+- **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Six papers on related rings were not read.
 
 ### [Treewidth of two graph products](problems/treewidth-strong-versus-cartesian-products/README.md)
 
@@ -259,6 +267,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [flat overrings of Krull domains](problems/krull-domain-flat-overrings-class-group/README.md), a claimed answer (no) to a question of Zafrullah: must the class group be torsion when every flat overring of a Krull domain is a localization, with a [Lean proof](problems/krull-domain-flat-overrings-class-group/lean/README.md). Further partial results for Noetherian domains in the same note are not in Lean. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [exponential sums with complex exponents](problems/protasov-markov-bernstein-first-derivative/README.md), a claimed partial result on a conjecture of Protasov: the first derivative only, for n = 3 (with computer help) and for extremely large n. The conjecture stays open. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md), a claimed proof, for every real q > 1, of an inequality conjectured by Besenyei and Petz in 2013. The case q = 2 is due to Ileri and Demir (2022). No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [the modified Sherman–Morrison algorithm](problems/modified-sherman-morrison-instability/README.md), claimed examples showing that it is not always stable, a question left open by Hashemi and Nakatsukasa. The algorithm, and numerical signs of failure, go back to Govaerts (1991). No human has checked the note, and there is no Lean proof.

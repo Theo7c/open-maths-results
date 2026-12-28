@@ -1,0 +1,131 @@
+result KRULLGP commit a6cbb75e3f2b34bbffc7280c44aaabdcbb8e1635
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+eb0f5392926344419c257b63e6ccf3b943135bff82ad9ff81f74736dc01edb06  ./KRULLGP.lean
+bb0b3689ee3b06cbf5d9629af2682e172f46d245d056e28860d0adca5fb28775  ./KRULLGP/Graded.lean
+2553c27848b9f413d7635a1467395cc1afbd5ebc7f190ecfd71d0ca7d589d6be  ./KRULLGP/NotNoeth.lean
+689e4038e5c5f2dfd7ca1ef27410c36e505dd7b1ec1accf65278425440273437  ./KRULLGP/Adjoin.lean
+b04c8e9998c1a353c6ce76e03b86fa9c8b05ceeb7464a32b5eb4bfa95dec8686  ./KRULLGP/Main.lean
+6e86240ece053d37d73a62d505d861e5d0dad472cab1a104e07d8d03541ea9b7  ./KRULLGP/Full.lean
+c07e7bf221f57937ae652712cf5d7fb36a659c7d0111d38a9fefc2eb79954e28  ./KRULLGP/Base.lean
+1089a06b7eee83fc8f99e44ea497959de0e8ba987826f9e537ee00482ddf6423  ./KRULLGP/Tower.lean
+98ad685b5e744fcdb6a2bed6ee15fff13a3f2bf1be67f25fa0d67b6d0f19a013  ./KRULLGP/Tests.lean
+efeb03ebb11e3e8c853a0f10ffff465e7dd829c7537eb6fbc86ef2e6f0402bd1  ./KRULLGP/Limit.lean
+be777443b3ebc6321241ab9489949c9db06a0c4f69523eff6f60fba2232352ff  ./KRULLGP/ClassGroup.lean
+2f386087c6bbcb793534dcbb7df8806b4aeb04d7901e2bad1d96516d168aa7cb  ./KRULLGP/Factorial.lean
+069446e6b391ea9c63ae4c6f394fbe22d94775270c145a8849568f4cd9f454b1  ./KRULLGP/Overring.lean
+21742eb88ea75deef77f1bdec63f99013faf3d1ee5321c5dda6c6f597938ad64  ./KRULLGP/Defs.lean
+8cd9ed97852ff5e5c6127d2ec6afe386593d6584b77f3a2ab338e8cc18578e62  ./KRULLGP/Peri.lean
+d50db6b8e80906b8ba5710a4fb231e1446dfd384e8e2c881770bdb6eb0eaaf33  ./KRULLGP/Stage.lean
+15a6c4d1b4a578d488509a70eeaf198fbfb0a12c2740c335e62b4d07733869e0  ./KRULLGP/Prime.lean
+⚠ [8925/8941] Built KRULLGP.Adjoin (7.8s)
+warning: KRULLGP/Adjoin.lean:89:30: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.erase_ne h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8926/8941] Built KRULLGP.Tests (7.4s)
+warning: KRULLGP/Tests.lean:29:8: Overlapping instance parameters in `dedekind_height`:
+
+⚠️ `[IsDomain
+   R]` and `[IsDedekindDomain
+   R]` each imply `[Nontrivial R]`, `[IsLeftCancelMulZero R]`, and `[IsRightCancelMulZero R]`.
+💡️ Of these, `[IsDomain R]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+warning: KRULLGP/Tests.lean:38:9: Overlapping instance parameters in `dedekind_isKrull`:
+
+⚠️ `[IsDomain
+   R]` and `[IsDedekindDomain
+   R]` each imply `[Nontrivial R]`, `[IsLeftCancelMulZero R]`, and `[IsRightCancelMulZero R]`.
+💡️ Of these, `[IsDomain R]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+⚠ [8927/8941] Built KRULLGP.Prime (6.0s)
+warning: KRULLGP/Prime.lean:36:0: automatically included section variable(s) unused in theorem `KRULLGP.Adj.coeff_dvd_prime`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KRULLGP/Prime.lean:53:0: automatically included section variable(s) unused in theorem `KRULLGP.Adj.c_dvd_coeff`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KRULLGP/Prime.lean:62:0: automatically included section variable(s) unused in theorem `KRULLGP.Adj.prime_not_dvd_uu`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KRULLGP/Prime.lean:82:25: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8929/8941] Built KRULLGP.Factorial (7.8s)
+warning: KRULLGP/Factorial.lean:16:0: automatically included section variable(s) unused in theorem `KRULLGP.Adj.om_mul`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KRULLGP/Factorial.lean:136:81: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+⚠ [8930/8941] Built KRULLGP.Stage (8.6s)
+warning: KRULLGP/Stage.lean:95:63: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: KRULLGP/Stage.lean:133:64: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: KRULLGP/Stage.lean:252:0: automatically included section variable(s) unused in theorem `KRULLGP.GS.step_x`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: KRULLGP/Stage.lean:254:0: automatically included section variable(s) unused in theorem `KRULLGP.GS.step_y`:
+  [IsDomain T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8933/8941] Built KRULLGP.Base (4.9s)
+warning: KRULLGP/Base.lean:46:65: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8936/8941] Built KRULLGP.NotNoeth (6.9s)
+warning: KRULLGP/NotNoeth.lean:44:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: KRULLGP/NotNoeth.lean:131:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: KRULLGP/NotNoeth.lean:135:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ℹ [8938/8941] Built KRULLGP.Main (4.1s)
+info: KRULLGP/Main.lean:46:0: 'KRULLGP.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KRULLGP/Main.lean:47:0: 'KRULLGP.converse_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8939/8941] Built KRULLGP.Full (4.5s)
+info: KRULLGP/Full.lean:90:0: 'KRULLGP.theoremA_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8941 jobs).
+lake build exit 0
+kernel replay KRULLGP.Adjoin exit 0
+kernel replay KRULLGP.Base exit 0
+kernel replay KRULLGP.ClassGroup exit 0
+kernel replay KRULLGP.Defs exit 0
+kernel replay KRULLGP.Factorial exit 0
+kernel replay KRULLGP.Full exit 0
+kernel replay KRULLGP.Graded exit 0
+kernel replay KRULLGP.Limit exit 0
+kernel replay KRULLGP.Main exit 0
+kernel replay KRULLGP.NotNoeth exit 0
+kernel replay KRULLGP.Overring exit 0
+kernel replay KRULLGP.Peri exit 0
+kernel replay KRULLGP.Prime exit 0
+kernel replay KRULLGP.Stage exit 0
+kernel replay KRULLGP.Tests exit 0
+kernel replay KRULLGP.Tower exit 0
+overall exit 0
