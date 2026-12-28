@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 22
-- [Smaller questions](#smaller-questions): 17
+- [Smaller questions](#smaller-questions): 18
 - [Small notes](#small-notes): 7
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -257,6 +257,7 @@ Recent side questions, short extensions or related results.
 | **[Unions of commutative semigroups](problems/unions-of-commutative-semigroups/README.md)** <br>*work in progress* | Every semigroup that is a union of finitely many finitely generated commutative subsemigroups is finitely presented and residually finite. | **Claimed (yes)**, for both parts of Question 5.1 of Abu-Ghazalh and Ruškuc, [arXiv:1205.6169v2](https://arxiv.org/abs/1205.6169v2). The journal version (2013) was not read | [![Lean](assets/status-lean.svg)](problems/unions-of-commutative-semigroups/lean/README.md) |
 | **[Exponential sums with complex exponents: first derivative](problems/protasov-markov-bernstein-first-derivative/README.md)** <br>*work in progress* | How large can the first derivative of a bounded sum of n decaying exponentials be? For very large n (n ≥ e<sup>10<sup>13</sup></sup>), allowing complex exponents does not raise the maximum. The same for n = 3, with computer help. | **Partly**: Conjecture 1 of Protasov, [arXiv:2209.12250v1](https://arxiv.org/abs/2209.12250v1), stays open. Not settled: 4 ≤ n < e<sup>10<sup>13</sup></sup>, and every higher derivative. The case n = 3 relies on an unproved assumption about the accuracy of a software library | [![Paper](assets/status-paper.svg)](problems/protasov-markov-bernstein-first-derivative/PROVENANCE.md) |
 | **[Discrete Lane–Emden equation: two solutions near the Sobolev exponent](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | On ℤ<sup>d</sup> with d ≥ 3, for every exponent close enough below the Sobolev exponent (d + 2)/(d − 2), there are at least two positive fast-decaying solutions that are not lattice-symmetry images of each other. | No: a related result. The [catalogue question](https://lefttosolve.com/p/discrete-lane-emden-critical-exponent-zd) asks whether, once one exponent allows a positive solution, every larger one does too. This does not settle that. Garay and Novoa had [already shown](https://arxiv.org/abs/2612.03397) that solutions exist just below the Sobolev exponent | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
+| **[Density and Haar measure](problems/openly-eulerian-sets-density-zero/README.md)** <br>*work in progress* | Some sets of integers have density 0 although their closure in the profinite integers has measure as close to 1 as you like. The same holds over every global Dedekind domain. | **Claimed**, for (Q2) of [arXiv:2009.04229v6](https://arxiv.org/abs/2009.04229v6). The stronger of its two forms seems to be answered implicitly by an example of [Araújo](https://arxiv.org/abs/2602.24031) | [![Part Lean](assets/status-part.svg)](problems/openly-eulerian-sets-density-zero/lean/README.md) <sup>8</sup> |
 
 ## Small notes
 
@@ -288,7 +289,8 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
 <sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>
-<sup>7</sup> Lean checks the counterexamples, that no constant smaller than N − 1 works (N ≥ 3, characteristic p), and that for each ideal some constant works. That N − 1 itself works is a paper proof.
+<sup>7</sup> Lean checks the counterexamples, that no constant smaller than N − 1 works (N ≥ 3, characteristic p), and that for each ideal some constant works. That N − 1 itself works is a paper proof.<br>
+<sup>8</sup> Lean checks the integers and all number fields. Function fields are a paper proof.
 
 **What the labels mean**
 
@@ -298,6 +300,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Demangos and Longhi on [density and Haar measure](problems/openly-eulerian-sets-density-zero/README.md), with a [Lean proof](problems/openly-eulerian-sets-density-zero/lean/README.md) for the integers and number fields but not for function fields. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** The note on [the Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/README.md) now has a [Lean proof](problems/boolean-dimension-boolean-lattice/lean/README.md) that this dimension grows linearly with n. The method is that of Chattopadhyay, Lovett and Vinyals (2019). No human has checked that the formal statement matches the question.
 - **28 December 2026.** The note on [the modified Sherman–Morrison algorithm](problems/modified-sherman-morrison-instability/README.md) now has a [Lean proof](problems/modified-sherman-morrison-instability/lean/README.md) that it is neither forward nor backward stable with Gaussian elimination with partial pivoting. Other solvers stay open. No human has checked that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [three-point planes in rank-4 gammoids](problems/three-point-planes-rank-4-gammoids/README.md), a claimed proof of a 2026 conjecture of Geelen, Gerards and Whittle. It has a [Lean proof](problems/three-point-planes-rank-4-gammoids/lean/README.md). Both main lemmas of the written proof were already known. No human has checked the note, or that the formal statement matches the conjecture.
