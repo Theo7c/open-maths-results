@@ -12,7 +12,7 @@ Yes, through the weakly branch case: for every rooted tree in which all vertices
 
 ## What is not claimed
 
-The group is **not finitely generated**; the source does not ask for that. This proof gives no finitely generated example, and our bounded search found none. That no *branch* group is biorderable is due to others (below) and is not claimed; that our group is not branch is proved directly in the note.
+The group is **not finitely generated**; the source does not ask for that. We have not tried to build a finitely generated example; a limited search of the literature found none. That no *branch* group is biorderable is due to others (below) and is not claimed; that our group is not branch is proved directly in the note.
 
 ## Files
 

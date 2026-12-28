@@ -21,8 +21,8 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `docs/RESULTS.md` | 35718 | `810ed982c4732b160f09f4f19951c1d9d76fee07b09b12b26c1e06fad227117e` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/biorderable-weakly-branch-group/PRIOR-ART.md` | 2215 | `dd3c9b87ef8b99864d38d56afac12b2665e66c4849aeb0ca767ccd83df31bc8f` |
-| `problems/biorderable-weakly-branch-group/PROVENANCE.md` | 2627 | `ace7616eebeea01ccf7379c5173b3193209da8c4ebc4841b88eb647c824470e1` |
-| `problems/biorderable-weakly-branch-group/README.md` | 2476 | `033cc3a6721f3f9ce9eb543f39ff3732aadfa72c949b0701e6ef82d04c1c62b7` |
+| `problems/biorderable-weakly-branch-group/PROVENANCE.md` | 2776 | `9cadeebb7ef75d6b263ff35abd4e0ad5e7ac40552921892dc20b4b5d7ccc5b16` |
+| `problems/biorderable-weakly-branch-group/README.md` | 2497 | `a60ed76e85cab485dbbf000ac29d64b2ab73d94c93bf811d79145124fcd0c3a8` |
 | `problems/biorderable-weakly-branch-group/checks/check.py` | 4422 | `87e671eeaac512ef4c542ac7acf764d783d35475f41e42152b833c7e59864c47` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7.lean` | 38 | `7fc8a918f56fb194d75c086ef5c6406c83e8b5c03b713d2683c1c792618aca9a` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7/Basic.lean` | 5309 | `53c23b133580fe81de884cf0305816e834ba6c4e345ea8f3f7bb3015faa11c8f` |
@@ -46,7 +46,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/biorderable-weakly-branch-group/lean/lakefile.toml` | 211 | `49a07033e00ce314d8caebed364cf06db747de00d9db17812cc61be6fd44bce8` |
 | `problems/biorderable-weakly-branch-group/lean/lean-toolchain` | 25 | `d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b` |
 | `problems/biorderable-weakly-branch-group/lean/rebuild.log` | 1223 | `ccb091ee1dd7567e1514c831a661cc42d1dbf147397cfeddfa025214b9c5d4d4` |
-| `problems/biorderable-weakly-branch-group/proof.md` | 16551 | `448c020217f9a8d7fbac528c28dd07df882afa65f10c292b35a044d7e023070d` |
+| `problems/biorderable-weakly-branch-group/proof.md` | 16572 | `3a2b51ecb81131642f2cd80d91be65173a033a7722cef2caf7a77070317ec41a` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/PRIOR-ART.md` | 3367 | `2ff09ec286118670a88d97bdb4a2e26c26368799fc8f841a2d72428ada991729` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/PROVENANCE.md` | 6269 | `422a6fcab4e014e20fa74d79446ba6bd45655e02f64b96df171aa6e11a678c52` |
 | `problems/brualdi-shen-directed-four-cycle-decomposition/README.md` | 2591 | `810c9ca4d602ac627c991935166a8f7c69065590997e0fad54be9671d19a23b1` |

@@ -19,4 +19,4 @@ Every step below was done by AI models. No human mathematician has checked this 
 
 **Relies on (cited, not proved here).** Nothing beyond standard facts (Baire's theorem, free products, the Magnus map). The result that no branch group is biorderable, credited to another project, is not used.
 
-**Lean.** The Theorem is proved in [Lean](lean/README.md) for every sequence of branching numbers at least 2. That the group is not finitely generated, and Proposition 6 (not branch), are proved on paper only. When the Lean proof was added, only the status line of proof.md changed.
+**Lean.** The Theorem is proved in [Lean](lean/README.md) for every sequence of branching numbers at least 2. That the group is not finitely generated, and Proposition 6 (not branch), are proved on paper only. When the Lean proof was added, only the status line of proof.md changed. Later the same day the sentence on finitely generated examples was corrected, because it could be read as saying that we had tried to construct one.
