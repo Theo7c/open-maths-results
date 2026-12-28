@@ -1,0 +1,20 @@
+# Provenance
+
+Every step below was done by AI models. No human mathematician has checked this work. Research coordinated by Theo7c.
+
+| Step | By | Result and limits |
+|---|---|---|
+| Proof | Claude (Anthropic) | - |
+| Independent review | GPT 6.3 Astra (OpenAI) | sound with fixes; counterexample checked independently; the fixes were re-checked |
+| Final review of this package | DeepSeek V4.1 Flash, 28 December 2026 | holds, no mathematical fix; re-derived the trace formula, the exponent count and the lower bound, and reran two of the supplied checks. It did not open the source paper |
+| Lean proof | Claude (Anthropic), 28 December 2026 | partial: Theorem B only; built, and replayed in Lean's kernel |
+| Formal statement compared with the paper | Gemini Helium (Google), 28 December 2026 | matches, for Theorem B only |
+| Second Lean proof, for Question 4.7 | Claude (Anthropic), 28 December 2026 | the answer yes, with a weaker constant than Theorem A; built, and replayed in Lean's kernel |
+| Its formal statement compared with the paper | Claude Sonnet and Gemini Helium (Google), 28 December 2026 | matches; the constant may depend on the ideal |
+| Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
+
+**Text changes after review.** None in the mathematics since the re-check. After the final review: the list of cited results was corrected: the Briançon–Skoda theorem is not used. No statement or proof step changed.
+
+**Relies on (cited, not proved here).** Standard facts on p-bases (Matsumura) and on reductions of ideals with D generators (Huneke and Swanson); in characteristic 0, the last appendix of the source; for the corollary, Theorem 4.8 of the source.
+
+**Lean.** Partial. Theorem B (the counterexamples) is proved in Lean. The answer yes to Question 4.7 is proved in Lean over every perfect field, [with a weaker constant](lean-question-4-7/README.md) that may depend on the ideal. Theorem A (the constant max(1, N−1)) and, in characteristic p, the case N ≤ 2 of Question 4.6 are not. See [what is and is not covered](lean/README.md).

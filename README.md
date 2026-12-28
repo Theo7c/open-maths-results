@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 18
+- [Smaller questions](#smaller-questions): 19
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -184,6 +184,7 @@ Recent side questions, short extensions or related results.
 | **[Doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md)** <br>*work in progress* | For every a ≥ 3 some graph is (a,1)-DP-colourable but not (2a,2)-DP-colourable. For a = 3 it has 121 vertices. | **Claimed (no)**, for Question 4 of Dominik, Kaul and Mudrock, [arXiv:1910.03416v4](https://arxiv.org/abs/1910.03416v4). For a ≥ 11568 the answer already follows from a November 2026 method of Hu and Li | [![Lean](assets/status-lean.svg)](problems/dp-colouring-multiplication-counterexample/lean/README.md) |
 | **[Maximal common divisors in IDF-domains](problems/idf-domain-d-property-not-mcd-finite/README.md)** <br>*work in progress* | A ring can have few irreducible divisors and good divisibility behaviour, yet three of its elements can have infinitely many different maximal common divisors. | **Claimed**, for Question 6.4 of [arXiv:2611.41221v1](https://arxiv.org/abs/2611.41221v1). The example has no irreducible elements at all | [![Lean](assets/status-lean.svg)](problems/idf-domain-d-property-not-mcd-finite/lean/README.md) |
 | **[Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md)** <br>*work in progress* | If two algebras are the same apart from their gradings, then the quivers (arrow diagrams) of their parts in degrees 0 and 1 agree too. | **Claimed**, for Question 6.5 of [arXiv:2609.03288v1](https://arxiv.org/abs/2609.03288v1). Known before when the degree 0 part is semisimple | [![Lean](assets/status-lean.svg)](problems/graded-algebras-gabriel-quivers/lean/README.md) |
+| **[Initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md)** <br>*work in progress* | The least degree of a polynomial in the symbolic powers of an ideal rises at least once in every N − 1 steps (every step for N = 1). In characteristic p > 0 and N ≥ 3 it need not rise at every step. | **Claimed**, for Questions 4.6 and 4.7 of [arXiv:2612.31989v1](https://arxiv.org/abs/2612.31989v1). Characteristic 0 was already known | [![Part Lean](assets/status-part.svg)](problems/symbolic-powers-initial-degrees/lean/README.md) <sup>8</sup> |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -202,7 +203,8 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
 <sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>
-<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.
+<sup>7</sup> Lean checks the counterexamples, where a path of H has 9 or more vertices. The positive half (paths on at most 8 vertices) and the cases where H has a cycle or a claw are paper proofs.<br>
+<sup>8</sup> Lean checks the counterexamples, that no constant smaller than N − 1 works (N ≥ 3, characteristic p), and that for each ideal some constant works. That N − 1 itself works is a paper proof.
 
 **What the labels mean**
 
@@ -212,6 +214,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of Nguyen on [initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md). The [counterexamples](problems/symbolic-powers-initial-degrees/lean/README.md) and the [answer yes to Question 4.7](problems/symbolic-powers-initial-degrees/lean-question-4-7/README.md) have Lean proofs, the second with a weaker constant than the one claimed; the sharp constant has been read by AI models only. No human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (yes) to a question of Dramburg on [Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md), with a [Lean proof](problems/graded-algebras-gabriel-quivers/lean/README.md). No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a published question on [maximal common divisors in IDF-domains](problems/idf-domain-d-property-not-mcd-finite/README.md), with a [Lean proof](problems/idf-domain-d-property-not-mcd-finite/lean/README.md) that uses a close variant of the example. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** One more note posted as **work in progress**: [doubling the numbers in DP-colouring](problems/dp-colouring-multiplication-counterexample/README.md), a claimed answer (no) to a question of Dominik, Kaul and Mudrock, with a [Lean proof](problems/dp-colouring-multiplication-counterexample/lean/README.md). For large a the answer already follows from a method of Hu and Li. No human has checked the note, or that the formal statement matches the question.

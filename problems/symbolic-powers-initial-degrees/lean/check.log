@@ -1,0 +1,30 @@
+result SYMB47 commit 7b6c12fb3d83bd88324db987a8cc92e3e5128b77
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+67dea9cd0d8f2ef8cfd73668ab8d6b96f80b862fbdb82edefbacf9bce2f2d398  ./SYMB47/Defs.lean
+c32bccddf52a7bebc8699129e67ad001a7d8e885eeaf1af3e17d36a697f96f2f  ./SYMB47/Symb.lean
+8005e7c8738bfc0486af948c3cf04fe22ca044460be9ded596d2f88af779e45f  ./SYMB47/Weight.lean
+66104a8fe3d4598d4a0ad4ea78624884b2db16a791ae3b3dadc344b26ebe047b  ./SYMB47/Arith.lean
+d89f5c729232e2a3c7d725c67d90b652aaff1c4e4c8de546d297af97667c8dda  ./SYMB47/Maps.lean
+2eb443997010ad746bb024fc7c81f753b8467296caba25d89427232ce9010c8c  ./SYMB47/Main.lean
+75820ba2ff1313dec566194837318dd8b65d1c3f0ab033920a55568392c76f63  ./SYMB47.lean
+ℹ [8929/8931] Built SYMB47.Main (8.7s)
+info: SYMB47/Main.lean:195:0: 'SYMB47.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47/Main.lean:196:0: 'SYMB47.noSmallerConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47/Main.lean:197:0: 'SYMB47.question46Fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47/Main.lean:198:0: 'SYMB47.case_N3_p2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8931 jobs).
+lake build exit 0
+
+kernel replay SYMB47.Arith exit 0
+
+kernel replay SYMB47.Defs exit 0
+
+kernel replay SYMB47.Main exit 0
+
+kernel replay SYMB47.Maps exit 0
+
+kernel replay SYMB47.Symb exit 0
+
+kernel replay SYMB47.Weight exit 0
+overall exit 0

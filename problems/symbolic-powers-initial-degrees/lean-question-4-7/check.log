@@ -1,0 +1,27 @@
+result SYMB47X commit 51c7d4387f4e0f6eff99fd216e00147f84c2000e
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+5b2d3ae51462d8ad591f916dd887fd90b8436d85fe4741e47bc575cb4ce5dd83  ./SYMB47X.lean
+0943b842f0e77eb19f380be3360f20d179e023c0f039e0310c7c3f579d620c8d  ./SYMB47X/Main.lean
+336f8e754eca6964cdaf3a7c827c51e5409b75ee1b7c7d3d1c473cf496609a06  ./SYMB47X/Tests.lean
+d83b0815157b59c4c1a2aab6e471470d90d7a3b4e0f71f15104c6f92372fd289  ./SYMB47X/Root.lean
+89dce471d44fc2b67832b39b84e03c26405da073b9b232a15684b38df550a2f0  ./SYMB47X/Power.lean
+4d083c1569f6a45ce57210cc5c4ac0a79db76ee1f568e7cc7b32f500d49996ed  ./SYMB47X/DescentP.lean
+d6ebf155a4986049505f0038e51d68d4580ecb438d72d8ff7ff1642d9fe2ec4c  ./SYMB47X/Symb.lean
+eb475229edcf4924430d42ab4bfc926bc6512b8219df2871fa93e5e975d67bf9  ./SYMB47X/Shift.lean
+b00bd18fba406c7efade8512b6b4188119477eb0a656bd3a1964694530c18eea  ./SYMB47X/Defs.lean
+1ae7ff234480330242dfe702346afa9c2e3fa6b60a7161989b216d1497065012  ./SYMB47X/DescentZero.lean
+ℹ [8932/8934] Built SYMB47X.Main (3.9s)
+info: SYMB47X/Main.lean:38:0: 'SYMB47X.question47' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8934 jobs).
+lake build exit 0
+kernel replay SYMB47X.Defs exit 0
+kernel replay SYMB47X.DescentP exit 0
+kernel replay SYMB47X.DescentZero exit 0
+kernel replay SYMB47X.Main exit 0
+kernel replay SYMB47X.Power exit 0
+kernel replay SYMB47X.Root exit 0
+kernel replay SYMB47X.Shift exit 0
+kernel replay SYMB47X.Symb exit 0
+kernel replay SYMB47X.Tests exit 0
+overall exit 0
