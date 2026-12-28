@@ -11,14 +11,14 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `LICENSES/Apache-2.0.txt` | 10280 | `074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff` |
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 2118 | `c25de7c1a412c61bcf58e71e07f7b76d5708889729d2f8fa91614401d2069196` |
-| `PROVENANCE.md` | 41926 | `d8e4927bae657c23a8c27bc4ef86ce6e15964633d6249f9fe0197cc2df6f2352` |
-| `README.md` | 76885 | `747933ab8b7632dbe3984a566bc5b6a59e653314917f99b5de3f4aed22e6d368` |
+| `PROVENANCE.md` | 42432 | `b27ec673860c5e53e4ac4c36da4ebb817d90b053334166ec01c4320b72ea21b5` |
+| `README.md` | 78341 | `358f19256d3c466b118ba579b34904db3a5e4512e70a77ab25e445acbc1fcf8e` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
 | `assets/status-paper.svg` | 399 | `8c46ad025ab236dad7644fffcd87a850267dd2152af522fe85a0263feabea804` |
 | `assets/status-part.svg` | 407 | `6f035d491638e65abd5a3f849105e9c7ae393995c14cf4e1f21d8e20031110d0` |
-| `docs/RESULTS.md` | 118402 | `3f463704f0517b5d78cbb3d06f14b87b49d5bb11479cdf85953d21ddcc2361e1` |
+| `docs/RESULTS.md` | 120225 | `3e01d1e246861b4b7d2cf188dd30485b1f90c459f8f6583bd0281c9b1d541bcd` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PRIOR-ART.md` | 1521 | `40f7d124704d0b0f195dd0a0eb211a112913270d12c78a12feb396861e9fe3a2` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PROVENANCE.md` | 1535 | `d0fde0fbca7af2eeebb795959bc6511409ac10d7d5feb8f7f160790584908069` |
@@ -2137,5 +2137,9 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/unions-of-two-free-semigroups-rank-two/lean/lakefile.toml` | 217 | `72cd56bcb02cf62d2652dd992800f918ec8a7c2da00d2884f08eef81656aecde` |
 | `problems/unions-of-two-free-semigroups-rank-two/lean/lean-toolchain` | 25 | `d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b` |
 | `problems/unions-of-two-free-semigroups-rank-two/proof.md` | 9302 | `aa4984868ba3e29cf723f37a5e509db1af4b9e2f2bff7af221a2f63916e1b6d7` |
+| `problems/widom-factors-shabat-preimages/PRIOR-ART.md` | 6183 | `277e6dbf9e76d213131f8d670512ff79b455a2448bb36eb096c5aaf637ad119a` |
+| `problems/widom-factors-shabat-preimages/PROVENANCE.md` | 1603 | `b15daae93014e09e0735def9a4c83c9a92392b81b5264cdaab06faa1af51818f` |
+| `problems/widom-factors-shabat-preimages/README.md` | 2598 | `545d48a0e65f4a143a60c79e2d3d09cdd0b920613798cddeb5a0a540b04a9061` |
+| `problems/widom-factors-shabat-preimages/proof.md` | 12793 | `7c8176e8eb65230035b71edff6b5a52a4e640f30e2b46eefc358aecebf2d131f` |
 | `proofs/random-projections-dominant-eigenvalue.md` | 193 | `d3b3903b1c5a18fd646faaa48dfb736ee1a30dd27240959c028f462646077455` |
 | `proofs/ritz-values-sine-bound-k3.md` | 207 | `5c05af81e220d1fe9f0b834eff2c767782b9fe2e36bd6daa7e9aa4b646e54d04` |

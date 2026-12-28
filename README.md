@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on fifty-nine open problems, written by AI and coordi
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 24
+- [Further results of substance](#further-results-of-substance): 25
 - [Smaller questions](#smaller-questions): 23
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -194,6 +194,14 @@ These are the four we would most like a mathematician or physicist to check. Thr
 - **What is shown.** A claimed proof that there is: the Julia set of z² + c, for every c with 0 < |c| ≤ 0.096.
 - **Limits.** Paper proof only, reviewed by AI. The proved gap above 1 is tiny, about 0.00001 at best. The first version of the survey said that such curves were known; the second dropped this. Three papers on polynomials for Julia sets were not read in full, so an earlier answer could be there.
 
+### [Smallest polynomials on tree-shaped sets](problems/widom-factors-shabat-preimages/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/widom-factors-shabat-preimages/PROVENANCE.md) · *work in progress*
+
+- **The question.** For a set in the plane and each degree, take the polynomial with leading coefficient 1 that stays smallest on the set. The *Widom factor* compares its size with the least value any set of that size allows. On a line segment it is always 2. Christiansen, Eichinger and Rubin conjectured that it tends to 2 for certain tree-shaped sets, the preimages of a segment under Shabat polynomials ([arXiv:2312.12992](https://arxiv.org/abs/2312.12992), Section 7, Conjecture 1).
+- **What is shown.** A claimed proof of the conjecture, for a slightly larger class of polynomials.
+- **Limits.** Paper proof only, reviewed by AI. No rate of convergence is given. The authors had proved some cases, and one star-shaped family already follows from work of Widom (1969). A 2026 survey chapter by Alpan on lower bounds was not read, so part of the answer could be there.
+
 ### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/near-optimal-colouring-linear-forests/lean/README.md) · *work in progress*
@@ -324,6 +332,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/README.md), a claimed proof of a conjecture of Christiansen, Eichinger and Rubin. A 2026 chapter by Alpan that could contain part of the answer was not read. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [finite abelian groups as absolute centers](problems/finite-abelian-groups-absolute-centers/README.md), a claimed proof of a conjecture of Fasola and Tarnauceanu. A 2025 preprint by Brescia that could already contain it was not found. It has a [Lean proof](problems/finite-abelian-groups-absolute-centers/lean/README.md), by a different construction from the written one. No human has checked the note, or that the formal statement matches the conjecture.
 - **28 December 2026.** One more note posted as **work in progress**: [nilpotent matrices as torsion plus nilpotent](problems/nilpotent-as-torsion-plus-nilpotent/README.md), a claimed answer (yes) to a question of Danchev, García and Gómez Lozano. Older papers on matrix completion that could already contain it were not read. It has a [Lean proof](problems/nilpotent-as-torsion-plus-nilpotent/lean/README.md). No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md), a claimed answer (yes) to Problem 5.5 of a survey by Rubin. Three related papers were not read in full. No human has checked the note, and there is no Lean proof.
