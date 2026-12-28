@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 13
+- [Smaller questions](#smaller-questions): 14
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -179,6 +179,7 @@ Recent side questions, short extensions or related results.
 | **[Topologies on the full transformation monoid](problems/no-perfect-locally-compact-transformation-monoid/README.md)** <br>*work in progress* | Take all maps from an infinite set to itself, with composition. No locally compact T<sub>1</sub> topology that makes composition continuous is free of isolated points. | **Claimed**, for Question 6.5 of [arXiv:1809.04590v2](https://arxiv.org/abs/1809.04590v2). The source had already settled the sizes of uncountable cofinality | [![Lean](assets/status-lean.svg)](problems/no-perfect-locally-compact-transformation-monoid/lean/README.md) |
 | **[Jordan algebras containing H₂(F)](problems/h2-algebras-special-and-types/README.md)** <br>*work in progress* | Some Jordan algebras containing the symmetric 2×2 matrices are of neither known type, and one of dimension 15 cannot be built from an associative algebra at all. | **Claimed**, for two questions at the end of [arXiv:2402.10556v2](https://arxiv.org/abs/2402.10556v2). Characteristic 2 is excluded, as in the source | [![Lean](assets/status-lean.svg)](problems/h2-algebras-special-and-types/lean/README.md) |
 | **[Varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md)** <br>*work in progress* | Some class of anticommutative algebras has a nilpotent free algebra on n generators, for a given n ≥ 2, yet contains finitely generated algebras that are not nilpotent. | **Claimed**, for Question 4.3 of [arXiv:2209.02770v2](https://arxiv.org/abs/2209.02770v2). Question 4.2 of the same paper stays open | [![Lean](assets/status-lean.svg)](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) |
+| **[Unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md)** <br>*work in progress* | Unique factorisation for products of up to N irreducibles, for any chosen N ≥ 2, does not force unique factorisation in general, even when every element factors. | **Claimed**, for the closing problem of [arXiv:2507.05188v2](https://arxiv.org/abs/2507.05188v2) and Question 5.1 of [arXiv:2610.40688v1](https://arxiv.org/abs/2610.40688v1). The example depends on N | [![Lean](assets/status-lean.svg)](problems/quasi-n-factorial-not-ufd/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -208,6 +209,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: claimed answers to a problem of Chapman and Coykendall and to a related question on [unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md), with a [Lean proof](problems/quasi-n-factorial-not-ufd/lean/README.md). No human has checked it or that the formal statement matches the published ones.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Shestakov and Bittencourt on [varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md), with a [Lean proof](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) that uses a variant of the example. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of the authors of arXiv:2402.10556 on [Jordan algebras containing H₂(F)](problems/h2-algebras-special-and-types/README.md), with a [Lean proof](problems/h2-algebras-special-and-types/lean/README.md). No human has checked it or that the formal statements match the published ones.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Mesyan, Mitchell and Péresse on [topologies on the full transformation monoid](problems/no-perfect-locally-compact-transformation-monoid/README.md), with a [Lean proof](problems/no-perfect-locally-compact-transformation-monoid/lean/README.md). No human has checked it or that the formal statement matches the published question.

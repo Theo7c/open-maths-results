@@ -1,0 +1,45 @@
+result UFDN commit 17da18b857b8db29949bc74f258b8ea73ef5ab18
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+836182951a917a3bb3ad78acefebf8564e126575e481128cd72a63647555b609  ./UFDN/PolyE.lean
+414655f7568e2e6445f10995a8e9687d8f563af34751a81b13c53c5f25e4dd37  ./UFDN/Ufd.lean
+0d97390e4702a6d685c29f78fddd6ba675a7dc1999f544e1a2807e4126e56280  ./UFDN/Defs.lean
+1e8f20c851403cd03d097ba502babb8d05c80da34e349c5b99ac5453448791d7  ./UFDN/Corr.lean
+7e37a234a546991a1ea5ba8d56b676869a5b0cfcc979e2df6788ae20cb037b47  ./UFDN/Sub.lean
+359deedb00b815bcfcec921e8016511db18ab3a40be9f70cefe950df591d2a50  ./UFDN/Base.lean
+bdbf9efbfaa4a3e392a130d0d7da41d7bbd3ea43d099e7f833e97f31b2cb2f5a  ./UFDN/Main.lean
+1023b57fb300d3bb7260084315b4e807c7e4f206cb325ee232800f97221dd255  ./UFDN/Inv.lean
+61b854c31895e7e06e58a8b64b1b4db3072d0ea3ba51d56e4bf3db6e4e944471  ./UFDN/Norm.lean
+9eac1322ef0627d97c227df526bb902fc12356fb69fd05c39c429b674327b406  ./UFDN/Nagata.lean
+004a380bc8bd3c014bcbfee93dcd25a364d659b0c7c0efe7f756a3e052eeed32  ./UFDN.lean
+⚠ [8926/8935] Built UFDN.Base (6.1s)
+warning: UFDN/Base.lean:118:20: `Finsupp.support_single_ne_zero` has been deprecated: Use `Finsupp.support_single` instead
+ℹ [8933/8935] Built UFDN.Main (6.0s)
+info: UFDN/Main.lean:332:0: 'UFDN.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UFDN/Main.lean:333:0: 'UFDN.quasiTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UFDN/Main.lean:334:0: 'UFDN.noFiniteSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UFDN/Main.lean:335:0: 'UFDN.not_quasi_two_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UFDN/Main.lean:336:0: 'UFDN.quasi_of_ufd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8935 jobs).
+lake build exit 0
+
+kernel replay UFDN.Base exit 0
+
+kernel replay UFDN.Corr exit 0
+
+kernel replay UFDN.Defs exit 0
+
+kernel replay UFDN.Inv exit 0
+
+kernel replay UFDN.Main exit 0
+
+kernel replay UFDN.Nagata exit 0
+
+kernel replay UFDN.Norm exit 0
+
+kernel replay UFDN.PolyE exit 0
+
+kernel replay UFDN.Sub exit 0
+
+kernel replay UFDN.Ufd exit 0
+overall exit 0
