@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "PTDMAX",
+ "name": "PTDMAXP",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

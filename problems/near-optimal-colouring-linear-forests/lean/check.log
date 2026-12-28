@@ -1,19 +1,100 @@
-result PTDMAX commit d84842ce185bbaf975bfd51e2ee18038d970fa7c
+result PTDMAXP commit b841f69856a967d0be49bb9eeff26a0eba267172
 Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
 mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-388a849aa8dfd1a7967aac35bcc84cb5d208db24c60174ee0e338d2f074cabf6  ./PTDMAX.lean
-8f0d8a02cff774ba4a07b70ca639ef06f38d134f7204dbee1c2a85af0b589d13  ./PTDMAX/Defs.lean
-d0b5252c7102981338067c8c150b89c651d0e648115f06e678d59f5155a7df8a  ./PTDMAX/Main.lean
-ℹ [8925/8927] Built PTDMAX.Main (4.0s)
-info: PTDMAX/Main.lean:322:0: 'PTDMAX.theorem1Explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PTDMAX/Main.lean:323:0: 'PTDMAX.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PTDMAX/Main.lean:324:0: 'PTDMAX.corollary2' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PTDMAX/Main.lean:325:0: 'PTDMAX.corollary2General' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: PTDMAX/Main.lean:326:0: 'PTDMAX.corollary2Forest' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (8927 jobs).
+8a9dc1c0504776b4b9305e74b3780de7760c413f4f61b15eed73d6a0c91bfaeb  ./PTDMAXP.lean
+6e32f007ba49e0cc723dc1d6d430278331153f1fc1277b1a3b355dbe7a3b1fcf  ./PTDMAXP/Exc.lean
+94f3cd8d767281263ac8fc3ac50e65a7dbadcf15cb78595d857be70a947b27a0  ./PTDMAXP/Linear.lean
+f0a45b15a4b203e8efdf53bbe3420a6131fce1fbaafd89fe8def209138cf2d6d  ./PTDMAXP/Lines.lean
+7fe62799910e47001ee0a59d10b52325eae031d332e1c7eea236f30e65dd6904  ./PTDMAXP/Split.lean
+cffc880f3b02c001ce7066e83e774ff4d6548d1aa23857e675bd0be981623482  ./PTDMAXP/Combinat.lean
+90dd42065a2c5d89ad9608d84a62239782352f76642dde648f5afad34773ecf2  ./PTDMAXP/CaseA.lean
+db9d8362ac6f483a13cf950e5455462923b093f27c9f55ee67bbc927003035eb  ./PTDMAXP/Nine.lean
+7424bc3d60cb1a5317781d451c02dd1f8d4a733660b5133d9587109cc64ed70f  ./PTDMAXP/CaseB.lean
+7fa20446802430cc978b09ffd74a938020219efb2c3946cf3fe7ef1804c6b7bf  ./PTDMAXP/CoreB2.lean
+1ac19732ef9c5fffce6057466813f244861badc1625a96d9e829f87b6419c232  ./PTDMAXP/Main.lean
+3e53884fb0b825a41fdf52ab7e76ec190a72a448dd62cbe7c924e42dc9e26f30  ./PTDMAXP/Homog.lean
+5ccd608f69854ec92b94df47b00eafbc4deec28483b96d42ae67114da9b81d35  ./PTDMAXP/Ramsey.lean
+acc74c7305459a79dd14007ab821958f7f7983808135a097dbf32dd5f37dda74  ./PTDMAXP/Extend.lean
+37714ceb37c692e5fd3cd6b2a17fb0552729307cb2e9426a333f0a8c43413a42  ./PTDMAXP/Gyarfas.lean
+809c98b51fb43e5c75113071c7bf9dd14b3dd76f399e6439741aa04889114ddd  ./PTDMAXP/Peel.lean
+5af3daf4f16de7f35adfe71257473ef75e1fa73cf3e58b5bffcbc5cfe62e90d0  ./PTDMAXP/CoreB.lean
+6f7ad155092cbeec1604fa62e5e9dd326b8442f0c73e171a02ac3ef7a6c428f7  ./PTDMAXP/ND.lean
+55c4d1a97e6f29dd4b049c6b6269a30f8f134d8e5a169a53a9c77f1dc4420e2c  ./PTDMAXP/Shared.lean
+e8181a3076b7093b5ad4f81e6f05a91ab7aefc4e7ab7c010f6de2726ea33ad32  ./PTDMAXP/PathDefs.lean
+48a6d93e90460af5199850fa7046cce673c00b5a2504dbce1aac50793ce816b6  ./PTDMAXP/Clean.lean
+b694aca7203b7ce9aff94d7380f76f85eddf6ae710d26a4165b52adc8978f450  ./PTDMAXP/Hub.lean
+5774f214b5b243b7217a36a96504108270a87b2a8831b88ea3b1747d0e3d003d  ./PTDMAXP/Bl.lean
+5a6571ce8979cdf6d7f814b98f4e9ebde07b09161a8fac0441a850dae28a7918  ./PTDMAXP/CoreA.lean
+8f0d8a02cff774ba4a07b70ca639ef06f38d134f7204dbee1c2a85af0b589d13  ./PTDMAXP/NineDefs.lean
+f5f444fe480ee1c6f5f6e12d75d85b4dfd0eb3ea2bf8d0d9ff10f9640b911bc6  ./PTDMAXP/Path.lean
+1644e2c213621ddaf1481427a142da6a5df205bb12504861c6f29b8d2999d4c5  ./PTDMAXP/LemmaB.lean
+473e054f9056cad14a48c54930ef8183e8d4cc7759419bc676706294b1ee150c  ./PTDMAXP/Defs.lean
+3d5a91ed25b26cebce228274fd32a4ca7e1440201426624dd845f50cae11eda3  ./PTDMAXP/Claw.lean
+646b631f8571428e3dd72d2e5a21e1a70bb2de3eb942190da1d2455daf950cd9  ./PTDMAXP/Contact.lean
+ℹ [8928/8954] Built PTDMAXP.Nine (5.0s)
+info: PTDMAXP/Nine.lean:322:0: 'PTDMAX.theorem1Explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAXP/Nine.lean:323:0: 'PTDMAX.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAXP/Nine.lean:324:0: 'PTDMAX.corollary2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAXP/Nine.lean:325:0: 'PTDMAX.corollary2General' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAXP/Nine.lean:326:0: 'PTDMAX.corollary2Forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8934/8954] Built PTDMAXP.Extend (4.4s)
+warning: PTDMAXP/Extend.lean:13:28: Variable name `hLX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hLX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8951/8954] Built PTDMAXP.Peel (5.3s)
+warning: PTDMAXP/Peel.lean:205:59: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PTDMAXP/Peel.lean:205:77: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: PTDMAXP/Peel.lean:206:5: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8952/8954] Built PTDMAXP.Main (4.2s)
+info: PTDMAXP/Main.lean:103:0: 'PTDMAXP.theorem6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTDMAXP/Main.lean:104:0: 'PTDMAXP.forestStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8954 jobs).
 lake build exit 0
-
-kernel replay PTDMAX.Defs exit 0
-
-kernel replay PTDMAX.Main exit 0
+kernel replay PTDMAXP.Bl exit 0
+kernel replay PTDMAXP.CaseA exit 0
+kernel replay PTDMAXP.CaseB exit 0
+kernel replay PTDMAXP.Claw exit 0
+kernel replay PTDMAXP.Clean exit 0
+kernel replay PTDMAXP.Combinat exit 0
+kernel replay PTDMAXP.Contact exit 0
+kernel replay PTDMAXP.CoreA exit 0
+kernel replay PTDMAXP.CoreB2 exit 0
+kernel replay PTDMAXP.CoreB exit 0
+kernel replay PTDMAXP.Defs exit 0
+kernel replay PTDMAXP.Exc exit 0
+kernel replay PTDMAXP.Extend exit 0
+kernel replay PTDMAXP.Gyarfas exit 0
+kernel replay PTDMAXP.Homog exit 0
+kernel replay PTDMAXP.Hub exit 0
+kernel replay PTDMAXP.LemmaB exit 0
+kernel replay PTDMAXP.Linear exit 0
+kernel replay PTDMAXP.Lines exit 0
+kernel replay PTDMAXP.Main exit 0
+kernel replay PTDMAXP.ND exit 0
+kernel replay PTDMAXP.NineDefs exit 0
+kernel replay PTDMAXP.Nine exit 0
+kernel replay PTDMAXP.PathDefs exit 0
+kernel replay PTDMAXP.Path exit 0
+kernel replay PTDMAXP.Peel exit 0
+kernel replay PTDMAXP.Ramsey exit 0
+kernel replay PTDMAXP.Shared exit 0
+kernel replay PTDMAXP.Split exit 0
 overall exit 0

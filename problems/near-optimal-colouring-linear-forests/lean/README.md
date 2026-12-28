@@ -1,30 +1,48 @@
-# Partial Lean check: near optimal colouring and linear forests
+# Lean check: near optimal colouring and linear forests
 
-**Status: partial. Only the counterexamples (one half of the classification) are checked.** The Lean code was written by Claude. The formal statements were compared with the paper by another AI model, and not by a human.
+**Status: complete for every forest H, which is the published question.** Graphs H with a cycle are not covered; Ju and Huang had settled them. The Lean code was written by Claude. The formal statement was compared with the arXiv text of the question by two AI models, one of them from another company, and not by a human.
 
 ## Statements proved
 
 ```lean
-def Theorem1 : Prop :=
-  ∀ q : ℕ, 2 ≤ q → ∃ (V : Type) (_ : Finite V) (G : SimpleGraph V),
-    IndFree (pathGraph 9) G ∧ IndFree diamond G ∧
-      G.cliqueNum = q ∧ G.chromaticNumber = ((q + 1 : ℕ) : ℕ∞)
+def ForestStatement : Prop :=
+  ∀ n : ℕ, 4 ≤ n → ∀ (W : Type) [Finite W] (H : SimpleGraph W), H.IsAcyclic →
+    ((NearOptimalColourable fun _ G => IndFree H G ∧ IndFree (cliqueMinusEdge n) G) ↔
+      ShortLinearForest H)
 
-def Corollary2Forest : Prop :=
-  ∀ n : ℕ, 4 ≤ n → ∀ (W : Type) (H : SimpleGraph W) (k : ℕ) (m : Fin k → ℕ),
-    Nonempty (H ≃g pathUnion m) → (∃ i, 9 ≤ m i) →
-      ¬ NearOptimalColourable fun _ G => IndFree H G ∧ IndFree (cliqueMinusEdge n) G
+def Theorem6 : Prop :=
+  ∀ n m : ℕ, 4 ≤ n → 1 ≤ m →
+    NearOptimalColourable fun _ G => IndFree (eightPaths m) G ∧ IndFree (cliqueMinusEdge n) G
 ```
 
-These are Theorem 1 and the linear-forest part of Corollary 2 of [counterexamples-p9.md](../counterexamples-p9.md). The rest of Corollary 2 is proved too. The definitions and statements are in [PTDMAX/Defs.lean](PTDMAX/Defs.lean) and the proofs in [PTDMAX/Main.lean](PTDMAX/Main.lean).
+`ShortLinearForest H` says that H is a disjoint union of paths, each on at most 8 vertices. The statements are in [PTDMAXP/Defs.lean](PTDMAXP/Defs.lean), with the basic definitions in [PTDMAXP/NineDefs.lean](PTDMAXP/NineDefs.lean). `forestStatement` and `theorem6` are proved in [PTDMAXP/Main.lean](PTDMAXP/Main.lean).
+
+- `Theorem6` is Theorem 6 of [linear-forests.md](../linear-forests.md), the positive half.
+- `ForestStatement` is Corollary 7 there, for forests.
+- Theorem 1 and Corollary 2 of [counterexamples-p9.md](../counterexamples-p9.md) are proved in [PTDMAXP/Nine.lean](PTDMAXP/Nine.lean).
+- Gyárfás's theorem on graphs with no long induced path, which the written proof cites, is proved here too.
+
+## Where Lean takes another route
+
+Lean follows the structure of the written proof, but replaces some steps, so **it does not check every written step**. No gap or false step was found in the written proof.
+
+- One Ramsey theorem replaces every passage to a large subset, and the random choice in the last lemma. The constants differ from the written ones.
+- Lemma 2 averages over all large cliques at once.
+- A weaker covering statement replaces König's theorem.
+- Some cases are divided differently.
 
 ## Not covered by Lean
 
-- **The positive half**: Theorem 6 of [linear-forests.md](../linear-forests.md), and so the "if" direction of the classification (Corollary 7). This is the longer half.
-- The two other negative cases of Corollary 7: H with a cycle, and H with a claw.
-- The remarks in the written proofs.
-- That the statements match the published question. That is a matter of reading the source.
+- Corollary 7 for graphs H with a cycle.
+- Explicit constants, and the remarks in the written proofs.
+- That the statement is the one asked for in the source paper. That is a matter of reading the source; the journal version was not compared.
 - Anything about earlier work.
+
+## Earlier Lean work on the source paper
+
+[google-deepmind/formal-papers-2023](https://github.com/google-deepmind/formal-papers-2023/tree/1e0b608323/arxiv/2303.18003) has an AI-written Lean formalisation of the source paper's own theorems. It already defined near optimal colourable families and K_n − e in Lean. Its `thm_dividing_two` (Theorem 2(2) of the paper) covers graphs H with a cycle, the case missing here. It calls Problem 1 an open problem and does not treat it. No code from it is used here.
+
+We found no earlier Lean proof of the answer. The search was limited: GitHub repositories, issues and code were searched on 28 December 2026 for the arXiv number and "near optimal colourable".
 
 ## Check it
 
@@ -38,7 +56,7 @@ With elan installed and about 8 GB of disk for Mathlib:
 | Check | Result |
 |---|---|
 | `lake build` | passed |
-| Replay of both modules in Lean's kernel | passed |
+| Replay of all 29 modules in Lean's kernel | passed |
 | Axioms used by the main theorems | only `propext`, `Classical.choice` and `Quot.sound` |
 | `sorry`, `native_decide` or added axioms | none |
-| Statement compared with the paper | Gemini Helium (Google): matches, for this half only |
+| Statement compared with the paper | Claude Sonnet (Anthropic) and Gemini Helium (Google): matches, with the limits above |

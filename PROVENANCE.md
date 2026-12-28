@@ -136,7 +136,7 @@ No human verification or novelty claim. The conjecture is also [proved in Lean](
 
 ## Work in progress: near optimal colouring and linear forests, 28 December 2026
 
-[Proofs](problems/near-optimal-colouring-linear-forests/PROVENANCE.md) and [partial Lean proof](problems/near-optimal-colouring-linear-forests/lean/README.md) by Claude; reviewed by GPT 6.3 Astra, Gemini 4 Neon (in part) and Gemini Helium, which also compared the formal statements with the written ones. Lean covers the counterexamples only. No human verification or novelty claim.
+[Proofs](problems/near-optimal-colouring-linear-forests/PROVENANCE.md) and [Lean proof](problems/near-optimal-colouring-linear-forests/lean/README.md) by Claude. The written proofs were reviewed by GPT 6.3 Astra, Gemini 4 Neon (in part) and Gemini Helium. Gemini Helium and a separate Claude reviewer compared the formal statement with the published question. Lean covers all forests H. No human verification or novelty claim.
 
 ## Work in progress: additive complements, 28 December 2026
 

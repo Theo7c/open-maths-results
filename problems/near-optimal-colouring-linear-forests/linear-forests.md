@@ -1,6 +1,6 @@
 # {H, K_n - e}-free graphs: near optimal colourable exactly when H is a linear forest without P_9 (n >= 4)
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established. Self-contained except for CITED: Gyárfás's theorem (Section 5) and, in the Corollary, Erdős's theorem on graphs of large girth and chromatic number, and Theorem 1 of [counterexamples-p9.md](counterexamples-p9.md).
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Theorem 6, and Corollary 7 for forests H, are [Lean-verified](lean/README.md), with some steps done differently; Corollary 7 for H with a cycle is not. Not peer reviewed. Novelty and priority are not established. Self-contained except for CITED: Gyárfás's theorem (Section 5) and, in the Corollary, Erdős's theorem on graphs of large girth and chromatic number, and Theorem 1 of [counterexamples-p9.md](counterexamples-p9.md).
 
 mP_8 is the disjoint union of m paths on 8 vertices, with no edges between them.
 

@@ -1,4 +1,4 @@
-import PTDMAX.Defs
+import PTDMAXP.NineDefs
 
 /-! # Proof of Theorem 1 and Corollary 2 -/
 
