@@ -1,0 +1,15 @@
+result LCPERF commit aa90b1fa67f7e4e418dcab2e9ba39ab05843d67c
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+2672bb96a24d78d69710b0bc71d6a4cfca46c9bd931a9e62ca5c5325037f4fe3  ./LCPERF/Main.lean
+0b5d08da263ace02f1c00c6e6a7405d865b0927c9bec94ff1ed90bb224004fd6  ./LCPERF/Defs.lean
+2fc05cf39c7b364084d0eb5df6c6e904440e4ec0b2d754fa42bd890d8e1bd610  ./LCPERF.lean
+ℹ [8925/8927] Built LCPERF.Main (16s)
+info: LCPERF/Main.lean:157:0: 'LCPERF.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LCPERF/Main.lean:158:0: 'LCPERF.notPerfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LCPERF/Main.lean:159:0: 'LCPERF.finiteRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8927 jobs).
+lake build exit 0
+kernel replay LCPERF.Defs exit 0
+kernel replay LCPERF.Main exit 0
+overall exit 0
