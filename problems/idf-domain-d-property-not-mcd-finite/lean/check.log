@@ -1,0 +1,66 @@
+result IDFD commit 566e4d9f2154984d773deb07627a08571cd797bd
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+30a0f311e68448e880ba244e296d24c332007ef6f83b27b13a4105be927118cd  ./IDFD/Sandwich.lean
+1361ccaeaa54347932114d9eab0990247e112ee2937b5a85a438af59cdd4fc9b  ./IDFD/Defs.lean
+676f281e507039b7cee6a6e4898ad68551a3682efe94cd4f2b11a43fffef8fb4  ./IDFD/Loc.lean
+8301a9339279cc255f0976de8dd9c77e081e47a208abf7de97c72aaa4148bbb6  ./IDFD/Krull.lean
+f827c25a4b2bc3688fc79be470b0cad0cf966f6eee8d3658969fe52e4687b237  ./IDFD/Kappa.lean
+531cdfd81eed979658d9085e2d9197a8b2f2a907230ed9877e3737e3ff71a4aa  ./IDFD/Limit.lean
+7308533a64d7141a87b05275cc8dc19e9631f5602af520d4a4bdda0207dd30e9  ./IDFD/PolyIDF.lean
+fb7ade019e235185e8d2eba2f8c3cde89b11e7e3da2dca819284c43604e1a8bb  ./IDFD/Main.lean
+cabf1ef76875be1f21a0daeb5a3997563af2d2a6e37919bdf7563b732ca2f560  ./IDFD/Prime.lean
+9a491bf2cfad6ad78adbf309d729d916222517d25da9c299818ad765bf8c38b3  ./IDFD/Unit.lean
+73a52ee693c4c64f1d9db21a410d3709d80f3dc7333407a0d85ad24486599825  ./IDFD/Step.lean
+e7055a3c8a2614828c6b0f5ade9d26fad7fb030e87e3368c7f5b51ca016ac66b  ./IDFD.lean
+⚠ [8924/8936] Built IDFD.Defs (4.2s)
+warning: IDFD/Defs.lean:55:52: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: IDFD/Defs.lean:84:22: `Prime.not_unit` has been deprecated: Use `Prime.not_isUnit` instead
+⚠ [8925/8936] Built IDFD.Krull (4.9s)
+warning: IDFD/Krull.lean:34:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: IDFD/Krull.lean:35:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8930/8936] Built IDFD.Prime (5.3s)
+warning: IDFD/Prime.lean:26:0: automatically included section variable(s) unused in theorem `IDFD.lu_one`:
+  [Algebra ℚ L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℚ L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8933/8936] Built IDFD.Unit (11s)
+warning: IDFD/Unit.lean:74:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: IDFD/Unit.lean:80:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: IDFD/Unit.lean:103:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: IDFD/Unit.lean:105:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ℹ [8934/8936] Built IDFD.Main (5.3s)
+info: IDFD/Main.lean:153:0: 'IDFD.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IDFD/Main.lean:154:0: 'IDFD.polynomialIDFImpliesMCDFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8936 jobs).
+lake build exit 0
+
+kernel replay IDFD.Kappa exit 0
+
+kernel replay IDFD.Defs exit 0
+
+kernel replay IDFD.Krull exit 0
+
+kernel replay IDFD.Limit exit 0
+
+kernel replay IDFD.Loc exit 0
+
+kernel replay IDFD.Main exit 0
+
+kernel replay IDFD.PolyIDF exit 0
+
+kernel replay IDFD.Prime exit 0
+
+kernel replay IDFD.Sandwich exit 0
+
+kernel replay IDFD.Step exit 0
+
+kernel replay IDFD.Unit exit 0
+overall exit 0
