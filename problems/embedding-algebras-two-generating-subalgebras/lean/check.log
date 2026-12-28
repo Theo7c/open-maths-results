@@ -1,0 +1,76 @@
+result BERGQ16 commit f4a9326a28cbaa8414ee77883cf0e70f283fde55
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+5272d6866337c3948f362012e8bb35a9a8c168587ba17eded248c54ca95055fc  ./BERGQ16.lean
+ccafc7374692cef40148593b034838ceaf1cf963e2a2509f95f5d75000995c8d  ./BERGQ16/WEval.lean
+fd693e160d6fec345c7eba72a34ba810905f3d79a5542e3afde5ac3bd3672b1b  ./BERGQ16/Main.lean
+00c89e046bc6d1927ba962ed54769749e28778c7fc713f4552c34119fae1086a  ./BERGQ16/Full.lean
+02343ad62de93167d93d2928076b5ab2dd967169a43892864c180b733099748b  ./BERGQ16/WAct.lean
+6838692d210a97a2fab412836b6e3318692acb6c36fba9667396b4e09da37b78  ./BERGQ16/Rep.lean
+294afb0f9f8377ffdac3c71b63e1c8963801616a39303e34ab89b98be58cb104  ./BERGQ16/WStep.lean
+9767423185c33c3c1f788118dadb763701c8f14721904b3716dd074c73bbc37d  ./BERGQ16/Involutive.lean
+1600f9e8651f9c0e47a353b7a20c49bf7277fb718862f38e6f3faff01d9feb21  ./BERGQ16/WTests.lean
+cf8cb5509492ecc62710a228000243ca20e59b47340789a4aad95109422db36c  ./BERGQ16/WLinear.lean
+3fa4e7c0e95ad6b465ef029bb79547b698bb03b1487acb4f3990c5bf747a999c  ./BERGQ16/Countable.lean
+8f4851d9ce9efaac0ef83681a2f846ee14d08f2e980ce514f5000e43af0dfb1b  ./BERGQ16/Commutator.lean
+cee8bc318d909235af986fe242faacd41d5e3c27772faa147dc2b51bcb83e786  ./BERGQ16/KeyPair.lean
+dea495a9d3d03b766113048a9bc8a668d337434461edcde471215203fb8c2e3c  ./BERGQ16/Uncountable.lean
+61df29570af8ff5ddf8824763b27701e0f697e986773dc9b5a7a0383a92bd4ec  ./BERGQ16/WOps.lean
+975d6b23c2658cda3ae2d4c72ea7e4ff64ae0ffd34da6c234a288c7a4829bc5f  ./BERGQ16/WWords.lean
+b20958e25a14db00191010c64decd910e494dc628329e888fd40de063b333d92  ./BERGQ16/WMain.lean
+ac5bbb6b1a863ac3aeda593407b19198786fc7431b7f72be67fa103b0dd988fe  ./BERGQ16/WLayer.lean
+704b0966030682c539a43f6d0395bceefd85094ecfdd132e2d1d9033b45f5088  ./BERGQ16/WLimit.lean
+d9b18c08d7189ff2e57ee5023e1109f139a34d5e04802386ee00f7ecaf6d4932  ./BERGQ16/Degenerate.lean
+09708e2caf72fa3daff7bfe377f53454957df470ffddd2316cac1717ce492951  ./BERGQ16/WGood.lean
+5afda087160676b8954d982235486fe2b80d43d770659ce6e0bea25a7c95074e  ./BERGQ16/WFacts.lean
+68ee3348d6c4e8a0baa90ba4b65c28c91f37d0d0c4bfcc41102736e27c93e012  ./BERGQ16/WGen.lean
+d2d939d698d8343307d5d689debd049aad3ae9de4fa7d6fd5876f8a3f8b1ad05  ./BERGQ16/Defs.lean
+⚠ [8925/8948] Built BERGQ16.WLinear (7.1s)
+warning: BERGQ16/WLinear.lean:50:36: `Submodule.linearProjOfIsCompl` has been deprecated: Use `Submodule.projectionOnto` instead
+warning: BERGQ16/WLinear.lean:53:26: `Submodule.linearProjOfIsCompl_apply_left` has been deprecated: Use `Submodule.projectionOnto_apply_left` instead
+warning: BERGQ16/WLinear.lean:55:10: `Submodule.linearProjOfIsCompl_ker` has been deprecated: Use `Submodule.ker_projectionOnto` instead
+warning: BERGQ16/WLinear.lean:56:11: `Submodule.linearProjOfIsCompl_apply_left` has been deprecated: Use `Submodule.projectionOnto_apply_left` instead
+⚠ [8928/8948] Built BERGQ16.WGen (8.4s)
+warning: BERGQ16/WGen.lean:16:11: This simp argument is unused:
+  Module.Basis.extend_apply_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8943/8948] Built BERGQ16.Main (5.5s)
+info: BERGQ16/Main.lean:110:0: 'BERGQ16.neither_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERGQ16/Main.lean:111:0: 'BERGQ16.theorem_BT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERGQ16/Main.lean:112:0: 'BERGQ16.statement_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERGQ16/Main.lean:113:0: 'BERGQ16.example_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8944/8948] Built BERGQ16.WMain (7.5s)
+info: BERGQ16/WMain.lean:191:0: 'BERGQ16.W.theoremW' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8945/8948] Built BERGQ16.Full (4.6s)
+info: BERGQ16/Full.lean:17:0: 'BERGQ16.question16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERGQ16/Full.lean:18:0: 'BERGQ16.W.theoremW' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8948 jobs).
+lake build exit 0
+kernel replay BERGQ16.Commutator exit 0
+kernel replay BERGQ16.Countable exit 0
+kernel replay BERGQ16.Defs exit 0
+kernel replay BERGQ16.Degenerate exit 0
+kernel replay BERGQ16.Full exit 0
+kernel replay BERGQ16.Involutive exit 0
+kernel replay BERGQ16.KeyPair exit 0
+kernel replay BERGQ16.Main exit 0
+kernel replay BERGQ16.Rep exit 0
+kernel replay BERGQ16.Uncountable exit 0
+kernel replay BERGQ16.WAct exit 0
+kernel replay BERGQ16.WEval exit 0
+kernel replay BERGQ16.WFacts exit 0
+kernel replay BERGQ16.WGen exit 0
+kernel replay BERGQ16.WGood exit 0
+kernel replay BERGQ16.WLayer exit 0
+kernel replay BERGQ16.WLimit exit 0
+kernel replay BERGQ16.WLinear exit 0
+kernel replay BERGQ16.WMain exit 0
+kernel replay BERGQ16.WOps exit 0
+kernel replay BERGQ16.WStep exit 0
+kernel replay BERGQ16.WTests exit 0
+kernel replay BERGQ16.WWords exit 0
+overall exit 0

@@ -1,6 +1,6 @@
 # Bergman Question 16 (arXiv:2011.01448v1): the unital case
 
-Status: full resolution (answer YES for every nonzero A0) as of 28 December 2026. AI-written; AI-reviewed by Claude Opus 5.6 and GPT-6.2 Sol, both sound. Not peer reviewed. Uses proof-part1.md (Lemmas 1, 2, 3, 6 and Theorems B, C).
+Status: full resolution (answer YES for every nonzero A0) as of 28 December 2026. AI-written; AI-reviewed by Claude Opus 5.6 and GPT-6.2 Sol, both sound. Not peer reviewed. The Theorem is also proved in Lean, with Theorem W done another way (see lean/README.md). Uses proof-part1.md (Lemmas 1, 2, 3, 6 and Theorems B, C).
 Uses from proof-part1.md: Lemmas 1, 2, 3, 6 and Theorems B, C (Case 1 of C suffices). Theorem A is not needed.
 
 Reader notes (from the first review): (a) A0 = 0 is excluded only because it has no unital embedding in a nonzero algebra (see the two readings in section 0). (b) Condition O1 in section 2 uses only the A-letters of the words, so the d_g marker does not affect it. (c) In section 5, Π means the family Π_N, one for each N ending at a'-2, extended by 0 to words without occurrences at both N and K.
