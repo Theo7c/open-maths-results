@@ -1,6 +1,6 @@
 # Constant Neumann data: two conjectures of arXiv 2211.15110
 
-**Status: work in progress, not checked by a human.** Candidate disproof of both conjectures as they are worded in arXiv v2. Written and reviewed by AI only. Not Lean-verified. Novelty is not established and no priority is claimed.
+**Status: work in progress, not checked by a human.** Candidate disproof of both conjectures as they are worded in arXiv v2. Written and reviewed by AI only. Lean covers [three lemmas and the rectangle example](lean/README.md) only; the disproof of Conjecture 1 is not Lean-verified. Novelty is not established and no priority is claimed.
 
 ## Claim
 
@@ -27,6 +27,7 @@ For a planar domain let P be the perimeter, A the area and mu_2 the first nonzer
 |---|---|
 | [proof.md](proof.md) | full argument |
 | [PROVENANCE.md](PROVENANCE.md) | who wrote and checked what, earlier work, unchecked items |
+| [lean/](lean/README.md) | partial Lean check: Lemmas 1 to 3 in part, and the rectangle example. Not the main results |
 | [verify/start_certificate.py](verify/start_certificate.py) | exact interval arithmetic for the computer-assisted inequalities (C1 to C3) |
 | [verify/named_sector.py](verify/named_sector.py) | rigorous bounds for the sector of angle 1.19 |
 | [verify/crosscheck.py](verify/crosscheck.py) | floating-point comparison by another method; not part of any proof |

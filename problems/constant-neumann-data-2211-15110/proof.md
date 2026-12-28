@@ -1,6 +1,6 @@
 # Convex counterexamples to two conjectures on constant Neumann data
 
-28 December 2026. **Status: work in progress. Candidate proof, computer-assisted at some steps. Written and reviewed by AI only; no human has checked it. Not Lean-verified. Novelty is not established and no priority is claimed.** Who checked what is in [PROVENANCE.md](PROVENANCE.md).
+28 December 2026. **Status: work in progress. Candidate proof, computer-assisted at some steps. Written and reviewed by AI only; no human has checked it. Lean covers [three lemmas and the rectangle example](lean/README.md) only; the disproof of Conjecture 1 is not Lean-verified. Novelty is not established and no priority is claimed.** Who checked what is in [PROVENANCE.md](PROVENANCE.md).
 
 The source is Y. Huang, Q. Li, Q. Li, R. Yao, *On Laplacian eigenvalue equation with constant Neumann boundary data*, [arXiv:2211.15110v2](https://arxiv.org/abs/2211.15110v2); journal version Math. Ann. 390 (2024) 4973-5004, [doi](https://doi.org/10.1007/s00208-024-02873-1).
 

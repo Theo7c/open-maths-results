@@ -1,0 +1,57 @@
+result ROBIN commit c3aa2f486b8603d16d7478911472177f6e4bbd64 (azure)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+4bacacfc8c7166985bce73e714a7eea3d1a60c2771702d14691cf428c2da7a6a  ./ROBIN.lean
+c193d4ea730816412cf478c89d240fa5a853db60344753b9519a4ba8cc367fa5  ./ROBIN/Bessel.lean
+792cdb1c65d0ff17c8515d22880c0c75e1fcf23a792dbf4c4a8b81b130d7b717  ./ROBIN/Negative.lean
+e4ee6282cd62d8723f13e4da177a12a0717e6f9a961eb128d8293bc90525617c  ./ROBIN/Defs.lean
+826958f81d925a3b04f2196f662d79e19a48e508ae01e57caab0890ef3f7e4ae  ./ROBIN/Triangle.lean
+9e7de56e2925ea9cd62058704cedf555e245468a500de7171d66fdfdf95a3181  ./ROBIN/DiscBessel.lean
+d559b1f3ad10b6f6550fc38980a0ba1eb32665ce0f88c69a8f9cf44dd0e166f9  ./ROBIN/Disc.lean
+1a229912068248a4835ce660c1f726eff4de5c25da1e8ab28777662dc20a331a  ./ROBIN/Positive.lean
+b48d37fdc902667ed211eb68a2f5be682a21a2f10a08747dd3dbe2c2b665461f  ./ROBIN/Theorem2.lean
+595fd554fc87bf53cad6add5c2170032148d1cd9f34ec9f6cf370dcce77c95df  ./ROBIN/Alpha1.lean
+ccf914d380891aec4f922140eaeb4130c5b7bc8823d1853824bbbe8d03b29af0  ./ROBIN/Main.lean
+ℹ [8925/8935] Built ROBIN.Alpha1 (39s)
+info: ROBIN/Alpha1.lean:487:0: 'RobinDisc.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8928/8935] Built ROBIN.Triangle (22s)
+warning: ROBIN/Triangle.lean:239:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [8929/8935] Built ROBIN.Positive (18s)
+info: ROBIN/Positive.lean:116:0: 'RobinDisc.section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8931/8935] Built ROBIN.Theorem2 (9.9s)
+info: ROBIN/Theorem2.lean:153:0: 'RobinDisc.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Theorem2.lean:154:0: 'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8932/8935] Built ROBIN.Negative (14s)
+info: ROBIN/Negative.lean:159:0: 'RobinDisc.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8933/8935] Built ROBIN.Main (4.1s)
+info: ROBIN/Main.lean:29:0: 'RobinDisc.robin_section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Main.lean:30:0: 'RobinDisc.robin_theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Main.lean:31:0: 'RobinDisc.robin_theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Main.lean:32:0: 'RobinDisc.conjecture_false_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Main.lean:33:0: 'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ROBIN/Main.lean:34:0: 'RobinDisc.FE_eq_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8935 jobs).
+lake build exit 0
+
+kernel replay ROBIN.Alpha1 exit 0
+
+kernel replay ROBIN.Bessel exit 0
+
+kernel replay ROBIN.Defs exit 0
+
+kernel replay ROBIN.Disc exit 0
+
+kernel replay ROBIN.Main exit 0
+
+kernel replay ROBIN.DiscBessel exit 0
+
+kernel replay ROBIN.Negative exit 0
+
+kernel replay ROBIN.Positive exit 0
+
+kernel replay ROBIN.Theorem2 exit 0
+
+kernel replay ROBIN.Triangle exit 0
+overall exit 0

@@ -2,7 +2,7 @@
 
 28 December 2026. This page covers [proof.md](proof.md) and the scripts in `verify/`.
 
-**Status: work in progress, reviewed by AI only. No human has checked it. Not Lean-verified.** Novelty is not established and no priority is claimed.
+**Status: work in progress, reviewed by AI only. No human has checked it.** Lean covers [three lemmas and the rectangle example](lean/README.md) only; the disproof of Conjecture 1 is not Lean-verified. Novelty is not established and no priority is claimed.
 
 ## AI disclosure and review history
 
@@ -17,6 +17,8 @@ The argument, the text and the scripts were written by an AI model. Theo7c coord
 | Second full review, of the standalone text and all three scripts | GPT 6.3 Astra (OpenAI), medium effort | Theorems 1, 3 and 4 **hold**; Theorem 2 **holds with fixes** (citations, notation, script output). It pointed out that the equality statement of Conjecture 1 fails too | internals of the Arb library, the printed journal article and Song-Zou not checked |
 | Fixes for that review, and the Corollary | Claude Opus 5.6 | listed below | checked only as in the next row |
 | Recheck of the passages changed after the GPT review | Claude Sonnet 5.6 (Anthropic) | no mathematical fault | changed passages only; **same model family as the author** |
+| Lean proof of parts of Lemmas 1 to 3 and of the rectangle example | Claude (Anthropic), 28 December 2026 | built, and replayed in Lean's kernel; three standard axioms | [partial](lean/README.md): C¹ functions; none of Theorems 1 to 4 |
+| Formal statements compared with the note | Gemini Helium (Google), 28 December 2026 | match, with limits | did not look at the proofs or the build |
 | Rerun of all three scripts from this folder | Claude Opus 5.6 | all exit 0; see below | same model family as the author |
 
 **Changes after the review.** No theorem statement or numerical bound was changed.

@@ -1,6 +1,6 @@
 # Provenance
 
-28 December 2026. This page covers [disproof.md](disproof.md) and the [Lean package](lean/README.md).
+28 December 2026. This page covers [disproof.md](disproof.md) and the Lean packages for [α = 1](lean/README.md) and for [Theorems 1 and 2](lean-theorems-1-2/README.md).
 
 **Status: work in progress. No human has checked this.** Novelty is not established and no priority is claimed. The argument, text, script and Lean code were written by an AI model. Theo7c coordinated the research and does not claim human authorship of the proofs.
 
@@ -12,7 +12,9 @@
 | Second full review, after those corrections | GPT 6.3 Astra (OpenAI), medium effort | every theorem **holds**. It proposed the α = 1 counterexample with u = x, now section 1.1 | did not prove the cited classical theorems; most related papers not opened |
 | The range 0 < α < 4π/3 in section 1.1, and small fixes | Claude Opus 5.6 | - | checked only as in the next row |
 | Recheck of the passages changed after the GPT review | Claude Sonnet 5.6 (Anthropic) | no mathematical fault; one wording fix, since made | changed passages only; **same model family as the author** |
-| Lean proof of the counterexample at α = 1 | Claude Opus 5.6 | compiles; three standard axioms | **the formal statement has not been independently reviewed** |
+| Lean proof of the counterexample at α = 1 | Claude Opus 5.6 | compiles; three standard axioms | the formal statement of this first package was not reviewed on its own |
+| Lean proof of section 1.1 and Theorems 1 and 2 | Claude (Anthropic), 28 December 2026 | built, and replayed in Lean's kernel; three standard axioms | [partial](lean-theorems-1-2/README.md): C¹ trial functions; Theorem 3 and Corollary 4 not covered |
+| Formal statements of that package compared with the note | Gemini Helium (Google), 28 December 2026 | match, with limits | did not look at the proofs or the build |
 | Search for earlier work | Claude Opus 5.6 | nothing found that settles the conjecture for any range | bounded; see [RELATED-WORK.md](RELATED-WORK.md) |
 | This folder: public wording | Claude Opus 5.6 | - | **not re-reviewed** |
 

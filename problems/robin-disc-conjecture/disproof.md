@@ -1,6 +1,6 @@
 # The disc does not minimise the perimeter-scaled first Robin eigenvalue for small parameters
 
-*Work in progress, 28 December 2026. AI-written and reviewed by AI. **No human has checked it.** Only the counterexample at α = 1 (section 1.1) is [checked in Lean](lean/README.md); Theorems 1 to 3 and Corollary 4 are not. Novelty is not established and no priority is claimed. See the [provenance](PROVENANCE.md).*
+*Work in progress, 28 December 2026. AI-written and reviewed by AI. **No human has checked it.** Section 1.1 and Theorems 1 and 2 are [checked in Lean](lean-theorems-1-2/README.md) with C¹ trial functions; Theorem 3 and Corollary 4 are not. Novelty is not established and no priority is claimed. See the [provenance](PROVENANCE.md).*
 
 Labels: **PROVED** (full argument below), **CITED**, **COMPUTED** (floating point, not certified).
 
