@@ -1,0 +1,26 @@
+result SII11 commit 118283dae1b0ea60949c0a1a90b5d6a7f49366b2
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+0509e1e29e86553c5aa3ca939626680ed3e4c72c1a8f0519f43423fd7472414e  ./SII11.lean
+8ba14e5689506c42f2624486d0cea0bb38ae4edd4d636b58053b37acfd31f47f  ./SII11/Defs.lean
+14bdde8961d0c594a96da18b87a0f41e71cf0f5ef011fb7c97caf2fd3eda8ac2  ./SII11/Ring.lean
+cc73231115cc351adc3bc9470a30820d8571ef8f30b5d55b3b7ee54d60c4e870  ./SII11/Abs.lean
+2280d091067b49709285aff76421995d42e3547fab1b6868897352bab58a6c02  ./SII11/Main.lean
+2d0bf7296047baafae4e944a798550c418f09a0a65452ad7fbbd40634ab7f950  ./SII11/Block.lean
+ℹ [8928/8930] Built SII11.Main (11s)
+info: SII11/Main.lean:282:0: 'SII11.bergmanLemma1' depends on axioms: [propext, Quot.sound]
+info: SII11/Main.lean:283:0: 'SII11.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SII11/Main.lean:284:0: 'SII11.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8930 jobs).
+lake build exit 0
+
+kernel replay SII11.Abs exit 0
+
+kernel replay SII11.Block exit 0
+
+kernel replay SII11.Main exit 0
+
+kernel replay SII11.Defs exit 0
+
+kernel replay SII11.Ring exit 0
+overall exit 0

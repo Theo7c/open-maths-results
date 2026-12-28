@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 14
+- [Smaller questions](#smaller-questions): 15
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -180,6 +180,7 @@ Recent side questions, short extensions or related results.
 | **[Jordan algebras containing H₂(F)](problems/h2-algebras-special-and-types/README.md)** <br>*work in progress* | Some Jordan algebras containing the symmetric 2×2 matrices are of neither known type, and one of dimension 15 cannot be built from an associative algebra at all. | **Claimed**, for two questions at the end of [arXiv:2402.10556v2](https://arxiv.org/abs/2402.10556v2). Characteristic 2 is excluded, as in the source | [![Lean](assets/status-lean.svg)](problems/h2-algebras-special-and-types/lean/README.md) |
 | **[Varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md)** <br>*work in progress* | Some class of anticommutative algebras has a nilpotent free algebra on n generators, for a given n ≥ 2, yet contains finitely generated algebras that are not nilpotent. | **Claimed**, for Question 4.3 of [arXiv:2209.02770v2](https://arxiv.org/abs/2209.02770v2). Question 4.2 of the same paper stays open | [![Lean](assets/status-lean.svg)](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) |
 | **[Unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md)** <br>*work in progress* | Unique factorisation for products of up to N irreducibles, for any chosen N ≥ 2, does not force unique factorisation in general, even when every element factors. | **Claimed**, for the closing problem of [arXiv:2507.05188v2](https://arxiv.org/abs/2507.05188v2) and Question 5.1 of [arXiv:2610.40688v1](https://arxiv.org/abs/2610.40688v1). The example depends on N | [![Lean](assets/status-lean.svg)](problems/quasi-n-factorial-not-ufd/lean/README.md) |
+| **[Strong inner inverses](problems/strong-inner-inverses-bergman-q11-q12/README.md)** <br>*work in progress* | Bergman listed relations between a ring element and a partial inverse of it, and asked which can hold without the others. The claimed answer is any subset. A second example is given for another of his questions, which [another project](https://github.com/vtejdn/yin-math-research/blob/5372d5b160102561c2f3ee8da614cf7314ed1367/mathematics/claims/Yin_C_A2110_v1.md) answered first. | **Claimed**, for Question 12 of [arXiv:1611.00972v2](https://arxiv.org/abs/1611.00972v2). Question 11 was answered earlier elsewhere, with a stronger example | [![Lean](assets/status-lean.svg)](problems/strong-inner-inverses-bergman-q11-q12/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -209,6 +210,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed answer to a question of Bergman on [strong inner inverses](problems/strong-inner-inverses-bergman-q11-q12/README.md) (his Question 12), with a [Lean proof](problems/strong-inner-inverses-bergman-q11-q12/lean/README.md). It also gives another example for his Question 11, which [another project](https://github.com/vtejdn/yin-math-research/blob/5372d5b160102561c2f3ee8da614cf7314ed1367/mathematics/claims/Yin_C_A2110_v1.md) had already answered with a stronger one. No human has checked it or that the formal statements match the published ones.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to a problem of Chapman and Coykendall and to a related question on [unique factorisation at one length](problems/quasi-n-factorial-not-ufd/README.md), with a [Lean proof](problems/quasi-n-factorial-not-ufd/lean/README.md). No human has checked it or that the formal statement matches the published ones.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no) to a question of Shestakov and Bittencourt on [varieties of anticommutative algebras](problems/anticommutative-varieties-nilpotent-free-algebra/README.md), with a [Lean proof](problems/anticommutative-varieties-nilpotent-free-algebra/lean/README.md) that uses a variant of the example. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of the authors of arXiv:2402.10556 on [Jordan algebras containing H₂(F)](problems/h2-algebras-special-and-types/README.md), with a [Lean proof](problems/h2-algebras-special-and-types/lean/README.md). No human has checked it or that the formal statements match the published ones.
