@@ -1,0 +1,3 @@
+$ python check_small.py
+ok 1 2
+exit code 0

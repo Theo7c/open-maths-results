@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on forty-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on forty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 17
-- [Smaller questions](#smaller-questions): 22
+- [Smaller questions](#smaller-questions): 23
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -204,6 +204,7 @@ Recent side questions, short extensions or related results.
 | **[Conductances of cylindrical networks](problems/cylindrical-networks-conductance-recovery/README.md)** <br>*work in progress* | For critical canonical electrical networks on a cylinder, measurements at the boundary that record winding determine the conductances, up to a known symmetry for one kind of crossing. | **Claimed**, for part (3′) only of Conjecture 6.3 of [arXiv:1104.4998v1](https://arxiv.org/abs/1104.4998v1). The other parts are not treated | [![Paper](assets/status-paper.svg)](problems/cylindrical-networks-conductance-recovery/PROVENANCE.md) |
 | **[Images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md)** <br>*work in progress* | Must the set of values of a continuous bilinear map between linearly compact vector spaces be closed? Yes over every finite field. Over every infinite field there is a short counterexample. | **Claimed**, for Question 21 of [arXiv:1007.0223v3](https://arxiv.org/abs/1007.0223v3) (Bergman, 2011) | [![Lean](assets/status-lean.svg)](problems/bilinear-images-linearly-compact-spaces/lean/README.md) |
 | **[Unions of commutative semigroups](problems/unions-of-commutative-semigroups/README.md)** <br>*work in progress* | Every semigroup that is a union of finitely many finitely generated commutative subsemigroups is finitely presented and residually finite. | **Claimed (yes)**, for both parts of Question 5.1 of Abu-Ghazalh and Ruškuc, [arXiv:1205.6169v2](https://arxiv.org/abs/1205.6169v2). The journal version (2013) was not read | [![Lean](assets/status-lean.svg)](problems/unions-of-commutative-semigroups/lean/README.md) |
+| **[Subdirect products with a finite semigroup](problems/subdirect-products-finite-semigroups/README.md)** <br>*work in progress* | Which finite semigroups S have only countably many subdirect products with every finitely generated commutative semigroup? Exactly the left groups and the right groups. Being regular is not enough, even with abelian groups. | **Claimed**, for the first two of the three closing questions of Clayton, Reilly and Ruškuc, [arXiv:2404.18122v1](https://arxiv.org/abs/2404.18122v1). One GitHub code search for earlier work timed out | [![Lean](assets/status-lean.svg)](problems/subdirect-products-finite-semigroups/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -233,6 +234,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [subdirect products with a finite semigroup](problems/subdirect-products-finite-semigroups/README.md), claimed answers to the first two of the three closing questions of a paper by Clayton, Reilly and Ruškuc, with a [Lean proof](problems/subdirect-products-finite-semigroups/lean/README.md). No human has checked the note, or that the formal statements match the questions.
 - **28 December 2026.** One more note posted as **work in progress**: [unions of commutative semigroups](problems/unions-of-commutative-semigroups/README.md), a claimed answer (yes) to both parts of a question of Abu-Ghazalh and Ruškuc, with a [Lean proof](problems/unions-of-commutative-semigroups/lean/README.md). The journal version of their paper was not read. No human has checked the note, or that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [the Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/README.md), a claimed answer (linear growth) to a 2023 question of Briański, Hodor, La, Micek and Michno. It is a short step from a 2019 method of Chattopadhyay, Lovett and Vinyals. No human has checked the note, and no formal (Lean) proof is claimed.
 - **28 December 2026.** One more note posted as **work in progress**: [treewidth of strong and Cartesian products](problems/treewidth-strong-versus-cartesian-products/README.md), a claimed answer (yes) to a question asked by Hickingbotham and Wood in 2021 and again by Kaul in 2026, with a [Lean proof](problems/treewidth-strong-versus-cartesian-products/lean/README.md). No human has checked the note, or that the formal statement matches the question.

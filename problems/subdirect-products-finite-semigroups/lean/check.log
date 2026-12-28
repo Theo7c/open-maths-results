@@ -1,0 +1,55 @@
+result CSUBDIR commit 9a9b64272c438cf42b183bfab747c9f3a6dfd48f
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+9721a1407775a64339bc1ead1c71f0c3b97d392bfca2cf0182c2fc5021069e88  ./CSUBDIR.lean
+45a07b2319e4284dd37825005df17d62163d86ad72cd4caafb63e4388c15c22a  ./CSUBDIR/Main.lean
+c3c4af6a14be44ad5ea0ccbcb3116cae60fce74f644b023d2702a4a4c8148953  ./CSUBDIR/ConstrRegular.lean
+da404170d91968f6a4eb72ba78cbdebc17da7f947a5156f0e86b5f63fbceb228  ./CSUBDIR/Iso.lean
+66b332cf881c86a7462ee6a01032ec20dca6021b1e0e6bc962b811e92790a8bd  ./CSUBDIR/Basic.lean
+c0503897d2d8ab5ee197ec45ba61fb7d44b755e05d3fd4d47fd5a404402f3c9d  ./CSUBDIR/Constr.lean
+0a37cd5964c21d9d72ecaba5a83409ee56e68bac4c42b900b44c107a510a1cfe  ./CSUBDIR/Count.lean
+76688b330bc39f0edab58990172d60ba6e03dc7cb391cfd06f185ec8da75859f  ./CSUBDIR/Rank.lean
+2f76a512b3ff3ed7fc444eafbb6e666316bdf4fc6e731cdb4e8b2031db9063d5  ./CSUBDIR/ConstrSimple.lean
+4b5ab71f9b62362dd3de7c3f36ac4fc04834f63ba907d75d3c5f5560ec01c98b  ./CSUBDIR/Groups.lean
+9d025728eecc84737032e62c2d361737d3866087af921c48e54ed829dc913f8c  ./CSUBDIR/Defs.lean
+7a804ac61be7b69ce33064d91abcbe448636b8c2a0a9597249f109440b6841b6  ./CSUBDIR/Checks.lean
+⚠ [8926/8936] Built CSUBDIR.Basic (39s)
+warning: CSUBDIR/Basic.lean:106:0: automatically included section variable(s) unused in theorem `CSUBDIR.wcases`:
+  [Semigroup S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Semigroup S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8928/8936] Built CSUBDIR.Count (33s)
+warning: CSUBDIR/Count.lean:166:11: `CommGroup.finite_of_fg_torsion` has been deprecated: Use `CommGroup.finite_of_fg_isMulTorsion` instead
+warning: CSUBDIR/Count.lean:258:11: `CommGroup.finite_of_fg_torsion` has been deprecated: Use `CommGroup.finite_of_fg_isMulTorsion` instead
+⚠ [8930/8936] Built CSUBDIR.Iso (12s)
+warning: CSUBDIR/Iso.lean:134:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: CSUBDIR/Iso.lean:136:41: This simp argument is unused:
+  lift_uzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lift_continuum, lift_id'] at hle
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8934/8936] Built CSUBDIR.Main (4.0s)
+info: CSUBDIR/Main.lean:152:0: 'CSUBDIR.question1No' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CSUBDIR/Main.lean:153:0: 'CSUBDIR.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CSUBDIR/Main.lean:154:0: 'CSUBDIR.countable_of_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CSUBDIR/Main.lean:155:0: 'CSUBDIR.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8936 jobs).
+lake build exit 0
+kernel replay CSUBDIR.Basic exit 0
+kernel replay CSUBDIR.Checks exit 0
+kernel replay CSUBDIR.Constr exit 0
+kernel replay CSUBDIR.ConstrRegular exit 0
+kernel replay CSUBDIR.ConstrSimple exit 0
+kernel replay CSUBDIR.Count exit 0
+kernel replay CSUBDIR.Defs exit 0
+kernel replay CSUBDIR.Groups exit 0
+kernel replay CSUBDIR.Iso exit 0
+kernel replay CSUBDIR.Main exit 0
+kernel replay CSUBDIR.Rank exit 0
+overall exit 0
