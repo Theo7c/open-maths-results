@@ -1,0 +1,406 @@
+result BLOCK commit ffbd367292480f1d752281a7a79ad1c1d6321626
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+36fbe9dc2ad33c96c1c63d10931ce28c6f08726faff45ed76a55939a267cef12  ./BLOCK/Conv.lean
+308e8458a159a1f8f5fa8be78a107bad80a5ee14ecf1de82e9360a4fe8becd40  ./BLOCK/Lip.lean
+81a38f50d478a25278dc9fee68a61f22c8a644a1c285c1efb3026ce29dd1a841  ./BLOCK/Defs.lean
+4d268178a4c677f429cfbf37e3ab40237a06c3c50d8fdcb7f908ad0c940e1a64  ./BLOCK/InsB.lean
+0c53c3f5d588e00fb55a1cc5e87575b22c53b78904f3353ba94e3226fed9f22f  ./BLOCK/Key.lean
+9f9524b73d185a88f6542f8a7ea9b7a2fb8fe0fc24c1058ab7a99c0d184174c0  ./BLOCK/Fiber.lean
+058db17d5b430de4c85e68c34d4af53dadfda3c552779af4775f22ce9a2fd842  ./BLOCK/Basic.lean
+bca0b8dff645f0bc5f3d3d665ba5576e4f8c0eae0af77b8c8ebdb2ce959d1796  ./BLOCK/PropB.lean
+5c798090d5c3c2c8cea2fe71db32ce6d6f66a9cea33e93de8b7bb950b85d7cfe  ./BLOCK/Local.lean
+f240b54608c079974fda3bd659e51cdf33f8b33a1db51d26a7e3177f70c19a98  ./BLOCK/Example.lean
+0ea52c4386d8d91085b60c8e92c2e4b34d87378db07bc3d23216e09e4fefb27c  ./BLOCK/Main.lean
+2b0c2a6a74d3f21f90f0f628e57a037a1397f0aac1a336892e86fd81c7662008  ./BLOCK/InsA.lean
+343c61c0e1b751cb62e38ad81bee533e5d22f6ebab31ef87cfd18ff9a9d4e1b6  ./BLOCK/Map.lean
+54a44f9f61524f192aab168a3489d11060c31f2873749d4e62f291c18740601e  ./BLOCK.lean
+⚠ [8924/8938] Built BLOCK.Defs (7.2s)
+warning: BLOCK/Defs.lean:84:41: This simp argument is unused:
+  mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Defs.lean:84:70: This simp argument is unused:
+  mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Defs.lean:90:8: This simp argument is unused:
+  mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct] at a b
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8925/8938] Built BLOCK.Basic (18s)
+warning: BLOCK/Basic.lean:109:8: automatically included section variable(s) unused in theorem `BLOCK.pminor_empty`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Basic.lean:112:8: automatically included section variable(s) unused in theorem `BLOCK.pminor_singleton`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Basic.lean:175:0: automatically included section variable(s) unused in theorem `BLOCK.pminor_blk`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8926/8938] Built BLOCK.Key (11s)
+warning: BLOCK/Key.lean:11:0: automatically included section variable(s) unused in theorem `BLOCK.mem_supp`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Key.lean:13:0: automatically included section variable(s) unused in theorem `BLOCK.sw_mem`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Key.lean:14:0: automatically included section variable(s) unused in theorem `BLOCK.sw_not`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8927/8938] Built BLOCK.Map (11s)
+warning: BLOCK/Map.lean:119:53: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BLOCK/Map.lean:207:47: This simp argument is unused:
+  diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, hP, hi, hij, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Map.lean:210:47: This simp argument is unused:
+  diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, hP, hi, hij, Matrix.one_apply, sub_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Map.lean:213:55: This simp argument is unused:
+  diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Cm, Fm, Dr, hP, hi, hij, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Map.lean:216:43: This simp argument is unused:
+  diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hP, hi, hij, Matrix.one_apply, mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Map.lean:223:31: This simp argument is unused:
+  Matrix.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_add, Matrix.mul_sub, Matrix.sub_mul, Matrix.mul_one, Matrix.one_mul, Matrix.mul_assoc,
+    hPP, hPA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Map.lean:216:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Map.lean:213:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BLOCK/Map.lean:216:72: Unused tactic linter: `simp_all` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8928/8938] Built BLOCK.Local (7.4s)
+warning: BLOCK/Local.lean:41:0: automatically included section variable(s) unused in theorem `BLOCK.continuous_lift`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Local.lean:49:0: automatically included section variable(s) unused in theorem `BLOCK.continuous_res`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Local.lean:50:20: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BLOCK/Local.lean:149:0: automatically included section variable(s) unused in theorem `BLOCK.K_single`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Local.lean:173:0: automatically included section variable(s) unused in theorem `BLOCK.K_cone`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Local.lean:202:0: automatically included section variable(s) unused in theorem `BLOCK.nz_nhds`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [8929/8938] Built BLOCK.Lip (6.4s)
+info: BLOCK/Lip.lean:239:0: 'BLOCK.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8930/8938] Built BLOCK.Conv (7.3s)
+warning: BLOCK/Conv.lean:43:0: automatically included section variable(s) unused in theorem `BLOCK.Fm_col`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Conv.lean:133:6: Unused tactic linter: `change Fm γ A *ᵥ _ = y` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: BLOCK/Conv.lean:294:0: 'BLOCK.B0_of_lipschitzian' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8931/8938] Built BLOCK.Fiber (4.0s)
+warning: BLOCK/Fiber.lean:99:0: automatically included section variable(s) unused in theorem `BLOCK.other_tendsto`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BLOCK/Fiber.lean:156:0: automatically included section variable(s) unused in theorem `BLOCK.add_single_tendsto`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8932/8938] Built BLOCK.PropB (27s)
+warning: BLOCK/PropB.lean:98:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BLOCK/PropB.lean:120:44: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BLOCK/PropB.lean:218:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BLOCK/PropB.lean:219:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BLOCK/PropB.lean:220:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+info: BLOCK/PropB.lean:261:0: 'BLOCK.bImpliesB0' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8933/8938] Built BLOCK.InsA (5.2s)
+info: BLOCK/InsA.lean:133:0: 'BLOCK.B0_of_ins' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8934/8938] Built BLOCK.InsB (9.4s)
+warning: BLOCK/InsB.lean:22:28: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, hi, hb, Ne.symm hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: BLOCK/InsB.lean:380:0: 'BLOCK.ins_of_B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8935/8938] Built BLOCK.Example (14s)
+warning: BLOCK/Example.lean:27:36: This simp argument is unused:
+  ex35
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:27:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:29:60: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35, Matrix.one_apply, Matrix.mul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:32:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:37:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:42:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:47:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:52:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:57:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:62:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Dr, ex35]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BLOCK/Example.lean:27:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:29:84: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:30:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:32:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:35:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:37:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:40:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:42:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:45:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:55:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:57:64: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:60:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: BLOCK/Example.lean:47:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BLOCK/Example.lean:50:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BLOCK/Example.lean:52:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BLOCK/Example.lean:62:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: BLOCK/Example.lean:27:64: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:29:84: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:30:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:32:64: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:35:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:37:64: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:40:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:42:64: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:45:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:55:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:57:64: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: BLOCK/Example.lean:60:58: Unused tactic linter: `norm_num` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [8936/8938] Built BLOCK.Main (4.4s)
+info: BLOCK/Main.lean:34:0: 'BLOCK.bImpliesB0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BLOCK/Main.lean:35:0: 'BLOCK.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BLOCK/Main.lean:36:0: 'BLOCK.equivalences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BLOCK/Main.lean:37:0: 'BLOCK.example35' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BLOCK/Main.lean:38:0: 'BLOCK.not_lipschitzian_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8938 jobs).
+lake build exit 0
+
+kernel replay BLOCK.Conv exit 0
+
+kernel replay BLOCK.Basic exit 0
+
+kernel replay BLOCK.Defs exit 0
+
+kernel replay BLOCK.Example exit 0
+
+kernel replay BLOCK.Fiber exit 0
+
+kernel replay BLOCK.InsA exit 0
+
+kernel replay BLOCK.InsB exit 0
+
+kernel replay BLOCK.Key exit 0
+
+kernel replay BLOCK.Lip exit 0
+
+kernel replay BLOCK.Local exit 0
+
+kernel replay BLOCK.Main exit 0
+
+kernel replay BLOCK.Map exit 0
+
+kernel replay BLOCK.PropB exit 0
+overall exit 0

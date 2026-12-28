@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on fifty-five open problems, written by AI and coordi
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 22
+- [Further results of substance](#further-results-of-substance): 23
 - [Smaller questions](#smaller-questions): 21
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -121,6 +121,14 @@ These are the four we would most like a mathematician or physicist to check. Thr
 - **The question.** Take all sums of powers of one positive rational number. If each splits into unsplittable pieces, does the same hold for polynomials with those sums as exponents? Gotti conjectured yes ([arXiv:1801.06779v4](https://arxiv.org/abs/1801.06779v4), Conjecture 4.11). [A 2026 paper](https://arxiv.org/abs/2612.21246v1) proved many cases and asked a related question (Question 4.2).
 - **What is shown.** Yes to both, over every field.
 - **Limits.** The argument is short, so an earlier proof we missed is a real possibility.
+
+### [Lipschitzian matrices](problems/lipschitzian-matrices-block-property/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/lipschitzian-matrices-block-property/lean/README.md) · *work in progress*
+
+- **The question.** In a linear complementarity problem, does a small change in the data move the solutions by at most a fixed multiple? Matrices for which it does are called Lipschitzian. Murthy, Parthasarathy and Sriparna found a necessary sign pattern, property (B), and conjectured that it is also sufficient ([1998](https://doi.org/10.1137/S0895479896313814), after Theorem 3.2).
+- **What is shown.** Yes, property (B) is sufficient, for matrices of every size.
+- **Limits.** A [2020 survey](https://doi.org/10.1007/s10479-018-2939-3) of this area could not be opened and may already record an answer. The proof does not depend on it.
 
 ### [When flat overrings are only localizations](problems/krull-domain-flat-overrings-class-group/README.md)
 
@@ -306,6 +314,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed proof of a 1998 conjecture of Murthy, Parthasarathy and Sriparna on [Lipschitzian matrices](problems/lipschitzian-matrices-block-property/README.md), with a [Lean proof](problems/lipschitzian-matrices-block-property/lean/README.md). A [2020 survey](https://doi.org/10.1007/s10479-018-2939-3) that may already record an answer could not be opened. No human has checked the proof or that the formal statement matches the published one.
 - **28 December 2026.** The note on [initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md) now has a [Lean proof](problems/symbolic-powers-initial-degrees/lean-theorem-a/README.md) with the constant claimed, max(1, N − 1), the same for all nonzero proper graded ideals over a perfect field. In characteristic 0 the answer was already known, from the source paper. The counterexamples were already in Lean; one corollary is not. No human has checked that the formal statements match the questions.
 - **28 December 2026.** Small note posted as **work in progress**: a claimed counterexample to a conjecture of Juhnke and Ratzkin on [level sets of extremal Sobolev functions](problems/level-sets-extremal-sobolev-functions/README.md), as posed. The convex case stays open. Paper proof only; no human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed counterexample to a 2004 conjecture of Pinkus on [interpolation by P-matrices](problems/pinkus-matrix-interpolation/README.md), with a [Lean proof](problems/pinkus-matrix-interpolation/lean/README.md) of the counterexample. The note also treats his conjecture on strictly totally positive matrices, whose failure was already known (Galashin, 2017). No human has checked it or that the formal statement matches the published one.
