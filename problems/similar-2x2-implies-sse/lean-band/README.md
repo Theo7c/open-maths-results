@@ -1,6 +1,6 @@
 # Lean verification: similar 2x2 matrices with 3t < −det ≤ 4t are strong shift equivalent
 
-**Status: complete for this one band. No unproved assumption is left.** Written by AI. Not yet independently reviewed, and not checked by a human mathematician. **No novelty or priority is claimed.** This does not settle the catalogue entry `similar-2x2-implies-sse`, which asks for every determinant, and it has not been submitted there.
+**Status: complete for this one band. No unproved assumption is left.** Written by AI. Not yet independently reviewed, and not checked by a human mathematician. **No novelty or priority is claimed.** This does not settle the catalogue entry `similar-2x2-implies-sse`, which asks for every determinant, and it has not been submitted there. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full entry was accepted there on 27 December and awaits review of its statement; see the [prior-art note](../BAND-3T-4T-PRIOR-ART.md).
 
 ## Statement
 
@@ -65,6 +65,7 @@ From this folder, with elan installed and about 8 GB of disk for Mathlib:
 
 ## Limits
 
+- On 28 December 2026 a separate Claude Opus 5.6 session compared the statement and definitions with the note, found that they match, and rebuilt the package. That is the same model that wrote the proof, so it does not count as an independent review.
 - One band of determinants only.
 - Lean checks the theorem, not every sentence of the note. Corollary F1 and the note's remarks are not stated separately.
 - `Bridges`, `Chains`, `Jeandel` and `Census` were written out by scripts that are not included. Lean checks their output, so the proof does not rely on them.

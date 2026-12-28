@@ -25,6 +25,8 @@ Only the symmetric planar specialization is claimed in the planar note. No upstr
 
 On 26 December 2026, after the notes here were published, we found the public repository [aadrianvv/kiwi-math-slopdrop](https://github.com/aadrianvv/kiwi-math-slopdrop) of A. Vázquez Velasco. It contains AI-assisted proposed proofs on the same problem, in commits dated 14 December 2026. Our notes are from 25 and 26 December. We did not know of it, and it was not used.
 
+**Update, 28 December 2026.** The repository and its owner's GitHub page now return "not found", so the links below no longer open. We do not know why. We keep the credit and the links, which name the exact commits we read.
+
 | Statement there | Commit date (UTC) | Relation to the notes here |
 |---|---|---|
 | [Centrally symmetric planar bodies, any single cut-off area](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/af7a17066e2aec48f0e4e1a80a6aaf4683909334/research/floating-homothety-higher/PLANAR-ALL.md>) | 14 December, 12:03 | **the same theorem as our planar result**; its proof is described there as using moving slicing directions and shears |

@@ -2,7 +2,7 @@
 
 *Work in progress, 26 December 2026. **Partial result.** The homothety conjecture stays open for general convex bodies, and for general centrally symmetric bodies, in dimension 3 and up. AI-written and AI-reviewed. Not checked in Lean, not read by a human expert, no claim of novelty. See section 9.*
 
-*Notice added 26 December 2026, after release: a statement containing Theorem 1 was already public, with a proposed proof, in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>) (by 14 December 2026). See section 2.3 and the [provenance](PROVENANCE.md#earlier-public-work-found-after-release).*
+*Notice added 26 December 2026, after release: a statement containing Theorem 1 was already public, with a proposed proof, in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>) (by 14 December 2026; no longer online on 28 December 2026). See section 2.3 and the [provenance](PROVENANCE.md#earlier-public-work-found-after-release).*
 
 **Summary.** Schütt and Werner asked whether a convex body that is homothetic to one of its floating bodies must be an ellipsoid. This note proves that it must, for one single volume t, in three classes of bodies defined by a symmetry group:
 
@@ -284,7 +284,7 @@ Floating-point tests only; they prove nothing. For Theorem 1, the kernel was eva
 - [St06] A. Stancu, The floating body problem, Bull. London Math. Soc. 38 (2006), 839–846.
 - [St09] A. Stancu, Two volume product inequalities and their applications, Canad. Math. Bull. 52 (2009), 464–472.
 - [SW] C. Schütt, E. Werner, Homothetic floating bodies, Geom. Dedicata 49 (1994), 335–348.
-- [VV] A. Vázquez Velasco, All-scale rigidity for homothetic floating bodies with orthogonal block symmetry, proposed proof, [public repository](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>), December 2026.
+- [VV] A. Vázquez Velasco, All-scale rigidity for homothetic floating bodies with orthogonal block symmetry, proposed proof, [public repository](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/projects/convex-floating-body-rigidity/BLOCKS.md>), December 2026. No longer online on 28 December 2026.
 - [WY] E. Werner, D. Ye, On the homothety conjecture, Indiana Univ. Math. J. 60 (2011), 1–20; arXiv:0911.0642.
 
 [SW], [St06] and [St09] are cited as described in [WY] and [St]; their originals were not opened.

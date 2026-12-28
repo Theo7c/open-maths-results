@@ -2,7 +2,7 @@
 
 *Work-in-progress proof note, 26 December 2026. AI-assisted; independently AI-reviewed, not human-peer-reviewed or Lean-verified. Novelty is not established; no priority is claimed. This proves only the centrally symmetric planar case of the catalogue conjecture.*
 
-*Notice added 26 December 2026, after release: the same theorem was already public, with a proposed proof, in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/af7a17066e2aec48f0e4e1a80a6aaf4683909334/research/floating-homothety-higher/PLANAR-ALL.md>) (commit dated 14 December 2026). The introduction below was written without knowing this. See the [provenance](PROVENANCE.md#earlier-public-work-found-after-release). Nothing else in this manuscript was changed.*
+*Notice added 26 December 2026, after release: the same theorem was already public, with a proposed proof, in [a repository of A. Vázquez Velasco](<https://github.com/aadrianvv/kiwi-math-slopdrop/blob/af7a17066e2aec48f0e4e1a80a6aaf4683909334/research/floating-homothety-higher/PLANAR-ALL.md>) (commit dated 14 December 2026; no longer online on 28 December 2026). The introduction below was written without knowing this. See the [provenance](PROVENANCE.md#earlier-public-work-found-after-release). Nothing else in this manuscript was changed.*
 
 **Abstract.** Let $K\subset\mathbb R^2$ be a centrally symmetric convex body, and suppose that its convex floating body $K_t$ is a homothetic copy of $K$ for a single $t\in(0,|K|/2)$. We prove that $K$ is an ellipse. No smoothness, closeness to a disk, smallness of $t$ or further symmetry is assumed. The proof restricts quadratic forms to $\partial K$ and follows their turning points along a segment of forms.
 

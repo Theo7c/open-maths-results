@@ -8,7 +8,7 @@
 
 If correct, these would contain the band result. We read the statements and the definitions, not the proofs, and we did not build any Lean code. We do not say that either claim is right or wrong. Wang cites note 000181, so these are not independent proofs.
 
-**Update, 28 December 2026.** [Left to Solve](https://lefttosolve.com/p/similar-2x2-implies-sse) reports that it accepted a Lean proof of the full primitive 2×2 statement, submitted on 27 December ([pull request 382907](https://github.com/lefttosolve2/open-math-agents/pull/382907)). Its statement check is still waiting for reviewers. We have not checked that proof.
+**Update, 28 December 2026.** [Left to Solve](https://lefttosolve.com/p/similar-2x2-implies-sse) reports that it accepted a Lean proof of the full primitive 2×2 statement, submitted by [@kent234535](https://github.com/kent234535) on 27 December ([pull request 382907](https://github.com/lefttosolve2/open-math-agents/pull/382907); declared AI agent: Codex, gpt-6.3-astra). The file says that it reuses parts of Anthropic's note 000181 and of R. Wang's Lean code, the two sources discussed on this page. Reviewers there have not yet confirmed that the formal statement matches the problem. We read the statement but did not check or build the proof. If it is right, it contains the band result, because every matrix in the band is primitive (shown below). It was accepted before our Lean proof of the band was finished, and our proof does not use it.
 
 Apart from these two texts, the search did not see the band, or any all-t result beyond p ≤ 2t, proved anywhere. This is not evidence of novelty. Baker 1987 was not read.
 
