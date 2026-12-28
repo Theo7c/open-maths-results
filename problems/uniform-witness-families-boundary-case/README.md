@@ -1,6 +1,6 @@
 # Uniform witness families in the boundary case d = 2s − 1
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The main theorem is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -17,6 +17,7 @@ No explicit threshold for n is given, and one is needed: for s = 2 the equality 
 ## Files
 
 - [proof.md](proof.md): full proof
+- [lean/](lean/README.md): Lean proof of the theorem, with what it does not cover
 - `checks/`: small-case check (`python check.py 5`).
 
 ## Background and credit

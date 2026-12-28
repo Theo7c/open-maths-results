@@ -1,6 +1,6 @@
 # A cubic whose second iterate is a product of three cubics
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The main theorem is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -21,6 +21,7 @@ f has rational, not integer, coefficients and is not monic. Nothing is said here
 ## Files
 
 - [proof.md](proof.md): the example and a hand proof
+- [lean/](lean/README.md): Lean proof of the example, with what it does not cover
 - `checks/`: two independent exact checks, about 2 seconds each (`python verify_example.py` needs sympy).
 
 ## Background and credit

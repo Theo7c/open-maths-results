@@ -1,0 +1,24 @@
+result WIT32 commit f2ed1325d121452e5d4d96c300ff65f74482c54b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+3c0c525571c0449715278c45c8404f7dcb327f2ae2d39f3cb54f27bf0a14002b  ./WIT32/Main.lean
+7f7b5b9dbe241893c9f5c57b7a46bac8dcf87a8fccffef1b6e18da8d5460c3fc  ./WIT32/Sec3.lean
+ff429a3578e98b52f24f613e84e216c5474c060407da1bd9980446146d740a95  ./WIT32/Sec1.lean
+1fb825afc0be37b3b0ccdab0108d4778a1edc29ef47c1a4673158cd8e4d34221  ./WIT32/Lemma12.lean
+8e7b02489525116250d8b1a9e30e4ba5b83312ab7a298ff2f4626688618d9e61  ./WIT32/Num.lean
+117b4cb83aacb4571232577142b37ad915a9a8dc9191e3cb84b75f4bb8606f3c  ./WIT32/Sec2.lean
+4f3384162f4b720d4f5832d598e0f54ec77cde2392948ce510e8d4ccf4b354a2  ./WIT32/Defs.lean
+8061618be56e9408befb3bef8c4d53f58f7f6184e5634a86671f4a4bc8437ecd  ./WIT32.lean
+ℹ [8930/8932] Built WIT32.Main (3.8s)
+info: WIT32/Main.lean:55:0: 'WIT32.upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WIT32/Main.lean:56:0: 'WIT32.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
+lake build exit 0
+kernel replay WIT32.Defs exit 0
+kernel replay WIT32.Lemma12 exit 0
+kernel replay WIT32.Main exit 0
+kernel replay WIT32.Num exit 0
+kernel replay WIT32.Sec1 exit 0
+kernel replay WIT32.Sec2 exit 0
+kernel replay WIT32.Sec3 exit 0
+overall exit 0

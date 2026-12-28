@@ -94,7 +94,7 @@ Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol, Kimi K3.1 Pro 
 
 ## Work in progress: four notes of 28 December 2026
 
-No human verification, Lean proof or novelty claim for any of them.
+No human verification or novelty claim for any of them. The [cubic](problems/newly-reducible-cubic-three-factors/lean/README.md) and the [witness families](problems/uniform-witness-families-boundary-case/lean/README.md) are proved in Lean, by Claude, and Gemini Helium compared the formal statements with the paper. The other two have no Lean proof.
 
 | Note | Written by | Reviewed by |
 |---|---|---|
@@ -105,7 +105,7 @@ No human verification, Lean proof or novelty claim for any of them.
 
 ## Not done for any complete result
 
-No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, the exact Mojallal Q6.3 counterexample, the α = 1 Robin disc counterexample, and the existence of a biorderable weakly branch group have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
+No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, the exact Mojallal Q6.3 counterexample, the α = 1 Robin disc counterexample, the existence of a biorderable weakly branch group, the cubic with a three-factor second iterate, and the exact maximum for uniform witness families with d = 2s − 1 and n large have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
 
 ## Third-party material
 

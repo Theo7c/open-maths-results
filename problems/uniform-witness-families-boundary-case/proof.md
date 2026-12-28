@@ -1,6 +1,6 @@
 # The boundary case d = 2s-1 of the uniform witness problem
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The theorem is [Lean-verified](lean/README.md). Not peer reviewed. Novelty and priority are not established.
 
 **Theorem.** Let s >= 2 be fixed and d = 2s-1. For all sufficiently large n, every s-witness family F in binom([n], d+1) has |F| <= binom(n-1, d). Hence W_{2s-1,s}(n) = binom(n-1,2s-1) for large n.
 

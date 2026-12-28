@@ -3,7 +3,7 @@
 Question (Illig, Jones, Orvis, Segawa, Spinale, arXiv:2008.01222v1, Question 1.9): is there f in Q[x] of degree 3
 such that f is irreducible and f(f(x)) is a product of three distinct factors, each of degree 3?
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The theorem is [Lean-verified](lean/README.md). Not peer reviewed. Novelty and priority are not established.
 The proof is by hand; `checks/verify_example.py` (sympy factorisation) and `checks/verify_independent.py` (exact fractions, no computer algebra system) confirm it separately.
 
 **Theorem.** Let f(x) = -8/21 (9x^3 - 126x^2 + 581x - 896). Then f is irreducible over Q and

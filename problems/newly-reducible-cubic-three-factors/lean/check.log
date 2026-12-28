@@ -1,0 +1,12 @@
+result CUBIT16 commit 5dece061530d8cfdb794e4e3cb3047f66b97af63
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+8c1cd4c3f62c2de833579154006942871390a70609c94307829681ec4dbce3ac  ./CUBIT16/Main.lean
+eefd36cd5bf3474ebd6ea6eaf49551ab2bb40a1ebec4e43dd5bf356cf9a43a15  ./CUBIT16.lean
+ℹ [8924/8926] Built CUBIT16.Main (10s)
+info: CUBIT16/Main.lean:111:0: 'CUBIT16.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CUBIT16/Main.lean:112:0: 'CUBIT16.question_1_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8926 jobs).
+lake build exit 0
+kernel replay CUBIT16.Main exit 0
+overall exit 0
