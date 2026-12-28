@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on twenty-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on twenty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 12
-- [Smaller questions](#smaller-questions): 7
+- [Smaller questions](#smaller-questions): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -149,6 +149,7 @@ Recent side questions, short extensions or related results.
 | **[Character degrees of unitriangular groups](problems/minimal-degrees-unitriangular-supercharacters/README.md)** <br>*work in progress* | Lim's lower bound for the degrees of the irreducible parts of a supercharacter holds for every prime power q. | **Claimed**, for Conjecture 2.16 of [arXiv:2612.35750v1](https://arxiv.org/abs/2612.35750v1). A short extension of known arguments; many cases were known | [![Paper](assets/status-paper.svg)](problems/minimal-degrees-unitriangular-supercharacters/PROVENANCE.md) |
 | **[Rado valuations from flag matroid rank sums](problems/flag-matroid-rank-sums-rado/README.md)** <br>*work in progress* | If a weighted sum of the rank functions of a flag matroid is a Rado valuation for one choice of positive weights, it is one for every choice. | **Claimed**, for Conjecture 3.18 of N. Vaduthala, [arXiv:2611.18989v1](https://arxiv.org/abs/2611.18989v1) | [![Paper](assets/status-paper.svg)](problems/flag-matroid-rank-sums-rado/PROVENANCE.md) |
 | **[A minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md)** <br>*work in progress* | The set {0, 2, 4, ...} ∪ {−1, −5, −9, ...} has a minimal additive complement and is one itself, but it is in no co-minimal pair. | **Claimed (yes)**, for the third question in Section 6 of Burcroff and Luntzlara, [arXiv:2006.12481v2](https://arxiv.org/abs/2006.12481v2). The journal version (2023) was not read | [![Paper](assets/status-paper.svg)](problems/minimal-complement-no-co-minimal-pair/PROVENANCE.md) |
+| **[Power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md)** <br>*work in progress* | For Lim–Pálfia power means of negative order, P<sub>t</sub>(A<sup>p</sup>)<sup>1/p</sup> grows, in the weak log-majorization order, as p > 0 decreases. | **Claimed**, for the inequality left open in Remark 3.11 of [arXiv:2307.15315v1](https://arxiv.org/abs/2307.15315v1). S. Kim announced the resulting convergence, without a proof, in 2023. The Lean proof and the written proof are different arguments | [![Lean](assets/status-lean.svg)](problems/power-mean-weak-log-majorization/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -177,6 +178,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** One more note posted as **work in progress**: [power means under weak log-majorization](problems/power-mean-weak-log-majorization/README.md), a claimed proof of an inequality left open in a 2023 paper. S. Kim, an author of that paper, had announced the resulting convergence without a proof. The inequality is also [proved in Lean](problems/power-mean-weak-log-majorization/lean/README.md), by a different argument from the written one. No human has checked either.
 - **28 December 2026.** One more note posted as **work in progress**: [a minimal complement in no co-minimal pair](problems/minimal-complement-no-co-minimal-pair/README.md), an explicit set of integers claimed to answer a question of Burcroff and Luntzlara. The journal version of their paper was not read. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a question of Ju and Huang on [near optimal colouring](problems/near-optimal-colouring-linear-forests/README.md). Only the counterexamples have a [Lean proof](problems/near-optimal-colouring-linear-forests/lean/README.md); the longer positive half has been read by AI models only. No human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (yes) to a question of Meroni and Raiță on [directional hulls of finite sets for planes through a line](problems/directional-hulls-planes-through-a-line/README.md). No human has checked it, and there is no Lean proof.

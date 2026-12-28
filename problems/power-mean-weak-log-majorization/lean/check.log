@@ -1,0 +1,23 @@
+result LPMEAN commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+b91acdc20e144fd699f691c38f205360cdfe601f8269fc7bb49f2da7ac56f014  ./LPMEAN.lean
+81d28cea42054e0f71e1ca23ecdb6220a9f9ce759b78e4905a94959c203a2d12  ./LPMEAN/Main.lean
+f3a91a8dc83c89916d3938c8e2a8bf055ba5d916dfc9db1c4e56f4ca43fad935  ./LPMEAN/Mean.lean
+c1d2307a124e289ac72270ba5681453eeb0bd48e210aa432054d4667fba52cd4  ./LPMEAN/Pow.lean
+e52786921bdf299b577e34357f62cd227d5813b912dd654700be0bd6770ac8fe  ./LPMEAN/Alt.lean
+0af78461f8977624f33fcc701bd38840fd375cbbbe5c7ead9986f927c44328f3  ./LPMEAN/Eig.lean
+4790cf7c21bd51454657a58d21e9c9454304c7265ed32be1eb6f39c430b7a03a  ./LPMEAN/Core.lean
+9508d31bc9c130bfb51adf80a67e70960355865a6808e4e7836b7ecb9c7182f0  ./LPMEAN/Defs.lean
+ℹ [8930/8932] Built LPMEAN.Main (6.3s)
+info: LPMEAN/Main.lean:109:0: 'LPMEAN.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
+lake build exit 0
+kernel replay LPMEAN.Alt exit 0
+kernel replay LPMEAN.Core exit 0
+kernel replay LPMEAN.Defs exit 0
+kernel replay LPMEAN.Eig exit 0
+kernel replay LPMEAN.Main exit 0
+kernel replay LPMEAN.Mean exit 0
+kernel replay LPMEAN.Pow exit 0
+overall exit 0

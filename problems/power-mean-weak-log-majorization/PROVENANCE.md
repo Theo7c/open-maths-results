@@ -1,0 +1,25 @@
+# Provenance of the power-mean monotonicity proof
+
+28 December 2026. This page covers [proof.md](proof.md) and the separate [Lean proof](lean/README.md).
+
+**Status: the theorem is proved in Lean, by a different argument; the written proof is reviewed by AI only and has not been checked in Lean.** No human mathematician has checked it. Novelty is not established; see [PRIOR-ART.md](PRIOR-ART.md). AI review is not peer review.
+
+| Step | By | Result | Limit |
+|---|---|---|---|
+| Proof and numerical checks (28 December) | Claude Opus 5.6 (Anthropic), coordinated by Theo7c | proof by differentiating in the exponent; the linearised fixed-point equation has a positive self-adjoint inverse with Psi(I) = I/s; the Hiai–Petz trace inequality closes the argument | one model, self-checked |
+| First independent review (proof text identical to an earlier revision) | GPT 6.2 Sol (OpenAI), medium effort | holds; re-derived Steps 0–4 including ties at the k-th eigenvalue, the bounds on Psi, the Hiai–Petz side and range, the endpoints s = 1 and k = m; own numerics for s from 1e-6 to 1 | full Hiai–Petz proof not audited; novelty not checked |
+| Citation and wording fixes (status line, Carlen–Lieb citation, Danskin and ties wording, Russo–Dye named, ICIAM 2023 announcement cited) | Claude, after a same-family audit that found no mathematical gap | mathematics unchanged | not re-reviewed until the next step |
+| Second independent review, blind (given only proof.md and the two sources, not the first verdict) | Gemini Helium (Google), medium effort | holds, no mathematical error or gap; seven expository suggestions, listed below; own floating-point checks consistent | could not read the full PDFs of the sources itself |
+| Source check, word for word | Claude | Carlen–Lieb arXiv:1709.05450, eq. (1.6), matches the inequality cited as (F3) and its hypotheses (X, Y > 0, p > 0); Jeong–Kim arXiv:2307.15315v1, Remark 3.11 and its definitions (weak log-majorization, positive probability vector, Lim–Pálfia mean) match the theorem exactly | arXiv versions read from the TeX sources; journal versions and the 1993 Hiai–Petz original not compared |
+| Numerical checks rerun | Claude | [verify/check.py](verify/check.py): 442 random instances of the proof's inequalities and 392 of the target, m = 2..5; no violation; worst values at rounding level ([output](verify/check_output_2026-12-28.txt)) | floating point, not a proof |
+| Lean proof of the theorem, 28 December | Claude Opus 5.6 | complete, by a different argument; built in a fresh folder and replayed in Lean's kernel ([log](lean/check.log)) | does not check proof.md; the argument was not part of the reviews above |
+| Formal statement compared with arXiv:2307.15315v1 | Claude Sonnet 5.6 (same family as the author) and Gemini Helium (Google), medium effort | both: matches | no human; journal version not compared |
+| Search for earlier work | Claude | see [PRIOR-ART.md](PRIOR-ART.md) | bounded search |
+
+**Exact versions.** The text of proof.md is the version Gemini Helium reviewed, except three non-mathematical places: the status line at the top, which now also mentions the Lean proof; one added sentence in the notation section that writes out the standard definition of P_t for negative t and two symbols; and the end of the last remark, reworded to say that no novelty is claimed. No step of the proof was changed after that review.
+
+**Expository suggestions from the second review, not applied to this text.** (1) In Step 0, justify Tr Pi (d/dr log P) = Tr Pi P^{-1} P'(1) from the integral formula for the derivative of log, cyclicity of the trace, and [Pi, P] = 0. (2) Describe the minimising projections by Ky Fan's principle, which shows they commute with P also at ties. (3) Danskin's theorem is applied to -phi. (4) Give the confluent value (1-s)a_i^{-s} of the divided difference; the prefactors equal 1 since a_i = d_i^{-1}. (5) Spell out the implicit-function-theorem set-up on the open cone; the derivative is conjugate to I - T_r with norm of T_r equal to 1 - s < 1. (6) In Step 3, e^H <= I follows from functional calculus because H <= 0. (7) In Step 4, state Q = e^{sH} > 0. A reworded text applying these exists in the working repository, but it has had no new cross-family review, so it is not used here.
+
+**What it depends on.** The Hiai–Petz trace inequality (F. Hiai, D. Petz, Linear Algebra Appl. 181 (1993) 153–185), in the form of eq. (1.6) of E. A. Carlen, E. H. Lieb, arXiv:1709.05450 (Bull. Math. Sci. 9 (2019)); existence, uniqueness and congruence invariance of the Lim–Pálfia mean (J. Funct. Anal. 262 (2012)); standard operator monotonicity and convexity facts, Danskin's theorem and the Russo–Dye theorem.
+
+**Third-party material.** Two lemmas in the Lean proof follow code by Marco Tomamichel, used under the MIT licence ([notice](lean/THIRD-PARTY-NOTICES.md)). No third-party paper is reproduced. Earlier results are cited and summarised in our own words; the ICIAM abstract and Remark 3.11 are quoted in short.

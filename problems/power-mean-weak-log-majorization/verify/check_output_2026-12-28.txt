@@ -1,0 +1,20 @@
+== check.py steps 21 40 (15:24:32Z)
+steps 21 instances 442
+  -|T(I)-(1-s)I|     -3.828e-13
+  -|dphi-FD|         -8.354e-07
+  E0 term            1.308e-06
+  Hiai-Petz          -1.137e-11
+  M<=I/s             -1.533e-12
+  M>=0               7.546e-16
+  dphi>=0 k=1        6.703e-06
+  dphi>=0 k=m        3.030e-06
+  dphi>=0 k=mid      1.551e-05
+exit 0
+== check.py search 22 40 (15:25:13Z)
+search 22 instances 392
+  nonconv            0.000e+00
+  skipped            5.000e+00
+  target k=1         6.252e-06
+  target k=m         1.206e-05
+  target mid         1.046e-05
+exit 0
