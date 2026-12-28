@@ -1,0 +1,101 @@
+result ABSCEN commit 37526b1168086bad9966216d9c53b3d34be43653
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+b7e1513b977ccd333b67886c76b59ef5adfc19013629a12f0a5fecb2fe3b42f0  ./ABSCEN.lean
+5a3534714c1db4a25af8ddbb39bc2b96125dafcd722e2b4a707f28e73e11ffc5  ./ABSCEN/Rigid.lean
+4238409d5b96db7697482da4f9496fd28150322d8199506328f6de978a61e601  ./ABSCEN/Flex.lean
+ec2335e7aebef2774cd5dad22905f6137de1afdee091345146b91cb63a8033e5  ./ABSCEN/Main.lean
+e1c21d1c4e2d1f3a6fe26b38057c158704e0c48298d3d364b7b0cd4f86cb7b0e  ./ABSCEN/Types.lean
+082941b51cf18c22d879c9cb07c47ad24bb65baa4c491786b2ba40b4a4496659  ./ABSCEN/Tests.lean
+2679d4acdcb115cc65fecd387f373f9855accab3961dc845224a6480994e16e9  ./ABSCEN/Iso.lean
+6f8f491bc61e14cf8ba6a807db7cda6f2a2501e1bac53691d237218b98ec5b70  ./ABSCEN/Setup.lean
+fbfeb8f2e0ec002ce76330a13d07d8c71f9b56d2ac5272498c27eb52de82fcb1  ./ABSCEN/Semi.lean
+5e701ea46ea9235883a3d534cd893b22524554a5d1de7e46f60b91764ac3de00  ./ABSCEN/Elem.lean
+41a4b1f30a3cb5e0777ccb5c57dd0958992ac868e656cbf6f76840b1e422aebb  ./ABSCEN/Ext.lean
+8933e591918f5006d354e9e218be3d4fb1a2fd2f05c1a6dbe140f1d94d72de91  ./ABSCEN/Bound.lean
+d93acae9afb2a5be0f1410c09032d79822d109e7426e0950c9ef701342e76a5f  ./ABSCEN/FieldLem.lean
+f4553849a221df1731f8b5258eebd95aadcb0a32f4a2e79d0500ce6fb3dde21f  ./ABSCEN/Core.lean
+f54eaa503a0ec3e1482cc26fb4fa851e4494c6d5cfb8a6b8a9a024b9e8d1119d  ./ABSCEN/Arith.lean
+6783969788eb0d3d97e10f66a75695e359c551908d973af18d287fe0779fd776  ./ABSCEN/Defs.lean
+⚠ [8930/8940] Built ABSCEN.Tests (7.1s)
+warning: ABSCEN/Tests.lean:69:31: Variable name `A` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ABSCEN/Tests.lean:69:33: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8933/8940] Built ABSCEN.Bound (12s)
+warning: ABSCEN/Bound.lean:32:0: automatically included section variable(s) unused in theorem `ABSCEN.mem_NT`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [∀ (i : ι), Finite (E i)]
+  [Finite A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [∀ (i : ι), Finite (E i)] [Finite A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ABSCEN/Bound.lean:82:0: automatically included section variable(s) unused in theorem `ABSCEN.smul_mem_VT`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [∀ (i : ι), Finite (E i)]
+  [Finite A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [∀ (i : ι), Finite (E i)] [Finite A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8934/8940] Built ABSCEN.Rigid (8.4s)
+warning: ABSCEN/Rigid.lean:16:0: automatically included section variable(s) unused in theorem `ABSCEN.ind_apply`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [∀ (i : ι), Finite (E i)]
+  [Finite A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [∀ (i : ι), Finite (E i)] [Finite A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ABSCEN/Rigid.lean:18:0: automatically included section variable(s) unused in theorem `ABSCEN.right_eq_one`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ABSCEN/Rigid.lean:82:0: automatically included section variable(s) unused in theorem `ABSCEN.fixed_of_ind`:
+  [DecidableEq ι]
+  [Finite A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Finite A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ABSCEN/Rigid.lean:101:0: automatically included section variable(s) unused in theorem `ABSCEN.center_HG`:
+  [Fintype ι]
+  [∀ (i : ι), Finite (E i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [∀ (i : ι), Finite (E i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [8938/8940] Built ABSCEN.Main (6.2s)
+info: ABSCEN/Main.lean:42:0: 'ABSCEN.completely_realisable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8940 jobs).
+lake build exit 0
+kernel replay ABSCEN.Arith exit 0
+kernel replay ABSCEN.Bound exit 0
+kernel replay ABSCEN.Core exit 0
+kernel replay ABSCEN.Defs exit 0
+kernel replay ABSCEN.Elem exit 0
+kernel replay ABSCEN.Ext exit 0
+kernel replay ABSCEN.FieldLem exit 0
+kernel replay ABSCEN.Flex exit 0
+kernel replay ABSCEN.Iso exit 0
+kernel replay ABSCEN.Main exit 0
+kernel replay ABSCEN.Rigid exit 0
+kernel replay ABSCEN.Semi exit 0
+kernel replay ABSCEN.Setup exit 0
+kernel replay ABSCEN.Tests exit 0
+kernel replay ABSCEN.Types exit 0
+overall exit 0

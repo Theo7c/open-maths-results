@@ -1,0 +1,4 @@
+[5, 11] ok: full cycle obstructed for every sign pattern; 15 proper cases all conjugable
+[11, 17] ok: full cycle obstructed for every sign pattern; 15 proper cases all conjugable
+[5, 11, 17] ok: full cycle obstructed for every sign pattern; 63 proper cases all conjugable
+[5, 11, 17, 23] ok: full cycle obstructed for every sign pattern; 255 proper cases all conjugable
