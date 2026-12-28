@@ -1,0 +1,75 @@
+result RADO commit 9e481225fe86494c240404fcde234863e1776b3b
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+9fe912a1f1b6e19a3f18d7084c9dcabf501d1ded10f82cdd78cfe1d4fb46a888  ./RADO.lean
+7dba23b7bee8c3f831e95b9bea932f7c5c7e88f6f227706ac2c4435859ea99bb  ./RADO/Sanity.lean
+f5e1d0ef6cdecd515eb784b00d5ff6568d6102f856aa9531419f74c544042420  ./RADO/Main.lean
+04e753a5ab07095db1470cf6437f7c7df8ddb13ef863dc1d2473da3c6320d284  ./RADO/RankFn.lean
+af7e7a921bbffec05283d3cfb3bb515654b96006fb450bf7b0beea3cfb0e1be2  ./RADO/Bridge.lean
+0396a2a2e862a15a85bc3f1ec754621a3a81f38e2b6efb80f655f996760f5435  ./RADO/Joint.lean
+92e9cbb645343a9409491903d4cc635556291c2a082022790b2d6187e69dcbeb  ./RADO/Span.lean
+dfbc11c80340733e9964199c513ae0876f47f64fa9cdeae0676dd8311afb594f  ./RADO/Core.lean
+eae454c3409a85dd78ab684ad910a644ce2630c575a871fc33179ea55a8f46f8  ./RADO/Induce.lean
+ce7a87f267456e5ff22bd8825e347777400b28cb4304c24a307f18e7718057e3  ./RADO/Defs.lean
+⚠ [8926/8934] Built RADO.Core (7.8s)
+warning: RADO/Core.lean:244:0: automatically included section variable(s) unused in theorem `RADO.Setup.tele_eq`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RADO/Core.lean:319:0: automatically included section variable(s) unused in theorem `RADO.Setup.W_congr`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8927/8934] Built RADO.Span (6.1s)
+warning: RADO/Span.lean:106:0: automatically included section variable(s) unused in theorem `RADO.Setup.no_coloop_le`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RADO/Span.lean:115:36: Variable name `hI` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hI
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8928/8934] Built RADO.Induce (7.1s)
+warning: RADO/Induce.lean:21:0: automatically included section variable(s) unused in theorem `RADO.filter_card`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: RADO/Induce.lean:37:0: automatically included section variable(s) unused in theorem `RADO.Setup.ind_zero`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8930/8934] Built RADO.Bridge (5.5s)
+warning: RADO/Bridge.lean:18:8: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+warning: RADO/Bridge.lean:90:12: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: RADO/Bridge.lean:91:47: `ENat.coe_toNat` has been deprecated: Use `ENat.natCast_toNat` instead
+ℹ [8931/8934] Built RADO.Main (6.1s)
+info: RADO/Main.lean:166:0: 'RADO.rado_all_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RADO/Main.lean:167:0: 'RADO.rado_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8932/8934] Built RADO.Sanity (7.0s)
+info: RADO/Sanity.lean:242:0: 'RADO.flag_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RADO/Sanity.lean:243:0: 'RADO.rank_isRado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RADO/Sanity.lean:244:0: 'RADO.srcU_not_rado' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8934 jobs).
+lake build exit 0
+kernel replay RADO.Bridge exit 0
+kernel replay RADO.Core exit 0
+kernel replay RADO.Defs exit 0
+kernel replay RADO.Induce exit 0
+kernel replay RADO.Joint exit 0
+kernel replay RADO.Main exit 0
+kernel replay RADO.RankFn exit 0
+kernel replay RADO.Sanity exit 0
+kernel replay RADO.Span exit 0
+overall exit 0

@@ -1,6 +1,6 @@
 # Rado valuations from flag matroid rank sums: the weights do not matter
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The conjecture is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published conjecture
 
@@ -25,6 +25,7 @@ The proof also shows that in any such representation the edges above each weight
 ## Files
 
 - [proof.md](proof.md): the statement and proof
+- [lean/](lean/README.md): Lean proof of the conjecture, with what it does not cover
 
 There is no `checks/` folder: the proof uses no computation, and a reviewer's small random test was not saved (see provenance).
 

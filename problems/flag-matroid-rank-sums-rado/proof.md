@@ -1,6 +1,6 @@
 # Conjecture 3.18 of arXiv:2611.18989v1 is true (candidate proof)
 
-*Work in progress.* AI-written and AI-reviewed; not peer reviewed, no Lean. See [provenance](PROVENANCE.md).
+*Work in progress.* AI-written and AI-reviewed. The conjecture is [proved in Lean](lean/README.md), with some steps done differently. Not peer reviewed. See [provenance](PROVENANCE.md).
 
 ## Statement
 **Theorem.** Let (M_1,...,M_k) be a flag matroid on a finite set E (M_i is a quotient of M_{i+1}; repeats and rank 0 allowed). If sum_i a_i r_{M_i} is a Rado valuation for one choice of positive reals a_1..a_k, then sum_i b_i r_{M_i} is a Rado valuation for every choice of positive reals b_1..b_k, using the same graph and the same matroid. (The converse is trivial.)
