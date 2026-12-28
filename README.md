@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on fifty-four open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on fifty-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -17,7 +17,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 - [Start here](#start-here): 4 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 22
 - [Smaller questions](#smaller-questions): 21
-- [Small notes](#small-notes): 7
+- [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -275,6 +275,7 @@ Leftover cases of mostly known results, and questions about one narrow definitio
 | **[Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md)** <br>*work in progress* | If two algebras are the same apart from their gradings, then the quivers (arrow diagrams) of their parts in degrees 0 and 1 agree too. | **Claimed**, for Question 6.5 of [arXiv:2609.03288v1](https://arxiv.org/abs/2609.03288v1). Known before when the degree 0 part is semisimple | [![Lean](assets/status-lean.svg)](problems/graded-algebras-gabriel-quivers/lean/README.md) |
 | **[Initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md)** <br>*work in progress* | The least degree of a polynomial in the symbolic powers of an ideal rises at least once in every N − 1 steps (every step for N = 1). In characteristic p > 0 and N ≥ 3 it need not rise at every step. | **Claimed**, for Questions 4.6 and 4.7 of [arXiv:2612.31989v1](https://arxiv.org/abs/2612.31989v1). Characteristic 0 was already known | [![Part Lean](assets/status-part.svg)](problems/symbolic-powers-initial-degrees/lean/README.md) <sup>7</sup> |
 | **[Subdirect products with a finite semigroup](problems/subdirect-products-finite-semigroups/README.md)** <br>*work in progress* | Which finite semigroups S have only countably many subdirect products with every finitely generated commutative semigroup? Exactly the left groups and the right groups. Being regular is not enough, even with abelian groups. | **Claimed**, for the first two of the three closing questions of Clayton, Reilly and Ruškuc, [arXiv:2404.18122v1](https://arxiv.org/abs/2404.18122v1). One GitHub code search for earlier work timed out | [![Lean](assets/status-lean.svg)](problems/subdirect-products-finite-semigroups/lean/README.md) |
+| **[Level sets of extremal Sobolev functions](problems/level-sets-extremal-sobolev-functions/README.md)** <br>*work in progress* | A 2015 conjecture says that certain extremal functions become more sharply peaked as an exponent grows, on every bounded domain. It fails on a domain that is not convex, in every dimension from 2 up. | **Claimed (no)**, for Conjecture 1 of [arXiv:1401.2313v1](https://arxiv.org/abs/1401.2313v1) as posed. The convex case, the natural one, stays open | [![Paper](assets/status-paper.svg)](problems/level-sets-extremal-sobolev-functions/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
 
@@ -305,6 +306,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** Small note posted as **work in progress**: a claimed counterexample to a conjecture of Juhnke and Ratzkin on [level sets of extremal Sobolev functions](problems/level-sets-extremal-sobolev-functions/README.md), as posed. The convex case stays open. Paper proof only; no human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed counterexample to a 2004 conjecture of Pinkus on [interpolation by P-matrices](problems/pinkus-matrix-interpolation/README.md), with a [Lean proof](problems/pinkus-matrix-interpolation/lean/README.md) of the counterexample. The note also treats his conjecture on strictly totally positive matrices, whose failure was already known (Galashin, 2017). No human has checked it or that the formal statement matches the published one.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer to a conjecture of Epperly and Webber on [the optimality of random sketches](problems/optimality-of-random-orthonormal-sketches/README.md): two of its three parts are true and the third is false as stated. A [partial Lean proof](problems/optimality-of-random-orthonormal-sketches/lean/README.md) covers the two true parts and one counterexample to the third, with q = 0 over the complex numbers. No human has checked it or that the formal statement matches the published conjecture.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (no, in general) to a two-part question of Dao, Kobayashi and Takahashi on [the trace of the canonical module](problems/trace-canonical-module-annihilator-ext/README.md). No human has checked it, and there is no Lean proof.
