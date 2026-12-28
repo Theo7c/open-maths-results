@@ -4,7 +4,7 @@ Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The 
 
 **Theorem.** Let T be a rooted tree in which every vertex of level n has the same finite number d_n ≥ 2 of children (for example the binary tree). There is a countable, biorderable, weakly branch subgroup G ≤ Aut T.
 
-**Scope.** G is **not finitely generated**. The source's definition of weakly branch does not ask for finite generation, so this answers "Does there exist a biorderable branch or weakly branch group?" with yes, through the weakly branch case. We have not tried to build a finitely generated example; a limited search of the literature found none. The a_n below are obtained by a Baire category argument, not by formulas.
+**Scope.** G is **not finitely generated**. The source's definition of weakly branch does not ask for finite generation, so this answers "Does there exist a biorderable branch or weakly branch group?" with yes, through the weakly branch case. This note does not give a finitely generated example; a [later note](../finitely-generated-biorderable-weakly-branch-group/README.md) does. The a_n below are obtained by a Baire category argument, not by formulas.
 
 **The branch half is not ours.** That no *branch* group is biorderable is proved in `adjacent-math/rfrs-branch-groups/paper/BranchGroupsGeneralizedTorsion.md` of the GitHub repository Infinilux/xiaoti-kuangzuo (commit 7009d1b0f, 2026-12-26). That file says its argument does not exclude all weakly branch groups. Nothing below depends on it: that our G is not branch is proved directly in Proposition 6.
 
@@ -113,4 +113,4 @@ Let v be a vertex of level 1. Since d_0 ≥ 2 there is a vertex w ≠ v of level
 
 ## 7. What is not claimed
 
-- No finitely generated example, no explicit formulas for the a_n, no statement about particular groups in the literature.
+- No finitely generated example in this note, no explicit formulas for the a_n, no statement about particular groups in the literature.

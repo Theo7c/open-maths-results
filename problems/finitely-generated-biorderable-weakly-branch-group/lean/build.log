@@ -1,0 +1,44 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+⚠ [8927/8951] Built BIWB7.Bridge (4.3s)
+warning: BIWB7/Bridge.lean:14:30: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+ℹ [8930/8951] Built BIWB7.Final (5.2s)
+info: BIWB7/Final.lean:207:0: 'BIWB7.main_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8931/8951] Built BIWB7.Lemma1 (5.5s)
+warning: BIWB7/Lemma1.lean:117:87: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BIWB7/Lemma1.lean:118:62: `if_neg` has been deprecated: Use `ite_eq_right` instead
+info: BIWB7/Lemma1.lean:209:0: 'BIWB7.lemma1_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8933/8951] Built BIWB7.FreeConj (4.6s)
+info: BIWB7/FreeConj.lean:45:0: 'BIWB7.freeConj' depends on axioms: [propext, Quot.sound]
+ℹ [8934/8951] Built BIWB7.Magnus (6.4s)
+info: BIWB7/Magnus.lean:608:0: 'BIWB7.lemma4' depends on axioms: [propext, choice, Quot.sound]
+ℹ [8935/8951] Built BIWB7.Density (7.6s)
+info: BIWB7/Density.lean:417:0: 'BIWB7.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8937/8951] Built BIWB7.Sanity (10s)
+info: BIWB7/Sanity.lean:101:0: 'BIWB7.levelTransitive_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BIWB7/Sanity.lean:102:0: 'BIWB7.not_biorderable_of_involution' depends on axioms: [propext]
+⚠ [8939/8951] Built BIWB7.StepB (6.5s)
+warning: BIWB7/StepB.lean:52:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BIWB7/StepB.lean:52:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BIWB7/StepB.lean:64:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: BIWB7/StepB.lean:67:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: BIWB7/StepB.lean:131:34: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [8940/8951] Built BIWB7.StepC (8.1s)
+warning: BIWB7/StepC.lean:250:32: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8941/8951] Built BIWB7.Main (4.5s)
+info: BIWB7/Main.lean:23:0: 'BIWB7.exists_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BIWB7/Main.lean:24:0: 'BIWB7.exists_biorderable_weaklyBranch_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8947/8951] Built FGBIWB.Lim (5.5s)
+warning: FGBIWB/Lim.lean:105:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [8949/8951] Built FGBIWB.Main (3.9s)
+info: FGBIWB/Main.lean:24:0: 'FGBIWB.exists_three_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FGBIWB/Main.lean:25:0: 'FGBIWB.exists_fg_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8951 jobs).
+lake build exit 0

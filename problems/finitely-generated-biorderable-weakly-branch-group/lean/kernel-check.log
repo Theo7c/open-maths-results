@@ -1,0 +1,54 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+a356c38745efc72b7407f14db2113389c9591844e6b19fea12fa14b0882546c3  FGBIWB/Move.lean
+d11f044c340b711ed146eef9c2c5af8ef6fbf3f16d7510b4ce694b5933225d78  FGBIWB/Target.lean
+505874b4a75a758ab52fbc76a6d60040bb503f3d01812053f34e1d8b728f41bb  FGBIWB/Odo.lean
+bf6039a3e31cb982158ed8c7e0c82b0c91d9705de98bdbe93357cd0e2fc96f62  FGBIWB/StepPlus.lean
+440d2fdaf8452ae50e04f41892c8b2977126d44d2ae6adcf77605d82c0d44461  FGBIWB/Comm.lean
+3aa8ef2f536398d801acb3b335eca88d41a20fe22fef0af416eb8d4529312ef4  FGBIWB/Seq.lean
+6b6ff94c4dc5e363908c7fc1c54e1ee87752e2286b92942c7c0d8b195e6e31ae  FGBIWB/Main.lean
+5a0819a48371e51ac9b7489ac582816f27f724aa27acdef5d62b2d7ca503da5b  FGBIWB/Lim.lean
+b7e10d7c1f714e112c4733395843d3b89e445adb0a1117ac5f505dfd089621a1  FGBIWB/Transport.lean
+b7976edab354389f7c91686aab4e34c0823932ac2d22b0ceb470b7c059635523  FGBIWB/Block.lean
+7fc8a918f56fb194d75c086ef5c6406c83e8b5c03b713d2683c1c792618aca9a  BIWB7.lean
+8d55f5a83b38845cd4f6fef7a423735744ba75679b82d9622e0be84d93261e42  BIWB7/Interfaces.lean
+cb4d84ede46a35720d3bdc50d0e4b69bedc6daf681c23be95519901775159943  BIWB7/Defs.lean
+6680e16aa44ad03a9783c471609c3f3c15163fd0623a67d8dd6bbe89f061d4f4  BIWB7/Bridge.lean
+2f9fdfe6b9416a27b0f238c554cc6298a923366bc6a24d92e83907d2577e023c  BIWB7/Final.lean
+cac52f7fc041a7c68c9b5dbf485b923edfd9bcdf72418fe34d4bdfee460077b7  BIWB7/StepA.lean
+7baf3129f04ea5724a9702ebc6130f49ecf516d30939195617abe51bb0b8dc09  BIWB7/Magnus.lean
+53c23b133580fe81de884cf0305816e834ba6c4e345ea8f3f7bb3015faa11c8f  BIWB7/Basic.lean
+8c134a810125bbcef5ef919085e2a19438bbcf8e4b42898c3f08a568268b03bc  BIWB7/StepB.lean
+004aeaf69625883ea8c016ea69ada755b4a55181ab7acb078a4ec66e12da69ec  BIWB7/Sanity.lean
+8ede542e814d7e45ddd7c9a27097036d0e5dfdbccefc5d979da5b37e8e8a1e9e  BIWB7/Density.lean
+f1c1485904f69976f01c829f84f7005ac6b25807cfdd8b4619bf0a98523006ba  BIWB7/FreeConj.lean
+bb6b73c2f2a92a1a3978e3d84fc3687fe7841c3b06a2f147f3badd5bd544c6ae  BIWB7/StepC.lean
+7f82053e4fb13528dc6fa5aae29486f9a7a0ba0528f868db23544a5197acea2f  BIWB7/Main.lean
+1dedd1d26bc203f71931ef6fdd216ffc495bf171dbe9b0d775e55244fb861767  BIWB7/Lemma1.lean
+517c3a0c827a3de70e5b166c84c07b23d9ec3170140d7e62d4a03e7cc0495dfe  FGBIWB.lean
+lake build exit 0
+kernel replay BIWB7.Basic exit 0
+kernel replay BIWB7.Bridge exit 0
+kernel replay BIWB7.Defs exit 0
+kernel replay BIWB7.Density exit 0
+kernel replay BIWB7.Final exit 0
+kernel replay BIWB7.FreeConj exit 0
+kernel replay BIWB7.Interfaces exit 0
+kernel replay BIWB7.Lemma1 exit 0
+kernel replay BIWB7.Main exit 0
+kernel replay BIWB7.Magnus exit 0
+kernel replay BIWB7.Sanity exit 0
+kernel replay BIWB7.StepA exit 0
+kernel replay BIWB7.StepB exit 0
+kernel replay BIWB7.StepC exit 0
+kernel replay FGBIWB.Comm exit 0
+kernel replay FGBIWB.Block exit 0
+kernel replay FGBIWB.Main exit 0
+kernel replay FGBIWB.Lim exit 0
+kernel replay FGBIWB.Move exit 0
+kernel replay FGBIWB.Odo exit 0
+kernel replay FGBIWB.Seq exit 0
+kernel replay FGBIWB.StepPlus exit 0
+kernel replay FGBIWB.Target exit 0
+kernel replay FGBIWB.Transport exit 0
+overall exit 0
