@@ -12,25 +12,126 @@ Proofs and partial results on seventeen open problems, written by AI and coordin
 
 ## Results
 
+Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
+
+- [Start here](#start-here): 2 results
+- [Further results of substance](#further-results-of-substance): 9
+- [Smaller questions](#smaller-questions): 5
+- [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
+
+## Start here
+
+Each claims to settle a conjecture that has stood for more than a decade. These are the two we would most like a mathematician to check.
+
+### [Caputo potential from one spectrum](problems/caputo-one-spectrum-order-nine-fifths/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md)
+
+- **The question.** A vibrating-system model with a fractional derivative has an unknown function inside it, the potential. Does the list of its natural frequencies (one Dirichlet spectrum) determine that function? [Jin and Rundell (2012)](https://arxiv.org/abs/1204.2475) studied this numerically, and [AIM problem 397](https://github.com/MColbrook/AIM/blob/29860350ae22fb3bd104cc0ba0c1051a9219b537/problems/397-can-one-dirichlet-spectrum-determine-a-caputo-potential.md) records that they conjectured it does.
+- **What is shown.** It does not, at least at order 9/5: a nonzero continuous potential has exactly the same spectrum as the zero potential. One such order is enough to answer the question as AIM states it.
+- **Limits.** Claimed only. [Submitted to AIM](https://github.com/MColbrook/AIM/pull/322) on 27 December and awaiting review. Other orders are not addressed, and there is no formula for the potential. [Related work](problems/caputo-one-spectrum-order-nine-fifths/RELATED-WORK.md).
+
+### [Stable norms on real matrices](problems/goldberg-stable-norms-real-matrices/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/goldberg-stable-norms-real-matrices/lean/README.md) · *work in progress*
+
+- **The question.** A norm on matrices is *stable* if, after one fixed rescaling, no power of any matrix in the unit ball grows without limit. Which norms are stable? For complex matrices [Friedland and Zenger answered this in 1984](problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md). The real case was conjectured by Goldberg, Guralnick and Luxemburg (2003) and restated by [Goldberg in 2008](https://doi.org/10.13001/1081-3810.1269).
+- **What is shown.** The same answer holds for real matrices of every size: a norm is stable exactly when it is never smaller than the spectral radius.
+- **Limits.** The constant is far from sharp. The 2003 paper and a [2005 survey](https://doi.org/10.1016/j.laa.2005.02.018) have not been read in full, so an earlier proof could be there.
+
+## Further results of substance
+
+### [Ritz-value sine bound](problems/g-knyazev-argentati-sine/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/g-knyazev-argentati-sine/lean-three-changes/README.md)
+
+- **The question.** Numerical software estimates eigenvalues from a smaller subspace. How much can the estimates change when the subspace is rotated? Knyazev and Argentati conjectured a sharp bound ([2010](https://arxiv.org/abs/math/0701784), Conjecture 2.1).
+- **What is shown.** The bound for the three largest changes, in every dimension.<sup>6</sup>
+- **Limits.** Four or more changes stay open in general.
+
+### [Floating bodies](problems/floating-body-homothety-conjecture/README.md)
+
+[![Part Lean](assets/status-part.svg)](problems/floating-body-homothety-conjecture/lean/README.md) <sup>2</sup>
+
+- **The question.** Cut every cap of a fixed volume off a convex body; what remains is its floating body. If that is a scaled copy of the original, must the body be an ellipsoid? The question goes back to work of Schütt and Werner in the 1990s.
+- **What is shown.** In the plane, yes for centrally symmetric shapes. In 3D, yes for centrally symmetric bodies when the scaling ratio is between 0.390 and 0.760 ([computer-assisted note](problems/floating-body-homothety-conjecture/three-dimensional-extended-range.md), not in Lean).<sup>2</sup>
+- **Limits.** The plane result [had already been proposed publicly by someone else](problems/floating-body-homothety-conjecture/PROVENANCE.md#earlier-public-work-found-after-release). Other ratios and most higher-dimensional cases stay open.
+
+### [Robin eigenvalue and the disc](problems/robin-disc-conjecture/README.md)
+
+[![Part Lean](assets/status-part.svg)](problems/robin-disc-conjecture/lean-theorems-1-2/README.md) <sup>3</sup> · *work in progress*
+
+- **The question.** Among convex shapes, is the disc always the one with the smallest first Robin eigenvalue, scaled by perimeter? Freitas and Laugesen conjectured so ([arXiv v2, 2019](https://arxiv.org/abs/1811.05573v2)).
+- **What is shown.** No: thin triangles beat the disc.<sup>3</sup>
+- **Limits.** The conjecture is not in the printed journal version of that paper.
+
+### [Constant Neumann data](problems/constant-neumann-data-2211-15110/README.md)
+
+[![Part Lean](assets/status-part.svg)](problems/constant-neumann-data-2211-15110/lean/README.md) <sup>5</sup> · *work in progress*
+
+- **The question.** Huang, Li, Li and Yao posed two conjectures about an equation with constant boundary data ([arXiv](https://arxiv.org/abs/2211.15110v2), published in *Math. Ann.* 2024).
+- **What is shown.** Both are false as worded. For the first, no positive constant can replace the conjectured one.<sup>5</sup>
+- **Limits.** Mostly a paper proof with computer calculations.
+
+### [Directed 4-cycles](problems/brualdi-shen-directed-four-cycle-decomposition/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md) <sup>1</sup>
+
+- **The question.** Orient the edges of a complete bipartite graph so that every vertex has as many arrows in as out. Can the arrows always be split into directed 4-cycles? Brualdi and Shen conjectured so in [2002](https://doi.org/10.1006/jctb.2001.2094).
+- **What is shown.** Yes when one side has 8 or 10 vertices, whatever the even size of the other.<sup>1</sup>
+- **Limits.** Two sizes only; the general conjecture stays open.
+
+### [Random projection products](problems/mo-485413-large-power/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/mo-485413-large-power/lean/README.md)
+
+- **The question.** Yaroslav Bulatov asked about an inequality for products of random projections ([MathOverflow, 2025](https://mathoverflow.net/questions/485413)); does its failure probability vanish in high dimensions?
+- **What is shown.** Yes, and the probability falls like 0.10429…/d.
+- **Limits.** Others have also proved the limit itself; the sharp rate is the further step here.
+
+### [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/pt-diamond-free-additive-chromatic-bound/lean/README.md) · *work in progress*
+
+- **The question.** Can graphs that avoid a long induced path and the diamond be coloured with only a fixed number of colours more than their largest clique needs? [Problem 1.4 of a 2026 paper](https://arxiv.org/abs/2611.03083v1).
+- **What is shown.** Yes, for every path length. Earlier general bounds multiplied the clique size rather than adding to it.
+- **Limits.** The added constant is enormous, and the best one is unknown.
+
+### [Uniform witness families, d = 2s − 1](problems/uniform-witness-families-boundary-case/README.md)
+
+[![Lean](assets/status-lean.svg)](problems/uniform-witness-families-boundary-case/lean/README.md) · *work in progress*
+
+- **The question.** A question about the largest possible family of sets, left open as a boundary case by [Xu (2026)](https://arxiv.org/abs/2606.24776v1).
+- **What is shown.** For large n the largest family has the same size as all sets through one point.
+- **Limits.** Large n only, with no explicit threshold.
+
+### [Algebras generated by two given ones](problems/embedding-algebras-two-generating-subalgebras/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/embedding-algebras-two-generating-subalgebras/PROVENANCE.md) · *work in progress*
+
+- **The question.** Can every algebra of limited size be placed inside one generated by copies of two chosen algebras? [Bergman (2020), Question 16](https://arxiv.org/abs/2011.01448v1). Bokut' proved related results with three or more algebras in 1976.
+- **What is shown.** Yes for every nonzero algebra.
+- **Limits.** Paper proof only, reviewed by AI.
+
+## Smaller questions
+
+Recent side questions, short extensions or related results.
+
 | Problem | What is shown | Answers the question? | Checked by |
 | :--- | :--- | :--- | :--- |
-| **[Random projection products](problems/mo-485413-large-power/README.md)** | The limit asked for is 0. The failure probability F(d) falls like 0.10429…/d. | **Yes, in full**, for the [Left to Solve version](https://lefttosolve.com/p/mo-485413-large-power). Others have also proved it | [![Lean](assets/status-lean.svg)](problems/mo-485413-large-power/lean/README.md) |
 | **[Zero-forcing forts, Mojallal Q6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md)** | A 43-vertex graph has Z = Z* = 3 and fort number 1, strictly below Z/2. | **Yes, a counterexample to the stated universal question.** Novelty not established | [![Lean](assets/status-lean.svg)](problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Main.lean) |
-| **[Caputo potential from one spectrum](problems/caputo-one-spectrum-order-nine-fifths/README.md)** | One spectrum is not enough: at order 9/5 a nonzero potential has the same spectrum as zero. | **Claimed.** [Submitted to AIM](https://github.com/MColbrook/AIM/pull/322), awaiting review | [![Lean](assets/status-lean.svg)](problems/caputo-one-spectrum-order-nine-fifths/VERIFICATION.md) |
-| **[Ritz-value sine bound](problems/g-knyazev-argentati-sine/README.md)** | The conjectured bound for the three largest changes, in every dimension. <sup>6</sup> | Partly: four or more changes stay open in general | [![Lean](assets/status-lean.svg)](problems/g-knyazev-argentati-sine/lean-three-changes/README.md) |
-| **[Directed 4-cycles](problems/brualdi-shen-directed-four-cycle-decomposition/README.md)** | Every Eulerian orientation of K<sub>8,n</sub> and [K<sub>10,n</sub>](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md), n even, splits into directed 4-cycles. | Partly: two sizes only | [![Lean](assets/status-lean.svg)](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md) <sup>1</sup> |
-| **[Floating bodies](problems/floating-body-homothety-conjecture/README.md)** | A centrally symmetric convex shape in the plane that is a scaled copy of its own floating body is an ellipse ([a proof was proposed earlier](problems/floating-body-homothety-conjecture/PROVENANCE.md#earlier-public-work-found-after-release) by someone else). In 3D, [the same for a range of ratios](problems/floating-body-homothety-conjecture/three-dimensional-extended-range.md). | Partly: other ratios and most higher-dimensional cases stay open | [![Part Lean](assets/status-part.svg)](problems/floating-body-homothety-conjecture/lean/README.md) <sup>2</sup> |
-| **[Strong shift equivalence](problems/similar-2x2-implies-sse/band-3t-4t.md)** | Similar nonnegative 2×2 integer matrices are strong shift equivalent when 3t < −det ≤ 4t, where t is the trace. | Partly: one band of determinants. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full problem awaits review | [![Lean](assets/status-lean.svg)](problems/similar-2x2-implies-sse/lean-band/README.md) |
-| **[Robin eigenvalue and the disc](problems/robin-disc-conjecture/README.md)** <br>*work in progress* | A thin triangle beats the disc, so the disc is not always the best convex shape for the perimeter-scaled first Robin eigenvalue. | **Claimed**, a counterexample to a conjecture of Freitas and Laugesen as stated in two arXiv papers (it is not in the printed journal version of the first) | [![Part Lean](assets/status-part.svg)](problems/robin-disc-conjecture/lean-theorems-1-2/README.md) <sup>3</sup> |
-| **[Constant Neumann data](problems/constant-neumann-data-2211-15110/README.md)** <br>*work in progress* | Circular sectors and other convex shapes break two conjectures of Huang, Li, Li and Yao. | **Claimed**, for the wording in arXiv v2 | [![Part Lean](assets/status-part.svg)](problems/constant-neumann-data-2211-15110/lean/README.md) <sup>5</sup> |
 | **[Biorderable weakly branch group](problems/biorderable-weakly-branch-group/README.md)** <br>*work in progress* | A biorderable weakly branch group exists. The example is countable but not finitely generated. | **Claimed**, for Question 7 of [arXiv:2612.40770v1](https://arxiv.org/abs/2612.40770v1). A finitely generated example is not given | [![Lean](assets/status-lean.svg)](problems/biorderable-weakly-branch-group/lean/README.md) <sup>4</sup> |
 | **[Cubic with a three-factor second iterate](problems/newly-reducible-cubic-three-factors/README.md)** <br>*work in progress* | An explicit cubic f is irreducible over the rationals, while f(f(x)) is a product of three different irreducible cubics. | **Claimed**, for Question 1.9 of [arXiv:2008.01222v1](https://arxiv.org/abs/2008.01222v1). The coefficients are fractions; integer examples are not discussed | [![Lean](assets/status-lean.svg)](problems/newly-reducible-cubic-three-factors/lean/README.md) |
-| **[Stable norms on real matrices](problems/goldberg-stable-norms-real-matrices/README.md)** <br>*work in progress* | A norm on real n × n matrices is stable exactly when it is at least the spectral radius of every matrix. | **Claimed**, for a conjecture going back to Goldberg, Guralnick and Luxemburg (2003), as worded by [Goldberg (2008)](https://doi.org/10.13001/1081-3810.1269). The constant is far from sharp | [![Lean](assets/status-lean.svg)](problems/goldberg-stable-norms-real-matrices/lean/README.md) |
-| **[Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)** <br>*work in progress* | For every t, graphs with no induced t-vertex path and no induced diamond need at most ω + c<sub>t</sub> colours, where ω is the largest clique size. | **Claimed**, for Problem 1.4 of [arXiv:2611.03083v1](https://arxiv.org/abs/2611.03083v1). The constant is enormous | [![Lean](assets/status-lean.svg)](problems/pt-diamond-free-additive-chromatic-bound/lean/README.md) |
-| **[Uniform witness families, d = 2s − 1](problems/uniform-witness-families-boundary-case/README.md)** <br>*work in progress* | For each fixed s ≥ 2 and all large n, the largest family has the same size as the family of all sets through one point. | **Claimed**, for the question left in "Some remarks" of [arXiv:2606.24776v1](https://arxiv.org/abs/2606.24776v1). Large n only: for s = 2 it fails at n = 7 | [![Lean](assets/status-lean.svg)](problems/uniform-witness-families-boundary-case/lean/README.md) |
-| **[Algebras generated by two given ones](problems/embedding-algebras-two-generating-subalgebras/README.md)** <br>*work in progress* | Every nonzero algebra that is not too large sits inside an algebra generated by copies of two given algebras. | **Claimed**, for Question 16 of [arXiv:2011.01448v1](https://arxiv.org/abs/2011.01448v1). Read literally, the question fails for the zero algebra only | [![Paper](assets/status-paper.svg)](problems/embedding-algebras-two-generating-subalgebras/PROVENANCE.md) |
 | **[Character degrees of unitriangular groups](problems/minimal-degrees-unitriangular-supercharacters/README.md)** <br>*work in progress* | Lim's lower bound for the degrees of the irreducible parts of a supercharacter holds for every prime power q. | **Claimed**, for Conjecture 2.16 of [arXiv:2612.35750v1](https://arxiv.org/abs/2612.35750v1). A short extension of known arguments; many cases were known | [![Paper](assets/status-paper.svg)](problems/minimal-degrees-unitriangular-supercharacters/PROVENANCE.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
+
+## Narrow result, probably overtaken
+
+[Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full problem, if its statement is confirmed, covers this.
+
+| Problem | What is shown | Answers the question? | Checked by |
+| :--- | :--- | :--- | :--- |
+| **[Strong shift equivalence](problems/similar-2x2-implies-sse/band-3t-4t.md)** | Similar nonnegative 2×2 integer matrices are strong shift equivalent when 3t < −det ≤ 4t, where t is the trace. | Partly: one band of determinants. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full problem awaits review | [![Lean](assets/status-lean.svg)](problems/similar-2x2-implies-sse/lean-band/README.md) |
 
 These are short descriptions. The exact statements, with every assumption and limit, are in [Results in detail](docs/RESULTS.md).
 

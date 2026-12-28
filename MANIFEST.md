@@ -5,20 +5,20 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `.gitattributes` | 8 | `705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da` |
-| `CITATION.cff` | 2060 | `dac0f33e6f75e51e9eb0f7b2b2f76bd62a16a2990e407a0a4645d8a0d540ac86` |
-| `LEAN-PLAN.md` | 3663 | `62291bec801f212d2193c15030ad76104a21bb2f9eb5c65c6c83e27e558a45bb` |
+| `CITATION.cff` | 2251 | `4a0dd8b7800952993272d887e09435d874c44b581b5e7ccb4b622786ef3b344c` |
+| `LEAN-PLAN.md` | 3737 | `94bd4874ced7cea65bd0dd730f447cf4a31a5f248104bd7a9bf0f563d2f4f3e7` |
 | `LICENSE.md` | 1514 | `4080d9278368633bfb8fd5a7b0abd9809d58f4897a02577bbc42d198e11cc222` |
 | `LICENSES/Apache-2.0.txt` | 10280 | `074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff` |
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 1812 | `8e5f6388abc741b50cd467f0b649f3c5c110f2ec8b4b76484dbc1d5ca7165939` |
-| `PROVENANCE.md` | 17540 | `31fcde67ddd9c716af407df2e6e0b5cbf585828f67193226fecbb3f21df8e912` |
-| `README.md` | 15995 | `cd9112b5b64c29c59ce50298dfa9be75068b117007947196b76ae8adb952947f` |
+| `PROVENANCE.md` | 17820 | `d803dbda9e95a23c04e68c30395aeede8019e156693075034a05dd7ace5a47d7` |
+| `README.md` | 20348 | `3095cc6c99481bdd4f06d585c1810c9aba72d2f34c065cc3950ba8a56d434032` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
 | `assets/status-paper.svg` | 399 | `8c46ad025ab236dad7644fffcd87a850267dd2152af522fe85a0263feabea804` |
 | `assets/status-part.svg` | 407 | `6f035d491638e65abd5a3f849105e9c7ae393995c14cf4e1f21d8e20031110d0` |
-| `docs/RESULTS.md` | 40484 | `634f4b7d809b0cfafe6dc72d7f9a3567cefd0be669cb16e8d7dae610d3b609e9` |
+| `docs/RESULTS.md` | 40668 | `4a07dfce91cb0169e53389a74c3a927d620f9393827d10f2d41c0472e3196fd9` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/biorderable-weakly-branch-group/PRIOR-ART.md` | 2270 | `b125298996a1cccd12951fbc596079cd911e57f2f15d65963c348eae4f9ed091` |
 | `problems/biorderable-weakly-branch-group/PROVENANCE.md` | 3689 | `6b113db43fc829c1d8dfdd8af68604314a2710b11762934eb5b600beb397a318` |
@@ -217,7 +217,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/embedding-algebras-two-generating-subalgebras/proof-part1.md` | 18139 | `1a8f5b17599bb3c0279dded5cfda9c8d52db5fbe997221c3b350c63ed54dc829` |
 | `problems/embedding-algebras-two-generating-subalgebras/proof.md` | 23005 | `5479c3885c80d99b28627aa315a7278ed6468d2dc0e6eb53651af614560e5206` |
 | `problems/floating-body-homothety-conjecture/PROVENANCE.md` | 16528 | `2eff9d668964b071c395522fdd82cf4f2c9cb0ebd248f7788eec8d02c46d034f` |
-| `problems/floating-body-homothety-conjecture/README.md` | 4603 | `dce3536f1ede5a771a6d20b75520417ac2d150363a8df186f3d5f2e0243219b8` |
+| `problems/floating-body-homothety-conjecture/README.md` | 4751 | `3e3395b4a605b4ef387502d1528e1c9fd2a7d4d8a3f698ab30d3f0e902e4319e` |
 | `problems/floating-body-homothety-conjecture/cube-symmetry-certificate/README.md` | 1258 | `4c161e15ab7e3e5ff6dc13ff2b3932c7c37d9a0e7819157d49cebf176f2fa04e` |
 | `problems/floating-body-homothety-conjecture/cube-symmetry-certificate/check.py` | 5726 | `6b58147a178a88f32ca72ef707e3db9c31a6e4cc595b52907194643084ddc60c` |
 | `problems/floating-body-homothety-conjecture/cube-symmetry-certificate/output.txt` | 843 | `7882b8c5bbe992be900425b3eb666271340f168f4f956254cbacd1518822db5d` |
@@ -539,10 +539,10 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/floating-body-homothety-conjecture/three-dimensional-wider-range-certificate/verify_zonal.py` | 4681 | `ffc071665682af9626c29903a65bdd5aeed80c28563e2360e318da50a35587a4` |
 | `problems/floating-body-homothety-conjecture/three-dimensional-wider-range.md` | 9439 | `2396644c9e275562d556eb1b097efbd91e89ee9150eb698988dd4a66f95fec75` |
 | `problems/g-knyazev-argentati-sine/ONE-SIGN-CHANGE-PROVENANCE.md` | 2230 | `55a134bee553778818aaf400e13257ff5addcd4b6c0edeb8b40b0b157811e7e9` |
-| `problems/g-knyazev-argentati-sine/README.md` | 2409 | `7fd3dcd76ffb7fd8b917051bd5fd5036a26415874392da36d2f1c0abc5ec6866` |
+| `problems/g-knyazev-argentati-sine/README.md` | 2425 | `c229b0d74ebd459a13733c68df9752a663aa70465f89bc2d14e423490da9445a` |
 | `problems/g-knyazev-argentati-sine/THREE-CHANGES-PROVENANCE.md` | 1700 | `7fde395779326954639e876ac3721dfe610867dc671d234bf696c81bb07f23f2` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/OMAStatements/S_g_knyazev_argentati_sine.lean` | 3238 | `b56a35ced29217c6057cf8cdb9ba10f6ce72060d45a0108645e12975ab550367` |
-| `problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md` | 3791 | `c11701fedbc4c2252e4a335b9de823df8d5408acfa7ad605622808edc77d6e6b` |
+| `problems/g-knyazev-argentati-sine/lean-one-sign-change/README.md` | 4111 | `bab25cedb903d07b3e5f7efc80aa046858db767b30f65cdb7fb5741ce52ac3d2` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/RitzOneSignChange.lean` | 304400 | `2c8dd139a3255989b3553ffefe4af7267e17ab14c4945aeb32dabf9326b52be1` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/Verify.lean` | 1530 | `59f029f0f4f04bb0ee4e6de6134a618ca334e24a5da4c3277287d0199a0adb91` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/build.log` | 4739 | `b9e83633de8dfb3dfbd4284e12dffd38663e2857c38f559002804e0574cac90b` |
@@ -550,7 +550,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/lakefile.toml` | 290 | `90b122ad62e52fcd80ae9e60b86495ec9b8608168dd24362770fc54133e38a77` |
 | `problems/g-knyazev-argentati-sine/lean-one-sign-change/lean-toolchain` | 25 | `3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/COMPILE-ORDER.sha256` | 4610 | `27c0e9a10d8a0a181d05d439e709e3bd966dc2f4048e7165e87a2959d5a75411` |
-| `problems/g-knyazev-argentati-sine/lean-three-changes-k4/README.md` | 6226 | `ee414c7e09665cd7ba302aeb41bf19f40615724114243ee4580a59bf6b33aab3` |
+| `problems/g-knyazev-argentati-sine/lean-three-changes-k4/README.md` | 6546 | `3224fe09d0e1ad6e754db4a9f34d89a9b5274afb45c618461f8077693fc17184` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/build.log` | 2830 | `580511cb38e72f08ff25dc5840c0811f50835a27fa532b0a5837af8c174b2369` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/check.sh` | 727 | `b5ba0f6356e346653de6cbc5c10533ee82c91ee2153a419a72796caac59f9ad9` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/lake-manifest.json` | 3240 | `ce0e54ef1b77edba74842715d768e71191fab47036ca5985465aadf14e06b37c` |
@@ -662,7 +662,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/src/RitzThree/SignTwo.lean` | 10366 | `a36226190e87c6a03112e4187850ddfaf866eeb76dd76e8059035da17180609b` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes-k4/src/RitzThree/ThreeCert.lean` | 16764 | `9e0b324c9d6af2d0db799c0359e2a9c7756ef40426736a3f5585506432f57769` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes/COMPILE-ORDER.sha256` | 4976 | `809c3bf71ec6973f5f9a19301ca23cacc8752cefabe593f0d8ea9e21f79c4b70` |
-| `problems/g-knyazev-argentati-sine/lean-three-changes/README.md` | 6071 | `f1868600b6d5f55028f5b56d20a98a52d10660981306c27fe6196b571ce61c0d` |
+| `problems/g-knyazev-argentati-sine/lean-three-changes/README.md` | 6391 | `856a1310b395d04c4507ab4128077f2c9eefb56c80098ffbc68eb96bef569eb9` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes/build.log` | 3006 | `4e7a9df2429bf3ed0d03a43a329fb9d210778a0f80a5e4da40314420d3daa61d` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes/check.sh` | 723 | `af4a1b708282688a8ca2fb18cda45c88b479fceba9c676b5c8d7f84983ae727d` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes/lake-manifest.json` | 3237 | `d1d57d1542afaaf5b39f0dfb122f9925e4e887f100fa7b16b5eb24930bf00f90` |
@@ -782,14 +782,14 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/lean-three-changes/src/RitzThree/ThreeCert.lean` | 16764 | `9e0b324c9d6af2d0db799c0359e2a9c7756ef40426736a3f5585506432f57769` |
 | `problems/g-knyazev-argentati-sine/lean-three-changes/src/RitzThree/TwoSphere.lean` | 28514 | `85ab8dade236312aae38014ada38b5c6dc9b380e0bc4f64630d48ce05b989364` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/OMAStatements/S_g_knyazev_argentati_sine.lean` | 3238 | `b56a35ced29217c6057cf8cdb9ba10f6ce72060d45a0108645e12975ab550367` |
-| `problems/g-knyazev-argentati-sine/lean-top-two/README.md` | 7091 | `17ab477084c5e80243523d71e1771656d486cd78241cacdeac70e68bad6a2d4f` |
+| `problems/g-knyazev-argentati-sine/lean-top-two/README.md` | 7411 | `3121b62382e90ff217017419c352b9e066ee2adfe674e90aed68e6f9f3407211` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/RitzTopTwo.lean` | 634185 | `d05e31c0c20f21f99888825e79f6c3aa5eb2f24208f82cad353e7298ed2082aa` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/Verify.lean` | 2647 | `f3fafdb413bb1ce1c1ecf4d5c2c3676ca88ad998b7cba0337708a413667e7bc6` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/build.log` | 11429 | `ad8a8ddf65a94227bb45cded637feaad3d023638a5f2449b0e226c2f778bc04d` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/lake-manifest.json` | 3239 | `aeaee8e06eea9c314829633e8bf1ee8c87ad2162a6f2a1fb7e080bb60815e6d9` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/lakefile.toml` | 268 | `f7abda7ed115ac4e33f07f6dc4d859f2bfe4e3ed6a96690318f8369e2d79ae53` |
 | `problems/g-knyazev-argentati-sine/lean-top-two/lean-toolchain` | 25 | `3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71` |
-| `problems/g-knyazev-argentati-sine/lean/README.md` | 1882 | `0cce2e46cdb0115bed1ab6fee3224fd97be0df9eb95ab412d34d890f536e3cb4` |
+| `problems/g-knyazev-argentati-sine/lean/README.md` | 2260 | `5fb801680e5b9caa6052eebdb41ca4bf6532d08f05d6c332541e8555835840d8` |
 | `problems/g-knyazev-argentati-sine/lean/RitzK3Solution.lean` | 629953 | `a69c2b34f02f2bdea1f32599081892336747bc9e20640e77f16f550e9d3df4bb` |
 | `problems/g-knyazev-argentati-sine/lean/Verify.lean` | 2514 | `af2f50b33e0d7bf64d05a52c8cebd24d91c4e007116d8787b77f7c5c0c00a96b` |
 | `problems/g-knyazev-argentati-sine/lean/build.log` | 15363 | `99dda76ed6bde521e6ca6c67be160d4b65740fc9dee6a0a853a75d24baec0dbd` |
@@ -801,7 +801,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/three-changes.md` | 27617 | `fcc24c36b0e037298ca77218de4e664126bef973be0992873f03994194d25d61` |
 | `problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md` | 1892 | `893cbdd92681a61a94e88e6af67274d71ee33fef6e7d47a97334cb02a213485f` |
 | `problems/goldberg-stable-norms-real-matrices/PROVENANCE.md` | 1342 | `1fe02d9fddea52bffb08d3f41b445b4c1250f8138b6561b005b4b0fadc46081b` |
-| `problems/goldberg-stable-norms-real-matrices/README.md` | 1800 | `4bd40727cfd37362ffe3b30728007509cae62024cb660061f9d3797fc0a3aba8` |
+| `problems/goldberg-stable-norms-real-matrices/README.md` | 1825 | `26d12914db046f9e38385723cf8ad59a7556add6771ac2932f345bcd23c674fc` |
 | `problems/goldberg-stable-norms-real-matrices/checks/check.py` | 3852 | `5fe8fe3e93d00642289f6fd141f1e99c31f800609fd6ac26828e4413344d3a1e` |
 | `problems/goldberg-stable-norms-real-matrices/lean/GOLDBERG.lean` | 21 | `b962962ac35bb4019f893888de341af403879e7f1d2b7ea027a372fc78161c89` |
 | `problems/goldberg-stable-norms-real-matrices/lean/GOLDBERG/Bridge.lean` | 4150 | `4a035aa22d13b7f1153d0fd8c697c246f8e0c5e85c99b74b5058bec1f8226c47` |
@@ -827,7 +827,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/minimal-degrees-unitriangular-supercharacters/checks/output.md` | 549 | `5e5182c04fd1e62c42f1fb08af0a2965d6fce3c837e32a4dc646249adee2412d` |
 | `problems/minimal-degrees-unitriangular-supercharacters/proof.md` | 7408 | `2dad9a4f0aa75d6f0087ac24c8fb7d334f47d36fb420c6c1d8760fe350057072` |
 | `problems/mo-485413-large-power/RATE-PROVENANCE.md` | 1843 | `ef34af2915065ff21ac9fcfcb70650b4c3fc1a821d08b6b61c3c0aef554b1e03` |
-| `problems/mo-485413-large-power/README.md` | 2679 | `b9ddbbbafdfe02485e12c0a85bc17effd1837ef271ce38d3d70119e515d89fe6` |
+| `problems/mo-485413-large-power/README.md` | 2695 | `a5ad7c8776b7f13496cf2ad005f57d12edd7f0a91b2578e312886b44b525cfe2` |
 | `problems/mo-485413-large-power/SHARP-RATE-PROVENANCE.md` | 1235 | `8be54bbc02eb202736b60fd11bbcc947ed0d11f8072bcd499797a356fd2d30ba` |
 | `problems/mo-485413-large-power/UNIFORM-POWER-PROVENANCE.md` | 2197 | `438a91c5c9e4bef2a2b29f26f0d0d815ca67eb2a435da2ec312dbec7bef104e3` |
 | `problems/mo-485413-large-power/UNIFORM-POWER-RATE-PROVENANCE.md` | 3005 | `36ec7502049ac37f028ea368a0de6627bef494391c186eb22a98b94765387c37` |
@@ -1037,7 +1037,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mo-485413-large-power/lean-uniform-power-rate/src/Verify.lean` | 508 | `81241c8808b54089e8ad8ec6c09fe26362b9500226684ebb4979512a4050237a` |
 | `problems/mo-485413-large-power/lean/B301Solution.lean` | 378907 | `8e47141212d2128f23c6ab915065a77ff52d67866475bbbfe830627028022c9e` |
 | `problems/mo-485413-large-power/lean/OMAStatements/S_mo_485413_large_power.lean` | 4861 | `c046e4022f628bf4a85ebb30d939f3cb7a6767ad36bde40e869df5844f8890e5` |
-| `problems/mo-485413-large-power/lean/README.md` | 1643 | `d481a7a8dc23fb6b94d36eb713898472a1cb06b28535bb810815cc3adf443c6b` |
+| `problems/mo-485413-large-power/lean/README.md` | 1701 | `b8c77d22c3a879eadb4b84f4a552caf351215d30db3e6d59b0400928c842bb12` |
 | `problems/mo-485413-large-power/lean/Verify.lean` | 68 | `8bbb872ba6d126a98fea1a8d80fa342fcb15cc843960fc6e0fc63568e463a65b` |
 | `problems/mo-485413-large-power/lean/build.log` | 16078 | `21dc7fdd3dc64f83be603cc323daefb8e5ec98ff27608b6cd9b387de8f94ed1e` |
 | `problems/mo-485413-large-power/lean/lake-manifest.json` | 3156 | `f67b6cb70343778ebdca50977382e13805115040cb22e8e8b8810a2922a09306` |
@@ -1053,7 +1053,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mo-485413-large-power/uniform-power-rate.md` | 26571 | `3fb7e4ea62a4e25d851393fa372bc21da4ada1d0bc51e73701fd682d6a402817` |
 | `problems/mo-485413-large-power/uniform-power.md` | 20480 | `133084bd970c881d6e18917ca0af5831fc2689565ef8a827a61581ca7c2e4fb3` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/PROVENANCE.md` | 880 | `38e43bb4e4e8929ad481dfae743e46e34473cadb490bf1ec4e371a072b002766` |
-| `problems/mojallal-2026-q63-zero-forcing-forts/README.md` | 6907 | `7f6d1a4ebca3004c37e4f00349d871fdcce15902baeb57e6822945685c4155c9` |
+| `problems/mojallal-2026-q63-zero-forcing-forts/README.md` | 6882 | `c4c06794de155fce4e35671b70fec749c67d4f1fa7b029d8e9eb484c61c33b3d` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/SHA256SUMS` | 1113 | `4a23bd57ff1bae08e4ebf4c95a9a70491a3f9a929e13c5482c08d8eac19e41f2` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Basic.lean` | 10238 | `0efd37a4c9705e68927f19780bfec4e2dd491e1fbe10e7c5f43b1f3d7f925a13` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63FortNumber.lean` | 3170 | `2500e7e6138ea21f8c652d516089d6da8efb50e4138da60483ced773a40047dd` |
@@ -1127,7 +1127,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 8461 | `f4e5272fcaea22d84c9804b393affacdda8a3db38846dc43095969fbd85e5813` |
 | `problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md` | 5427 | `fb6c7423854ad19982f71ee0a3fba17064df6f55a4d5504b638937b6bdd932dc` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
-| `problems/similar-2x2-implies-sse/README.md` | 10939 | `e17b6bcdea5aafbe908663d57e948102862ff2dbd85e355657b6437b68380752` |
+| `problems/similar-2x2-implies-sse/README.md` | 11368 | `a83970d1d2d3fb8a6cf4b41472f46555d6a2b34bc9c077c5f37ede66712d0bab` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/README.md` | 4198 | `0c8dae9a952cedf4a4cce736e232b960792a1728f6efd3d41babb0f0d4906c90` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census.py` | 22302 | `a2c4af3a7ebc1431af617c62dd647f837c8548354830b43139dfae8854efaef8` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census_cert.json.gz` | 295445 | `97ffb79f33242c8b1688b61d3acaf146c6a130cda7eb821f1590121e15126d47` |
