@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on eight open-problem entries, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on ten open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -21,12 +21,15 @@ Proofs and partial results on eight open-problem entries, written by AI and coor
 | **[Directed 4-cycles](problems/brualdi-shen-directed-four-cycle-decomposition/README.md)** | Every Eulerian orientation of K<sub>8,n</sub> and [K<sub>10,n</sub>](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows.md), n even, splits into directed 4-cycles. | Partly: two sizes only | [![Lean](assets/status-lean.svg)](problems/brualdi-shen-directed-four-cycle-decomposition/lean/README.md) <sup>1</sup> |
 | **[Floating bodies](problems/floating-body-homothety-conjecture/README.md)** | A centrally symmetric convex shape in the plane that is a scaled copy of its own floating body is an ellipse ([a proof was proposed earlier](problems/floating-body-homothety-conjecture/PROVENANCE.md#earlier-public-work-found-after-release) by someone else). In 3D, [the same for a range of ratios](problems/floating-body-homothety-conjecture/three-dimensional-extended-range.md). | Partly: other ratios and most higher-dimensional cases stay open | [![Part Lean](assets/status-part.svg)](problems/floating-body-homothety-conjecture/lean/README.md) <sup>2</sup> |
 | **[Strong shift equivalence](problems/similar-2x2-implies-sse/band-3t-4t.md)** | Similar nonnegative 2×2 integer matrices are strong shift equivalent when 3t < −det ≤ 4t, where t is the trace. | Partly: one band of determinants. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full problem awaits review | [![Lean](assets/status-lean.svg)](problems/similar-2x2-implies-sse/lean-band/README.md) |
+| **[Robin eigenvalue and the disc](problems/robin-disc-conjecture/README.md)** <br>*work in progress* | A thin triangle beats the disc, so the disc is not always the best convex shape for the perimeter-scaled first Robin eigenvalue. | **Claimed**, a counterexample to a conjecture of Freitas and Laugesen as stated in two arXiv papers | [![Part Lean](assets/status-part.svg)](problems/robin-disc-conjecture/lean/README.md) <sup>3</sup> |
+| **[Constant Neumann data](problems/constant-neumann-data-2211-15110/README.md)** <br>*work in progress* | Circular sectors and other convex shapes break two conjectures of Huang, Li, Li and Yao. | **Claimed**, for the wording in arXiv v2 | [![Paper](assets/status-paper.svg)](problems/constant-neumann-data-2211-15110/PROVENANCE.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 These are short descriptions. The exact statements, with every assumption and limit, are in [Results in detail](docs/RESULTS.md).
 
 <sup>1</sup> The K<sub>10,n</sub> [Lean proof](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) uses `native_decide`, so it also trusts Lean's compiler.
 <sup>2</sup> The plane case is checked in full. In 3D only [one step](problems/floating-body-homothety-conjecture/lean-twocap/README.md) is.
+<sup>3</sup> Lean checks the counterexample at one parameter value, α = 1. The wider range is a paper proof.
 
 **What the labels mean**
 
@@ -36,6 +39,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** Two notes posted as **work in progress**: a [counterexample to the Freitas–Laugesen disc conjecture](problems/robin-disc-conjecture/README.md) for the Robin eigenvalue, with its α = 1 case checked in Lean, and [counterexamples to two conjectures on constant Neumann data](problems/constant-neumann-data-2211-15110/README.md). No human has checked either.
 - **28 December 2026.** Released a [43-vertex counterexample to Mojallal Question 6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md), with kernel-checked Lean proof and reproducibility files. Novelty is not established.
 
 - **28 December 2026.** The strong shift equivalence band is now checked in Lean, with nothing assumed. For the full problem, [Left to Solve](https://lefttosolve.com/p/similar-2x2-implies-sse) accepted a Lean proof by [@kent234535](https://github.com/kent234535) on 27 December ([pull request 382907](https://github.com/lefttosolve2/open-math-agents/pull/382907)), before ours was finished. Its reviewers have not yet confirmed that the formal statement matches the problem. If it does, that proof also covers our band.
