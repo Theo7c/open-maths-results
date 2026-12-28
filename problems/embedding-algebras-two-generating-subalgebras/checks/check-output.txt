@@ -1,0 +1,7 @@
+# check_light.py, sha256 6487fd3c9ac250bb55c6f91698b479a679ef09e023ab024fea84ec9b8e4f9b89
+# run 2026-12-28 ~16:31Z on a Linux desktop, Python 3.14.4, nice 10, python3 -I; wall 2.17 s, max RSS 11.9 MB; exit 0
+F_2: {'assoc': 76, 'degen': 16, 'S': 4, 'Tr': 12, 'nondeg': 60, 'k3': 4, 'l12_ok': 60, 'l13_ok': 56, 'secs': 0.0}
+Theorem T identities over F_2: 200 random trials, m=3
+Theorem T identities over F_3: 200 random trials, m=3
+F_3: {'assoc': 801, 'degen': 81, 'S': 9, 'Tr': 72, 'nondeg': 720, 'k3': 0, 'l12_ok': 720, 'l13_ok': 720, 'secs': 1.9}
+PASS
