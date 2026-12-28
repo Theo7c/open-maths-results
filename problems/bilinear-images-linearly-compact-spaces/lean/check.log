@@ -1,0 +1,166 @@
+result BERG21 commit c3aa2f486b8603d16d7478911472177f6e4bbd64
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+c13066d0d7bedc4d2cef5105da0006e8a18a0a7bd54fcaa0f4e67e5cee8d94f3  ./BERG21.lean
+3b132f48c4171052b1713885ac103aec0fa2dc158ceb94c74dbefc6fa3da5b74  ./BERG21/ThmB.lean
+2bb2d1ae8f678d4fd5c960953761900fe343524c7eb3818dd1e4ee3f3056365e  ./BERG21/Main.lean
+96c90cab985010e8f6840267e3ccccabf6b6bae7f19c5ec8b4ee743f9d2e499e  ./BERG21/LinSys.lean
+31739e677460a56104620df8fcaa8e59f65a8b9c0e7246e94efd2224bdac4e05  ./BERG21/ThmA.lean
+02cec596662a29eba3e922266a0eca0eba941b7528764907037d618105dc700b  ./BERG21/ThmB4.lean
+170538425e44fad91e180cf61a4436b4379c5076626b9119a7322bd1d7ff6c09  ./BERG21/Bilin.lean
+7fdcde480e20ca1e19a02e50f28ba0f0e744b20a756cd7a12c4a237d312fdfc7  ./BERG21/LinCpt.lean
+30cc52f37b3e1b311b938bf05c1fe0b023fa7062b310fbff747647a7522edd01  ./BERG21/Explicit.lean
+4889648e43b49540319766e75d8b0dcc51f01d8ed833122d79832907177d0a01  ./BERG21/Defs.lean
+⚠ [8925/8934] Built BERG21.LinSys (5.9s)
+warning: BERG21/LinSys.lean:56:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8927/8934] Built BERG21.LinCpt (6.7s)
+warning: BERG21/LinCpt.lean:14:0: automatically included section variable(s) unused in theorem `BERG21.mem_nhds_pi_iff`:
+  [Field k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/LinCpt.lean:26:0: automatically included section variable(s) unused in theorem `BERG21.lc_sub`:
+  [TopologicalSpace k]
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace k] [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/LinCpt.lean:117:15: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: BERG21/LinCpt.lean:117:15: This simp argument is unused:
+  ContinuousLinearMap.sum_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: BERG21/LinCpt.lean:136:0: automatically included section variable(s) unused in theorem `BERG21.IsLinearlyCompact.fip_family`:
+  [TopologicalSpace k]
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace k] [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/LinCpt.lean:160:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BERG21/LinCpt.lean:161:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BERG21/LinCpt.lean:183:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BERG21/LinCpt.lean:194:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BERG21/LinCpt.lean:195:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: BERG21/LinCpt.lean:203:6: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+warning: BERG21/LinCpt.lean:252:36: `Topology.IsInducing.topologicalAddGroup` has been deprecated: Use `Topology.IsInducing.isTopologicalAddGroup` instead
+warning: BERG21/LinCpt.lean:288:14: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+⚠ [8928/8934] Built BERG21.ThmB4 (6.5s)
+warning: BERG21/ThmB4.lean:30:0: automatically included section variable(s) unused in theorem `BERG21.hensel_solve`:
+  [IsDomain O]
+  [IsDiscreteValuationRing O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain O] [IsDiscreteValuationRing O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8930/8934] Built BERG21.Bilin (5.2s)
+warning: BERG21/Bilin.lean:58:0: automatically included section variable(s) unused in theorem `BERG21.JointlyCont.separately`:
+  [TopologicalSpace k]
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace k] [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/Bilin.lean:79:0: automatically included section variable(s) unused in theorem `BERG21.transport_apply`:
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/Bilin.lean:82:0: automatically included section variable(s) unused in theorem `BERG21.transport_sep`:
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: BERG21/Bilin.lean:83:7: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BERG21/Bilin.lean:84:8: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: BERG21/Bilin.lean:86:0: automatically included section variable(s) unused in theorem `BERG21.image_eq_preimage`:
+  [DiscreteTopology k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DiscreteTopology k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [8932/8934] Built BERG21.Main (3.9s)
+info: BERG21/Main.lean:65:0: 'BERG21.isLinearlyCompact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:66:0: 'BERG21.weight_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:67:0: 'BERG21.explicitCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:68:0: 'BERG21.corollary21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:69:0: 'BERG21.corollary_algClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:70:0: 'BERG21.SeparatelyCont.jointly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:71:0: 'BERG21.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:72:0: 'BERG21.theoremB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:73:0: 'BERG21.theoremB2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:74:0: 'BERG21.theoremB3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:75:0: 'BERG21.theoremB4Real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:76:0: 'BERG21.theoremB4Henselian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:77:0: 'BERG21.padic_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BERG21/Main.lean:78:0: 'BERG21.laurent_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8934 jobs).
+lake build exit 0
+kernel replay BERG21.Bilin exit 0
+kernel replay BERG21.Defs exit 0
+kernel replay BERG21.Explicit exit 0
+kernel replay BERG21.LinCpt exit 0
+kernel replay BERG21.LinSys exit 0
+kernel replay BERG21.Main exit 0
+kernel replay BERG21.ThmA exit 0
+kernel replay BERG21.ThmB4 exit 0
+kernel replay BERG21.ThmB exit 0
+overall exit 0

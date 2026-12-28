@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on thirty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on thirty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 2 results
 - [Further results of substance](#further-results-of-substance): 15
-- [Smaller questions](#smaller-questions): 20
+- [Smaller questions](#smaller-questions): 21
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -186,6 +186,7 @@ Recent side questions, short extensions or related results.
 | **[Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md)** <br>*work in progress* | If two algebras are the same apart from their gradings, then the quivers (arrow diagrams) of their parts in degrees 0 and 1 agree too. | **Claimed**, for Question 6.5 of [arXiv:2609.03288v1](https://arxiv.org/abs/2609.03288v1). Known before when the degree 0 part is semisimple | [![Lean](assets/status-lean.svg)](problems/graded-algebras-gabriel-quivers/lean/README.md) |
 | **[Initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md)** <br>*work in progress* | The least degree of a polynomial in the symbolic powers of an ideal rises at least once in every N − 1 steps (every step for N = 1). In characteristic p > 0 and N ≥ 3 it need not rise at every step. | **Claimed**, for Questions 4.6 and 4.7 of [arXiv:2612.31989v1](https://arxiv.org/abs/2612.31989v1). Characteristic 0 was already known | [![Part Lean](assets/status-part.svg)](problems/symbolic-powers-initial-degrees/lean/README.md) <sup>8</sup> |
 | **[Conductances of cylindrical networks](problems/cylindrical-networks-conductance-recovery/README.md)** <br>*work in progress* | For critical canonical electrical networks on a cylinder, measurements at the boundary that record winding determine the conductances, up to a known symmetry for one kind of crossing. | **Claimed**, for part (3′) only of Conjecture 6.3 of [arXiv:1104.4998v1](https://arxiv.org/abs/1104.4998v1). The other parts are not treated | [![Paper](assets/status-paper.svg)](problems/cylindrical-networks-conductance-recovery/PROVENANCE.md) |
+| **[Images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md)** <br>*work in progress* | Must the set of values of a continuous bilinear map between linearly compact vector spaces be closed? Yes over every finite field. Over every infinite field there is a short counterexample. | **Claimed**, for Question 21 of [arXiv:1007.0223v3](https://arxiv.org/abs/1007.0223v3) (Bergman, 2011) | [![Lean](assets/status-lean.svg)](problems/bilinear-images-linearly-compact-spaces/lean/README.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 ## Narrow result, probably overtaken
@@ -215,6 +216,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** New note posted as **work in progress**: a claimed answer to a 2011 question of Bergman on [images of bilinear maps](problems/bilinear-images-linearly-compact-spaces/README.md) (yes over finite fields, no over infinite ones), with a [Lean proof](problems/bilinear-images-linearly-compact-spaces/lean/README.md). A further theorem on algebras in the same note is not in Lean. No human has checked it or that the formal statement matches the published question.
 - **28 December 2026.** New note posted as **work in progress**: a claimed proof of one part, (3′), of a conjecture of Lam and Pylyavskyy on [recovering the conductances of cylindrical networks](problems/cylindrical-networks-conductance-recovery/README.md). No human has checked it, and there is no Lean proof.
 - **28 December 2026.** New note posted as **work in progress**: claimed answers to two questions of Nguyen on [initial degrees of symbolic powers](problems/symbolic-powers-initial-degrees/README.md). The [counterexamples](problems/symbolic-powers-initial-degrees/lean/README.md) and the [answer yes to Question 4.7](problems/symbolic-powers-initial-degrees/lean-question-4-7/README.md) have Lean proofs, the second with a weaker constant than the one claimed; the sharp constant has been read by AI models only. No human has checked it.
 - **28 December 2026.** New note posted as **work in progress**: a claimed answer (yes) to a question of Dramburg on [Gabriel quivers of graded algebras](problems/graded-algebras-gabriel-quivers/README.md), with a [Lean proof](problems/graded-algebras-gabriel-quivers/lean/README.md). No human has checked it or that the formal statement matches the published question.
