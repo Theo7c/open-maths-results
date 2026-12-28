@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on ten open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on eleven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -23,6 +23,7 @@ Proofs and partial results on ten open problems, written by AI and coordinated b
 | **[Strong shift equivalence](problems/similar-2x2-implies-sse/band-3t-4t.md)** | Similar nonnegative 2×2 integer matrices are strong shift equivalent when 3t < −det ≤ 4t, where t is the trace. | Partly: one band of determinants. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full problem awaits review | [![Lean](assets/status-lean.svg)](problems/similar-2x2-implies-sse/lean-band/README.md) |
 | **[Robin eigenvalue and the disc](problems/robin-disc-conjecture/README.md)** <br>*work in progress* | A thin triangle beats the disc, so the disc is not always the best convex shape for the perimeter-scaled first Robin eigenvalue. | **Claimed**, a counterexample to a conjecture of Freitas and Laugesen as stated in two arXiv papers | [![Part Lean](assets/status-part.svg)](problems/robin-disc-conjecture/lean/README.md) <sup>3</sup> |
 | **[Constant Neumann data](problems/constant-neumann-data-2211-15110/README.md)** <br>*work in progress* | Circular sectors and other convex shapes break two conjectures of Huang, Li, Li and Yao. | **Claimed**, for the wording in arXiv v2 | [![Paper](assets/status-paper.svg)](problems/constant-neumann-data-2211-15110/PROVENANCE.md) |
+| **[Biorderable weakly branch group](problems/biorderable-weakly-branch-group/README.md)** <br>*work in progress* | A biorderable weakly branch group exists. The example is countable but not finitely generated. | **Claimed**, for Question 7 of [arXiv:2612.40770v1](https://arxiv.org/abs/2612.40770v1). A finitely generated example is not given | [![Paper](assets/status-paper.svg)](problems/biorderable-weakly-branch-group/PROVENANCE.md) |
 | **[Discrete Lane–Emden equation](problems/discrete-lane-emden-critical-exponent-zd/README.md)** | At least two positive solutions just below the critical exponent. | No: a related result | [![Paper](assets/status-paper.svg)](problems/discrete-lane-emden-critical-exponent-zd/PROVENANCE.md) |
 
 These are short descriptions. The exact statements, with every assumption and limit, are in [Results in detail](docs/RESULTS.md).
@@ -39,6 +40,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **28 December 2026.** Posted as **work in progress**: a [biorderable weakly branch group](problems/biorderable-weakly-branch-group/README.md), answering a question published on arXiv on 24 December. No human has checked it, and there is no Lean proof yet.
 - **28 December 2026.** Second version of the [Caputo claim](problems/caputo-one-spectrum-order-nine-fifths/README.md): the same 19 statements with a shorter Lean proof that is easier to rebuild. AIM's Comparator accepted it on our own machine. The version reported to AIM is [archived unchanged](https://github.com/Theo7c/open-maths-results/tree/aim397-v1-20261227/problems/caputo-one-spectrum-order-nine-fifths).
 - **28 December 2026.** Two notes posted as **work in progress**: a [counterexample to the Freitas–Laugesen disc conjecture](problems/robin-disc-conjecture/README.md) for the Robin eigenvalue, with its α = 1 case checked in Lean, and [counterexamples to two conjectures on constant Neumann data](problems/constant-neumann-data-2211-15110/README.md). No human has checked either.
 - **28 December 2026.** Released a [43-vertex counterexample to Mojallal Question 6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md), with kernel-checked Lean proof and reproducibility files. Novelty is not established.

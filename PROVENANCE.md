@@ -88,6 +88,10 @@ The explicit 43-vertex counterexample was found and written by Claude Opus 5.6, 
 
 Both notes were written by Claude Opus 5.6 and reviewed by Gemini and GPT 6.3 Astra models. Passages changed after the GPT review were rechecked only by Claude Sonnet 5.6, the same family as the author. For the Robin note, the counterexample at α = 1 is checked in Lean with the three standard axioms; its formal statement has not been independently reviewed. No human verification or novelty claim. See the [Robin provenance](problems/robin-disc-conjecture/PROVENANCE.md) and the [Neumann provenance](problems/constant-neumann-data-2211-15110/PROVENANCE.md).
 
+## Work in progress: biorderable weakly branch group
+
+Written by Claude models. Reviewed by GPT 6.3 Astra, GPT 6.2 Sol and Kimi K3.1 Pro. No human verification, Lean proof or novelty claim. See its [provenance](problems/biorderable-weakly-branch-group/PROVENANCE.md).
+
 ## Not done for any complete result
 
 No human mathematician has checked them. The random-projection registry limit, its explicit rate, its exact order 1/d and an all-powers upper bound of order 1/d, the partial size-8 directed-cycle theorem, the k = 3 Ritz sine bound, the full-sum one-sign-change Ritz bound, the Ritz bound for m <= 3, the planar floating-body theorem the claimed AIM 397 counterexample, the exact Mojallal Q6.3 counterexample, and the α = 1 Robin disc counterexample have been formally verified in Lean. The remaining paper results are unformalised unless a linked verification package says otherwise. Novelty is unknown.
