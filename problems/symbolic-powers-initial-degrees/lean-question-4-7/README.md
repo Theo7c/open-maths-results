@@ -1,6 +1,6 @@
 # Lean check: Question 4.7, with a weaker constant
 
-**Status: complete for Question 4.7 as asked. Theorem A of the [written proof](../proof.md), with its sharp constant max(1, N − 1), is not checked.** The Lean code was written by Claude. The formal statement was compared with the paper by two AI models, one of them from another company, and not by a human.
+**Status: complete for Question 4.7 as asked. Superseded by a [later Lean proof](../lean-theorem-a/README.md) of Theorem A, with the constant max(1, N − 1) for all nonzero proper graded ideals.** This one is shorter. The Lean code was written by Claude. The formal statement was compared with the paper by two AI models, one of them from another company, and not by a human.
 
 ## Statement proved
 
@@ -18,7 +18,7 @@ The definitions are in [SYMB47X/Defs.lean](SYMB47X/Defs.lean) and the theorems i
 
 ## Limits
 
-- **The constant may depend on the ideal I.** It does not depend on n, which is what the question asks. One constant for all ideals, such as max(1, N − 1), is not proved in Lean.
+- **The constant may depend on the ideal I.** It does not depend on n, which is what the question asks. One constant for all nonzero proper graded ideals, namely max(1, N − 1), is proved in the [later folder](../lean-theorem-a/README.md).
 - The Lean proof takes a shorter route than the written proof, so it does not check the written proof.
 - `n - A` stops at 0 in Lean. This makes no difference for large n.
 - That the statement is the one asked in the source paper is a matter of reading the source.

@@ -1,6 +1,6 @@
-# Partial Lean check: symbolic powers whose initial degree does not grow
+# Lean check: symbolic powers whose initial degree does not grow
 
-**Status: partial. This folder checks the counterexamples (Theorem B). A [second folder](../lean-question-4-7/README.md) checks the positive answer to Question 4.7 with a weaker constant. Theorem A, with its sharp constant max(1, N − 1), is not checked.** The Lean code was written by Claude. The formal statement was compared with the paper by another AI model, and not by a human.
+**Status: complete for the counterexamples (Theorem B). Theorem A, with its constant max(1, N − 1), is checked in [another folder](../lean-theorem-a/README.md).** The Lean code was written by Claude. The formal statement was compared with the paper by another AI model, and not by a human.
 
 ## Statement proved
 
@@ -17,10 +17,9 @@ The definitions are in [SYMB47/Defs.lean](SYMB47/Defs.lean) and the theorems in 
 
 Two consequences are proved too. `question46Fails`: the answer to Question 4.6 is no for every N ≥ 3 and every field of characteristic p > 0. `noSmallerConstant`: for the same N and fields, no constant smaller than N − 1 works in Question 4.7.
 
-## Not covered by Lean
+## Not covered here
 
-- **Theorem A**, with its constant max(1, N − 1). Lean shows that nothing smaller works (N ≥ 3, characteristic p) and, in the [second folder](../lean-question-4-7/README.md), that some constant works for each ideal. It does not show that N − 1 works.
-- In characteristic p, the positive answer to Question 4.6 for N ≤ 2.
+- **Theorem A** and the positive answer to Question 4.6 for N ≤ 2. Both are proved in [another folder](../lean-theorem-a/README.md).
 - The remarks and corollaries in the other sections.
 - That the statements are the ones asked for in the source paper. That is a matter of reading the source.
 - Anything about earlier work.

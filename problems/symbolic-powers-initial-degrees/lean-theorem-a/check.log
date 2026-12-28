@@ -1,0 +1,62 @@
+result SYMB47A commit ebf04d8d6dc1417e87b17e880fbade423bab9603
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+95e871a60490f96460ecf1103fb812022682f7a32c7e11451a27279c43a6da9a  ./SYMB47A.lean
+df9422a0b2305751d0c85e4bb53bfbdb3c82f60c62c0699ec75e7fd1cc81df05  ./SYMB47A/Graded.lean
+308c0a06ff1b42550ae44ce508e69af9c010c44e4061094ef2660b8313228900  ./SYMB47A/Coeff.lean
+443607ceb02bc6f8520d9451d6c642cce6c38061638ced7ae7b6d596c932be23  ./SYMB47A/Main.lean
+f8cedfe5cc6249542564bf01c219bd7dccd06a9c6511adefffe3811bae1a7031  ./SYMB47A/Tests.lean
+b59cbcec433be85e2a956a2deb06dbf03455eff7db5b68577376cf251d22d153  ./SYMB47A/LocalThm.lean
+049857b066f4cf3e686633fa1a6501b756ca0f1769cbeaa443c809f6642a3248  ./SYMB47A/Root.lean
+9af2e0bbf42fbbe0236640a662126ebab6b2852ac18f111a8ee80cc2f7f34349  ./SYMB47A/Relation.lean
+48324d3e55a3bdb5e1b56bd2deca16f6469afd2fc3a90feaf92fdd20a7524fe2  ./SYMB47A/HeightOne.lean
+5f799f4888dbc66a6ed660a549758be56784271ad8e891fe2c9f92ddcf6d39f4  ./SYMB47A/Count.lean
+dcd53360abac3ba1eff0dcc63b5f82ea3c26a5d8e1712ab97164d39aa48f6603  ./SYMB47A/DescentP.lean
+7b00bbef9021ab28204cf965550b4147807a93f253d6272ed5f66d6293464b8a  ./SYMB47A/LocDer.lean
+99dd70a66ae193f0757199aa2d45d4fa9e706c28e6dda76beccde879ab141fed  ./SYMB47A/Symb.lean
+0cfae916f5c9d8b373a27bafc3999164db5ba574cd58ab3d05a41e398d847540  ./SYMB47A/Reduction.lean
+35e2d3069f4cea6bd609a595a497ad7967dbc555ffb2ca85623c1167a1dbb36b  ./SYMB47A/Defs.lean
+d437e4cefa6220b5c48f131fb2d0566ddd7c33926021b14b7e016762dac3688a  ./SYMB47A/Params.lean
+b7db8fff567d3f5751d6a3c9a16af9c13c586289a9670bde1501d30a60d81bbf  ./SYMB47A/DescentZero.lean
+ed24e0d098c2607faa1b00acc25429ca9048b07581baaa93b96abd161b3a99aa  ./SYMB47A/Deriv.lean
+ℹ [8925/8942] Built SYMB47A.HeightOne (5.2s)
+info: SYMB47A/HeightOne.lean:48:0: 'SYMB47A.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8927/8942] Built SYMB47A.Relation (5.5s)
+info: SYMB47A/Relation.lean:132:0: 'SYMB47A.exists_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8932/8942] Built SYMB47A.Reduction (6.1s)
+info: SYMB47A/Reduction.lean:223:0: 'SYMB47A.exists_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8933/8942] Built SYMB47A.Graded (5.4s)
+info: SYMB47A/Graded.lean:137:0: 'SYMB47A.ass_le_irr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47A/Graded.lean:138:0: 'SYMB47A.lt_of_irr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8936/8942] Built SYMB47A.LocalThm (5.7s)
+info: SYMB47A/LocalThm.lean:181:0: 'SYMB47A.local_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8937/8942] Built SYMB47A.LocDer (7.9s)
+info: SYMB47A/LocDer.lean:210:0: 'SYMB47A.local_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8938/8942] Built SYMB47A.Params (6.1s)
+info: SYMB47A/Params.lean:160:0: 'SYMB47A.local_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8939/8942] Built SYMB47A.DescentP (5.1s)
+info: SYMB47A/DescentP.lean:116:0: 'SYMB47A.descent_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8940/8942] Built SYMB47A.Main (4.3s)
+info: SYMB47A/Main.lean:36:0: 'SYMB47A.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47A/Main.lean:37:0: 'SYMB47A.alphaAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYMB47A/Main.lean:38:0: 'SYMB47A.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8942 jobs).
+lake build exit 0
+kernel replay SYMB47A.Coeff exit 0
+kernel replay SYMB47A.Count exit 0
+kernel replay SYMB47A.Defs exit 0
+kernel replay SYMB47A.Deriv exit 0
+kernel replay SYMB47A.DescentP exit 0
+kernel replay SYMB47A.DescentZero exit 0
+kernel replay SYMB47A.Graded exit 0
+kernel replay SYMB47A.HeightOne exit 0
+kernel replay SYMB47A.LocalThm exit 0
+kernel replay SYMB47A.LocDer exit 0
+kernel replay SYMB47A.Main exit 0
+kernel replay SYMB47A.Params exit 0
+kernel replay SYMB47A.Reduction exit 0
+kernel replay SYMB47A.Relation exit 0
+kernel replay SYMB47A.Root exit 0
+kernel replay SYMB47A.Symb exit 0
+kernel replay SYMB47A.Tests exit 0
+overall exit 0

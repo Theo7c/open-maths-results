@@ -1,6 +1,6 @@
 # Initial degrees of symbolic powers: Questions 4.6 and 4.7 of arXiv:2612.31989v1
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Theorem B is [Lean-verified](lean/README.md). So is the answer yes to Question 4.7, [with a weaker constant](lean-question-4-7/README.md); Theorem A, with its sharp constant, is not. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). [Theorem A](lean-theorem-a/README.md) and [Theorem B](lean/README.md) are Lean-verified; the Lean proof of Theorem A differs from the one below in several places. Theorem 1 as worded, the corollary in section 4 and the computed checks are not in Lean. Not peer reviewed. Novelty and priority are not established.
 
 Setting (as in the paper): S = k[x_0..x_N], k perfect, I a proper nonzero graded ideal,
 I^(n) = ⋂_{P ∈ Ass(I)} (I^n S_P ∩ S) (associated primes, embedded ones included), I^(n) = S for n ≤ 0,
