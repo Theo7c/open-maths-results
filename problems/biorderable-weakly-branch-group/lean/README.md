@@ -42,5 +42,6 @@ With elan installed and about 8 GB of disk for Mathlib:
 | Axioms used by the main theorems | only `propext`, `Classical.choice` and `Quot.sound` |
 | `sorry`, `native_decide` or added axioms | none |
 | Statement compared with the paper's definitions | Gemini Helium (Google): matches, including "not finitely generated" and "not branch" |
+| Independent source replay by another project (Infinilux) | [reported as passed](https://github.com/Infinilux/xiaoti-kuangzuo/issues/1#issuecomment-8156745013): all 15 modules, Lean 4.34.1 with `--trust=0` and a reduced set of Mathlib imports; three standard axioms, no `sorryAx`; all five properties confirmed. By their own account not a complete reproduction of our original workflow |
 
 A build with a freshly downloaded Mathlib was not run. In the logs, one line for `lemma4` prints `choice`; that is `Classical.choice` with its name shortened.

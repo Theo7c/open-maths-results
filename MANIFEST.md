@@ -21,8 +21,8 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `docs/RESULTS.md` | 36531 | `61b4ebc59ea820af3b4999593d3ac6c069607472811ca61636bb44067c5972a0` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/biorderable-weakly-branch-group/PRIOR-ART.md` | 2270 | `b125298996a1cccd12951fbc596079cd911e57f2f15d65963c348eae4f9ed091` |
-| `problems/biorderable-weakly-branch-group/PROVENANCE.md` | 3306 | `f4e9bd8e156cdb33c9a84b0e6c5181be283aaf7d9f7541e1ad9027ea54dccf77` |
-| `problems/biorderable-weakly-branch-group/README.md` | 2545 | `ee42693a2192bf8c8650f3c574308e3ddc581f3448079c69b0a9c1913a881e04` |
+| `problems/biorderable-weakly-branch-group/PROVENANCE.md` | 3689 | `6b113db43fc829c1d8dfdd8af68604314a2710b11762934eb5b600beb397a318` |
+| `problems/biorderable-weakly-branch-group/README.md` | 2834 | `37add86c6c13ca67bc0661b15a207e39ad63b99f9b57815654a6f40ca10b1e35` |
 | `problems/biorderable-weakly-branch-group/checks/check.py` | 4422 | `87e671eeaac512ef4c542ac7acf764d783d35475f41e42152b833c7e59864c47` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7.lean` | 64 | `688b9f2a48cb4d56755cb893088dfde742e058ac0b9a9d89ac6060d0444163c8` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7/Basic.lean` | 5309 | `53c23b133580fe81de884cf0305816e834ba6c4e345ea8f3f7bb3015faa11c8f` |
@@ -40,7 +40,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/biorderable-weakly-branch-group/lean/BIWB7/StepA.lean` | 10934 | `cac52f7fc041a7c68c9b5dbf485b923edfd9bcdf72418fe34d4bdfee460077b7` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7/StepB.lean` | 8487 | `8c134a810125bbcef5ef919085e2a19438bbcf8e4b42898c3f08a568268b03bc` |
 | `problems/biorderable-weakly-branch-group/lean/BIWB7/StepC.lean` | 20430 | `af007e59194f164d6b135510bd601a4f6ed78e618d821763f56eab054d829f7e` |
-| `problems/biorderable-weakly-branch-group/lean/README.md` | 3157 | `ad57329d59732756b2b7dca9620ea638dc1c76df78ef709d641e64be116f82ea` |
+| `problems/biorderable-weakly-branch-group/lean/README.md` | 3546 | `3aed05e1e3de9ac933fbb8844f792e614fd39ee903f7621a3bc81e2461f92d11` |
 | `problems/biorderable-weakly-branch-group/lean/build.log` | 3079 | `8e18436d8317d7ee12a3332a8804c660f0e255dd41bf372f0d95beb793fa94fd` |
 | `problems/biorderable-weakly-branch-group/lean/kernel-check.log` | 2057 | `f444cd78cdff6a771d208337677eb8fd293d7dde90d1aeb9169c8492cb1a09a1` |
 | `problems/biorderable-weakly-branch-group/lean/lake-manifest.json` | 3225 | `ecb4731e6f61089ea05a0d8735e3ac4ea2efbbe4147341a0e8b0f3401d92a548` |

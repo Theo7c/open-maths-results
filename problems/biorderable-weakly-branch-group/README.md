@@ -18,6 +18,7 @@ The group is **not finitely generated**; the source does not ask for that. We ha
 
 - [proof.md](proof.md): full proof
 - [lean/](lean/README.md): Lean proof that the group exists and is neither finitely generated nor branch, with the exact statement and how to check it
+- [Independent replay of the Lean proof](https://github.com/Infinilux/xiaoti-kuangzuo/issues/1#issuecomment-8156745013) by the team behind Infinilux/xiaoti-kuangzuo, 28 December 2026: they report that it passed. It was not a full reproduction of our build, and is not a human peer review.
 - `checks/`: random test of the order on the first groups of the construction (`python check.py`, usually a few seconds, at most about 40).
 
 ## Background and credit
