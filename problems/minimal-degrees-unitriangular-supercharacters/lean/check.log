@@ -1,0 +1,126 @@
+result UTC commit 75cf39c0cee48f42abb182f3508ff31068026fdf
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+0cf6340103f7dcda6c25ea6cac0a0a55abc3daf2fb6550b344f7044c83dd23e0  ./UTC/Sanity.lean
+55b44e5703d0a0f71e19c20ab5db1b324765f9b82ab719a378f47134f0bf5963  ./UTC/Main.lean
+6f62e8f713cba3081811cf5925d1bf7369a543fa8a47363d0497b36ef0ad74e9  ./UTC/Rep.lean
+74bcc6fb8c16ac9225340038c2eeb8212107a9336b13165afb1964f6f1910acf  ./UTC/Tests.lean
+381085926836a98300255ca165580252cf9381c11455225ebd82556908454bfd  ./UTC/Lam.lean
+c923d40fd32a7b05926d28d767de682a96013a955f0f7be9390884241a27404e  ./UTC/Bessel.lean
+58b6315352722630bb9e060211f1b9c24384e95df9e92cccefd0c9dd9b7fad23  ./UTC/Bound.lean
+4d77839ceb0a043cf286b157ea70a6bf7a565845d1d1af3c3f5dd13e987bcc0d  ./UTC/Comb.lean
+84476ad0646fb7581ddd1d866d2632d5dff5577f6f50f78048645e8cc3b0568d  ./UTC/Grp.lean
+1e2538c87be08aab8b4a8c22add6256ef81e562663bab9eb4b2cb71d43941e06  ./UTC/Alg.lean
+0dee1b3fbdaa9fb2ea90b38653b95f9936500c58a0ac55a41e48da0e92dbcea0  ./UTC/Defs.lean
+9c94aa0bc300961dcab8a3cc8d9047e0873d4d626667585855690bfd783f85c7  ./UTC.lean
+⚠ [8925/8936] Built UTC.Alg (8.1s)
+warning: UTC/Alg.lean:78:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8926/8936] Built UTC.Bessel (6.3s)
+warning: UTC/Bessel.lean:41:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: UTC/Bessel.lean:51:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: UTC/Bessel.lean:52:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: UTC/Bessel.lean:60:0: automatically included section variable(s) unused in theorem `UTC.inner_vec`:
+  [Group G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Group G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [8927/8936] Built UTC.Tests (8.6s)
+info: UTC/Tests.lean:30:0: ([(1, 3), (2, 5), (3, 6), (4, 7)], [(1, 2), (2, 3), (2, 4), (3, 4)], 7, 14,
+  [[1, 2, 3, 5, 6], [2, 4, 5, 7], [3, 4, 6, 7]])
+info: UTC/Tests.lean:32:0: ([(1, 4), (2, 5), (3, 7), (4, 6), (5, 8), (6, 9)], [(1, 2), (1, 3), (2, 3), (2, 4), (3, 5), (3, 6), (4, 5), (5, 6)], 12,
+  24, [[1, 3, 4, 7], [2, 3, 5, 7, 8], [3, 6, 7, 9], [1, 2, 4, 5, 6, 8, 9]])
+info: UTC/Tests.lean:34:0: ([(1, 4), (2, 6), (3, 7), (4, 5), (5, 8)], [(1, 2), (1, 3), (2, 3), (2, 5), (3, 5)], 10, 18,
+  [[1, 2, 4, 6], [1, 3, 4, 7], [2, 3, 6, 7], [2, 5, 6, 8], [3, 5, 7, 8]])
+info: UTC/Tests.lean:36:0: ([(1, 4), (2, 5), (3, 6)], [(1, 2), (1, 3), (2, 3)], 6, 9, [[1, 2, 4, 5], [1, 3, 4, 6], [2, 3, 5, 6]])
+⚠ [8929/8936] Built UTC.Grp (6.4s)
+warning: UTC/Grp.lean:45:47: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show mat g i j = 0 from g.2.2 i j h, h.ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UTC/Grp.lean:52:21: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hl i j h', h'.ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UTC/Grp.lean:66:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: UTC/Grp.lean:68:26: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UTC/Grp.lean:73:27: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h i j hlt hij, hlt.ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UTC/Grp.lean:240:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: UTC/Grp.lean:243:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: UTC/Grp.lean:264:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8931/8936] Built UTC.Rep (18s)
+warning: UTC/Rep.lean:11:0: automatically included section variable(s) unused in theorem `UTC.rho_rho`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UTC/Rep.lean:187:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: UTC/Rep.lean:184:0: automatically included section variable(s) unused in theorem `UTC.supp_single`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UTC/Rep.lean:198:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: UTC/Rep.lean:235:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: UTC/Rep.lean:247:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8932/8936] Built UTC.Sanity (5.2s)
+warning: UTC/Sanity.lean:20:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8933/8936] Built UTC.Bound (7.3s)
+warning: UTC/Bound.lean:29:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+ℹ [8934/8936] Built UTC.Main (4.2s)
+info: UTC/Main.lean:35:0: 'UTC.conjecture_2_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UTC/Main.lean:36:0: 'UTC.constituent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8936 jobs).
+lake build exit 0
+kernel replay UTC.Alg exit 0
+kernel replay UTC.Bessel exit 0
+kernel replay UTC.Bound exit 0
+kernel replay UTC.Comb exit 0
+kernel replay UTC.Defs exit 0
+kernel replay UTC.Grp exit 0
+kernel replay UTC.Lam exit 0
+kernel replay UTC.Main exit 0
+kernel replay UTC.Rep exit 0
+kernel replay UTC.Sanity exit 0
+kernel replay UTC.Tests exit 0
+overall exit 0

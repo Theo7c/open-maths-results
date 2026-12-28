@@ -1,6 +1,6 @@
 # Minimal degrees of supercharacter constituents of UT_n(q), in every characteristic
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. Conjecture 2.16 is [Lean-verified](lean/README.md); no human has checked the proof or the formal statement. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published conjecture
 
@@ -14,13 +14,14 @@ The conjecture holds for every prime power q, including p = 2 and every p < n. E
 
 ## What is not claimed
 
-- **Conjecture 1.3 (the small-degree asymptotic) is not claimed as a new result.** It follows from published results: the orbit count of Marberg (arXiv 1012.2191) with Lim's rank lemma, the older bound e >= d - |Cr| (Dipper and Guo), and Lim's own counting. It is recorded at the end of proof.md with that credit.
+- **Conjecture 1.3 (the small-degree asymptotic) is not claimed as a new result.** It follows from published results: the orbit count of Marberg (arXiv 1012.2191) with Lim's rank lemma, the older bound e >= d - |Cr| (Dipper and Guo), and Lim's own counting. It is recorded at the end of proof.md with that credit, and it is not covered by the Lean proof.
 - The bound on the number of constituents (at most q^m) is not new.
 - Lim's Conjecture 1.5, on the total number of irreducible characters of UT_n(q), is not addressed.
 
 ## Files
 
 - [proof.md](proof.md): the statement and proof
+- [lean/](lean/README.md): Lean proof of Conjecture 2.16 and of the bound on the number of constituents, with what it does not cover
 - `checks/`: a small-case computation that does not use the proof (from inside `checks/`: `python check.py 2 7 6`, `python check.py 3 6 4`; needs numpy) and its output
 
 ## Background and credit

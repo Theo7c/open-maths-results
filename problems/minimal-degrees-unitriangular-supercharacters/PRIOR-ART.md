@@ -20,3 +20,5 @@
 - Aktanov, Expositiones Mathematicae (2026), DOI 10.1016/j.exmath.2026.125827: closed access, not even the abstract read on the last attempt (a reviewer earlier saw abstract and preview, on path-type supports in large characteristic).
 - André 1995 and 2002: refused.
 Google Scholar, MathSciNet and Stack Exchange were not searched properly.
+
+**Lean.** The source's author has a public Lean repository, [mlyean/lean-nc-max](https://github.com/mlyean/lean-nc-max), for a companion paper, arXiv 2612.04923. We read its README and its two theorem statements. They bound arcs plus maximal chains in 3-noncrossing set partitions and count the extremal ones. They say nothing about character degrees, so they do not prove Conjecture 2.16. No Lean version of Conjecture 2.16 was found, but that search was not finished; see the [Lean page](lean/README.md).

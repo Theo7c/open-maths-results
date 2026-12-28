@@ -1,6 +1,6 @@
 # Lim's minimal-degree conjecture for every prime power
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. Theorem A and the Corollary are also [proved in Lean](lean/README.md), partly by a different route; the Observation is not. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 Notation is that of M. Y. Lim, arXiv 2612.35750v1. q is any power of any prime p, psi a nontrivial linear character of F_q, Lambda a set partition of [n] with arc labels a_{ij} in F_q^x. d(Lambda) is the sum of j-i-1 over the arcs; xi_Lambda is the supercharacter, that is, lambda (below) induced from N to UT_n(q). lambda^S is the character lambda (below) induced from N to S. N_{Lambda,e}(q) counts the distinct irreducible constituents of xi_Lambda of degree q^e, and N_{n,e}(q) the irreducible characters of UT_n(q) of degree q^e.
 
