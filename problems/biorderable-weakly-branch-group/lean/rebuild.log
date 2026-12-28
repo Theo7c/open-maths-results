@@ -1,0 +1,29 @@
+Mon Dec 28 15:03:41 UTC 2026
+BIWB7/Basic rc=0
+BIWB7/Defs rc=0
+BIWB7/Interfaces rc=0
+BIWB7/Lemma1 rc=0
+'BIWB7.lemma1_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+BIWB7/Magnus rc=0
+'BIWB7.lemma4' depends on axioms: [propext, choice, Quot.sound]
+BIWB7/StepA rc=0
+BIWB7/StepB rc=0
+BIWB7/StepC rc=0
+BIWB7/Bridge rc=0
+BIWB7/Density rc=0
+'BIWB7.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+BIWB7/Final rc=0
+'BIWB7.main_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+BIWB7/FreeConj rc=0
+'BIWB7.freeConj' depends on axioms: [propext, Quot.sound]
+BIWB7/Main rc=0
+'BIWB7.exists_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BIWB7.exists_biorderable_weaklyBranch_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BIWB7/Sanity rc=0
+'BIWB7.levelTransitive_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BIWB7.not_biorderable_of_involution' depends on axioms: [propext]
+root rc=0
+'BIWB7.exists_biorderable_weaklyBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BIWB7.lemma4' depends on axioms: [propext, Classical.choice, Quot.sound]
+check rc=0
+Mon Dec 28 15:05:22 UTC 2026

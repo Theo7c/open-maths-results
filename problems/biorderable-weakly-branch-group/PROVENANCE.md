@@ -11,10 +11,12 @@ Every step below was done by AI models. No human mathematician has checked this 
 | Third review | GLM-5.4 (Zhipu AI), 28 December 2026 | holds, only optional suggestions; read the wording before the fixes above |
 | Review of the first public version | another AI reviewer (model not recorded), 28 December 2026 | no gap found; supplied the argument of Proposition 6 and the earlier references added in this version |
 | Write-up and check of Proposition 6 | Claude Opus 5.6 (Anthropic), 28 December 2026 | no gap found; **the written version has not been reviewed by another model**. GPT, Kimi and GLM did not see this proposition |
+| Lean proof of the Theorem | Claude models (Anthropic), 28 December 2026 | builds with the three standard axioms only; see [lean](lean/README.md) |
+| Comparison of the Lean statement with the paper's definitions | Gemini Helium (Google), 28 December 2026 | all 9 points match |
 | Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
 
 **Text changes after review.** After the first review only the status line and bookkeeping words changed. After the final review these passages were reworded: the scope sentence; Section 5 on the source's Theorem 6 and on conjugates of c; one explanatory sentence each in Lemma 1 and Lemma 4. No statement or proof step changed. After the first public version (commit f4c3c8d), the remark that the group is not branch, which had relied on another project, was replaced by a direct proof (Proposition 6), and credits were added. The theorem and its proof did not change.
 
 **Relies on (cited, not proved here).** Nothing beyond standard facts (Baire's theorem, free products, the Magnus map). The result that no branch group is biorderable, credited to another project, is not used.
 
-**Lean.** No Lean proof yet. An attempt started on 28 December 2026.
+**Lean.** The Theorem is proved in [Lean](lean/README.md) for every sequence of branching numbers at least 2. That the group is not finitely generated, and Proposition 6 (not branch), are proved on paper only. When the Lean proof was added, only the status line of proof.md changed.
