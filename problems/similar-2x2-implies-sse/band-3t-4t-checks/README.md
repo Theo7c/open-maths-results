@@ -30,7 +30,7 @@ The cited result is E. Jeandel, *Combinatorial Search for Strong Shift Equivalen
 
     [[x+z, x+4z], [y+3z, y+z]]  ~  [[x+z, (x+4z)(y+3z)], [1, y+z]].
 
-Its chain is not included in this release. It is used:
+Its chain is not part of the Python certificate here. The Lean package in `../lean-band/` includes it, transcribed from Jeandel's companion page and credited to him. It is used:
 
 - for t ≥ 22, at e = 5;
 - for t ≤ 21, at ten values: (t,p) = (5,17), (8,29), (9,29), (9,31), (10,31), (12,37), (12,41), (14,47), (16,53), (18,59).

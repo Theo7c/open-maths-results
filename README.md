@@ -38,7 +38,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 - **28 December 2026.** Released a [43-vertex counterexample to Mojallal Question 6.3](problems/mojallal-2026-q63-zero-forcing-forts/README.md), with kernel-checked Lean proof and reproducibility files. Novelty is not established.
 
-- **28 December 2026.** The strong shift equivalence band is now checked in Lean, with nothing assumed. The full problem is still open.
+- **28 December 2026.** The strong shift equivalence band is now checked in Lean, with nothing assumed. For the full problem, [Left to Solve](https://lefttosolve.com/p/similar-2x2-implies-sse) reports that it accepted another contributor's Lean proof on 27 December ([pull request 382907](https://github.com/lefttosolve2/open-math-agents/pull/382907)); its reviewers have not yet confirmed that the formal statement matches the problem.
 - **27 December 2026.** The Caputo claim went to AIM as [issue 321](https://github.com/MColbrook/AIM/issues/321) and [pull request 322](https://github.com/MColbrook/AIM/pull/322), with the full Lean package.
 - **27 December 2026.** New: K<sub>10,n</sub> in Lean, a wider 3D floating-body range, and one bound for all powers in the random projection problem.
 - **26 December 2026.** Two Lean pieces on strong shift equivalence were merged into the [Left to Solve](https://lefttosolve.com) registry: [a reduction](https://github.com/lefttosolve2/open-math-agents/pull/376123) and [one of its subproblems](https://github.com/lefttosolve2/open-math-agents/pull/377416). The full problem is still open.

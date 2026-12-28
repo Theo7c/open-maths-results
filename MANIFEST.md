@@ -12,7 +12,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 1812 | `8e5f6388abc741b50cd467f0b649f3c5c110f2ec8b4b76484dbc1d5ca7165939` |
 | `PROVENANCE.md` | 13844 | `bf67a89faea0a8f87c2877f7f49a191ee09fdd8112b0f422e404a69c7d73e0e0` |
-| `README.md` | 7240 | `2518ee491fff405fef0d849d7381904b697b61e726e5da90e7c6541d269937a0` |
+| `README.md` | 7541 | `d2bdd86e8b7e3e8daf78d47026a6f6d7eb766108b21aa211d37eb425552f7e00` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
@@ -972,11 +972,11 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/mojallal-2026-q63-zero-forcing-forts/verify/cand43_cert.json` | 2713 | `10c9596272a2a28de2177a2a44e85f7c5babbd61cc41e714229642397292c183` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/verify/verifierA.py` | 2892 | `676533bdd13df9ee705191ae4e2a4b3aa4493de95a57089eeda01e3bfdc16151` |
 | `problems/mojallal-2026-q63-zero-forcing-forts/verify/verifierB.py` | 2745 | `60c26d52c72317a22987644ec61375841aae368d9e3f039e064ae79b0da0b47f` |
-| `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 7609 | `635ac5781c8d959bc843c6509e9b3f0a7312f647cdbe2e26fd88d74343ef8803` |
+| `problems/similar-2x2-implies-sse/BAND-3T-4T-PRIOR-ART.md` | 7979 | `7bc2680a0c213fc65313c09d07c3c1396bcf7cdd56d5b5863b019d98ee713fef` |
 | `problems/similar-2x2-implies-sse/BAND-3T-4T-PROVENANCE.md` | 5177 | `adacd69fd8d4ad28dcc4649742364c604bcbeaa2bd4d1e8510f71ced67ee7ff3` |
 | `problems/similar-2x2-implies-sse/PROVENANCE.md` | 1507 | `4d7ac90d2d34f25acd8e59097b383b17aa486b004aaf8732b7f5be3091b74931` |
 | `problems/similar-2x2-implies-sse/README.md` | 10939 | `e17b6bcdea5aafbe908663d57e948102862ff2dbd85e355657b6437b68380752` |
-| `problems/similar-2x2-implies-sse/band-3t-4t-checks/README.md` | 4075 | `fd341328d16f5faf6bc8690c1e97c2c23bff79f1a5e56d0c421b687d7eb25eee` |
+| `problems/similar-2x2-implies-sse/band-3t-4t-checks/README.md` | 4198 | `0c8dae9a952cedf4a4cce736e232b960792a1728f6efd3d41babb0f0d4906c90` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census.py` | 22302 | `a2c4af3a7ebc1431af617c62dd647f837c8548354830b43139dfae8854efaef8` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/band_census_cert.json.gz` | 295445 | `97ffb79f33242c8b1688b61d3acaf146c6a130cda7eb821f1590121e15126d47` |
 | `problems/similar-2x2-implies-sse/band-3t-4t-checks/found_chains.json` | 4121 | `2092f5007a512d8253d74065fe422fe9a1b641f74adde1727da2c151ac697f6c` |

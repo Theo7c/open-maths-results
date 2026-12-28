@@ -8,6 +8,8 @@
 
 If correct, these would contain the band result. We read the statements and the definitions, not the proofs, and we did not build any Lean code. We do not say that either claim is right or wrong. Wang cites note 000181, so these are not independent proofs.
 
+**Update, 28 December 2026.** [Left to Solve](https://lefttosolve.com/p/similar-2x2-implies-sse) reports that it accepted a Lean proof of the full primitive 2×2 statement, submitted on 27 December ([pull request 382907](https://github.com/lefttosolve2/open-math-agents/pull/382907)). Its statement check is still waiting for reviewers. We have not checked that proof.
+
 Apart from these two texts, the search did not see the band, or any all-t result beyond p ≤ 2t, proved anywhere. This is not evidence of novelty. Baker 1987 was not read.
 
 ## Sources
