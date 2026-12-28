@@ -854,7 +854,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/g-knyazev-argentati-sine/one-sign-change.md` | 36060 | `dc67ce917940b85792cd91c5e62bb83eb56f995ca71cd904c713da60608c6236` |
 | `problems/g-knyazev-argentati-sine/proof.md` | 56236 | `a927f56ee9050624a8e7e2c84831b1a92082c5547513651c1d98c329d0106066` |
 | `problems/g-knyazev-argentati-sine/three-changes.md` | 27617 | `fcc24c36b0e037298ca77218de4e664126bef973be0992873f03994194d25d61` |
-| `problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md` | 1892 | `893cbdd92681a61a94e88e6af67274d71ee33fef6e7d47a97334cb02a213485f` |
+| `problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md` | 2542 | `fdcd2b7b395437e7e175581bb3007440b28140498c76e32bfc83795a97f7c234` |
 | `problems/goldberg-stable-norms-real-matrices/PROVENANCE.md` | 1342 | `1fe02d9fddea52bffb08d3f41b445b4c1250f8138b6561b005b4b0fadc46081b` |
 | `problems/goldberg-stable-norms-real-matrices/README.md` | 1825 | `26d12914db046f9e38385723cf8ad59a7556add6771ac2932f345bcd23c674fc` |
 | `problems/goldberg-stable-norms-real-matrices/checks/check.py` | 3852 | `5fe8fe3e93d00642289f6fd141f1e99c31f800609fd6ac26828e4413344d3a1e` |

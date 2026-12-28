@@ -13,6 +13,7 @@
 | Rodríguez Palacios, J. Algebra (2000), doi 10.1006/jabr.2000.8390 | a criterion for finite-dimensional complex algebras; only its zbMATH review read |
 | Friedland–Zenger (1984) | the complex case; the method needs complex rotations |
 | Friedland, *Stable convex sets of matrices*, Linear Multilinear Algebra 16 (1984) 285-294, [doi](https://doi.org/10.1080/03081088408817631) | publisher abstract read: bounded convex circular sets in complex matrix spaces; full text not read; see also [proof.md](proof.md) |
+| Friedland, *Stable convex sets of matrices*, MRC Technical Summary Report 2600 (1983), [scan](https://archive.org/details/DTIC_ADA136659) | report version, read from a machine-read scan: Theorem 1 treats bounded closed convex circular sets of complex matrices, and Theorem 2 treats bounded closed convex balanced sets of real matrices in which every matrix has only real eigenvalues; both assume that the span is a stable subspace containing the identity; neither covers the unit ball of an arbitrary norm on all real matrices, which contains matrices with non-real eigenvalues once the size is at least two; the 1984 journal text remains unread |
 | [arXiv:math/0212075](https://arxiv.org/abs/math/0212075) | a different boundedness question in real normed algebras |
 | Goldberg–Laffey ([arXiv:1505.01670](https://arxiv.org/abs/1505.01670)); Goldberg ([arXiv:1511.02732](https://arxiv.org/abs/1511.02732)), 2015 | later papers citing the 2008 paper, searched by keyword; Cayley–Dickson algebras and the radius, not this conjecture |
 
