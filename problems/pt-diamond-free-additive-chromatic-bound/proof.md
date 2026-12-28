@@ -1,6 +1,6 @@
 # An additive chromatic bound for {P_t, diamond}-free graphs, every t
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established. One theorem is cited (Gyárfás).
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). The theorem is [Lean-verified](lean/README.md). Not peer reviewed. Novelty and priority are not established. One theorem is cited (Gyárfás).
 
 **Theorem.** For every integer t >= 4 there is a constant c_t such that every finite {P_t, diamond}-free graph G satisfies chi(G) <= omega(G) + c_t.
 

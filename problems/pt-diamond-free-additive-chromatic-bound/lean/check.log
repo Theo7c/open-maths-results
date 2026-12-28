@@ -1,0 +1,31 @@
+result PTD commit c3aa2f486b8603d16d7478911472177f6e4bbd64
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+65f01ff879c75c9b9debdf46259ff26b992a1f2dae9a309b4e5dab868dee3af7  ./PTD.lean
+94b9d8ad54d74156c5368572d4f4fafb7ce49a90c00ab2100941b49a326e2d16  ./PTD/Main.lean
+c621a89f650a2916c1f159c0b1c11d87afd952b908c5d5e68233ef88a90669b1  ./PTD/Gyarfas.lean
+c9733980a262e4dd9b9b44e05eace17a756d6285e21deba8546fc227fdcb3c15  ./PTD/Lem1.lean
+ae3f03bb5ee01445969cfa2af53fadf90418b2f49380fd7cfbaaef7123797ccf  ./PTD/Low.lean
+f401962162e51f1361b5e6d8a76ee55d1f6857e5ba36245bce484bb2822c4a45  ./PTD/Path.lean
+e8181a3076b7093b5ad4f81e6f05a91ab7aefc4e7ab7c010f6de2726ea33ad32  ./PTD/Defs.lean
+90b8d91c5f923692570fb62ae389053606ff96f94f1314eeeee427b6481f7533  ./PTD/Lem2.lean
+⚠ [8926/8932] Built PTD.Low (30s)
+warning: PTD/Low.lean:233:48: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [8930/8932] Built PTD.Main (5.5s)
+info: PTD/Main.lean:205:0: 'PTD.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PTD/Main.lean:206:0: 'PTD.mainCorollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8932 jobs).
+lake build exit 0
+kernel replay PTD.Defs exit 0
+kernel replay PTD.Gyarfas exit 0
+kernel replay PTD.Lem1 exit 0
+kernel replay PTD.Lem2 exit 0
+kernel replay PTD.Low exit 0
+kernel replay PTD.Main exit 0
+kernel replay PTD.Path exit 0
+overall exit 0

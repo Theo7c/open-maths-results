@@ -1,0 +1,61 @@
+result GOLDBERG commit bff5805f960d15d1b8da6237e419c5983dd52041 (azure)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+b962962ac35bb4019f893888de341af403879e7f1d2b7ea027a372fc78161c89  ./GOLDBERG.lean
+ce5c82969d7450750b35b21c216c16a2d1e4146fbaaa65eeefe6a8b6f13ab0cc  ./GOLDBERG/Resolvent.lean
+6d98b5bd3d129918a457682a5d172eaf23411d7140929f73470a57fd4407e2b3  ./GOLDBERG/Mean.lean
+5aae292ecffcb68b244d99c26d1e420ca1703e6bf20972e0468f63cafee956b4  ./GOLDBERG/Defs.lean
+4a035aa22d13b7f1153d0fd8c697c246f8e0c5e85c99b74b5058bec1f8226c47  ./GOLDBERG/Bridge.lean
+0dbc6e2223aa1b7bfd9395da7cd662d7b33b9692802c2419f435d75d57c99b6e  ./GOLDBERG/Core.lean
+7dea385cf4a963af5b57e4e448f77cb48ee686afcd27e7306d85c7f2e6fb1bc9  ./GOLDBERG/KreissPow.lean
+775ba6a6ecb73204be9e75bc5f879324549adbf175323a6a5434c01baf59fd56  ./GOLDBERG/Norms.lean
+d5f441ba61a521f2e80fd87ace56e1ae65b022111e7b268818fb503405ccedbf  ./GOLDBERG/Main.lean
+5306229a4ec71b9439c2c17c6326f31b87492f987bb3d543633eed3f49a3611d  ./GOLDBERG/Kreiss.lean
+0c934bae480f73acf3e3c81c381b0115dc31b5a38bdc0eb63db3f753c640ecba  ./GOLDBERG/Cplx.lean
+⚠ [8925/8935] Built GOLDBERG.Norms (4.5s)
+warning: GOLDBERG/Norms.lean:57:34: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8931/8935] Built GOLDBERG.Resolvent (8.1s)
+warning: GOLDBERG/Resolvent.lean:22:67: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8932/8935] Built GOLDBERG.Bridge (7.1s)
+warning: GOLDBERG/Bridge.lean:18:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: GOLDBERG/Bridge.lean:34:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8933/8935] Built GOLDBERG.Main (4.8s)
+warning: GOLDBERG/Main.lean:59:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+info: GOLDBERG/Main.lean:87:0: 'GOLDBERG.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GOLDBERG/Main.lean:88:0: 'GOLDBERG.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GOLDBERG/Main.lean:89:0: 'GOLDBERG.theorem2_sharper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8935 jobs).
+lake build exit 0
+
+kernel replay GOLDBERG.Bridge exit 0
+
+kernel replay GOLDBERG.Core exit 0
+
+kernel replay GOLDBERG.Cplx exit 0
+
+kernel replay GOLDBERG.Defs exit 0
+
+kernel replay GOLDBERG.Kreiss exit 0
+
+kernel replay GOLDBERG.KreissPow exit 0
+
+kernel replay GOLDBERG.Main exit 0
+
+kernel replay GOLDBERG.Mean exit 0
+
+kernel replay GOLDBERG.Norms exit 0
+
+kernel replay GOLDBERG.Resolvent exit 0
+overall exit 0

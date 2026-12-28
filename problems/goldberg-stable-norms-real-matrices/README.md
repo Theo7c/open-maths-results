@@ -1,6 +1,6 @@
 # A norm on real n × n matrices is stable if and only if it is spectrally dominant
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The main theorem is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -17,6 +17,7 @@ The constant is explicit but far from sharp. Nothing is claimed for norms on pro
 ## Files
 
 - [proof.md](proof.md): full proof
+- [lean/](lean/README.md): Lean proof of the theorem, with what it does not cover
 - `checks/`: floating-point illustration only, not used in the proof (`python check.py`, 15 seconds).
 
 ## Background and credit

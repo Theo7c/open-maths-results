@@ -1,6 +1,6 @@
 # An additive chromatic bound for {P_t, diamond}-free graphs, for every t
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. The main theorem is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -17,6 +17,7 @@ Only existence is shown. The constant is enormous and the best c_t stays open. T
 ## Files
 
 - [proof.md](proof.md): full proof
+- [lean/](lean/README.md): Lean proof of the theorem, with what it does not cover
 - `checks/`: small-case check of the lemmas (`python check_lemmas.py 3`).
 
 ## Background and credit
