@@ -1294,7 +1294,7 @@ f5635df39483a03c4830a449c2c4ca1b7c88074548d1f91d63b6b8eecc77f5b1  problems/mo-48
 133084bd970c881d6e18917ca0af5831fc2689565ef8a827a61581ca7c2e4fb3  problems/mo-485413-large-power/uniform-power.md
 38e43bb4e4e8929ad481dfae743e46e34473cadb490bf1ec4e371a072b002766  problems/mojallal-2026-q63-zero-forcing-forts/PROVENANCE.md
 c4c06794de155fce4e35671b70fec749c67d4f1fa7b029d8e9eb484c61c33b3d  problems/mojallal-2026-q63-zero-forcing-forts/README.md
-4a23bd57ff1bae08e4ebf4c95a9a70491a3f9a929e13c5482c08d8eac19e41f2  problems/mojallal-2026-q63-zero-forcing-forts/SHA256SUMS
+616d0d1ed3e2cbe31371c7a95ae6b66f1364cb1652eb8f2e176be9d4a5311b32  problems/mojallal-2026-q63-zero-forcing-forts/SHA256SUMS
 0efd37a4c9705e68927f19780bfec4e2dd491e1fbe10e7c5f43b1f3d7f925a13  problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Basic.lean
 2500e7e6138ea21f8c652d516089d6da8efb50e4138da60483ced773a40047dd  problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63FortNumber.lean
 cc895ea7f91872bc25e4a2aee76d6342aae1ae23a47187a376a986ebd9c023ec  problems/mojallal-2026-q63-zero-forcing-forts/lean/ZF63Fractional.lean
