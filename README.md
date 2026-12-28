@@ -35,7 +35,7 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>1</sup> The K<sub>10,n</sub> [Lean proof](problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) uses `native_decide`, so it also trusts Lean's compiler.
 <sup>2</sup> The plane case is checked in full. In 3D only [one step](problems/floating-body-homothety-conjecture/lean-twocap/README.md) is.
 <sup>3</sup> Lean checks the counterexample at one parameter value, α = 1. The wider range is a paper proof.<br>
-<sup>4</sup> Lean checks that the group exists. That it is not finitely generated is a paper proof.
+<sup>4</sup> Lean checks that the group exists and that it is neither finitely generated nor branch.
 
 **What the labels mean**
 
