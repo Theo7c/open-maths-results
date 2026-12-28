@@ -10,7 +10,7 @@ are strong shift equivalent over the nonnegative integers Z+. An explicit chain 
 
 This note covers exactly this one pair. See [Scope](#scope) before quoting it.
 
-A second, separate paper note covers [the band 3t < -det <= 4t for every trace t](band-3t-4t.md): **computer-assisted, paper-reviewed by AI, not Lean-verified** ([provenance](BAND-3T-4T-PROVENANCE.md)). The rest of this page is about the single pair.
+A second, separate paper note covers [the band 3t < -det <= 4t for every trace t](band-3t-4t.md): **[Lean-verified](lean-band/README.md)** (the Lean proof is AI-written and not yet independently reviewed; [provenance](BAND-3T-4T-PROVENANCE.md)). The rest of this page is about the single pair.
 
 **Definition.** Two square matrices C, D over Z+ are *elementary* strong shift equivalent if C = RS and D = SR for some (possibly rectangular) matrices R, S over Z+. *Strong shift equivalence* (SSE) is the existence of a finite chain of such steps.
 
@@ -95,4 +95,4 @@ Searched on 26 December 2026, using public search terms and public pages.
 - This is **not** a proof of any statement in the Left to Solve registry. In particular it does not prove hypothesis H2 of the reduction `similar-2x2-implies-sse.R1`. H2 is a universal statement about a whole range of matrices; this pair is a single instance in that range.
 - The chain is **not claimed to be minimal** (neither in step count nor in intermediate matrix size).
 - No novelty or priority is claimed.
-- Nothing here has been formally verified in Lean. Formalisation is in progress.
+- This certificate has not been formally verified in Lean. The [band result](band-3t-4t.md) has been, but it does not cover this pair: for trace 4 the band is 12 < -det <= 16, and here -det = 11.

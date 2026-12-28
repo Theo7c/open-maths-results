@@ -1,8 +1,8 @@
 # Provenance of the band 3t < |det| ≤ 4t note
 
-26 December 2026. This page covers [band-3t-4t.md](band-3t-4t.md) only.
+26 December 2026, Lean status updated 28 December. This page covers [band-3t-4t.md](band-3t-4t.md) only.
 
-**Status: computer-assisted paper proof, reviewed by AI only, not Lean-verified.** No human mathematician has checked it. Novelty is not established and no priority is claimed. It is a partial result on one band of determinants and does not settle the catalogue entry. It has not been submitted to the catalogue.
+**Status: computer-assisted paper proof, reviewed by AI only; the theorem is also [Lean-verified](lean-band/README.md) (AI-written Lean, not yet independently reviewed).** No human mathematician has checked it. Novelty is not established and no priority is claimed. It is a partial result on one band of determinants and does not settle the catalogue entry. It has not been submitted to the catalogue.
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -14,16 +14,17 @@
 | Second independent review, of the combined text | GPT 6.2 Sol (OpenAI) | READY AFTER LISTED FIXES: fixes [a] and [d], the even-t e = 7 closure, all 46 printed chain pairs, 2,330 replays of the case moves, the small-trace census (including that Jeandel's k = 3 case alone covers the 14 values that need it), the citations, the scope and the prior-art wording checked; exact replacement text supplied for eleven places in the note and three in the prior-art note | - |
 | Application of the second review's fixes | Claude Opus | replacement texts applied verbatim, by a script that checked each old fragment matched exactly | not re-reviewed |
 | Release check of the files and the diff | an OpenAI assistant acting as release coordinator | exact files and diff confirmed | a file check, not a mathematical review |
+| [Lean proof](lean-band/README.md) of the theorem (28 December) | Claude Opus 5.6 (Anthropic) | complete, standard axioms only, no cited input assumed | its statement and definitions have not been independently reviewed |
 
 **Changes after the last review.** The second review's replacement texts were applied verbatim and were not re-reviewed. For release, these were replaced by plain descriptions: internal file names, working labels and script names. The status lines were rewritten, as were section 10 (now "Checks") and the closing fix map, and a reference list was added. Two further wording changes were made: "independently audited" became "independently audited by AI", and the Jeandel citation gained a link. No statement, proof step, table entry or factor was changed. Later, section 10 was rewritten again to describe the standalone check scripts added with this release. That rewrite was not reviewed.
 
-**What it depends on.**
+**What the paper proof depends on.** The Lean proof assumes none of these: it proves the first, and proves, replaces or does not need the others.
 - Jeandel, arXiv:2609.03567, Theorem 3, case k = 3. The statement was checked against the paper; the chains were not replayed.
 - Conway's topograph, for the river in section 3.
 - Four inputs from the unpublished working notes, restated in the note: the river description, the one-negative bridge with its factors, the four-state bridge (used only in the census) and the repaired period lemma with its argument.
 
 The census for t ≤ 21, the run-word replay and the Theorem F rebuilds are exact machine checks. Standalone scripts that re-check them are included in [`band-3t-4t-checks`](band-3t-4t-checks/README.md). They were written after both reviews, by Claude (Anthropic), and have not been reviewed. Jeandel's chain is not included. Ten census values and the e = 5 bridge for t ≥ 22 rest on his cited theorem; the scripts' README lists what they do not cover.
 
-**Third-party material.** No third-party paper is reproduced. Earlier results are cited and summarised in our own words.
+**Third-party material.** No third-party paper is reproduced. The Lean file [`Jeandel.lean`](lean-band/SSEBand/Jeandel.lean) contains Jeandel's 17-step chain, taken from his public [companion page](https://members.loria.fr/EJeandel/sse.html) and credited there; we found no licence on that page, and ours does not cover his chain. Earlier results are cited and summarised in our own words.
 
 Original note and documentation: [CC BY 4.0](../../LICENSES/CC-BY-4.0.txt), to the extent applicable. See [repository licensing and credit](../../LICENSE.md).

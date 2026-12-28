@@ -1,6 +1,6 @@
 # Similar implies strong shift equivalent for 2x2 matrices with 3t < −det ≤ 4t
 
-*Work in progress, 26 December 2026. **Paper proof with exact computer checks, reviewed by AI only.** Not checked by a human mathematician, not peer reviewed and not Lean-verified. Novelty is not established and no priority is claimed; the prior-art search was bounded (see [BAND-3T-4T-PRIOR-ART.md](BAND-3T-4T-PRIOR-ART.md)). How the note was made and reviewed is in [BAND-3T-4T-PROVENANCE.md](BAND-3T-4T-PROVENANCE.md).*
+*Work in progress, 26 December 2026. **Paper proof with exact computer checks, reviewed by AI only.** Not checked by a human mathematician and not peer reviewed. Since 28 December 2026 the theorem is also [verified in Lean](lean-band/README.md), with none of the cited inputs of section 2 assumed; that proof is AI-written and awaits independent review. Novelty is not established and no priority is claimed; the prior-art search was bounded (see [BAND-3T-4T-PRIOR-ART.md](BAND-3T-4T-PRIOR-ART.md)). How the note was made and reviewed is in [BAND-3T-4T-PROVENANCE.md](BAND-3T-4T-PROVENANCE.md).*
 
 This note does **not** solve the catalogue entry `similar-2x2-implies-sse`. It overlaps the open registry node `similar-2x2-implies-sse.R1.H2.R1.H2` only for t < 128 (a finite set): that node's cubic clause forces −det > 4t once t ≥ 128. It has not been submitted to the catalogue.
 

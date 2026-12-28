@@ -10,4 +10,6 @@ The Ritz registry definitions reproduced in the k=3, one-sign-change, top-two an
 The random-projection definitions are also reproduced in the explicit-rate and sharp-rate Lean packages, with the same source and contributor as for B301.
 The floating-body registry definitions and statement reproduced in the planar Lean package originate from lefttosolve2/open-math-agents, statement contributor @cenyejinxi (PR #346505), Apache-2.0.
 
+The 17-step chain in `problems/similar-2x2-implies-sse/lean-band/SSEBand/Jeandel.lean` is by Emmanuel Jeandel (arXiv:2609.03567 and its companion page). It is third-party material and is not relicensed here.
+
 The AIM 397 folder (problems/caputo-one-spectrum-order-nine-fifths) is AI-generated proof and Lean formalization; Theo Coates is research coordinator and human submitter. See its NOTICE.md.
