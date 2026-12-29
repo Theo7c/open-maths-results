@@ -2,7 +2,7 @@
 
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed.
 
-AI agents (Claude) searched on 28 December 2026. **No earlier proof for general q > 1 was found in the sources listed. The search is not complete, a search cannot prove novelty, and none is claimed.** Times are UTC.
+AI agents (Claude) searched on 28 December 2026, with a shorter repeat on 29 December. **No earlier proof for general q > 1 was found in the sources listed. The search is not complete, a search cannot prove novelty, and none is claimed.** Times are UTC.
 
 ## Source and closest earlier result
 
@@ -16,7 +16,7 @@ AI agents (Claude) searched on 28 December 2026. **No earlier proof for general 
 |---|---|
 | Audenaert, [arXiv 0705.1276](https://arxiv.org/abs/0705.1276) (read in full) | Norm inequality and the case T = I only |
 | [arXiv 1403.7062](https://arxiv.org/abs/1403.7062) (Petz–Virosztek), [arXiv 1405.7885](https://arxiv.org/abs/1405.7885) (Pitrik–Virosztek) | Other Tsallis (strong) subadditivity inequalities, with no operator T on one factor |
-| [arXiv 2003.04520](https://arxiv.org/abs/2003.04520), [arXiv 2111.14626](https://arxiv.org/abs/2111.14626) | Partial trace inequalities for block matrices; no Tsallis powers in the abstracts |
+| [arXiv 2003.04520](https://arxiv.org/abs/2003.04520) (published as [doi 10.1016/j.laa.2022.01.006](https://doi.org/10.1016/j.laa.2022.01.006)), [arXiv 2111.14626](https://arxiv.org/abs/2111.14626) | Both cite the source. The theorem statements of the arXiv versions were read on 29 December: partial trace, determinant and norm inequalities for block matrices, in first powers; no Tsallis powers |
 | [arXiv 2611.15431](https://arxiv.org/abs/2611.15431) | Recorded as a different statement |
 | Morelli–Huber, [arXiv 2612.17074](https://arxiv.org/abs/2612.17074) | Linear operator inequalities (first powers, the r = 1 type); no Tsallis q. The r = 1 case of (L_r) is of a known type and is not claimed as new |
 
@@ -48,12 +48,17 @@ These ran before the fresh check (about 11:17–13:26), partly before the genera
 
 Earlier in the day some GitHub searches ran (several code searches were refused with HTTP 429); this complete run supersedes them.
 
+## Repeated before the Lean proof was added, 29 December
+
+- **GitHub** (complete, 02:27 UTC). 'partial subadditivity Tsallis' and the source's DOI: no hits in repositories or issues; in code, only our own files. 'Besenyei Petz': no hits in repositories or issues. 'Tsallis entropy Lean': five issues or pull requests. The descriptions of three were read: [QICLean](https://github.com/LionSR/QICLean/pull/1379) (Tsallis relative entropy), [TauCeti](https://github.com/TauCetiProject/TauCeti/pull/69799) (the q-logarithm of a real number) and a review of an unrelated MathOverflow question; the other two were judged by title. None states inequality (8). The last two terms were not checked in code search.
+- **Citing papers.** Semantic Scholar lists 7 papers citing the source. None claims general q by title.
+- **arXiv.** A search for "partial subadditivity" returned nothing.
+
 ## Not read or not searched
 
 - **GitHub code search, broad terms:** 'Besenyei Petz conjecture' and 'Tsallis relative operator entropy subadditivity' not checked in code (narrowed search, above).
-- A. Besenyei, "A note on a trace inequality for positive block matrices" (2013), a technical report cited by Ileri–Demir: unread.
+- A. Besenyei, "A note on a trace inequality for positive block matrices" (2013), a technical report cited by Ileri–Demir: unread. A web search on 29 December found no copy, and the author's site is closed to outside visitors.
 - Two Milne-type papers citing Besenyei–Petz (2024, 2026): seen by title only.
-- "Extensions of some matrix inequalities related to trace and partial traces", Linear Algebra Appl. (2022), [doi 10.1016/j.laa.2022.01.006](https://doi.org/10.1016/j.laa.2022.01.006): not read (no abstract in OpenAlex). Its title suggests trace and partial trace inequalities.
 - MathOverflow and Stack Exchange directly; aixiv beyond its front page; Hexagon in the fresh pass.
 - Palomar in the fresh pass, conjectures.io, and Prove2Me and mathdiscoveries beyond their front pages.
 - Partial copies of `atlas-lean` and `formalpedia` beyond file names.

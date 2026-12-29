@@ -276,7 +276,7 @@ No human verification or novelty claim. The main result is also [proved in Lean]
 
 ## Work in progress: Tsallis entropy, 28 December 2026
 
-No human verification, Lean proof or novelty claim. The case q = 2 is due to Ileri and Demir, and T = I to Audenaert.
+No human verification or novelty claim. The claim is also [proved in Lean](problems/tsallis-partial-subadditivity/lean/README.md), by Claude; Claude and Gemini Helium compared the formal statement with the question. The case q = 2 is due to Ileri and Demir, and T = I to Audenaert.
 
 | Note | Written by | Reviewed by |
 |---|---|---|

@@ -1,0 +1,144 @@
+result TSALLIS commit c6c981fcb4bcd61cee2f153ed865e6cfb97f323a
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+f3d668c79bf5e67b8776cf5bd7e393fa8fcea865c012a3e0722083a927dabeb0  ./TSALLIS/Main.lean
+e93f50ab5682c6e22abc29e478be09703d6750ec6886086cdc3a9a16925aa697  ./TSALLIS/Pinch.lean
+fdfd3df396e62da7d361c1a0d61063a9c27feacde6da05fda9ff526ac8d246d7  ./TSALLIS/Scalar.lean
+9d2d2947ad3ab8f174d5439fe0f1e2bdf2be7485b41ae770cfc4c58427811693  ./TSALLIS/Basic.lean
+42a366caf9cd64e72ba8f071509701455e3c551d6b0086ba9f08e149a077b8f8  ./TSALLIS/Upper.lean
+4094964c0e5dccb711f79b7dc58dcf7adab2c063083a1fb4ea296bfbffb54486  ./TSALLIS/Core.lean
+bd18a7e78ebc6d4b6f28c55873483fdaa0cca5cb8a8ee384c3c215da896c586f  ./TSALLIS/Lower.lean
+368d39b50e9cd5eb56cdd58cafab7efa0311cad5061643d34e844d5ac5846833  ./TSALLIS/Ops.lean
+bdf20d34572c03cd1d89160be6a204b31dd635627812faee5b5f480a90f8f6e6  ./TSALLIS/Defs.lean
+c2b74a58317713c0de95c85ccf09b7896db21322549cdd38a9f7f26a3ea1d2d4  ./TSALLIS.lean
+⚠ [8924/8934] Built TSALLIS.Defs (6.0s)
+warning: TSALLIS/Defs.lean:46:31: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ptr2, trace, mul_comm, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: TSALLIS/Defs.lean:64:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8925/8934] Built TSALLIS.Basic (7.6s)
+warning: TSALLIS/Basic.lean:65:0: automatically included section variable(s) unused in theorem `TSALLIS.le_of_qf`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Basic.lean:76:0: automatically included section variable(s) unused in theorem `TSALLIS.qf_mono`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8927/8934] Built TSALLIS.Ops (6.5s)
+warning: TSALLIS/Ops.lean:18:0: automatically included section variable(s) unused in theorem `TSALLIS.psd`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Ops.lean:34:0: automatically included section variable(s) unused in theorem `TSALLIS.herm_smul_one`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8928/8934] Built TSALLIS.Lower (7.8s)
+warning: TSALLIS/Lower.lean:43:0: automatically included section variable(s) unused in theorem `TSALLIS.le_add_nn`:
+  [Fintype n]
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8931/8934] Built TSALLIS.Pinch (6.0s)
+warning: TSALLIS/Pinch.lean:25:0: automatically included section variable(s) unused in theorem `TSALLIS.em_mul`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Pinch.lean:32:0: automatically included section variable(s) unused in theorem `TSALLIS.bd_herm`:
+  [Fintype A]
+  [Fintype B]
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Pinch.lean:47:0: automatically included section variable(s) unused in theorem `TSALLIS.qf_bd`:
+  [DecidableEq B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8932/8934] Built TSALLIS.Main (7.0s)
+warning: TSALLIS/Main.lean:16:0: automatically included section variable(s) unused in theorem `TSALLIS.re_conj_right`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Main.lean:110:18: This simp argument is unused:
+  conjTranspose_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hK, kroneckerMap_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: TSALLIS/Main.lean:111:32: This simp argument is unused:
+  conjTranspose_kronecker
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hK, kroneckerMap_apply, one_apply, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: TSALLIS/Main.lean:203:0: automatically included section variable(s) unused in theorem `TSALLIS.trace_ptr2`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Main.lean:216:0: automatically included section variable(s) unused in theorem `TSALLIS.ptr2_mul`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Main.lean:227:0: automatically included section variable(s) unused in theorem `TSALLIS.sub_kron`:
+  [Fintype n]
+  [DecidableEq n]
+  [Fintype m]
+  [DecidableEq m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] [Fintype m] [DecidableEq m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TSALLIS/Main.lean:230:0: automatically included section variable(s) unused in theorem `TSALLIS.kron_sub`:
+  [Fintype n]
+  [DecidableEq n]
+  [Fintype m]
+  [DecidableEq m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [DecidableEq n] [Fintype m] [DecidableEq m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: TSALLIS/Main.lean:268:0: 'TSALLIS.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8934 jobs).
+lake build exit 0
+kernel replay TSALLIS.Basic exit 0
+kernel replay TSALLIS.Core exit 0
+kernel replay TSALLIS.Defs exit 0
+kernel replay TSALLIS.Lower exit 0
+kernel replay TSALLIS.Main exit 0
+kernel replay TSALLIS.Ops exit 0
+kernel replay TSALLIS.Pinch exit 0
+kernel replay TSALLIS.Scalar exit 0
+kernel replay TSALLIS.Upper exit 0
+overall exit 0

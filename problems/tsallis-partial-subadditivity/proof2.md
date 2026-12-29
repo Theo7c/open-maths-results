@@ -1,6 +1,6 @@
 # Partial subadditivity of quantum Tsallis entropy: non-integer q > 2
 
-Status: reviewed by AI only (final review by GPT Sol; see PROVENANCE.md); not peer reviewed; no Lean. Continues PROOF.md (Prop. A is used, nothing else there).
+Status: reviewed by AI only (final review by GPT Sol; see PROVENANCE.md); not peer reviewed; the claim, not each step, is checked in Lean (see lean/README.md). Continues PROOF.md (Prop. A is used, nothing else there).
 Notation: r = q-1, s = r-1. (L_r): w^r + w_A^r (x) I <= I + I (x) w_B^r for every state w on A (x) B.
 By Prop. A, (L_r) for all states gives the conjecture for q = 1 + r, all dimensions, all rho, all T >= 0.
 

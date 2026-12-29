@@ -1,6 +1,6 @@
 # Partial subadditivity of quantum Tsallis entropy: 1 < q <= 2 and all integers q
 
-Status: reviewed by AI only (final review by GPT Sol; see PROVENANCE.md); not peer reviewed; no Lean. Finite dimensions throughout; r = q - 1 > 0.
+Status: reviewed by AI only (final review by GPT Sol; see PROVENANCE.md); not peer reviewed; the claim, not each step, is checked in Lean (see lean/README.md). Finite dimensions throughout; r = q - 1 > 0.
 This file proves 1 < q <= 2 and every integer q; the remaining case, non-integer q > 2, is proved in proof2.md.
 
 Target. For a state rho on H1 (x) H2 with marginals rho1, rho2 and T >= 0 on H1,

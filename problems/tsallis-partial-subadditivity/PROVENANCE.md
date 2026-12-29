@@ -2,11 +2,11 @@
 
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed.
 
-28 December 2026. This page covers [proof.md](proof.md) and [proof2.md](proof2.md).
+28 and 29 December 2026. This page covers [proof.md](proof.md) and [proof2.md](proof2.md).
 
-**Status: paper proof, reviewed by AI only; not human-peer-reviewed; no Lean; novelty unestablished.** AI review is not peer review.
+**Status: claim [proved in Lean](lean/README.md); written proof reviewed by AI only; not human-peer-reviewed; novelty unestablished.** AI review is not peer review.
 
-## Steps and reviews (times UTC)
+## Steps and reviews (28 December unless stated, times UTC)
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -17,42 +17,18 @@
 | Gemini wording notes applied to proof.md | Claude, 15:53 | wording only, no mathematical change: self-duality of S_q irreducibles stated; Σ c_k < ∞; trace Jensen for any convex f and isometry; k_ij when l_i = l_j | all four edits are in sections 3–4, which the final review did not need to check |
 | Final review, proof.md and proof2.md (frozen text) | GPT Sol (codex `gpt-6.2-sol`, medium effort), read-only, 15:56 | **HOLDS**: full answer for every real q > 1, all finite dimensions, all ρ12, all T ≥ 0 | did not check the journal wording, prior art, or the superseded sections (proof.md sections 3–4); three cosmetic notes, below |
 | Out-of-date status lines corrected in the package copy (proof.md lines 3-4 and section 5; proof2.md line 3), 28 Dec 2026 | Claude | status and cross-reference wording only, no mathematical change | not seen in the final review; read afterwards by GPT Sol, next row |
-| Check of the wording changes | GPT Sol (same model, a new run), read-only, about 20:59 | the four Gemini edits and the status changes preserve the mathematics; Theorems 1, 4 and 5 cover every real q > 1; the Lean target below states the claim faithfully. Two wording fixes, in the README and on this page, applied | did not reread the journal article, run the numerical checks or compile Lean |
+| Check of the wording changes | GPT Sol (same model, a new run), read-only, about 20:59 | the four Gemini edits and the status changes preserve the mathematics; Theorems 1, 4 and 5 cover every real q > 1; the Lean statement then drafted on this page states the claim faithfully. Two wording fixes, in the README and on this page, applied | did not reread the journal article, run the numerical checks or compile Lean |
+| Lean proof of the claim | Claude Opus 5.6, 29 Dec 2026 | proves the claim for every real q > 1; compiled, and replayed in Lean's kernel | partly another route; does not check the written steps |
+| Lean statement compared with the question | Claude Sonnet, then Gemini Helium (Google), read-only, 29 Dec 2026 | both: matches, with notes on wording only; Gemini also read every module and found the main lemmas sound | neither read the journal article or ran Lean |
+| Status lines of proof.md and proof2.md | Claude, 29 Dec 2026 | "no Lean" replaced by a pointer to the Lean proof | no other change |
 
 The final reviewer was told that the journal does not state the range of q beside (8), and was told not to open the working notes or earlier reviews. It remarked that the inequality fails for q < 1 on full-rank product states, which supports q > 1 as the range. That remark is not part of the claim here.
 
-**Exact versions.** proof.md and proof2.md are the text the final review read, changed only by the status-line and cross-reference corrections listed in the table above. SHA-256 of the files here: proof.md `18589246d0de3c38295e49a772f8b34a8eff327ecb08b1ccdc51d2a3f2b9f9f2`, proof2.md `246755b491067e4f70de658d300451840cdf4db5830fe782d91bfa5db11ec84b`. They differ from the files read in the last GPT Sol check (`805d1e3426cd7f108222c4fbb51dec1bc88967ee69ed7a2f7a3783f40fb576a8` and `cbc392db49755283dacf4aaa8178d8bd4a6e620939c189a1d79cf91290982d1a`) only by backslashes that make formulas display correctly. The working repository is not published.
+**Exact versions.** proof.md and proof2.md are the text the final review read, changed only by the status-line and cross-reference corrections listed in the table above. SHA-256 of the files here: proof.md `5dfa4fb73200f6522515e1e6277ef36f8f15d968b8126062122ce7d0de142b8a`, proof2.md `daf4673c31192e10d8d4e4730d708160ddf716b360ba36413874b8044d06edbf`. They differ from the files read in the last GPT Sol check (`805d1e3426cd7f108222c4fbb51dec1bc88967ee69ed7a2f7a3783f40fb576a8` and `cbc392db49755283dacf4aaa8178d8bd4a6e620939c189a1d79cf91290982d1a`) only by backslashes that make formulas display correctly and by the words about Lean in the status lines. The working repository is not published.
 
-## Lean target
+## Lean
 
-No Lean proof exists. The intended Lean 4/Mathlib signature (statement only; it has not been compiled):
-
-```lean
-import Mathlib
-
-open Matrix Kronecker
-open scoped ComplexOrder
-
-variable {n m : Type*} [Fintype n] [DecidableEq n] [Fintype m] [DecidableEq m]
-
-/-- Reduced density matrices (partial traces). -/
-def ptr2 (ρ : Matrix (n × m) (n × m) ℂ) : Matrix n n ℂ := fun i i' => ∑ j, ρ (i, j) (i', j)
-def ptr1 (ρ : Matrix (n × m) (n × m) ℂ) : Matrix m m ℂ := fun j j' => ∑ i, ρ (i, j) (i, j')
-
-/-- q-logarithm by continuous functional calculus: log_q x = (x^(q-1) - 1)/(q-1). -/
-noncomputable def logq {k : Type*} [Fintype k] [DecidableEq k] (q : ℝ) (A : Matrix k k ℂ) :
-    Matrix k k ℂ :=
-  (q - 1)⁻¹ • (cfc (fun x : ℝ => x ^ (q - 1)) A - 1)
-
-axiom besenyei_petz_partial_subadditivity (q : ℝ) (hq : 1 < q)
-    (ρ : Matrix (n × m) (n × m) ℂ) (hρ : ρ.PosSemidef) (htr : ρ.trace = 1)
-    (T : Matrix n n ℂ) (hT : T.PosSemidef) :
-    0 ≤ ((T ⊗ₖ (1 : Matrix m m ℂ)) * ρ *
-        (logq q ρ - logq q (ptr2 ρ) ⊗ₖ (1 : Matrix m m ℂ)
-          - (1 : Matrix n n ℂ) ⊗ₖ logq q (ptr1 ρ))).trace
-```
-
-Under `ComplexOrder`, `0 ≤ z` means z is real and non-negative, as in the source. `x ^ (q - 1)` is `Real.rpow`, which is 0 at x = 0 for q > 1.
+The whole claim is proved in Lean, for every real q > 1; see [lean/README.md](lean/README.md) for the statement, the checks and the limits. The proof goes partly by another route, so it confirms the claim and not each step of proof.md and proof2.md. The statement agrees with the one drafted on this page on 28 December, before there was a Lean proof.
 
 ## Known cosmetic notes, not applied
 

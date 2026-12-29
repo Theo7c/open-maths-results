@@ -2,7 +2,7 @@
 
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed.
 
-**Status:** Paper proof, reviewed by AI only; not human-peer-reviewed; no Lean; novelty unestablished.
+**Status:** [Lean-verified](lean/README.md) for the whole claim below, partly by another route than the written proof. The written proof was reviewed by AI only. No human has checked either, or that the Lean statement matches the question. Novelty unestablished.
 
 ## Claim
 
@@ -33,7 +33,7 @@ A. Ileri, S. Demir, "On an inequality conjectured by Besenyei and Petz", Oper. M
 - Nothing about equality cases.
 - No separate claim about the operator (partial trace) conjecture on p. 306 of Ileri–Demir. It may be equivalent to the statement above, but we have not checked that.
 - No novelty and no priority beyond "no earlier proof found in the sources listed" in [PRIOR-ART.md](PRIOR-ART.md), and that search is not complete.
-- No human review and no Lean formalisation.
+- No human review. Lean confirms the claim, not each step of the written proof.
 
 ## The proof
 
@@ -46,7 +46,7 @@ Read [proof.md](proof.md), then [proof2.md](proof2.md). Relative to the frozen r
 | 2 < q ≤ 3 | proof2.md, sections 1–2 (Theorem 4) |
 | q ≥ 3 | proof2.md, sections 1 and 3–6 (Theorem 5) |
 
-**Edits after the final review (no mathematical change).** proof.md was written before proof2.md, so its status lines and section 5 said that non-integer q > 2 was a gap, and both files called themselves "not independently reviewed". These were corrected after the review: (1) the status line of proof.md and of proof2.md now says reviewed by AI only, not peer reviewed, no Lean; (2) proof.md line 4 and the heading and text of section 5 now point to proof2.md for non-integer q > 2. Not checked in the final review: four Gemini wording edits in proof.md sections 3–4 (see [PROVENANCE.md](PROVENANCE.md)). A second GPT Sol run on the same day read these edits and found that they preserve the mathematics. Sections 3–4 of proof.md (Theorems 2 and 3) are not needed for the claim.
+**Edits after the final review (no mathematical change).** proof.md was written before proof2.md, so its status lines and section 5 said that non-integer q > 2 was a gap, and both files called themselves "not independently reviewed". These were corrected after the review: (1) the status line of proof.md and of proof2.md then said reviewed by AI only, not peer reviewed, no Lean (the last words were updated on 29 December, when the Lean proof was added); (2) proof.md line 4 and the heading and text of section 5 now point to proof2.md for non-integer q > 2. Not checked in the final review: four Gemini wording edits in proof.md sections 3–4 (see [PROVENANCE.md](PROVENANCE.md)). A second GPT Sol run on the same day read these edits and found that they preserve the mathematics. Sections 3–4 of proof.md (Theorems 2 and 3) are not needed for the claim.
 
 ## Status
 
@@ -58,7 +58,7 @@ Read [proof.md](proof.md), then [proof2.md](proof2.md). Relative to the frozen r
 | Human peer review | Not done |
 | Numerical checks | [verify/check_proof2.py](verify/check_proof2.py), floating point, no violation recorded; output not kept |
 | Novelty | Unestablished; bounded [prior-art search](PRIOR-ART.md); GitHub search: 0 hits, code search narrowed |
-| Lean formalisation | None |
+| Lean formalisation | [Whole claim](lean/README.md), for every real q > 1; statement compared with the question by AI only |
 | Release | Work in progress; not peer reviewed |
 
 All text and the proof were produced by AI models, coordinated by Theo7c. AI review is not peer review.

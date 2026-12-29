@@ -156,11 +156,11 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 ### [An entropy inequality for two quantum systems](problems/tsallis-partial-subadditivity/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/tsallis-partial-subadditivity/PROVENANCE.md) · *work in progress*
+[![Lean](assets/status-lean.svg)](problems/tsallis-partial-subadditivity/lean/README.md) · *work in progress*
 
 - **The question.** Tsallis entropy is a family of entropies, one for each number q, that measure how mixed a quantum state is. Besenyei and Petz conjectured an inequality comparing the entropy of a pair of systems with that of its two parts, weighted by any positive operator on one part ([2013](https://doi.org/10.1016/j.laa.2013.03.035), inequality (8)). Ileri and Demir proved the case q = 2 in [2022](https://doi.org/10.7153/oam-2022-16-23) and called the other q > 1 the main problem left.
 - **What is shown.** A claimed proof for every real q > 1, in all finite dimensions.
-- **Limits.** Paper proof only, reviewed by AI. The 2013 paper does not write the range of q beside the inequality; q > 1 is our reading of it. Two related papers were not read.
+- **Limits.** The 2013 paper does not write the range of q beside the inequality; q > 1 is our reading of it. The Lean proof goes partly by a different route from the written one. No human has checked either, or that the Lean statement matches the question. One related report could not be read.
 
 ### [Colouring graphs with no long path or diamond](problems/pt-diamond-free-additive-chromatic-bound/README.md)
 
@@ -342,6 +342,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** The note on [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md) now has a [Lean proof](problems/tsallis-partial-subadditivity/lean/README.md) of the whole claim, for every real q > 1 and all finite dimensions. The 2013 paper does not print the range of q; q > 1 is our reading. No human has checked that the formal statement matches the question.
 - **29 December 2026.** One more note posted as **work in progress**: [aliasing rate of non-uniform FFT kernels](problems/nufft-kernel-aliasing-rate/README.md), a claimed counterexample to a conjecture of Barnett. Papers citing the source were not checked. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** The note on [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md) now has a [Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) that such a curve exists, which answers the published question. The written proof as a whole is only partly checked: its general theorems and its explicit numbers are not in Lean. No human has checked that the formal statement matches the question, and three related papers are still not read in full.
 - **29 December 2026.** The operator inequality behind [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) now has a [Lean proof](problems/tilted-chsh-robust-self-testing/lean/README.md), for every tilt in [0, 2) and all angles, so it no longer relies on the interval programs. The final step from the inequality to the conjecture is still cited from the source paper and is not in Lean. No human has checked that the formal statement matches the source.
