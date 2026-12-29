@@ -26,6 +26,8 @@ Times are UTC on 28 December 2026. They come from working records that do not ag
 
 **Second GPT Sol check, about 20:59 UTC.** A new read-only run of the same model read the change lists, the amended estimates, the certificate receipts, the README and the Lean statement below, and Section 2 of the paper. F1–F4 hold at the stated scope. It confirmed the example against the paper's Section 2 remark. It asked for two wording changes in the README and one correction of a formula in NOTE7b, section 4 ("xi/gam" should read "xi t/gam"; the next step already used the right form). All were applied and not re-read. It did not rerun the certificate, check mpmath's internals, compile Lean or open the journal editions, and it did not comment on W1–W6 separately.
 
+**Second version of the certificate, without the assumption on mpmath's exp, sin, cos and pi, 29 December 2026.** Claude wrote [CERT-TAYLOR.md](CERT-TAYLOR.md) and [verify/cert_torus_taylor.py](verify/cert_torus_taylor.py), in which those functions are computed with proved error bounds, and ran it twice. GPT Sol (codex `gpt-6.2-sol`, medium effort), read-only, one run on 29 December 2026: mathematics and code HOLD; wording holds with fixes, applied and not re-read. It also asked for a wider sine test, which was added and passed. It repeated the full run with the same result. It did not run the Arb cross-check, inspect mpmath 1.4.1, or re-prove NOTE6 or the large-n theorem. The first program and its runs are unchanged and still rely on the assumption.
+
 ## Fixes after the final review
 
 | | Change |
@@ -64,7 +66,7 @@ Apart from the formula correction above, no statement, proof step or number in t
 
 ## What it depends on
 
-Cited, not re-proved: Protasov's Theorem 2 (the real case); the Harish-Chandra–Itzykson–Zuber formula; the Laguerre bound, NIST DLMF (18.14.8); the Kusmin–Landau inequality (Graham–Kolesnik, Theorem 2.1, book not opened); Phragmén–Lindelöf and the two-constants theorem (Ransford, book not opened); IEEE double arithmetic, numpy's elementary operations, mpmath's basic interval arithmetic, and the trust assumption above. NOTE5b section 10 says which further tools are proved there.
+Cited, not re-proved: Protasov's Theorem 2 (the real case); the Harish-Chandra–Itzykson–Zuber formula; the Laguerre bound, NIST DLMF (18.14.8); the Kusmin–Landau inequality (Graham–Kolesnik, Theorem 2.1, book not opened); Phragmén–Lindelöf and the two-constants theorem (Ransford, book not opened); IEEE double arithmetic, numpy's elementary operations, mpmath's basic interval arithmetic. The first certificate also needs the trust assumption above; the second does not. NOTE5b section 10 says which further tools are proved there.
 
 ## Lean target
 

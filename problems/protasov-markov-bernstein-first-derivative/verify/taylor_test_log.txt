@@ -1,0 +1,20 @@
+CERTIFIED (interval arithmetic): NOTE6 (4.1), n=3, l=1, strict on (bd D)^3 outside sum|h_k-hbar| <= 0.1; boxes certified 60854, in tube 460, split 9430, largest certified bound -2.308e-06, 25.4s
+python 3.12.5 python-flint 0.9.0 mpmath 1.3.0 numpy 2.3.5
+constant          ivpi   checked      1 failed 0
+edge              ivexp  checked     20 failed 0
+edge              ivcos  checked     16 failed 0
+edge              ivsin  checked     16 failed 0
+random points     ivexp  checked   3000 failed 0
+random points     ivcos  checked   3000 failed 0
+random points     ivsin  checked   3000 failed 0
+random intervals  ivexp  checked   3000 failed 0
+random intervals  ivcos  checked   3000 failed 0
+random intervals  ivsin  checked   3000 failed 0
+across pi/2       ivsin  checked   6000 failed 0
+calls in the run  ivexp  checked    140 failed 0
+calls in the run  ivcos  checked    236 failed 0
+calls in the run  ivsin  checked    192 failed 0
+calls in the run  ivpi   checked      1 failed 0
+planted errors caught 16 of 16; bad inputs refused 4 of 4
+ALL PASSED
+exit 0

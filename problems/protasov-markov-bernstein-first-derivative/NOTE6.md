@@ -1,5 +1,7 @@
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed. Partial theorem for l = 1 only; 4 <= n < exp(10^13) and every l >= 2 are not settled here. The lines below are the working note; only names, internal version labels and file names were edited (see [PROVENANCE.md](PROVENANCE.md)).
 
+Update (29 December 2026, added later): a second version of the n = 3 certificate does not need the assumption about mpmath's interval exp, sin, cos and pi; see [CERT-TAYLOR.md](CERT-TAYLOR.md). The first program and its two runs still rely on it.
+
 # Protasov Conjecture 1, l = 1, finite n: a matrix-integral formula, an explicit theorem for every n, and a reduction to the torus
 
 Pointer (added later, not part of the reviewed text): the n = 3 certificate HAS since been run, twice, and certified, under a stated trust assumption; see CERT-IVb.md s.4-5. The sentences below saying it has not been run describe the state when this note was written.

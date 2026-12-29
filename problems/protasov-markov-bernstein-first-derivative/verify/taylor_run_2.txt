@@ -1,0 +1,13 @@
+2026-12-29T10:08:47Z
+c5c910fe2e597351b26b183ae66eba6196aee6e6d43822a6f55906383c2c7972 *cert_torus_taylor.py
+python 3.12.5 numpy 2.3.5 mpmath 1.4.1 code+tube sha256 3403615ef588e52b5da0d9deea25177f5b0ba25fdf2e6396dfe202c220e3b197
+nodes a in [0.6103487118402139,0.610348711840214] b in [3.0097059923556815,3.009705992355682] M in [8.468599149770572,8.468599149770574] tube 0.1 (3.6) verified
+level 0: boxes 364, tube 0, certified 0, split 364, max U/M at centres so far 0.982612, 0.3s
+level 1: boxes 2912, tube 0, certified 306, split 2606, max U/M at centres so far 0.995620, 1.5s
+level 2: boxes 19324, tube 0, certified 13460, split 5864, max U/M at centres so far 0.998903, 8.5s
+level 3: boxes 44312, tube 16, certified 44000, split 296, max U/M at centres so far 0.999726, 23.8s
+level 4: boxes 1804, tube 90, certified 1494, split 220, max U/M at centres so far 0.999750, 24.3s
+level 5: boxes 1472, tube 152, certified 1240, split 80, max U/M at centres so far 0.999750, 24.8s
+level 6: boxes 556, tube 202, certified 354, split 0, max U/M at centres so far 0.999750, 24.9s
+CERTIFIED (interval arithmetic): NOTE6 (4.1), n=3, l=1, strict on (bd D)^3 outside sum|h_k-hbar| <= 0.1; boxes certified 60854, in tube 460, split 9430, largest certified bound -2.308e-06, 24.9s
+exit 0

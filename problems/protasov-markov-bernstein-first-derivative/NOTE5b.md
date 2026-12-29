@@ -1,5 +1,7 @@
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed. Partial theorem for l = 1 only; 4 <= n < exp(10^13) and every l >= 2 are not settled here. The lines below are the working note; only names, internal version labels and file names were edited (see [PROVENANCE.md](PROVENANCE.md)).
 
+Update (29 December 2026, added later): a second version of the n = 3 certificate does not need the assumption about mpmath's interval exp, sin, cos and pi; see [CERT-TAYLOR.md](CERT-TAYLOR.md). The first program and its two runs still rely on it.
+
 # Protasov Conjecture 1 at l = 1: equality for all large n
 
 Written by Claude Opus 5.6, 28 Dec 2026. **This is NOTE5b: a full copy of NOTE5.md (frozen at the text the final review read) with the fixes of the final cross-family review (GPT Sol, AI review, not peer review: Thm P HOLDS WITH FIXES). The changes are summarised in PROVENANCE.md. The changes were checked by a fresh Claude reviewer (same family, AI review, not peer review) on 28 Dec 2026: all HOLD; a second GPT Sol check later that day agreed. No Lean.**

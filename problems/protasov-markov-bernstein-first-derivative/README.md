@@ -48,7 +48,7 @@ Only **ℓ = 1** (the first derivative). Write D for the right half-disc above, 
 |---|---|---|
 | n ≥ exp(10^13) | M_{1,n} = m_{1,n}; on D^n, (1, …, 1) is the only maximiser | Paper proof, explicit threshold: [NOTE7b.md](NOTE7b.md), Theorem Q |
 | n ≥ some n_0 that is **not computed** | the same | Paper proof by compactness: [NOTE5b.md](NOTE5b.md), Theorem P. Implied by the row above; kept as a second route, which shares tools with it |
-| n = 3 | M_{1,3} = m_{1,3} | [NOTE6.md](NOTE6.md) plus the interval certificate [CERT-IVb.md](CERT-IVb.md). **Conditional on a TRUST ASSUMPTION:** mpmath.iv's exp, sin, cos and pi are correct to within a 2^-120 widening. This is not proved, and mpmath does not guarantee it |
+| n = 3 | M_{1,3} = m_{1,3} | [NOTE6.md](NOTE6.md) plus an interval certificate: [CERT-IVb.md](CERT-IVb.md) with the change in [CERT-TAYLOR.md](CERT-TAYLOR.md). The first version assumed that mpmath.iv's exp, sin, cos and pi are accurate; since 29 December 2026 they are computed with proved error bounds instead. Basic computer arithmetic is still trusted (list in CERT-TAYLOR.md, section 4) |
 
 ## Open, and not claimed
 
@@ -67,8 +67,9 @@ Only **ℓ = 1** (the first derivative). Write D for the right half-disc above, 
 | [NOTE7b.md](NOTE7b.md) | Theorem Q: n ≥ exp(10^13). Theorem K' (large total deficit). Corollary Q' (the same bound on the closed half-disc) |
 | [NOTE5b.md](NOTE5b.md) | Theorem P: n ≥ n_0, not computed. Corollary P' (closed half-disc, its own uncomputed n_0'). NOTE7b uses parts of it: the structure of the extremal function, the set-up and the list of tools (sections 1, 3, 4, 5, 10) |
 | [NOTE6.md](NOTE6.md) | Exact weights by a matrix integral, the neighbourhood theorem (Theorem 1'), the torus principle (Theorem 2) and the n = 3 nodes (Lemma 3). NOTE7b also uses its section 2 |
-| [CERT-IVb.md](CERT-IVb.md) | The n = 3 certificate: what a CERTIFIED output proves, rounding rules, two run receipts, trust list |
-| [verify/](verify/README.md) | The certificate program and its two run logs |
+| [CERT-IVb.md](CERT-IVb.md) | The n = 3 certificate, first version: what a CERTIFIED output proves, rounding rules, two run receipts, trust list |
+| [CERT-TAYLOR.md](CERT-TAYLOR.md) | The change that removes the trust assumption: error bounds, two run receipts, cross-check, what is still trusted |
+| [verify/](verify/README.md) | Both certificate programs, their run logs and the cross-check |
 | [PROVENANCE.md](PROVENANCE.md) | Who wrote and reviewed what, the fixes, the edits made for this package, and a Lean statement |
 | [PRIOR-ART.md](PRIOR-ART.md) | What was searched and what was not |
 
@@ -87,9 +88,9 @@ Only **ℓ = 1** (the first derivative). Write D for the right half-disc above, 
 |---|---|
 | Source of the question | arXiv:2209.12250v1, Section 2, Definition 1 and Conjecture 1 |
 | Result | Partial theorem for ℓ = 1; 4 ≤ n < exp(10^13) and every ℓ ≥ 2 not settled |
-| Review | GPT Sol (OpenAI) on the frozen text: large n "holds with fixes", n = 3 "holds" under the trust assumption; fixes then checked by Claude and by a second GPT Sol run; details in [PROVENANCE.md](PROVENANCE.md) |
+| Review | GPT Sol (OpenAI) on the frozen text: large n "holds with fixes", n = 3 "holds" under the trust assumption of the first certificate; fixes then checked by Claude and by a second GPT Sol run; second version of the certificate: mathematics and code "hold" (GPT Sol, 29 December 2026); details in [PROVENANCE.md](PROVENANCE.md) |
 | Human peer review | Not done |
-| Computation | n = 3 interval certificate, run twice; floating-point sanity checks elsewhere |
+| Computation | n = 3 interval certificate, two versions, each run twice; floating-point sanity checks elsewhere |
 | Novelty | Unestablished; bounded [prior-art search](PRIOR-ART.md); GitHub search complete, no earlier proof found |
 | Lean formalisation | None |
 | Release | Work in progress |

@@ -1,6 +1,12 @@
-# The n = 3 certificate
+# The n = 3 certificates
 
 > **Work in progress.** AI-produced and AI-reviewed; not peer reviewed.
+
+**Second version (29 December 2026), without the trust assumption:** [cert_torus_taylor.py](cert_torus_taylor.py), described in [../CERT-TAYLOR.md](../CERT-TAYLOR.md). It needs Python with numpy and mpmath:
+
+    python cert_torus_taylor.py run --limit 540
+
+The recorded runs took about 25 s. An uninterrupted run that prints `CERTIFIED (interval arithmetic)`, with Python's assertions on, proves what CERT-TAYLOR.md says, given its trust list. The rest of this page, up to the table, is about the first version.
 
 [cert_torus_iv.py](cert_torus_iv.py) is byte-identical to the reviewed program. It needs Python with numpy and mpmath:
 
@@ -12,5 +18,7 @@ The recorded runs took about 8 s. A run proves what [../CERT-IVb.md](../CERT-IVb
 |---|---|
 | [cert_run_1.txt](cert_run_1.txt) | First run, mpmath 1.4.1, started 16:33:52 UTC, 28 December 2026 |
 | [cert_run_2.txt](cert_run_2.txt) | Second run, mpmath 1.3.0, started 16:35:56 UTC; excerpt that also holds the floating-point constant checks cited in NOTE7b |
+| [taylor_run_1.txt](taylor_run_1.txt), [taylor_run_2.txt](taylor_run_2.txt) | Runs of the second version, mpmath 1.3.0 and 1.4.1, 29 December 2026 |
+| [test_taylor.py](test_taylor.py), [taylor_test_log.txt](taylor_test_log.txt) | Cross-check of its exp, sin, cos and pi against the Arb library (needs python-flint), and the log |
 
-The program was not rerun for this page.
+The first program was not rerun for this page.
