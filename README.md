@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on sixty open problems, written by AI and coordinated
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 25
+- [Further results of substance](#further-results-of-substance): 26
 - [Smaller questions](#smaller-questions): 23
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -202,6 +202,14 @@ These are the four we would most like a mathematician or physicist to check. Thr
 - **What is shown.** A claimed proof of the conjecture, for a slightly larger class of polynomials.
 - **Limits.** Paper proof only, reviewed by AI. No rate of convergence is given. The authors had proved some cases, and one star-shaped family already follows from work of Widom (1969). A 2026 survey chapter by Alpan on lower bounds was not read, so part of the answer could be there.
 
+### [How accurate can a fast Fourier kernel be?](problems/nufft-kernel-aliasing-rate/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/nufft-kernel-aliasing-rate/PROVENANCE.md) · *work in progress*
+
+- **The question.** A fast Fourier transform for unevenly spaced points first spreads each point with a short bump, the kernel. The error shrinks exponentially as the kernel gets wider. Barnett conjectured the best possible exponent ([arXiv:2001.09405v2](https://arxiv.org/abs/2001.09405v2), Conjecture 15).
+- **What is shown.** A claimed proof that some kernels beat it, for every oversampling factor σ > 1, with one bound for every problem size. At σ = 2 the exponent is at least 3.2% larger.
+- **Limits.** Paper proof only, reviewed by AI. The best exponent is not found, and nothing is claimed about practical widths or speed. Papers citing the source were not checked, so an earlier answer could exist.
+
 ### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
 
 [![Lean](assets/status-lean.svg)](problems/near-optimal-colouring-linear-forests/lean/README.md) · *work in progress*
@@ -334,6 +342,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: [aliasing rate of non-uniform FFT kernels](problems/nufft-kernel-aliasing-rate/README.md), a claimed counterexample to a conjecture of Barnett. Papers citing the source were not checked. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** The note on [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md) now has a [Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) that such a curve exists, which answers the published question. The written proof as a whole is only partly checked: its general theorems and its explicit numbers are not in Lean. No human has checked that the formal statement matches the question, and three related papers are still not read in full.
 - **29 December 2026.** The operator inequality behind [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) now has a [Lean proof](problems/tilted-chsh-robust-self-testing/lean/README.md), for every tilt in [0, 2) and all angles, so it no longer relies on the interval programs. The final step from the inequality to the conjecture is still cited from the source paper and is not in Lean. No human has checked that the formal statement matches the source.
 - **29 December 2026.** The note on [the trace of the canonical module](problems/trace-canonical-module-annihilator-ext/README.md) now has a [Lean proof](problems/trace-canonical-module-annihilator-ext/lean/README.md) that both parts of the published question have the answer no. The written proof as a whole is only partly checked: its general criteria and its counterexamples that are domains or normal domains are not in Lean. No human has checked that the formal statement matches the question.
