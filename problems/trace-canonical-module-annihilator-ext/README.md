@@ -1,6 +1,6 @@
 # When is the trace of the canonical module an annihilator of Ext?
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 29 December 2026. AI-written and AI-reviewed. The answers to both parts of the question are [Lean-verified](lean/README.md); the rest of the written proof is not. No human has checked that the Lean statement matches the question. Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -17,6 +17,7 @@ The smallest dimension of a normal counterexample is not determined.
 ## Files
 
 - [proof.md](proof.md): criteria, examples and computations
+- [lean/](lean/README.md): Lean proof that both parts have the answer no, with what it does not cover
 - `checks/`: `tor_check.py 40 16` (E2 and E3, over a finite field with 101 elements), `toric_q2.py` (E4, monomials) and `toric_search.py` (the search reported under Computations). E1, E5 and E6 are by hand.
 
 ## Background and credit

@@ -1,6 +1,6 @@
 # When does tr ω = ann Ext hold? (Dao-Kobayashi-Takahashi Question 2.16)
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. The answer no to both parts of the question is Lean-verified ([details](lean/README.md)); Theorems A, B and C, examples E3 to E6 and the rest are not. Novelty and priority are not established.
 
 Conventions (as in the source, Section 2): rings commutative noetherian, modules finitely generated. R is CM local, d = dim R,
 ω canonical, NG(R) = {p : R_p not Gorenstein} = V(tr ω), h = codim NG(R) = least height of a prime in NG(R)
