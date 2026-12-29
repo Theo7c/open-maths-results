@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 27
-- [Smaller questions](#smaller-questions): 28
+- [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -307,6 +307,7 @@ Recent side questions, short extensions or related results.
 | **[Finite abelian groups as absolute centers](problems/finite-abelian-groups-absolute-centers/README.md)** <br>*work in progress* | The absolute center of a group is the set of elements that no symmetry of the group moves. For every finite abelian group G there is one finite group whose absolute center is G, and the absolute centers of its subgroups are, up to isomorphism, exactly the subgroups of G. | **Claimed (yes)**, for the conjecture at the end of Section 1 of [arXiv:2310.12372v1](https://arxiv.org/abs/2310.12372v1). The authors had proved it for cyclic groups, and Brescia had announced the first part. Brescia's 2025 preprint was not found; it could already contain the full answer | [![Lean](assets/status-lean.svg)](problems/finite-abelian-groups-absolute-centers/lean/README.md) |
 | **[Few subdirect products of infinite non-periodic semigroups](problems/subdirect-products-non-periodic-semigroups/README.md)** <br>*work in progress* | Are there infinite non-periodic semigroups U and V such that U × V has only countably many subdirect products up to isomorphism? Yes: an infinite simple group M with an element of infinite order, for which M × M has exactly two. | **Claimed (yes)**, for the first question in Question 4.1 of Clayton, Reilly and Ruškuc, [arXiv:2311.04994v3](https://arxiv.org/abs/2311.04994v3), reading “non-periodic” as “has an element of infinite order” | [![Paper](assets/status-paper.svg)](problems/subdirect-products-non-periodic-semigroups/PROVENANCE.md) |
 | **[Connected inseparable sets from average degree](problems/connected-inseparable-sets-average-degree/README.md)** <br>*work in progress* | For k ≥ 3, every non-empty graph of average degree at least 2k−3 has a (<k)-inseparable set of at least k vertices inducing a connected subgraph. This answers the average-degree half of a 2013 question; the minimum-degree half stays open. | **Partial answer, claimed** (average-degree half only), for Problem 1 of Carmesin, Diestel, Hamann and Hundertmark, [arXiv:1305.4557](https://arxiv.org/abs/1305.4557). Most of the method is J. Devine's ([arXiv:2612.22879v1](https://arxiv.org/abs/2612.22879v1)); novelty not established | [![Paper](assets/status-paper.svg)](problems/connected-inseparable-sets-average-degree/PROVENANCE.md) |
+| **[Evenly spread points and percolation](problems/sub-poisson-percolation-high-dimension/README.md)** <br>*work in progress* | Put a ball round every point of a random set. Do points spread more evenly than fully random ones always need smaller balls to form an endless cluster? In all large enough dimensions, no: one such set needs larger balls. | **Claimed (no, in large dimensions)**, for the question in the concluding remarks of Błaszczyszyn and Yogeshwaran, [arXiv:1112.2227v2](https://arxiv.org/abs/1112.2227v2). The plane is not answered, and no explicit dimension is given | [![Paper](assets/status-paper.svg)](problems/sub-poisson-percolation-high-dimension/PROVENANCE.md) |
 | **[Vibrating triangles and trapezoids](problems/neumann-perimeter-triangles-trapezoids/README.md)** <br>*work in progress* | Among convex shapes of given perimeter, does the 2 × 1 rectangle have the largest second positive Neumann eigenvalue (a vibration frequency)? A computer-assisted proof shows that no triangle or trapezoid beats it. | **Partly**: triangles and trapezoids only, for section 4 of Bogosel, Henrot and Michetti, [arXiv:2402.04117](https://arxiv.org/abs/2402.04117). The conjecture for all convex shapes stays open | [![Paper](assets/status-paper.svg)](problems/neumann-perimeter-triangles-trapezoids/PROVENANCE.md) |
 
 ## Small notes
@@ -355,6 +356,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: [evenly spread points and percolation](problems/sub-poisson-percolation-high-dimension/README.md), a claimed answer (no, in all large enough dimensions) to a question of Błaszczyszyn and Yogeshwaran. The plane is not answered. The proof relies on a published expansion that we did not check. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a claimed counterexample, in every dimension from 4 up, to a conjecture of Erickson on the size of [Delaunay triangulations](problems/delaunay-complexity-spread-higher-dimensions/README.md). No human has checked it, and there is no Lean proof.
 - **29 December 2026.** Partial results posted as **work in progress** on three more parts of a conjecture of Lam and Pylyavskyy about [networks on a cylinder](problems/cylindrical-networks-equivalence-and-strata/README.md): a claimed counterexample to one sentence, and proofs of repaired statements under extra assumptions. No human has checked them, and there is no Lean proof.
 - **29 December 2026.** Partial result posted as **work in progress**: [no triangle or trapezoid beats the 2 × 1 rectangle](problems/neumann-perimeter-triangles-trapezoids/README.md) for the second positive Neumann eigenvalue at given perimeter. The conjecture of Bogosel, Henrot and Michetti for all convex shapes stays open. The proof uses exact computer calculations. No human has checked it, and there is no Lean proof.
