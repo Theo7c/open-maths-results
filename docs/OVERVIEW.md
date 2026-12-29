@@ -16,7 +16,7 @@ Proofs and partial results on sixty-nine open problems, written by AI and coordi
 
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
-- [Start here](#start-here): 4 results, one of them in our sister repository
+- [Start here](#start-here): 5 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 27
 - [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
@@ -24,7 +24,14 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 ## Start here
 
-These are the four we would most like a mathematician or physicist to check. Three claim to settle a published conjecture; the Ritz-value bound settles only part of one. The spin-S result is in our sister repository and is not counted in the total above.
+These are the five we would most like a mathematician or physicist to check. Four claim to settle a published question; the Ritz-value bound settles only part of one. The spin-S result is in our sister repository and is not counted in the total above.
+
+### [Clamped plates on positively curved manifolds](../problems/clamped-plate-positive-ricci/README.md)
+
+- **The question.** Which clamped shape has the lowest fundamental vibration frequency? On a positively curved manifold, Kristály proved that a spherical cap is optimal for sufficiently large volume fractions in dimensions four and above. Can the size restriction be removed? [Source, Theorem 1.3](https://arxiv.org/abs/2204.11455).
+- **What is claimed.** An arbitrary open region on a closed connected smooth manifold of dimension n ≥ 4 with Ric ≥ n−1 has first clamped-plate eigenvalue at least that of a round spherical cap occupying the same fraction of its manifold. Equality, including removal of sets of zero H²-capacity, is described in the problem note.
+- **How.** Different dimension and volume ranges use rearrangement, geometric comparison and certified interval computations. The method of one part adapts work of Dai, Sun and Zhang. [Proof map](../problems/clamped-plate-positive-ricci/PROOF-MAP.md).
+- **Limits.** Computer-assisted AI-written candidate, not Lean or human checked. Several earlier AI reviews found errors; repairs and some reruns are recorded, not every certificate has been independently replayed. No novelty claim. [Checks](../problems/clamped-plate-positive-ricci/CHECKS.md).
 
 ### [Caputo potential from one spectrum](../problems/caputo-one-spectrum-order-nine-fifths/README.md)
 
