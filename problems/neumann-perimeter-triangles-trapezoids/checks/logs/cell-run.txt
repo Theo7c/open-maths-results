@@ -1,0 +1,7 @@
+trap_cert_exact.py, run of 2026-12-28. Python 3.14.4, numpy 2.5.5, scipy 1.18.1, one thread, fresh state file, no -O. Exit 0.
+Header rewritten for this package; program output below is unchanged.
+
+... 10s (total 10s) done 0.2198 of volume, 1260 boxes waiting, {'kroger': 144, 'passed': 423, 'inside': 31, 'split': 175} | smallest margin 1.018e-03 at (0, 0.01, 0.02, 0.035, 0.99, 1) | relative 1.024e-04 at (0, 0.01, 0.02, 0.035, 0.99, 1) | Kroeger 1.620e-05
+... 20s (total 20s) done 0.4823 of volume, 848 boxes waiting, {'kroger': 278, 'passed': 863, 'inside': 31, 'split': 337} | smallest margin 2.692e-04 at (0.265, 0.3875, 2, 2.5, 0.255, 0.32) | relative 1.024e-04 at (0, 0.01, 0.02, 0.035, 0.99, 1) | Kroeger 1.620e-05
+... 30s (total 30s) done 0.7478 of volume, 423 boxes waiting, {'kroger': 418, 'passed': 1307, 'inside': 31, 'split': 496} | smallest margin 2.692e-04 at (0.265, 0.3875, 2, 2.5, 0.255, 0.32) | relative 1.024e-04 at (0, 0.01, 0.02, 0.035, 0.99, 1) | Kroeger 1.620e-05
+ALL BOXES CERTIFIED (exact arithmetic) 40s (total 40s) done 1.0000 of volume, 0 boxes waiting, {'kroger': 626, 'passed': 1707, 'inside': 31, 'split': 681} | smallest margin 2.692e-04 at (0.265, 0.3875, 2, 2.5, 0.255, 0.32) | relative 1.024e-04 at (0, 0.01, 0.02, 0.035, 0.99, 1) | Kroeger 1.620e-05

@@ -1,0 +1,7 @@
+trap_local_exact.py, run of 2026-12-28. Exit 0.
+Header rewritten for this package; program output below is unchanged.
+
+t11 >= 19.3994  s22 >= 7.2555  lin >= 11.3137  cubic+remainder <= 4.1437  (R <= 2976.1873)
+diagonal (g with lin/r, al, b): 589.3835 19.3965 91.9114  off-diagonal g*al, g*b, al*b: 0.0000 -85.2791 0.0000
+F >= 15.2500 (g^2+al^2+b^2) on the box
+PASS (exact arithmetic) 1.3s
