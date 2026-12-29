@@ -144,7 +144,7 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 - **The question.** A Krull domain is a ring with a well-behaved theory of divisors, and its class group measures how far it is from unique factorisation. If every element of that group has finite order, then every flat overring comes from simply inverting some elements. Is the reverse true? Epstein and Shapiro raised this converse in [2015](https://arxiv.org/abs/1501.03411v4), and [Zafrullah asked it](https://lohar.com/researchpdf/Flat%2004.pdf) for all Krull domains in a later note.
 - **What is shown.** No. Over every field there is a Krull domain with class group ℤ in which every flat overring is a localization.
-- **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Six papers on related rings were not read.
+- **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Five papers on related rings were not read.
 
 ### [Treewidth of two graph products](problems/treewidth-strong-versus-cartesian-products/README.md)
 
@@ -216,7 +216,7 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 - **The question.** A fast Fourier transform for unevenly spaced points first spreads each point with a short bump, the kernel. The error shrinks exponentially as the kernel gets wider. Barnett conjectured the best possible exponent ([arXiv:2001.09405v2](https://arxiv.org/abs/2001.09405v2), Conjecture 15).
 - **What is shown.** A claimed proof that some kernels beat it, for every oversampling factor σ > 1, with one bound for every problem size. At σ = 2 the exponent is at least 3.2% larger.
-- **Limits.** Paper proof only, reviewed by AI. The best exponent is not found, and nothing is claimed about practical widths or speed. Papers citing the source were not checked, so an earlier answer could exist.
+- **Limits.** Paper proof only, reviewed by AI. The best exponent is not found, and nothing is claimed about practical widths or speed. Papers citing the source were checked mostly by title, so an earlier answer could exist.
 
 ### [Near optimal colouring and linear forests](problems/near-optimal-colouring-linear-forests/README.md)
 
