@@ -1,0 +1,635 @@
+# Clean rebuild from an empty folder: Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, 28 December 2026
+157 files; forbidden words in: []
+TCHSH/Defs exit 0 lane 1 waited 1s ran 5s
+TCHSH/Eval exit 0 lane 1 waited 6s ran 1s
+TCHSH/Packed exit 0 lane 1 waited 1s ran 6s
+   'TCHSH.val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.val_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/EvalJ exit 0 lane 1 waited 6s ran 1s
+TCHSH/Rep exit 0 lane 1 waited 1s ran 6s
+   'TCHSH.rep_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.asum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.rep_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.ev_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Sanity exit 0 lane 1 waited 7s ran 22s
+TCHSH/Det exit 0 lane 1 waited 24s ran 6s
+   'TCHSH.det_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Slots exit 0 lane 1 waited 8s ran 6s
+   'TCHSH.withCst_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Ops exit 0 lane 2 waited 3s ran 11s
+   'TCHSH.mul_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.scale_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.addc_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.con_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.addm_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Funcs exit 0 lane 2 waited 34s ran 7s
+   'TCHSH.trig_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.arcsin_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.series_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Funcs2 exit 0 lane 2 waited 8s ran 7s
+   'TCHSH.sin_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.cos_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.inv_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Funcs3 exit 0 lane 2 waited 23s ran 8s
+   'TCHSH.checkBox_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Core exit 0 lane 2 waited 2s ran 8s
+TCHSH/ProgIICt exit 0 lane 2 waited 0s ran 1s
+TCHSH/RunIICt exit 0 lane 2 waited 0s ran 37s
+   'TCHSH.runIICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgIICn exit 0 lane 2 waited 24s ran 1s
+TCHSH/Link exit 0 lane 1 waited 8s ran 199s
+   'TCHSH.T_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Sym exit 0 lane 1 waited 0s ran 9s
+   'TCHSH.Cj_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.Cj_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgIIBt exit 0 lane 1 waited 0s ran 0s
+TCHSH/RunIICn exit 0 lane 2 waited 0s ran 37s
+   'TCHSH.runIICn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/RunIIBt exit 0 lane 1 waited 0s ran 28s
+   'TCHSH.runIIBt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgIIB exit 0 lane 1 waited 27s ran 1s
+TCHSH/ProgIIA exit 0 lane 2 waited 0s ran 1s
+TCHSH/RunIIA exit 0 lane 2 waited 0s ran 33s
+   'TCHSH.runIIA' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/RunIIB exit 0 lane 1 waited 0s ran 35s
+   'TCHSH.runIIB' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgIr exit 0 lane 1 waited 3s ran 0s
+TCHSH/ProgI exit 0 lane 1 waited 2s ran 0s
+TCHSH/RunIr exit 0 lane 1 waited 2s ran 27s
+   'TCHSH.runIr' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgP2 exit 0 lane 1 waited 0s ran 1s
+TCHSH/RunI exit 0 lane 2 waited 22s ran 39s
+   'TCHSH.runI' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BoxP23 exit 0 lane 1 waited 0s ran 96s
+   'TCHSH.Eval.boxP23' depends on axioms: [propext]
+TCHSH/BoxP22 exit 0 lane 1 waited 76s ran 59s
+   'TCHSH.Eval.boxP22' depends on axioms: [propext]
+TCHSH/BoxP21 exit 0 lane 2 waited 52s ran 83s
+   'TCHSH.Eval.boxP21' depends on axioms: [propext]
+TCHSH/BoxP20 exit 0 lane 1 waited 0s ran 68s
+   'TCHSH.Eval.boxP20' depends on axioms: [propext]
+TCHSH/Pos exit 0 lane 1 waited 5s ran 32s
+   'TCHSH.positive_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Chart exit 0 lane 1 waited 33s ran 7s
+   'TCHSH.det_coreV' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Jet exit 0 lane 1 waited 8s ran 8s
+   'TCHSH.checkJ_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Base exit 0 lane 1 waited 9s ran 7s
+   'TCHSH.det_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.lin_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.det_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.T_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.hasDerivAt_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/JCore exit 0 lane 1 waited 8s ran 4s
+TCHSH/Curve exit 0 lane 1 waited 4s ran 12s
+   'TCHSH.curve1' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.curve2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/PatchA exit 0 lane 2 waited 15s ran 7s
+TCHSH/RunP2 exit 0 lane 1 waited 13s ran 32s
+   'TCHSH.runP2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/PatchB exit 0 lane 1 waited 11s ran 6s
+TCHSH/ProgP1R exit 0 lane 1 waited 7s ran 0s
+TCHSH/PatchP2 exit 0 lane 1 waited 2s ran 8s
+   'TCHSH.posP2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BoxP1R4 exit 0 lane 2 waited 5s ran 127s
+   'TCHSH.Eval.boxP1R4' depends on axioms: [propext]
+TCHSH/BoxP1R3 exit 0 lane 1 waited 10s ran 148s
+   'TCHSH.Eval.boxP1R3' depends on axioms: [propext]
+TCHSH/BoxP1R2 exit 0 lane 1 waited 36s ran 117s
+   'TCHSH.Eval.boxP1R2' depends on axioms: [propext]
+TCHSH/BoxP1R1 exit 0 lane 1 waited 119s ran 124s
+   'TCHSH.Eval.boxP1R1' depends on axioms: [propext]
+TCHSH/BoxP1R0 exit 0 lane 1 waited 125s ran 109s
+   'TCHSH.Eval.boxP1R0' depends on axioms: [propext]
+TCHSH/RunP1R exit 0 lane 2 waited 66s ran 57s
+   'TCHSH.runP1R' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgP1L exit 0 lane 1 waited 19s ran 0s
+TCHSH/PatchP1R exit 0 lane 1 waited 6s ran 9s
+   'TCHSH.posP1R' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BoxP1L4 exit 0 lane 1 waited 11s ran 93s
+   'TCHSH.Eval.boxP1L4' depends on axioms: [propext]
+TCHSH/BoxP1L3 exit 0 lane 1 waited 96s ran 153s
+   'TCHSH.Eval.boxP1L3' depends on axioms: [propext]
+TCHSH/BoxP1L2 exit 0 lane 1 waited 156s ran 127s
+   'TCHSH.Eval.boxP1L2' depends on axioms: [propext]
+TCHSH/BoxP1L1 exit 0 lane 2 waited 108s ran 147s
+   'TCHSH.Eval.boxP1L1' depends on axioms: [propext]
+TCHSH/BoxP1L0 exit 0 lane 1 waited 1s ran 130s
+   'TCHSH.Eval.boxP1L0' depends on axioms: [propext]
+TCHSH/CornerDef exit 0 lane 1 waited 25s ran 7s
+TCHSH/BIICt0 exit 0 lane 1 waited 8s ran 5s
+   'TCHSH.Eval.bIICt_0' depends on axioms: [propext]
+TCHSH/BoxG exit 0 lane 1 waited 0s ran 5s
+TCHSH/RunP1L exit 0 lane 2 waited 4s ran 52s
+   'TCHSH.runP1L' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovIICt exit 0 lane 1 waited 1s ran 4s
+   'TCHSH.covIICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/PatchP1L exit 0 lane 1 waited 3s ran 9s
+   'TCHSH.posP1L' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BIICn0 exit 0 lane 1 waited 9s ran 24s
+   'TCHSH.Eval.bIICn_0' depends on axioms: [propext]
+TCHSH/Right exit 0 lane 2 waited 16s ran 8s
+   'TCHSH.det_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.VV_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.half_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovIICn exit 0 lane 1 waited 0s ran 8s
+   'TCHSH.covIICn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BIIBt0 exit 0 lane 1 waited 0s ran 6s
+   'TCHSH.Eval.bIIBt_0' depends on axioms: [propext]
+TCHSH/Corner exit 0 lane 2 waited 0s ran 26s
+   'TCHSH.consts' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.form3' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.form2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovIIBt exit 0 lane 1 waited 7s ran 6s
+   'TCHSH.covIIBt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Topo exit 0 lane 2 waited 1s ran 10s
+   'TCHSH.posDef_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.cont_RR' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BIIB1 exit 0 lane 1 waited 7s ran 38s
+   'TCHSH.Eval.bIIB_6' depends on axioms: [propext]
+TCHSH/BIIB0 exit 0 lane 2 waited 2s ran 37s
+   'TCHSH.Eval.bIIB_0' depends on axioms: [propext]
+TCHSH/BIIA10 exit 0 lane 2 waited 5s ran 17s
+   'TCHSH.Eval.bIIA_60' depends on axioms: [propext]
+TCHSH/CovIIB exit 0 lane 1 waited 15s ran 13s
+   'TCHSH.covIIB' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BIIA9 exit 0 lane 2 waited 8s ran 31s
+   'TCHSH.Eval.bIIA_54' depends on axioms: [propext]
+TCHSH/BIIA8 exit 0 lane 1 waited 8s ran 31s
+   'TCHSH.Eval.bIIA_48' depends on axioms: [propext]
+TCHSH/BIIA7 exit 0 lane 2 waited 2s ran 28s
+   'TCHSH.Eval.bIIA_42' depends on axioms: [propext]
+TCHSH/BIIA6 exit 0 lane 1 waited 0s ran 27s
+   'TCHSH.Eval.bIIA_36' depends on axioms: [propext]
+TCHSH/BIIA5 exit 0 lane 1 waited 8s ran 30s
+   'TCHSH.Eval.bIIA_30' depends on axioms: [propext]
+TCHSH/BIIA4 exit 0 lane 2 waited 10s ran 31s
+   'TCHSH.Eval.bIIA_24' depends on axioms: [propext]
+TCHSH/BIIA3 exit 0 lane 2 waited 11s ran 32s
+   'TCHSH.Eval.bIIA_18' depends on axioms: [propext]
+TCHSH/BIIA2 exit 0 lane 1 waited 9s ran 33s
+   'TCHSH.Eval.bIIA_12' depends on axioms: [propext]
+TCHSH/BIIA1 exit 0 lane 2 waited 0s ran 33s
+   'TCHSH.Eval.bIIA_6' depends on axioms: [propext]
+TCHSH/BIIA0 exit 0 lane 1 waited 0s ran 31s
+   'TCHSH.Eval.bIIA_0' depends on axioms: [propext]
+TCHSH/BIr1x1 exit 0 lane 1 waited 8s ran 6s
+   'TCHSH.Eval.bIr1_6' depends on axioms: [propext]
+TCHSH/BIr1x0 exit 0 lane 2 waited 0s ran 35s
+   'TCHSH.Eval.bIr1_0' depends on axioms: [propext]
+TCHSH/CovIr1 exit 0 lane 2 waited 14s ran 11s
+   'TCHSH.covIr1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovIIA exit 0 lane 1 waited 7s ran 87s
+   'TCHSH.covIIA' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BIr0x0 exit 0 lane 2 waited 0s ran 32s
+   'TCHSH.Eval.bIr0_0' depends on axioms: [propext]
+TCHSH/CovIr0 exit 0 lane 2 waited 0s ran 13s
+   'TCHSH.covIr0' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BI9 exit 0 lane 1 waited 0s ran 20s
+   'TCHSH.Eval.bI_54' depends on axioms: [propext]
+TCHSH/BI8 exit 0 lane 2 waited 0s ran 30s
+   'TCHSH.Eval.bI_48' depends on axioms: [propext]
+TCHSH/BI7 exit 0 lane 1 waited 0s ran 29s
+   'TCHSH.Eval.bI_42' depends on axioms: [propext]
+TCHSH/BI6 exit 0 lane 2 waited 0s ran 29s
+   'TCHSH.Eval.bI_36' depends on axioms: [propext]
+TCHSH/BI5 exit 0 lane 2 waited 144s ran 26s
+   'TCHSH.Eval.bI_30' depends on axioms: [propext]
+TCHSH/BI4 exit 0 lane 2 waited 143s ran 28s
+   'TCHSH.Eval.bI_24' depends on axioms: [propext]
+TCHSH/BI3 exit 0 lane 1 waited 2s ran 29s
+   'TCHSH.Eval.bI_18' depends on axioms: [propext]
+TCHSH/BI2 exit 0 lane 1 waited 2s ran 25s
+   'TCHSH.Eval.bI_12' depends on axioms: [propext]
+TCHSH/BI1 exit 0 lane 2 waited 8s ran 26s
+   'TCHSH.Eval.bI_6' depends on axioms: [propext]
+TCHSH/ProgC3dE exit 0 lane 2 waited 1s ran 0s
+TCHSH/BC3dEx7 exit 0 lane 2 waited 0s ran 3s
+   'TCHSH.Eval.bC3dE_42' depends on axioms: [propext]
+TCHSH/BI0 exit 0 lane 1 waited 0s ran 26s
+   'TCHSH.Eval.bI_0' depends on axioms: [propext]
+TCHSH/BC3dEx6 exit 0 lane 2 waited 0s ran 20s
+   'TCHSH.Eval.bC3dE_36' depends on axioms: [propext]
+TCHSH/BC3dEx5 exit 0 lane 2 waited 0s ran 20s
+   'TCHSH.Eval.bC3dE_30' depends on axioms: [propext]
+TCHSH/BC3dEx4 exit 0 lane 2 waited 0s ran 20s
+   'TCHSH.Eval.bC3dE_24' depends on axioms: [propext]
+TCHSH/BC3dEx3 exit 0 lane 2 waited 0s ran 22s
+   'TCHSH.Eval.bC3dE_18' depends on axioms: [propext]
+TCHSH/CovI exit 0 lane 1 waited 0s ran 71s
+   'TCHSH.covI' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BC3dEx2 exit 0 lane 2 waited 0s ran 19s
+   'TCHSH.Eval.bC3dE_12' depends on axioms: [propext]
+TCHSH/BC3dEx1 exit 0 lane 1 waited 0s ran 19s
+   'TCHSH.Eval.bC3dE_6' depends on axioms: [propext]
+TCHSH/RunC3dE exit 0 lane 1 waited 0s ran 15s
+   'TCHSH.runC3dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC3E11 exit 0 lane 1 waited 0s ran 0s
+TCHSH/BC3dEx0 exit 0 lane 2 waited 0s ran 19s
+   'TCHSH.Eval.bC3dE_0' depends on axioms: [propext]
+TCHSH/BC3E11x1 exit 0 lane 1 waited 0s ran 6s
+   'TCHSH.Eval.bC3E11_6' depends on axioms: [propext]
+TCHSH/BC3E11x0 exit 0 lane 1 waited 0s ran 18s
+   'TCHSH.Eval.bC3E11_0' depends on axioms: [propext]
+TCHSH/RunC3E11 exit 0 lane 1 waited 0s ran 10s
+   'TCHSH.runC3E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovC3dE exit 0 lane 2 waited 0s ran 41s
+   'TCHSH.covC3dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC3dH exit 0 lane 2 waited 0s ran 0s
+TCHSH/CovC3E11 exit 0 lane 1 waited 0s ran 10s
+   'TCHSH.covC3E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BC3dHx0 exit 0 lane 2 waited 0s ran 3s
+   'TCHSH.Eval.bC3dH_0' depends on axioms: [propext]
+TCHSH/ProgC3h1 exit 0 lane 2 waited 0s ran 1s
+TCHSH/BC3h1x0 exit 0 lane 2 waited 0s ran 2s
+   'TCHSH.Eval.bC3h1_0' depends on axioms: [propext]
+TCHSH/RunC3dH exit 0 lane 1 waited 0s ran 6s
+   'TCHSH.runC3dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/RunC3h1 exit 0 lane 2 waited 0s ran 5s
+   'TCHSH.runC3h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovC3dH exit 0 lane 1 waited 0s ran 5s
+   'TCHSH.covC3dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC2dE exit 0 lane 1 waited 0s ran 0s
+TCHSH/CovC3h1 exit 0 lane 2 waited 0s ran 5s
+   'TCHSH.covC3h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BC2dEx10 exit 0 lane 1 waited 0s ran 13s
+   'TCHSH.Eval.bC2dE_60' depends on axioms: [propext]
+TCHSH/BC2dEx9 exit 0 lane 2 waited 0s ran 19s
+   'TCHSH.Eval.bC2dE_54' depends on axioms: [propext]
+TCHSH/BC2dEx8 exit 0 lane 1 waited 0s ran 20s
+   'TCHSH.Eval.bC2dE_48' depends on axioms: [propext]
+TCHSH/BC2dEx7 exit 0 lane 2 waited 0s ran 21s
+   'TCHSH.Eval.bC2dE_42' depends on axioms: [propext]
+TCHSH/BC2dEx6 exit 0 lane 1 waited 0s ran 24s
+   'TCHSH.Eval.bC2dE_36' depends on axioms: [propext]
+TCHSH/BC2dEx5 exit 0 lane 2 waited 0s ran 25s
+   'TCHSH.Eval.bC2dE_30' depends on axioms: [propext]
+TCHSH/BC2dEx4 exit 0 lane 1 waited 0s ran 24s
+   'TCHSH.Eval.bC2dE_24' depends on axioms: [propext]
+TCHSH/BC2dEx3 exit 0 lane 2 waited 9s ran 25s
+   'TCHSH.Eval.bC2dE_18' depends on axioms: [propext]
+TCHSH/BC2dEx2 exit 0 lane 1 waited 0s ran 24s
+   'TCHSH.Eval.bC2dE_12' depends on axioms: [propext]
+TCHSH/BC2dEx1 exit 0 lane 1 waited 4s ran 25s
+   'TCHSH.Eval.bC2dE_6' depends on axioms: [propext]
+TCHSH/BC2dEx0 exit 0 lane 2 waited 1s ran 26s
+   'TCHSH.Eval.bC2dE_0' depends on axioms: [propext]
+TCHSH/RunC2dE exit 0 lane 1 waited 0s ran 20s
+   'TCHSH.runC2dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC2E11 exit 0 lane 1 waited 19s ran 1s
+TCHSH/BC2E11x1 exit 0 lane 1 waited 0s ran 6s
+   'TCHSH.Eval.bC2E11_6' depends on axioms: [propext]
+TCHSH/BC2E11x0 exit 0 lane 1 waited 0s ran 18s
+   'TCHSH.Eval.bC2E11_0' depends on axioms: [propext]
+TCHSH/RunC2E11 exit 0 lane 1 waited 1s ran 9s
+   'TCHSH.runC2E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovC2E11 exit 0 lane 1 waited 0s ran 10s
+   'TCHSH.covC2E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC2dH exit 0 lane 1 waited 0s ran 0s
+TCHSH/BC2dHx0 exit 0 lane 1 waited 0s ran 3s
+   'TCHSH.Eval.bC2dH_0' depends on axioms: [propext]
+TCHSH/RunC2dH exit 0 lane 1 waited 0s ran 7s
+   'TCHSH.runC2dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovC2dE exit 0 lane 2 waited 0s ran 59s
+   'TCHSH.covC2dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/ProgC2h1 exit 0 lane 2 waited 0s ran 1s
+TCHSH/CovC2dH exit 0 lane 1 waited 1s ran 4s
+   'TCHSH.covC2dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/BC2h1x0 exit 0 lane 2 waited 0s ran 2s
+   'TCHSH.Eval.bC2h1_0' depends on axioms: [propext]
+TCHSH/RunC2h1 exit 0 lane 1 waited 0s ran 6s
+   'TCHSH.runC2h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Charts2 exit 0 lane 2 waited 0s ran 7s
+   'TCHSH.pos_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.pos_IICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.patch_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.patch_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CovC2h1 exit 0 lane 1 waited 0s ran 5s
+   'TCHSH.covC2h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/CornerPos exit 0 lane 1 waited 0s ran 8s
+   'TCHSH.corner3' depends on axioms: [propext, Classical.choice, Quot.sound]
+   'TCHSH.corner2' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Cover exit 0 lane 1 waited 0s ran 14s
+   'TCHSH.det_pos_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCHSH/Final exit 0 lane 1 waited 0s ran 8s
+   'TCHSH.operatorInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+RESULT 157 of 157 passed; failed: [] 2946s
+
+# Replay of every compiled file in Lean's kernel (leanchecker), 28-29 December 2026
+TCHSH/BC2E11x1 exit 0 lane 1 waited 0s ran 11s
+TCHSH/BC2E11x0 exit 0 lane 2 waited 0s ran 22s
+TCHSH/BC2dEx0 exit 0 lane 1 waited 0s ran 20s
+TCHSH/BC2dEx1 exit 0 lane 2 waited 0s ran 20s
+TCHSH/BC2dEx10 exit 0 lane 1 waited 4s ran 15s
+TCHSH/BC2dEx2 exit 0 lane 2 waited 0s ran 25s
+TCHSH/BC2dEx3 exit 0 lane 1 waited 0s ran 26s
+TCHSH/BC2dEx4 exit 0 lane 2 waited 0s ran 25s
+TCHSH/BC2dEx5 exit 0 lane 1 waited 0s ran 26s
+TCHSH/BC2dEx6 exit 0 lane 2 waited 1s ran 25s
+TCHSH/BC2dEx7 exit 0 lane 1 waited 0s ran 24s
+TCHSH/BC2dEx8 exit 0 lane 2 waited 0s ran 25s
+TCHSH/BC2dHx0 exit 0 lane 2 waited 0s ran 6s
+TCHSH/BC2dEx9 exit 0 lane 1 waited 1s ran 25s
+TCHSH/BC2h1x0 exit 0 lane 2 waited 0s ran 6s
+TCHSH/BC3E11x1 exit 0 lane 2 waited 0s ran 10s
+TCHSH/BC3E11x0 exit 0 lane 1 waited 0s ran 24s
+TCHSH/BC3dEx0 exit 0 lane 2 waited 1s ran 25s
+TCHSH/BC3dEx1 exit 0 lane 1 waited 0s ran 25s
+TCHSH/BC3dEx2 exit 0 lane 2 waited 0s ran 26s
+TCHSH/BC3dEx3 exit 0 lane 1 waited 0s ran 24s
+TCHSH/BC3dEx4 exit 0 lane 2 waited 0s ran 24s
+TCHSH/BC3dEx5 exit 0 lane 1 waited 0s ran 24s
+TCHSH/BC3dEx7 exit 0 lane 1 waited 0s ran 6s
+TCHSH/BC3dHx0 exit 0 lane 1 waited 0s ran 6s
+TCHSH/BC3dEx6 exit 0 lane 2 waited 0s ran 22s
+TCHSH/BC3h1x0 exit 0 lane 1 waited 0s ran 6s
+TCHSH/BI0 exit 0 lane 2 waited 0s ran 34s
+TCHSH/BI1 exit 0 lane 1 waited 0s ran 33s
+TCHSH/BI2 exit 0 lane 2 waited 0s ran 33s
+TCHSH/BI3 exit 0 lane 1 waited 0s ran 32s
+TCHSH/BI4 exit 0 lane 2 waited 0s ran 31s
+TCHSH/BI5 exit 0 lane 1 waited 0s ran 31s
+TCHSH/BI6 exit 0 lane 2 waited 0s ran 26s
+TCHSH/BI7 exit 0 lane 1 waited 0s ran 25s
+TCHSH/BI9 exit 0 lane 1 waited 0s ran 19s
+TCHSH/BI8 exit 0 lane 2 waited 0s ran 26s
+TCHSH/BIIA0 exit 0 lane 1 waited 0s ran 26s
+TCHSH/BIIA1 exit 0 lane 2 waited 0s ran 28s
+TCHSH/BIIA10 exit 0 lane 1 waited 0s ran 18s
+TCHSH/BIIA2 exit 0 lane 2 waited 0s ran 32s
+TCHSH/BIIA3 exit 0 lane 1 waited 0s ran 34s
+TCHSH/BIIA4 exit 0 lane 2 waited 1s ran 32s
+TCHSH/BIIA5 exit 0 lane 1 waited 0s ran 32s
+TCHSH/BIIA6 exit 0 lane 2 waited 0s ran 32s
+TCHSH/BIIA7 exit 0 lane 1 waited 0s ran 32s
+TCHSH/BIIA8 exit 0 lane 2 waited 0s ran 32s
+TCHSH/BIIA9 exit 0 lane 1 waited 0s ran 32s
+TCHSH/BIIB0 exit 0 lane 2 waited 0s ran 34s
+TCHSH/BIIBt0 exit 0 lane 2 waited 0s ran 9s
+TCHSH/BIIB1 exit 0 lane 1 waited 0s ran 35s
+TCHSH/BIICt0 exit 0 lane 1 waited 0s ran 9s
+TCHSH/BIICn0 exit 0 lane 2 waited 0s ran 24s
+TCHSH/BIr0x0 exit 0 lane 1 waited 0s ran 30s
+TCHSH/BIr1x1 exit 0 lane 1 waited 0s ran 7s
+TCHSH/BIr1x0 exit 0 lane 2 waited 0s ran 28s
+TCHSH/Base exit 0 lane 1 waited 0s ran 5s
+TCHSH/BoxG exit 0 lane 2 waited 0s ran 5s
+TCHSH/BoxP1L0 exit 0 lane 1 waited 0s ran 155s
+TCHSH/BoxP1L1 exit 0 lane 2 waited 0s ran 173s
+TCHSH/BoxP1L2 exit 0 lane 1 waited 0s ran 182s
+TCHSH/BoxP1L3 exit 0 lane 2 waited 0s ran 171s
+TCHSH/BoxP1L4 exit 0 lane 1 waited 0s ran 118s
+TCHSH/BoxP1R0 exit 0 lane 2 waited 0s ran 121s
+TCHSH/BoxP1R1 exit 0 lane 1 waited 0s ran 115s
+TCHSH/BoxP1R2 exit 0 lane 2 waited 0s ran 113s
+TCHSH/BoxP1R4 exit 0 lane 2 waited 0s ran 94s
+TCHSH/BoxP1R3 exit 0 lane 1 waited 0s ran 117s
+TCHSH/BoxP20 exit 0 lane 2 waited 0s ran 42s
+TCHSH/BoxP21 exit 0 lane 1 waited 0s ran 53s
+TCHSH/BoxP22 exit 0 lane 2 waited 0s ran 55s
+TCHSH/BoxP23 exit 0 lane 1 waited 0s ran 49s
+TCHSH/Chart exit 0 lane 2 waited 0s ran 26s
+TCHSH/Charts2 exit 0 lane 1 waited 0s ran 10s
+TCHSH/Core exit 0 lane 2 waited 0s ran 6s
+TCHSH/Corner exit 0 lane 1 waited 0s ran 6s
+TCHSH/CornerDef exit 0 lane 2 waited 0s ran 5s
+TCHSH/CornerPos exit 0 lane 1 waited 0s ran 6s
+TCHSH/CovC2E11 exit 0 lane 2 waited 0s ran 6s
+TCHSH/CovC2dE exit 0 lane 1 waited 0s ran 5s
+TCHSH/CovC2dH exit 0 lane 2 waited 0s ran 5s
+TCHSH/CovC2h1 exit 0 lane 1 waited 0s ran 6s
+TCHSH/CovC3E11 exit 0 lane 2 waited 0s ran 6s
+TCHSH/CovC3dE exit 0 lane 1 waited 0s ran 5s
+TCHSH/CovC3dH exit 0 lane 2 waited 0s ran 5s
+TCHSH/CovC3h1 exit 0 lane 1 waited 0s ran 6s
+TCHSH/CovI exit 0 lane 2 waited 0s ran 6s
+TCHSH/CovIIA exit 0 lane 1 waited 0s ran 5s
+TCHSH/CovIIB exit 0 lane 2 waited 0s ran 5s
+TCHSH/CovIIBt exit 0 lane 1 waited 0s ran 6s
+TCHSH/CovIICn exit 0 lane 2 waited 0s ran 5s
+TCHSH/CovIICt exit 0 lane 1 waited 0s ran 5s
+TCHSH/CovIr0 exit 0 lane 2 waited 0s ran 6s
+TCHSH/CovIr1 exit 0 lane 1 waited 0s ran 5s
+TCHSH/Cover exit 0 lane 2 waited 0s ran 5s
+TCHSH/Curve exit 0 lane 1 waited 0s ran 6s
+TCHSH/Defs exit 0 lane 2 waited 1s ran 5s
+TCHSH/Det exit 0 lane 1 waited 0s ran 6s
+TCHSH/Eval exit 0 lane 2 waited 0s ran 3s
+TCHSH/EvalJ exit 0 lane 1 waited 0s ran 3s
+TCHSH/Final exit 0 lane 2 waited 0s ran 5s
+TCHSH/Funcs exit 0 lane 1 waited 0s ran 5s
+TCHSH/Funcs2 exit 0 lane 2 waited 0s ran 6s
+TCHSH/Funcs3 exit 0 lane 1 waited 0s ran 6s
+TCHSH/JCore exit 0 lane 2 waited 0s ran 5s
+TCHSH/Jet exit 0 lane 1 waited 0s ran 6s
+TCHSH/Link exit 0 lane 2 waited 0s ran 8s
+TCHSH/Ops exit 0 lane 1 waited 0s ran 5s
+TCHSH/PatchA exit 0 lane 1 waited 0s ran 6s
+TCHSH/Packed exit 0 lane 2 waited 0s ran 6s
+TCHSH/PatchB exit 0 lane 1 waited 0s ran 6s
+TCHSH/PatchP1L exit 0 lane 2 waited 0s ran 6s
+TCHSH/PatchP1R exit 0 lane 1 waited 0s ran 5s
+TCHSH/PatchP2 exit 0 lane 2 waited 0s ran 5s
+TCHSH/ProgC2E11 exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgC2dE exit 0 lane 2 waited 0s ran 3s
+TCHSH/Pos exit 0 lane 1 waited 0s ran 7s
+TCHSH/ProgC2dH exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgC2h1 exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgC3E11 exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgC3dE exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgC3dH exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgC3h1 exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgI exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgIIA exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgIIB exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgIIBt exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgIICn exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgIICt exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgIr exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgP1L exit 0 lane 1 waited 0s ran 3s
+TCHSH/ProgP1R exit 0 lane 2 waited 0s ran 3s
+TCHSH/ProgP2 exit 0 lane 1 waited 0s ran 3s
+TCHSH/Rep exit 0 lane 2 waited 0s ran 6s
+TCHSH/Right exit 0 lane 1 waited 0s ran 5s
+TCHSH/RunC2E11 exit 0 lane 2 waited 0s ran 6s
+TCHSH/RunC2dE exit 0 lane 1 waited 0s ran 6s
+TCHSH/RunC2dH exit 0 lane 2 waited 0s ran 5s
+TCHSH/RunC2h1 exit 0 lane 1 waited 0s ran 6s
+TCHSH/RunC3E11 exit 0 lane 2 waited 1s ran 5s
+TCHSH/RunC3dE exit 0 lane 1 waited 0s ran 6s
+TCHSH/RunC3dH exit 0 lane 2 waited 0s ran 6s
+TCHSH/RunC3h1 exit 0 lane 1 waited 0s ran 5s
+TCHSH/RunI exit 0 lane 2 waited 0s ran 7s
+TCHSH/RunIIA exit 0 lane 1 waited 0s ran 8s
+TCHSH/RunIIB exit 0 lane 2 waited 0s ran 7s
+TCHSH/RunIIBt exit 0 lane 1 waited 0s ran 7s
+TCHSH/RunIICn exit 0 lane 2 waited 0s ran 7s
+TCHSH/RunIICt exit 0 lane 1 waited 0s ran 7s
+TCHSH/RunIr exit 0 lane 2 waited 1s ran 7s
+TCHSH/RunP1L exit 0 lane 1 waited 0s ran 7s
+TCHSH/RunP1R exit 0 lane 2 waited 0s ran 7s
+TCHSH/RunP2 exit 0 lane 1 waited 0s ran 8s
+TCHSH/Sanity exit 0 lane 2 waited 0s ran 7s
+TCHSH/Slots exit 0 lane 1 waited 0s ran 6s
+TCHSH/Sym exit 0 lane 2 waited 0s ran 5s
+TCHSH/Topo exit 0 lane 1 waited 0s ran 6s
+REPLAY 157 of 157 passed; failed: []
+
+# sha256 of each file
+af27a951f10b9e9a590299829308d577db1fc71c8f0789ec51ad793e36845de6  Base.lean
+fcea214c0b1f4b7a693779ee405eb6690099d845deab1c45cb8d0286694cfb9a  BC2dEx0.lean
+83340e84a787eae94ca84bd6622dee5aba97f7afc6a3b5c26e7df70f87086d83  BC2dEx10.lean
+86f99c020027f7d042f0a1671bd9aaf80dd073d34b65669170431944f7382de6  BC2dEx1.lean
+3f374b57f895a7b31b753c61ce01e73133fa6e3be5191f83beb63e749df9435f  BC2dEx2.lean
+15ba81862c6de2f0af541d7b8c686b9a2eefd9f38fc8aa8f34950df69a8c3376  BC2dEx3.lean
+33405249af74cba81b9d7468ccbce89e4e323db65a2296742d196ce431e2ae5b  BC2dEx4.lean
+4b99e9426c02d93114252d511494795c4dbb6574108ea34ec451bc7ba41837c6  BC2dEx5.lean
+7216080c414268f00812c2be007bd22889b1ea27f7f3d239702fef63e44353a5  BC2dEx6.lean
+ad9ab272fd01b3bdca6545330b0d2ffc78c42691fb0ccd75ad913608fda3cce0  BC2dEx7.lean
+2faf5aec86a9dd57eaaff290a9586b0edf00baf2dc1d3a082e0e7a153ff4b84f  BC2dEx8.lean
+d0320513b7b677fc90453765a6da56f7f12716bed914e80c820bd61a762b26b0  BC2dEx9.lean
+10c7d91ec23711c4000af5c1d1430113df9a16e3ccdf4de7daf348e6eac75d3b  BC2dHx0.lean
+7bfcdc6312010b6f3713ce4164b4440c6ff7ed8ea307f991032424f6bcc9ae51  BC2E11x0.lean
+7a304f6b72e2aea8285975a159c0c74b100000175040e718ca5b0cd9cfcdb458  BC2E11x1.lean
+46d2c11a88000d46ecfaad8b7601fb7bc1ad15ffb7439f992fccded0b735f802  BC2h1x0.lean
+4a11a69782430150e841a17297522a78e728101991f374b289ee1acee91be3cf  BC3dEx0.lean
+3a94c4e57564451deebfca5315e92276b595531bdd79f7c414fadbcc6ba7943b  BC3dEx1.lean
+38a55721b3e779997568ee94d2bfc0ea0917dc3499e01d70278262c49194f953  BC3dEx2.lean
+257eaba11b058b484e217e5045470ee5593322712aecb943bc2dad751635b20f  BC3dEx3.lean
+9a4f136a43d9dd237bfce50f65fac6fcd6006fa721d1923c8d18729d9bbc5740  BC3dEx4.lean
+f8b87f63517da20342b10b0d58a4d1053bdd162e332bba9ca7b26b56e67ba56f  BC3dEx5.lean
+78e7314a546fad0433759972e2a5008f8af02aa5d326bec447145243202089fc  BC3dEx6.lean
+4158d88f0d680e4b9502b640dd05d3fa3064622293e86517683a52dd6329c6dd  BC3dEx7.lean
+f992c6dbcb6f6c28f8fedce024deeac339619098a8c772ca5bf5a115e2f6bb6a  BC3dHx0.lean
+9234e54498fc09001f30642b987ba20b0dbc5c5f79f74e9560785954f94457f3  BC3E11x0.lean
+d74ab3230bd6268e9732ec530ab8176fb4004026271aa0966d51ec524fadf924  BC3E11x1.lean
+bfd5f28ac344f8edf7684cbcf61268233ef93c2a473f6e6b122b2f60a68e3153  BC3h1x0.lean
+58579deadedda723e2598e3b8d6781534860a8f37f0c206bbfb4be12107583fe  BI0.lean
+a8c1eb20b78e8729b482bd94f4caabc0f9e973f757b7eb730c76d9d4080fce81  BI1.lean
+507a990ec09649e79fa36076d14193ceaa8ef2aec3485038a2e74377a93bf9b1  BI2.lean
+cc49cce3e7d3e51d0908f11e92e8e26490ea5a03ee05dbba48326f1bc921cbed  BI3.lean
+383ec23d1548f9b54ece931c6cf856fe87b2c1805b120acd51c4e973387d9194  BI4.lean
+bfbc4691e38af39a92fe5b0bc011567c783326b0739ed7b04106ef9197f0dc90  BI5.lean
+c74ec83549da9b0aa82f00cda7195e3ec35f03dd0a95d2a5c798852bc8f73edd  BI6.lean
+532b4a46d1a7eef5d2e9b3f49ab69a419846466c5e97c39dd5fbfabdadabfd70  BI7.lean
+6c9e7b900955f1b1f5616ff2c60afe6e1e987812e836527eabfb246458f5def1  BI8.lean
+162043f9c92c879e58113a177b0d582f6fe744f4f77cde584b25febea9ff5d2c  BI9.lean
+662655db0bf9e7c0ce2a9368585d1b83b0d6f36555419bef505ad7a1fede712e  BIIA0.lean
+948f82ef0c6e857384f73f98372828806d7baf6b725dffde0902969f759b7213  BIIA10.lean
+eb8a86ee585ee00a82c6edce751fe8c9650de9133256778fda5678e6a41ea6bb  BIIA1.lean
+a92ee383af8ac4752fd95fae370f4126e199bed6df409815cb1c898e3a71421b  BIIA2.lean
+b47947b85d74a7c27defbd4ad93c0df37c61cc0d09d152def9d451dfb5f4cb70  BIIA3.lean
+7f65e6778c94501fe03271cfd786e3049af4ef0a9da4b4548ef232dd46071108  BIIA4.lean
+da93a450bb1327c8948c69ee3d8c746436d74570330bac4309095d061bcab454  BIIA5.lean
+e388e3cd7b6faf7e3afa62c49917b8776c5168f708bd3096be5d9780c6bc795d  BIIA6.lean
+561869ce791fa69fe5c4549002a62cdedec57f6354c67392305f24a830627f5b  BIIA7.lean
+819a9e81b2d1ab97519379e3786b07899273a43745ae18577e221c8b0046355b  BIIA8.lean
+dae38a8a1fba26b2067a59c95b1d6951460e5279388cbf0016d2a6accd25b909  BIIA9.lean
+2d3d2531bc1109824ca651d9c2d7c6f7402132f72a28102c7f41308cb92356c2  BIIB0.lean
+f776714b3ae4948c7e4b7d6ff8deee1d303da3c0cc747179b95937ff5139c16d  BIIB1.lean
+9468442c19d7af2e8746a6bcb9f1dc702cee1cc3a4a3d8c4df646db0eda23b7d  BIIBt0.lean
+5cfc7f89a1fe81e66e2f13a71c2cd8398a671896eee8d5c548dcbfe58b604876  BIICn0.lean
+e20485d31944dc41e144d4a5d48ec8b687a19e1edf7ab55d4a0a1f4eb065104c  BIICt0.lean
+7f34d05733e251bc448d5416d7fa34363089baa45b56eb28d109d3633e75421c  BIr0x0.lean
+41275ee530daaf2a4b0c55e0c19b221faa70f888e5c17709315d99bc3916a1f7  BIr1x0.lean
+8534786006771588c632c99a9ea24f26341394810312616bb79e0cb3e1d2bffc  BIr1x1.lean
+ef440f1c7683083dcc78ba189d5cf11af4c9a383fada690b34432721951b9607  BoxG.lean
+04826e9c25a7330927f1e922aa8a7727fabb926a30ba49a81ac97e57f303bb79  BoxP1L0.lean
+66fe02d164b4f152e4ceb6be0f001276f096d0f7195e9726156ff816ea4eb3fe  BoxP1L1.lean
+bb10ad99119985e1edf363af81ea64b3dd9bac1b16e7bf21bfe1b466cbee0411  BoxP1L2.lean
+c93814f664cf736736d512f33df13bb19f635c7602d267410a8a51fcd2c04b15  BoxP1L3.lean
+4c9eedc5bfa092d369b3eccdcc39053f709bdec2befb731d3bb00e24a2c30a26  BoxP1L4.lean
+99e3b2bf0b3bca8d67e5dcd841bca75ae30cef9d98f78a5df77a6208a450305a  BoxP1R0.lean
+e6d7d497af05eaacaeefc66076f85137b50080307cb688529f9496f8f8f1b635  BoxP1R1.lean
+9a9cb892c513eb6d5743a3eabb401b803149aa25b0fc994a8c63656233e59118  BoxP1R2.lean
+1b3c6720284eae494313fc1cde91ace1223ea9b7df29b87d9ea23c16cde1953f  BoxP1R3.lean
+0b8078b0adc4936c15c79de70a877325d93d6d88dba90824f36ae93f8eb0b27e  BoxP1R4.lean
+dbbf9b1dfcdb661cec6e2ae8aad1e3a681b6c4221cdabe292623c676639c933a  BoxP20.lean
+e4993335de9f0592e2dfd3809df4f7c5701a89a50c76afb142bcb6563b6d9399  BoxP21.lean
+5e6a7342ef73c635b815824a6eb473f2713e6dbd56a0af46dce1067d41b8e473  BoxP22.lean
+a6b3fb7bbce1df070de84a6697e076f23e3c894ae76cfa580d155367cb0c1e80  BoxP23.lean
+6916c871d81bf481f6fcb7b040fc3d818ee7e36401afe263b78012f9aa953f27  Chart.lean
+de5a1c147acaf2e58426998a05d464fed76a230e9b3f17b20e1195c0d2739686  Charts2.lean
+231928465712b7391e84d4935498a1e037dce05fa766f8c6a50ed95f4fc5f167  Core.lean
+7edfcdac0ece1a068b9acc1fa317065cfdaa16cf68f92cd2daf4dd5ddaf40411  CornerDef.lean
+75f94f8436ad76094d6cadbbd4b3ded63f88ca0eb2cf153bc5d63e6a17260c04  Corner.lean
+63df35d4a408f65dcbc24b9d95df82cc7f75c594a763d7327b38fd976d86953b  CornerPos.lean
+9a32aab027779cf27db3f330289db34398c06132d1491638f1d01a00fbe8f8d8  CovC2dE.lean
+a35979b54d001dc8d71547f8bcb9d8d9799d92d41ed4214417aa307a64b79fd7  CovC2dH.lean
+ad7b625fbf6334025133cf52de8f6eb5629487a2817d62fea5c976b1da4b5116  CovC2E11.lean
+21fb16125232fcba8b106babb791a217c5d79927f4b2a842a8e5dea8033e9f0e  CovC2h1.lean
+8a2b54b16465ba3da5307fe47f937f38c9e652267f87932614800ab6310be444  CovC3dE.lean
+fae19c081de347868ec135fba0f858957be1a530eaedde6977a553f5dfcc65c9  CovC3dH.lean
+cfea367428846afc1a3295898795a2eba79c1da61eb2417ecffa5b9797ba1a8b  CovC3E11.lean
+afc4368411521ef29be93fed71a0fa7d771de6960b06c21d7f06b868706f3ba3  CovC3h1.lean
+0bcbbb4719b2d5512aad7ef2840598828d735ce3813cba4a8a879b6abc95444a  Cover.lean
+22569e26f06d03e6c8c8a54078a192a60b9a2181ade175ab6b1c6eb0914c5724  CovIIA.lean
+2120e18df55eb9846a7542b8791d74d31cbe7f08f3e3e2fe079f84cede75cdcc  CovIIB.lean
+4c5acb454166190676828d7904ca2da241112630494429a80cbe85e14abaaa73  CovIIBt.lean
+7f9f8f34b98637d581a9b60c06d874074b6d131ba046fb7011c1a9ae35872b23  CovIICn.lean
+22865539e6d3d1ef2c2caa73e8c2b75cd55449658c965d0f82c0619a2710da36  CovIICt.lean
+3175e804ee1837159aafaed0dee7c58cfe67158b2c9964552dbace38021b3419  CovI.lean
+eec4fb1e50665a1691046d68d2ce73a5a6918b0fd2649a750166186a204b2365  CovIr0.lean
+53ffdc172fd871b91df25a2cedc9ba10f336982082d5fa5a324cdd7293896d4d  CovIr1.lean
+f2315eb770bf1833f31d01ea9de194a50363a30aa79084be38fbc874550eb493  Curve.lean
+92ab80ebd60085d5ff5a492cddcf4e3e83e928e6003078ef1ce75673d6f5d577  Defs.lean
+0279a08d8bed007b63e5fc9613b761833c3bc08b2bb57276054ce914373212f3  Det.lean
+d9ab29bfc1e49566a4ae64654ef73b723372a95a5d28a6f7c990df39bc893136  EvalJ.lean
+6e1abe35cd78d72ea0ed58598de58578d02649b01d38230f5cbed44013e4dc03  Eval.lean
+8fe94f34e5d451fa957a1ec59447438c09e589bcbee534c0784f71100ec20b34  Final.lean
+d4dc92fa85c9e3f25e6161c0563290f4e96002a1a1fd15ef9ac3ac7f3b49fb12  Funcs2.lean
+0dd30b8ea284496803edcd6ada2b7fbc329e3e0985ee5a5862d534f02fcb5999  Funcs3.lean
+cc82a96768c62c3db0f6e19f8afc48dc2cd2f49909dcae8300b5e4cde4d56db8  Funcs.lean
+efb201d46efcd241e8479bb0c781c2a13e7ea2487d3e2021b57192167a091c07  JCore.lean
+56006213269b6df24259efc83fc0b1d264aa8afc274e77365fcfb54ddf94fe01  Jet.lean
+0086ad77b7909ffba203398a4b2ef61778d270bf59b769f988a66bbe94ed5fe1  Link.lean
+9424686612512a21362989bf842c36d25980a43864e20498fa3ee6fd8da8542f  Ops.lean
+922e42aee8678d36b8d983742f265d56cd024f4b74d1f0e1433def8ea98123a0  Packed.lean
+f7f2b93b80b06340210877b8d72ad7cb89eb9d5126799baaab16d3780a03cd64  PatchA.lean
+2d099be226f75d98f0683612e3d41ab7222b68d4ebb451a5863cb0e6ecd7f597  PatchB.lean
+75317b92f3ebe3921b200aa0fd0c02868ab85a19b657320f59bba1f71b97f55c  PatchP1L.lean
+cee6307d1dc01b68a7d3862e95463996c8c975e541769c09a82bffb5ea7fdfad  PatchP1R.lean
+b6e36c4124b8486e972dccd5514d9c3006bf1d9446d7fb2e64ca3cd00f49613f  PatchP2.lean
+1349b22e716be60ab566787eaf178898dc3f7c48eb2c9002769bbdf8b206b502  Pos.lean
+507daf55765f54a258116e6509bab567d64ba519f51b450fed0eb93b83bc57d5  ProgC2dE.lean
+686048dff1e6caccaa3a922faf4cb5c8a75821db5c06f2185cc71c2c95dd940e  ProgC2dH.lean
+abd73f05558e85fd82c2551d5d7deed526d17d8ddea5d4a0f62b9e3599c3897a  ProgC2E11.lean
+fe50d1a6837c9988840ac67b99f7898e90ff307cb67c037795187cdaff59a8a7  ProgC2h1.lean
+e36469abff574ce6bfaeff7ae67ffabc129b4091cfa31b0997860635de2d51f9  ProgC3dE.lean
+98c807e9e3c8f9f534991a9e0e0ece1cc9f60359aac914c71b76d90215aedc78  ProgC3dH.lean
+6de3989b6fdf5c7da257583a00109a0ccf0820232b31f50a4ca527f9d55bc7f1  ProgC3E11.lean
+3e752451e0ff3c6c7d253d2ded2853072d82e8957c2cddad95bb91592d16aaba  ProgC3h1.lean
+fca35742d8a4a52743fb929ae63d74908014ffd1874bfb983f5e719797af41b8  ProgIIA.lean
+dcae73b2a39648ecccb7af435a6f58be6c021ad50db934e40ea9bf6e7a922c64  ProgIIB.lean
+5214aa0cdb282089446ad11276b71780f1c5d0a194727dab6167f9d117271a20  ProgIIBt.lean
+631c9ccdf279eb3d773972afeac136f7ff2665a003702177c648018d4a5b02e5  ProgIICn.lean
+928e52a79dffadc100a292487edc8c69db43ec93b0dd5aa3f5a28765cd041450  ProgIICt.lean
+7f8038c7273ee7dffc3aab564362636fd05b1ae04b16ca18f1402bee93172a7a  ProgI.lean
+4ba4ed5905f02f4c3da5aaaf395dc134e9bb23961e83339b14739b65788bc6be  ProgIr.lean
+7c4d32d9b9cae55ad50cdf98017c89f742247d8bdb6db6675a3cc3aaccb059b3  ProgP1L.lean
+bb3e386d18dda05219121157a429a216fd0bd17f5d68cc0fa9b57b1db3405bca  ProgP1R.lean
+9826668833d0825948f80eb29410999d490a56cc227ea98e559e725f52ba4c6d  ProgP2.lean
+09e54cef74f3d64bad2bf341d24ba3f68751c6ed3f6bf04c9de44bbb55203fa3  Rep.lean
+d1bbd13728e2e70ba5ca2cdfc2b59baa71cb4a2e3348d82c3756c2830b29c946  Right.lean
+c2f69f6518e0adac1709b999821df471d88659b0a03b186a45a9d470f4859786  RunC2dE.lean
+43ff761233ef562aea56a9fa90dd69f6767d5e4f2ae2bec0aa17d435bd03eb79  RunC2dH.lean
+cbf6cada62cfa48de4cae37e097eea76d98cd6d4cfe903f234526b2663d5a007  RunC2E11.lean
+9f7a2960e2b6af9c1dd8e5bdf1e9bba5e3a99b6464c99953667ff015801b8359  RunC2h1.lean
+772cbc1c49f0209e811a5418afd07555621f84770e9e8984252f6c1074797587  RunC3dE.lean
+8a5144bb83fffba111437c7e8e7065c71c66248fef1b9b049812de14790089c2  RunC3dH.lean
+e89e64b4abd093ce6e44a41a7c0b79f737bf2443495e7503fd49b347912efde4  RunC3E11.lean
+e7e06709db2c3b206bc1d59665a2291dbb3781cc299089c0fbd10611db0fb88f  RunC3h1.lean
+69b8a7da56cc8c4f1c1c64251004651c7df5d6bd6f34ddc6fa5944adbaa09970  RunIIA.lean
+66cf7e02eade3b1f8906c4bb130ebebea193e9b0299d235b6fe10056df40d7e5  RunIIB.lean
+bea889b41bbf3d1364b1a09cf759c9a502aae6c7c233f077cabd393c7da2d3cc  RunIIBt.lean
+efc044c8300625158e2f02b893f5af1a561f1a121a1e96f3ecaa772dccdfe5cb  RunIICn.lean
+6ad17c9da804e01c414cef4d601e5a0bf9935c3014e69a9ce8ddad6d084aeca7  RunIICt.lean
+7d2e921ae737db029096006a6c6ed36dbd587723e42778739cec131757ea1c37  RunI.lean
+6cc4e59472d03d3744dddad1c68ea8c4c46e986441eaf5ee278c76adb111801b  RunIr.lean
+c9c31cf19121a0a970a92f313024802ea85d580abff6c36f676116d3d622794d  RunP1L.lean
+5abc07a1cd01ab1985b849470282ddbaf04f338cd05b9dd282ebd5045691e59d  RunP1R.lean
+fe8eea127e7842e45b55ab3f0dfc5e6ed52ce515e078c5286232a7ce34eae66f  RunP2.lean
+3fabba34f15f40ca93ce16d8022b958600c90d69b6c4c5e6d3944558183cb09c  Sanity.lean
+919390d2831a88bd42c6638a64ebd3db11718cddfa3fe4fac4a99465d210b48e  Slots.lean
+abdf22f3f6856692b1643ec04b82fd78e41736331600af0ddbcfa1672b2cc844  Sym.lean
+5ae300618b25ab7b09d55d8fb0f2ad569eec179c45323b6b14afa309f211151c  Topo.lean

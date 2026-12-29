@@ -34,11 +34,11 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 ### [Tilted CHSH robust self-testing](problems/tilted-chsh-robust-self-testing/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/tilted-chsh-robust-self-testing/PROVENANCE.md) · *work in progress*
+[![Part Lean](assets/status-part.svg)](problems/tilted-chsh-robust-self-testing/lean/README.md) · *work in progress*
 
 - **The question.** In a Bell test, a score close to the quantum maximum should mean that the shared quantum state is close to the ideal one. Coopmans, Kaniewski and Schaffner conjectured an explicit linear bound for the tilted CHSH test ([arXiv:1902.00870v4](https://arxiv.org/abs/1902.00870v4), Conjecture 1).
 - **What is claimed.** The conjectured bound, for every tilt α in [0, 2). We prove the operator inequality behind it; the final step from there to the conjecture is cited from the source paper (Section III), not re-proved here.
-- **Limits.** Computer-assisted, using interval arithmetic, and not in Lean. It relies on the supplied programs. The rerun on a second computer used the same programs.
+- **Limits.** Lean checks the operator inequality, for every tilt and all angles. It does not check the final step to the conjecture. No human has checked the proof, or that the Lean statement matches the source.
 
 ### [Ritz-value sine bound](problems/g-knyazev-argentati-sine/README.md)
 
@@ -333,6 +333,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** The operator inequality behind [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) now has a [Lean proof](problems/tilted-chsh-robust-self-testing/lean/README.md), for every tilt in [0, 2) and all angles, so it no longer relies on the interval programs. The final step from the inequality to the conjecture is still cited from the source paper and is not in Lean. No human has checked that the formal statement matches the source.
 - **29 December 2026.** The note on [the trace of the canonical module](problems/trace-canonical-module-annihilator-ext/README.md) now has a [Lean proof](problems/trace-canonical-module-annihilator-ext/lean/README.md) that both parts of the published question have the answer no. The written proof as a whole is only partly checked: its general criteria and its counterexamples that are domains or normal domains are not in Lean. No human has checked that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/README.md), a claimed proof of a conjecture of Christiansen, Eichinger and Rubin. A 2026 chapter by Alpan that could contain part of the answer was not read. No human has checked the note, and there is no Lean proof.
 - **28 December 2026.** One more note posted as **work in progress**: [finite abelian groups as absolute centers](problems/finite-abelian-groups-absolute-centers/README.md), a claimed proof of a conjecture of Fasola and Tarnauceanu. A 2025 preprint by Brescia that could already contain it was not found. It has a [Lean proof](problems/finite-abelian-groups-absolute-centers/lean/README.md), by a different construction from the written one. No human has checked the note, or that the formal statement matches the conjecture.

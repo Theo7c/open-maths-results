@@ -1,6 +1,6 @@
 # Proof: K − s_α W − μ_α·1 ≥ 0 for all α∈[0,2), a,b∈[0,π/2] (computer-assisted)
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. The operator inequality is also proved in Lean, with a different computation: see [lean/](lean/README.md). Novelty and priority are not established.
 
 Source and notation: arXiv:1902.00870v4, Sec. IV and App. "Robust self-testing of two-qubit states". T = K − sW − (1−sq)·1, q=√(8+2α²).
 By the paper's symmetry T(π/2−a,b) = U T(a,b) U†, U=(X+Z)/√2⊗X, take a∈[0,π/4]. The conjecture follows from T≥0 by the paper's Sec. III
