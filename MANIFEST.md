@@ -12,7 +12,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 2118 | `c25de7c1a412c61bcf58e71e07f7b76d5708889729d2f8fa91614401d2069196` |
 | `PROVENANCE.md` | 46839 | `ba5d2094037b86618a08bdab578538f11bd7d3e3060f6d4a1c7f440dc760f4ba` |
-| `README.md` | 53805 | `21d6f30f0bc3e30005d94980df784371336a120086d3f828247cf119f3911caf` |
+| `README.md` | 52887 | `a1c602196ab68c1289233406455c7e657c26ff2aee07809747d48233f6847172` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
