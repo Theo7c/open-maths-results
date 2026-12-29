@@ -407,9 +407,9 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/finite-abelian-groups-absolute-centers/lean/lakefile.toml` | 214 | `f1db713cae29915d27244afdad17442052b7f51eac9115f8f2ce7e36b11f806a` |
 | `problems/finite-abelian-groups-absolute-centers/lean/lean-toolchain` | 25 | `d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b` |
 | `problems/finite-abelian-groups-absolute-centers/proof.md` | 12694 | `b3f08fbb5e850b61e7fdf25c7ae349285a71cde8e7c63f8135e7f61fdf593a69` |
-| `problems/finitely-generated-biorderable-weakly-branch-group/PRIOR-ART.md` | 2414 | `7f7689ffac501710c39269eb5d03551bd9c3d06ce32b13247d5fbc12853b46e4` |
-| `problems/finitely-generated-biorderable-weakly-branch-group/PROVENANCE.md` | 2666 | `5355dcacf2fcf0c94f05636e6c8520be9770b7b47f6bf269568bc37d9036dca7` |
-| `problems/finitely-generated-biorderable-weakly-branch-group/README.md` | 2761 | `fd5063bbc1f2889091bf2907ea60ce4bf7902405c8cedd36c05c0a66b72b1665` |
+| `problems/finitely-generated-biorderable-weakly-branch-group/PRIOR-ART.md` | 3209 | `e7e6b7784afdb190355c513fab64f19f524c55715c6abffb9f7b0838f77f96ec` |
+| `problems/finitely-generated-biorderable-weakly-branch-group/PROVENANCE.md` | 3267 | `496e4ec1e8fe5f73906d17cc73efd33e8769bd1c84091c203479b9eca40e13d5` |
+| `problems/finitely-generated-biorderable-weakly-branch-group/README.md` | 3938 | `e7dfa7d3ab3b424120cf477883e741a2a32be85b28dc90fe400a5b9db2aa2984` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/checks/check.py` | 6311 | `4018d7f16164e41002698d76a66b2315f2299e7eab22fb3f84c2652d7c6709fc` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/BIWB7.lean` | 38 | `7fc8a918f56fb194d75c086ef5c6406c83e8b5c03b713d2683c1c792618aca9a` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/BIWB7/Basic.lean` | 5309 | `53c23b133580fe81de884cf0305816e834ba6c4e345ea8f3f7bb3015faa11c8f` |
@@ -437,7 +437,7 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/FGBIWB/StepPlus.lean` | 5491 | `bf6039a3e31cb982158ed8c7e0c82b0c91d9705de98bdbe93357cd0e2fc96f62` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/FGBIWB/Target.lean` | 944 | `d11f044c340b711ed146eef9c2c5af8ef6fbf3f16d7510b4ce694b5933225d78` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/FGBIWB/Transport.lean` | 1544 | `b7e10d7c1f714e112c4733395843d3b89e445adb0a1117ac5f505dfd089621a1` |
-| `problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md` | 3428 | `ac27185c9a0d09f7c08b7fd126ccef58b5091d1769c58ec4bf11f6679a0584a0` |
+| `problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md` | 5301 | `07c092b8911d6ebbdb0173e05275596e3284c50a6b075cd5158bd28f67f1b4a7` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/build.log` | 3185 | `8479b4977f3b6b193190da7212926f7fcc83fb2ec528b55a85ab0a2e39c9bcda` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/kernel-check.log` | 3169 | `12aff6eab3e6d037af0f308a46a3485b7ed3ea3cb8afa259465bebea7370bc47` |
 | `problems/finitely-generated-biorderable-weakly-branch-group/lean/lake-manifest.json` | 3226 | `50300eeb65cd97b97bea88d7ae19819b9b51407156b99f4aca7ceaadccb9282b` |
