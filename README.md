@@ -144,7 +144,7 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 - **The question.** A Krull domain is a ring with a well-behaved theory of divisors, and its class group measures how far it is from unique factorisation. If every element of that group has finite order, then every flat overring comes from simply inverting some elements. Is the reverse true? Epstein and Shapiro raised this converse in [2015](https://arxiv.org/abs/1501.03411v4), and [Zafrullah asked it](https://lohar.com/researchpdf/Flat%2004.pdf) for all Krull domains in a later note.
 - **What is shown.** No. Over every field there is a Krull domain with class group ℤ in which every flat overring is a localization.
-- **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Five papers on related rings were not read.
+- **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Five papers on related rings were known by title only; other close papers were keyword-searched, not read in full.
 
 ### [Treewidth of two graph products](problems/treewidth-strong-versus-cartesian-products/README.md)
 

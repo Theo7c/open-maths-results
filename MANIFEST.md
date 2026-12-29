@@ -12,13 +12,13 @@ Current public catalogue files. SHA-256 of every file except this manifest and S
 | `LICENSES/CC-BY-4.0.txt` | 17023 | `d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744` |
 | `NOTICE.md` | 2118 | `c25de7c1a412c61bcf58e71e07f7b76d5708889729d2f8fa91614401d2069196` |
 | `PROVENANCE.md` | 45076 | `88f5e598ffe609d4c7187602463adee34a286d26c672a4cf8fb958ea083ec98f` |
-| `README.md` | 85862 | `7b0bad02cdc3527ad5a94cbac5fb56fa0c5d250f70fb6970d7093d0703805735` |
+| `README.md` | 85933 | `56fbe55564aa9f41cd9e7ef34720de2be439db62061f61fb5211dd8a36e74590` |
 | `assets/banner-dark.svg` | 3347 | `b1d91efbc643dda24f4cbb3d42d856a588e8259e1ac6ebdef1d72ee6d3a8738b` |
 | `assets/banner-light.svg` | 3347 | `025989057f0d133db98af9305eca38075e06d2e831c419d82a21bfb0b72fbb33` |
 | `assets/status-lean.svg` | 397 | `f00c48c1e8ab8f9aa5b51d70ef3cb35ae0360a7a6ad30673cddc335df1399fcc` |
 | `assets/status-paper.svg` | 399 | `8c46ad025ab236dad7644fffcd87a850267dd2152af522fe85a0263feabea804` |
 | `assets/status-part.svg` | 407 | `6f035d491638e65abd5a3f849105e9c7ae393995c14cf4e1f21d8e20031110d0` |
-| `docs/RESULTS.md` | 128377 | `3ecc8949925b77d7d0d5d46d886d5daeb53fd12bbcbd6a48141e3387a650a6ac` |
+| `docs/RESULTS.md` | 128448 | `0a2c61f504ab645f8d7c9956db8da6e97181250b42530a8c1b90528196f1aa0a` |
 | `problems/PROVENANCE.md` | 99 | `6b1ddcb31bbbf837f483c78b5ae4efc24961d0552dee3d484817fb982d0c003a` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PRIOR-ART.md` | 1521 | `40f7d124704d0b0f195dd0a0eb211a112913270d12c78a12feb396861e9fe3a2` |
 | `problems/anticommutative-varieties-nilpotent-free-algebra/PROVENANCE.md` | 1535 | `d0fde0fbca7af2eeebb795959bc6511409ac10d7d5feb8f7f160790584908069` |
