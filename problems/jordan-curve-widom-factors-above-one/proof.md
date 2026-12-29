@@ -1,6 +1,6 @@
 # Jordan curves whose Widom factors stay away from 1 (Rubin, Problem 5.5)
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. The answer to the published question is [Lean-verified](lean/README.md), by a different argument; the general theorems and the explicit numbers are not.*
 
 Labels: PROVED (here), CITED, GAP. "Number not checked" means the theorem number was not looked up.
 

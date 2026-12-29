@@ -344,11 +344,11 @@ No human verification, Lean proof or novelty claim.
 
 ## Work in progress: Widom factors of Jordan curves, 28 December 2026
 
-No human verification, Lean proof or novelty claim. The problem is Rubin's.
+No human verification or novelty claim. Lean checks the answer to the question only, not the whole note. The problem is Rubin's.
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [A Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before two added details, which Claude checked) |
+| [A Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) | Claude; also a [partial Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) | Claude (same family), GPT 6.2 Sol (before two added details, which Claude checked); Claude Sonnet and Gemini Helium compared the Lean statement with the source |
 
 ## Work in progress: nilpotent matrices as torsion plus nilpotent, 28 December 2026
 

@@ -188,11 +188,11 @@ These are the four we would most like a mathematician or physicist to check. Thr
 
 ### [A curve that polynomials never fit perfectly](problems/jordan-curve-widom-factors-above-one/README.md)
 
-[![Paper](assets/status-paper.svg)](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) · *work in progress*
+[![Part Lean](assets/status-part.svg)](problems/jordan-curve-widom-factors-above-one/lean/README.md) <sup>12</sup> · *work in progress*
 
 - **The question.** Take a closed curve in the plane and, for each degree, the polynomial with leading coefficient 1 that stays smallest on it. The *Widom factor* compares its size with the least value any set of that size allows, so it is never below 1. For smooth curves it tends to 1. Is there a closed curve without self-crossings on which it stays above 1 by a fixed amount for all large degrees? Rubin asked this in a survey ([arXiv:2411.14175v2](https://arxiv.org/abs/2411.14175v2), Problem 5.5).
 - **What is shown.** A claimed proof that there is: the Julia set of z² + c, for every c with 0 < |c| ≤ 0.096.
-- **Limits.** Paper proof only, reviewed by AI. The proved gap above 1 is tiny, about 0.00001 at best. The first version of the survey said that such curves were known; the second dropped this. Three papers on polynomials for Julia sets were not read in full, so an earlier answer could be there.
+- **Limits.** Lean checks only that some such curve exists. The statement about Julia sets is a paper proof, reviewed by AI, and no human has checked either. The proved gap above 1 is tiny, about 0.00001 at best. The first version of the survey said that such curves were known; the second dropped this. Three papers on polynomials for Julia sets were not read in full, so an earlier answer could be there.
 
 ### [Smallest polynomials on tree-shaped sets](problems/widom-factors-shabat-preimages/README.md)
 
@@ -323,7 +323,8 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>8</sup> Lean checks the integers and all number fields. Function fields are a paper proof.<br>
 <sup>9</sup> Lean checks parts (a) and (b), and that part (c) fails over the complex numbers, by one example [with q = 0](problems/optimality-of-random-orthonormal-sketches/lean/README.md) and one [with q = 1](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md). The exact cases where (c) holds, and the part on generalised Nyström approximation, are paper proofs.<br>
 <sup>10</sup> Lean checks only the P-matrix counterexample. The two-vector theorem and the part on strictly totally positive matrices are paper proofs.<br>
-<sup>11</sup> Lean checks that both parts of the question have the answer no, by one ring of dimension 1 [for each part](problems/trace-canonical-module-annihilator-ext/lean/README.md). The exact criteria and the counterexamples that are domains or normal domains are paper proofs.
+<sup>11</sup> Lean checks that both parts of the question have the answer no, by one ring of dimension 1 [for each part](problems/trace-canonical-module-annihilator-ext/lean/README.md). The exact criteria and the counterexamples that are domains or normal domains are paper proofs.<br>
+<sup>12</sup> Lean checks that such a curve exists, which answers the question, by [a different argument](problems/jordan-curve-widom-factors-above-one/lean/README.md). That it is a Julia set, the range of c, the size of the gap and the general theorems are paper proofs.
 
 **What the labels mean**
 
@@ -333,6 +334,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** The note on [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md) now has a [Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) that such a curve exists, which answers the published question. The written proof as a whole is only partly checked: its general theorems and its explicit numbers are not in Lean. No human has checked that the formal statement matches the question, and three related papers are still not read in full.
 - **29 December 2026.** The operator inequality behind [the tilted CHSH self-testing conjecture](problems/tilted-chsh-robust-self-testing/README.md) now has a [Lean proof](problems/tilted-chsh-robust-self-testing/lean/README.md), for every tilt in [0, 2) and all angles, so it no longer relies on the interval programs. The final step from the inequality to the conjecture is still cited from the source paper and is not in Lean. No human has checked that the formal statement matches the source.
 - **29 December 2026.** The note on [the trace of the canonical module](problems/trace-canonical-module-annihilator-ext/README.md) now has a [Lean proof](problems/trace-canonical-module-annihilator-ext/lean/README.md) that both parts of the published question have the answer no. The written proof as a whole is only partly checked: its general criteria and its counterexamples that are domains or normal domains are not in Lean. No human has checked that the formal statement matches the question.
 - **28 December 2026.** One more note posted as **work in progress**: [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/README.md), a claimed proof of a conjecture of Christiansen, Eichinger and Rubin. A 2026 chapter by Alpan that could contain part of the answer was not read. No human has checked the note, and there is no Lean proof.
