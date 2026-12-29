@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -17,7 +17,7 @@ Proofs and partial results on sixty-nine open problems, written by AI and coordi
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 5 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 27
+- [Further results of substance](#further-results-of-substance): 28
 - [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -66,6 +66,10 @@ These are the five we would most like a mathematician or physicist to check. Fou
 - **Limits.** Lean checks the key inequality for every spin and the finite-system results, not infinite systems or zero temperature. No human has checked the proof, or that the Lean statement matches the question. Nothing is claimed about infinite systems or phase transitions. The spin-1/2 inequalities were already known, and Benassi, Lees and Ueltschi obtained a spin-1 inequality in the ground state.
 
 ## Further results of substance
+
+### [Fourier zeros and the second eigenvalue](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md)
+
+A 2009 conjecture said that for a convex, centrally symmetric domain, the nearest real zero of the Fourier transform of its shape is never farther out than the square root of its second Dirichlet eigenvalue. This note gives a candidate counterexample in dimension 6. It shows that such a body exists without writing one down, the margin is extremely small, and nothing is claimed for other dimensions. Written proof, AI review only, no Lean proof. (Benguria, Levitin and Parnovski, [arXiv:0801.1617](https://arxiv.org/abs/0801.1617), Conjecture 2.3.)
 
 ### [How long are the queues inside a network switch?](../problems/switch-queue-scaling/README.md)
 
@@ -365,6 +369,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: a candidate [counterexample in dimension 6](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) to a conjecture of Benguria, Levitin and Parnovski on Fourier zeros and the second eigenvalue. AI review only; no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a computer-assisted candidate proof of a [clamped-plate inequality](../problems/clamped-plate-positive-ricci/README.md) on manifolds with positive Ricci curvature, in every dimension from 4 up, removing a volume restriction in a theorem of Kristály. No human has checked it, there is no Lean proof, and several outside AI reads of earlier versions failed before the faults were repaired.
 - **29 December 2026.** One more note posted as **work in progress**: [evenly spread points and percolation](../problems/sub-poisson-percolation-high-dimension/README.md), a claimed answer (no, in all large enough dimensions) to a question of Błaszczyszyn and Yogeshwaran. The plane is not answered. The proof relies on a published expansion that we did not check. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a claimed counterexample, in every dimension from 4 up, to a conjecture of Erickson on the size of [Delaunay triangulations](../problems/delaunay-complexity-spread-higher-dimensions/README.md). No human has checked it, and there is no Lean proof.

@@ -441,6 +441,7 @@ No human verification, Lean proof or novelty claim. The question is due to Błas
 | Note | Written by | Reviewed by |
 |---|---|---|
 | [Clamped plates on positively curved manifolds](problems/clamped-plate-positive-ricci/README.md) | Claude | Claude (same family); GPT Sol outside reads, several of which failed before repairs ([history](problems/clamped-plate-positive-ricci/README.md#review-history)) |
+| [Fourier zeros and the second eigenvalue](problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) | Claude | Claude (same family), GPT Sol, then GPT 6.2 Sol on the release text (two wording fixes not re-read) |
 
 ## Human review and formal verification
 
