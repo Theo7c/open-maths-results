@@ -17,7 +17,7 @@ Both are in [FGBIWB/Main.lean](FGBIWB/Main.lean). `d n` is the number of childre
 
 ## Not covered by Lean
 
-- Whether three generators are needed. Nothing is proved about two.
+- Whether this particular group needs three generators. This package does not prove the separate sharp two-generator existence theorem.
 - Whether the group is branch, and anything else in Section 5 of [proof.md](../proof.md).
 - That *no* branch group is biorderable. That is [another project's result](https://github.com/Infinilux/xiaoti-kuangzuo).
 
@@ -50,6 +50,12 @@ With elan installed and about 8 GB of disk for Mathlib:
 | Axioms used by the two theorems | only `propext`, `Classical.choice` and `Quot.sound` |
 | `sorry`, `native_decide` or added axioms | none |
 | Statement compared with the written theorem | Gemini Helium (Google): matches |
-| Check by anyone outside this project | none yet. The [replay by Infinilux](https://github.com/Infinilux/xiaoti-kuangzuo/issues/1#issuecomment-8156745013) was of the earlier package |
+| Check by anyone outside this project | Infinilux [reported a combined-module replay](https://github.com/Infinilux/xiaoti-kuangzuo/issues/1#issuecomment-8170209367) of this three-generator package on 29 December; see details below. Their earlier replay was of the countable construction |
 
 A build with a freshly downloaded Mathlib was not run. In the log, one line for `lemma4` prints `choice`; that is `Classical.choice` with its name shortened.
+
+## External checks, 29 December 2026
+
+Infinilux [reports](https://github.com/Infinilux/xiaoti-kuangzuo/issues/1#issuecomment-8170209367) that all 24 proof modules and both entry files in our package at `144873d127bf14f2b961222cef1de2922a413762` matched the published checksums. They combined the upstream proof bodies into one module with a full Mathlib import and checked their extension separately. Both passed Lean 4.34.1 with `--trust=0` and `leanchecker`, using only the three standard axioms. They did not complete a separate-file Lake build or reproduce CI.
+
+Their [TwoGen.lean](https://github.com/Infinilux/xiaoti-kuangzuo/blob/c19352374488ee7e90645a31ea6f9bef22e6a786/adjacent-math/rfrs-branch-groups/two-generators/lean/TwoGen.lean) proves that two generators suffice, and that one is impossible, for examples on every tree under the same assumptions. This is their refinement, not part of this package. On 29 December an AI reviewer on our side (the author of our three-generator construction, independent of Infinilux but not of our own work) read their entire written proof and checked the packing step. Using Lean 4.34.1 and cached Mathlib `d13f23b7` in an isolated OptiPlex sandbox, 22 required imported modules from our package compiled; only the new TwoGen module and a separate statement check were kernel-replayed. Both compiled and both `leanchecker` calls exited 0; the reported axioms were `propext`, `Classical.choice`, and `Quot.sound`. The checked TwoGen.lean SHA-256 was `57353f1ff9103a17931937999f7ef6e483b4adc5afd52669aae51b4d254ab904`. No scripts from the other project were run. This is AI checking with the same Lean kernel, not human peer review or a novelty search.
