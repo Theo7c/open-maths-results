@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty-four open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -16,7 +16,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 27
-- [Smaller questions](#smaller-questions): 24
+- [Smaller questions](#smaller-questions): 25
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
@@ -304,6 +304,7 @@ Recent side questions, short extensions or related results.
 | **[Nilpotent matrices as torsion plus nilpotent](problems/nilpotent-as-torsion-plus-nilpotent/README.md)** <br>*work in progress* | A nilpotent n × n matrix over any field is the sum of a matrix of finite order and a matrix N with N<sup>k</sup> = 0 (k ≥ 2) exactly when its rank is at least n/k. | **Claimed (yes)**, for Open Question 2 of [arXiv:2301.06106v2](https://arxiv.org/abs/2301.06106v2). The authors had proved k = 2 and positive characteristic. Older papers on matrix completion (such as Cravo 2009, Takahashi 1996 and Zaballa 1987) were not read and could already contain the rest | [![Lean](assets/status-lean.svg)](problems/nilpotent-as-torsion-plus-nilpotent/lean/README.md) |
 | **[Finite abelian groups as absolute centers](problems/finite-abelian-groups-absolute-centers/README.md)** <br>*work in progress* | The absolute center of a group is the set of elements that no symmetry of the group moves. For every finite abelian group G there is one finite group whose absolute center is G, and the absolute centers of its subgroups are, up to isomorphism, exactly the subgroups of G. | **Claimed (yes)**, for the conjecture at the end of Section 1 of [arXiv:2310.12372v1](https://arxiv.org/abs/2310.12372v1). The authors had proved it for cyclic groups, and Brescia had announced the first part. Brescia's 2025 preprint was not found; it could already contain the full answer | [![Lean](assets/status-lean.svg)](problems/finite-abelian-groups-absolute-centers/lean/README.md) |
 | **[Few subdirect products of infinite non-periodic semigroups](problems/subdirect-products-non-periodic-semigroups/README.md)** <br>*work in progress* | Are there infinite non-periodic semigroups U and V such that U × V has only countably many subdirect products up to isomorphism? Yes: an infinite simple group M with an element of infinite order, for which M × M has exactly two. | **Claimed (yes)**, for the first question in Question 4.1 of Clayton, Reilly and Ruškuc, [arXiv:2311.04994v3](https://arxiv.org/abs/2311.04994v3), reading “non-periodic” as “has an element of infinite order” | [![Paper](assets/status-paper.svg)](problems/subdirect-products-non-periodic-semigroups/PROVENANCE.md) |
+| **[Connected inseparable sets from average degree](problems/connected-inseparable-sets-average-degree/README.md)** <br>*work in progress* | For k ≥ 3, every non-empty graph of average degree at least 2k−3 has a (<k)-inseparable set of at least k vertices inducing a connected subgraph. This answers the average-degree half of a 2013 question; the minimum-degree half stays open. | **Partial answer, claimed** (average-degree half only), for Problem 1 of Carmesin, Diestel, Hamann and Hundertmark, [arXiv:1305.4557](https://arxiv.org/abs/1305.4557). Most of the method is J. Devine's ([arXiv:2612.22879v1](https://arxiv.org/abs/2612.22879v1)); novelty not established | [![Paper](assets/status-paper.svg)](problems/connected-inseparable-sets-average-degree/PROVENANCE.md) |
 
 ## Small notes
 
@@ -351,6 +352,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: [connected inseparable sets from average degree](problems/connected-inseparable-sets-average-degree/README.md), a claimed answer to the average-degree half of a 2013 question, built mostly on J. Devine's method. The minimum-degree half stays open, and novelty is not established. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: [subdirect products of infinite non-periodic semigroups](problems/subdirect-products-non-periodic-semigroups/README.md), a claimed answer (yes) to the first part of a question of Clayton, Reilly and Ruškuc, reading “non-periodic” as “has an element of infinite order”. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: [queue size in an input-queued switch](problems/switch-queue-scaling/README.md), a claimed answer to the exponent question of Shah, Tsitsiklis and Zhong for rate-aware scheduling. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** The note on [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md) now has a [Lean proof](problems/tsallis-partial-subadditivity/lean/README.md) of the whole claim, for every real q > 1 and all finite dimensions. The 2013 paper does not print the range of q; q > 1 is our reading. No human has checked that the formal statement matches the question.
