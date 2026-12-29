@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty-eight open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty-nine open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -358,6 +358,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: a computer-assisted candidate proof of a [clamped-plate inequality](../problems/clamped-plate-positive-ricci/README.md) on manifolds with positive Ricci curvature, in every dimension from 4 up, removing a volume restriction in a theorem of Kristály. No human has checked it, there is no Lean proof, and several outside AI reads of earlier versions failed before the faults were repaired.
 - **29 December 2026.** One more note posted as **work in progress**: [evenly spread points and percolation](../problems/sub-poisson-percolation-high-dimension/README.md), a claimed answer (no, in all large enough dimensions) to a question of Błaszczyszyn and Yogeshwaran. The plane is not answered. The proof relies on a published expansion that we did not check. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a claimed counterexample, in every dimension from 4 up, to a conjecture of Erickson on the size of [Delaunay triangulations](../problems/delaunay-complexity-spread-higher-dimensions/README.md). No human has checked it, and there is no Lean proof.
 - **29 December 2026.** Partial results posted as **work in progress** on three more parts of a conjecture of Lam and Pylyavskyy about [networks on a cylinder](../problems/cylindrical-networks-equivalence-and-strata/README.md): a claimed counterexample to one sentence, and proofs of repaired statements under extra assumptions. No human has checked them, and there is no Lean proof.

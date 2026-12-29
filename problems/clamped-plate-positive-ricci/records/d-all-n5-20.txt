@@ -1,0 +1,16 @@
+n=5 Y=119.1 parts 13 boxes evaluated 282485 wall 15s -> ALL COMPLETE
+n=6 Y=158.0 parts 14 boxes evaluated 335668 wall 18s -> ALL COMPLETE
+n=7 Y=202.1 parts 14 boxes evaluated 401200 wall 17s -> ALL COMPLETE
+n=8 Y=251.5 parts 15 boxes evaluated 480701 wall 19s -> ALL COMPLETE
+n=9 Y=306.4 parts 19 boxes evaluated 561969 wall 25s -> ALL COMPLETE
+n=10 Y=366.6 parts 20 boxes evaluated 691936 wall 32s -> ALL COMPLETE
+n=11 Y=431.9 parts 20 boxes evaluated 801834 wall 52s -> ALL COMPLETE
+n=12 Y=502.8 parts 21 boxes evaluated 964883 wall 51s -> ALL COMPLETE
+n=13 Y=578.9 parts 22 boxes evaluated 1038374 wall 44s -> ALL COMPLETE
+n=14 Y=659.9 parts 22 boxes evaluated 1130838 wall 44s -> ALL COMPLETE
+n=15 Y=746.7 parts 22 boxes evaluated 1243082 wall 55s -> ALL COMPLETE
+n=16 Y=839.0 parts 22 boxes evaluated 1346296 wall 55s -> ALL COMPLETE
+n=17 Y=935.8 parts 22 boxes evaluated 1468226 wall 71s -> ALL COMPLETE
+n=18 Y=1038.4 parts 22 boxes evaluated 1579606 wall 74s -> ALL COMPLETE
+n=19 Y=1146.8 parts 23 boxes evaluated 1787319 wall 133s -> ALL COMPLETE
+n=20 Y=1259.5 parts 23 boxes evaluated 1952425 wall 91s -> ALL COMPLETE

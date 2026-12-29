@@ -1,0 +1,32 @@
+OK 1.171 1.1705316 share 2.515e-8 margin 1.208 kcells 3 t 8.0
+OK 1.1705316 1.17006339 share 2.512e-8 margin 1.21 kcells 3 t 7.9
+OK 1.17006339 1.16959536 share 2.455e-8 margin 1.871 kcells 3 t 7.8
+OK 1.16959536 1.16901056 share 2.452e-8 margin 1.878 kcells 3 t 7.7
+OK 1.16901056 1.16827993 share 2.449e-8 margin 2.364 kcells 3 t 7.6
+OK 1.16827993 1.16736721 share 2.444e-8 margin 2.366 kcells 3 t 7.7
+OK 1.16736721 1.1662272 share 2.387e-8 margin 2.389 kcells 3 t 7.7
+OK 1.1662272 1.16480358 share 2.38e-8 margin 2.398 kcells 3 t 7.6
+OK 1.16480358 1.16302623 share 2.321e-8 margin 2.61 kcells 3 t 7.7
+OK 1.16302623 1.16080793 share 2.261e-8 margin 2.638 kcells 3 t 7.9
+OK 1.16080793 1.15804035 share 2.249e-8 margin 2.643 kcells 3 t 7.7
+OK 1.15804035 1.15458912 share 2.139e-8 margin 2.908 kcells 3 t 7.8
+OK 1.15458912 1.15028794 share 2.075e-8 margin 2.944 kcells 3 t 7.8
+OK 1.15028794 1.14493149 share 1.966e-8 margin 3.487 kcells 3 t 7.9
+OK 1.14493149 1.13826711 share 1.818e-8 margin 3.601 kcells 3 t 8.4
+OK 1.13826711 1.12998513 share 1.675e-8 margin 3.737 kcells 4 t 8.2
+OK 1.12998513 1.11970798 share 1.504e-8 margin 4.373 kcells 4 t 8.1
+OK 1.11970798 1.10697837 share 1.286e-8 margin 5.091 kcells 4 t 8.3
+OK 1.10697837 1.09124726 share 1.069e-8 margin 5.46 kcells 4 t 9.1
+OK 1.09124726 1.07186281 share 8.437e-9 margin 6.543 kcells 5 t 8.2
+OK 1.07186281 1.04806267 share 6.04e-9 margin 8.12 kcells 5 t 8.2
+OK 1.04806267 1.01897309 share 3.912e-9 margin 9.701 kcells 5 t 8.7
+OK 1.01897309 0.983620359 share 2.234e-9 margin 13.71 kcells 6 t 9.1
+OK 0.983620359 0.940962626 share 1.072e-9 margin 18.15 kcells 6 t 9.1
+OK 0.940962626 0.88995294 share 4.29e-10 margin 28.47 kcells 7 t 9.9
+# split 0.88995294 w 0.06776 m 0 
+OK 0.88995294 0.859800162 share 3.389e-11 margin 97.28 kcells 5 t 9.8
+# split 0.859800162 w 0.04235 m 0 
+OK 0.859800162 0.841593185 share 7.102e-12 margin 193 kcells 4 t 9.7
+OK 0.841593185 0.819316399 share 5.004e-12 margin 215.4 kcells 4 t 14.0
+OK 0.819316399 0.8 share 1.656e-12 margin 355.8 kcells 4 t 10.2
+END 0.8

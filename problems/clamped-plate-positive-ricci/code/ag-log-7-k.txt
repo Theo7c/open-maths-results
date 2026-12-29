@@ -1,0 +1,70 @@
+# aa-cap.py 512 528 2 512 .2 -1.2 
+OK 512 514 512 n 7 Kh 11.9458 half reached strips 8 worst 0.9825 2.1
+OK 514 516 512 n 7 Kh 11.86397 half reached strips 8 worst 0.9749 2.6
+OK 516 518 512 n 7 Kh 11.78279 J(b)>=0 from share 0.48 strips 8 worst 0.9674 2.6
+OK 518 520 512 n 7 Kh 11.70225 J(b)>=0 from share 0.48 strips 8 worst 0.9598 2.4
+OK 520 522 512 n 7 Kh 11.62234 J(b)>=0 from share 0.458 strips 7 worst 0.9886 2.7
+OK 522 524 512 n 7 Kh 11.54306 J(b)>=0 from share 0.458 strips 7 worst 0.9769 2.3
+OK 524 526 512 n 7 Kh 11.46439 half reached strips 8 worst 0.9654 2.3
+OK 526 528 512 n 7 Kh 11.38633 half reached strips 8 worst 0.9539 2.2
+n 7 P0 .2 CS -1.2: boxes 8 ok 8 worst 0.9886 19s
+# 21s
+# aa-cap.py 528 544 2 512 .2 -1.2 
+OK 528 530 512 n 7 Kh 11.30888 half reached strips 8 worst 0.9425 2.4
+OK 530 532 512 n 7 Kh 11.23202 half reached strips 8 worst 0.9311 2.4
+OK 532 534 512 n 7 Kh 11.15575 half reached strips 8 worst 0.9198 2.5
+OK 534 536 512 n 7 Kh 11.08007 half reached strips 8 worst 0.9085 2.2
+OK 536 538 512 n 7 Kh 11.00496 half reached strips 8 worst 0.8973 2.7
+OK 538 540 512 n 7 Kh 10.93042 half reached strips 8 worst 0.8862 2.7
+OK 540 542 512 n 7 Kh 10.85644 J(b)>=0 from share 0.498 strips 7 worst 0.9681 2.0
+OK 542 544 512 n 7 Kh 10.78302 J(b)>=0 from share 0.498 strips 7 worst 0.9353 2.4
+n 7 P0 .2 CS -1.2: boxes 8 ok 8 worst 0.9681 19s
+# 21s
+# aa-cap.py 544 608 4 512 .2 0 
+OK 544 548 512 n 7 Kh 10.71016 half reached strips 8 worst 0.9181 2.2
+OK 548 552 512 n 7 Kh 10.56605 J(b)>=0 from share 0.498 strips 7 worst 0.9804 2.7
+OK 552 556 512 n 7 Kh 10.42408 J(b)>=0 from share 0.498 strips 7 worst 0.9121 2.5
+OK 556 560 512 n 7 Kh 10.2842 J(b)>=0 from share 0.498 strips 7 worst 0.8839 2.4
+OK 560 564 512 n 7 Kh 10.14636 J(b)>=0 from share 0.498 strips 7 worst 0.8735 2.6
+OK 564 568 512 n 7 Kh 10.01053 J(b)>=0 from share 0.498 strips 7 worst 0.8638 2.8
+OK 568 572 512 n 7 Kh 9.876646 J(b)>=0 from share 0.498 strips 7 worst 0.854 2.8
+OK 572 576 512 n 7 Kh 9.744683 J(b)>=0 from share 0.498 strips 7 worst 0.8443 2.9
+OK 576 580 512 n 7 Kh 9.614596 J(b)>=0 from share 0.498 strips 7 worst 0.8345 2.9
+OK 580 584 512 n 7 Kh 9.486347 J(b)>=0 from share 0.498 strips 7 worst 0.8247 3.1
+OK 584 588 512 n 7 Kh 9.359898 J(b)>=0 from share 0.498 strips 7 worst 0.8149 3.0
+OK 588 592 512 n 7 Kh 9.235213 J(b)>=0 from share 0.498 strips 7 worst 0.805 3.0
+OK 592 596 512 n 7 Kh 9.112255 J(b)>=0 from share 0.498 strips 7 worst 0.7951 2.6
+OK 596 600 512 n 7 Kh 8.99099 J(b)>=0 from share 0.498 strips 7 worst 0.7852 2.8
+OK 600 604 512 n 7 Kh 8.871383 J(b)>=0 from share 0.498 strips 7 worst 0.7753 2.3
+OK 604 608 512 n 7 Kh 8.753402 J(b)>=0 from share 0.498 strips 7 worst 0.7653 2.8
+n 7 P0 .2 CS 0: boxes 16 ok 16 worst 0.9804 43s
+# 45s
+# aa-cap.py 608 640 4 512 .2 1 
+OK 608 612 512 n 7 Kh 8.637014 J(b)>=0 from share 0.498 strips 7 worst 0.7552 2.9
+OK 612 616 512 n 7 Kh 8.522188 J(b)>=0 from share 0.498 strips 7 worst 0.7452 2.2
+OK 616 620 512 n 7 Kh 8.408894 J(b)>=0 from share 0.498 strips 7 worst 0.7351 2.4
+OK 620 624 512 n 7 Kh 8.2971 J(b)>=0 from share 0.498 strips 7 worst 0.7249 3.2
+OK 624 628 512 n 7 Kh 8.186779 J(b)>=0 from share 0.498 strips 7 worst 0.7147 3.0
+OK 628 632 512 n 7 Kh 8.077901 J(b)>=0 from share 0.498 strips 7 worst 0.7044 2.7
+OK 632 636 512 n 7 Kh 7.970438 J(b)>=0 from share 0.498 strips 7 worst 0.6941 2.9
+OK 636 640 512 n 7 Kh 7.864365 J(b)>=0 from share 0.498 strips 7 worst 0.6838 3.0
+n 7 P0 .2 CS 1: boxes 8 ok 8 worst 0.7552 22s
+# 24s
+# aa-cap.py 640 688 8 512 .15 2 
+OK 640 648 512 n 7 Kh 7.759653 J(b)>=0 from share 0.497 strips 7 worst 0.9046 3.2
+OK 648 656 512 n 7 Kh 7.554214 J(b)>=0 from share 0.497 strips 7 worst 0.8808 3.1
+OK 656 664 512 n 7 Kh 7.35392 J(b)>=0 from share 0.497 strips 7 worst 0.857 2.8
+OK 664 672 512 n 7 Kh 7.158579 J(b)>=0 from share 0.497 strips 7 worst 0.8329 3.2
+OK 672 680 512 n 7 Kh 6.968009 J(b)>=0 from share 0.497 strips 7 worst 0.8086 3.1
+OK 680 688 512 n 7 Kh 6.782034 J(b)>=0 from share 0.497 strips 7 worst 0.7842 3.2
+n 7 P0 .15 CS 2: boxes 6 ok 6 worst 0.9046 18s
+# 20s
+# aa-cap.py 688 732 8 512 .15 2 
+OK 688 696 512 n 7 Kh 6.600485 J(b)>=0 from share 0.37 strips 6 worst 0.7594 3.6
+OK 696 704 512 n 7 Kh 6.423199 J(b)>=0 from share 0.37 strips 6 worst 0.7344 3.7
+OK 704 712 512 n 7 Kh 6.250021 J(b)>=0 from share 0.371 strips 6 worst 0.7092 3.6
+OK 712 720 512 n 7 Kh 6.080799 J(b)>=0 from share 0.371 strips 6 worst 0.6836 3.8
+OK 720 728 512 n 7 Kh 5.915388 J(b)>=0 from share 0.371 strips 6 worst 0.6578 3.6
+OK 728 732 512 n 7 Kh 5.753645 J(b)>=0 from share 0.372 strips 6 worst 0.5899 3.7
+n 7 P0 .15 CS 2: boxes 6 ok 6 worst 0.7594 22s
+# 23s

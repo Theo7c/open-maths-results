@@ -1,0 +1,3 @@
+# aa-first.py 
+n 7 K1 in [11.94579522 11.94579522] : no zero on (0,11.9440) by 7100 boxes; ch strictly monotone from there to K1: True
+# 1s

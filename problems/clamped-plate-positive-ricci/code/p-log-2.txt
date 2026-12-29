@@ -1,0 +1,31 @@
+OK 0.8 0.76 share 1.991e-12 margin 287.2 kcells 6 t 10.6
+OK 0.76 0.7125 share 5.577e-13 margin 432.8 kcells 6 t 10.9
+OK 0.7125 0.662625 share 8.851e-14 margin 856.7 kcells 7 t 11.1
+OK 0.662625 0.61624125 share 8.622e-15 margin 1978 kcells 6 t 11.5
+OK 0.61624125 0.573104362 share 8.54e-16 margin 4614 kcells 6 t 12.1
+OK 0.573104362 0.532987057 share 8.42e-17 margin 1.044e+04 kcells 6 t 12.1
+OK 0.532987057 0.495677963 share 8.451e-18 margin 2.25e+04 kcells 6 t 13.0
+OK 0.495677963 0.460980506 share 8.451e-19 margin 4.777e+04 kcells 6 t 12.9
+OK 0.460980506 0.428711871 share 8.609e-20 margin 1.009e+05 kcells 6 t 13.6
+# split 0.428711871 w 0.07 m 0 ('two-cap step fails', '1.1468', '8.938e-21')
+OK 0.428711871 0.413706956 share 3.583e-21 margin 3.596e+05 kcells 4 t 13.6
+OK 0.413706956 0.395607277 share 1.501e-21 margin 4.331e+05 kcells 5 t 14.5
+OK 0.395607277 0.373972504 share 4.999e-22 margin 5.54e+05 kcells 6 t 14.2
+# split 0.373972504 w 0.06836 m 0 ('two-cap step fails', '1.1749', '1.255e-22')
+OK 0.373972504 0.361190241 share 5.141e-23 margin 1.293e+06 kcells 4 t 14.1
+OK 0.361190241 0.345758529 share 2.204e-23 margin 1.509e+06 kcells 5 t 14.5
+OK 0.345758529 0.327293031 share 7.68e-24 margin 1.803e+06 kcells 5 t 15.0
+OK 0.327293031 0.305443864 share 1.975e-24 margin 2.292e+06 kcells 6 t 15.2
+OK 0.305443864 0.284062794 share 2.615e-25 margin 3.782e+06 kcells 6 t 14.9
+OK 0.284062794 0.264178398 share 2.869e-26 margin 6.811e+06 kcells 6 t 15.2
+OK 0.264178398 0.24568591 share 3.212e-27 margin 1.174e+07 kcells 6 t 16.8
+OK 0.24568591 0.228487896 share 3.593e-28 margin 1.986e+07 kcells 6 t 17.0
+OK 0.228487896 0.212493743 share 4.103e-29 margin 3.331e+07 kcells 6 t 17.1
+OK 0.212493743 0.197619181 share 4.683e-30 margin 5.429e+07 kcells 7 t 16.4
+OK 0.197619181 0.183785838 share 5.458e-31 margin 8.67e+07 kcells 7 t 16.9
+OK 0.183785838 0.170920829 share 6.222e-32 margin 1.383e+08 kcells 7 t 16.5
+OK 0.170920829 0.158956371 share 7.245e-33 margin 2.198e+08 kcells 7 t 15.4
+OK 0.158956371 0.147829425 share 8.433e-34 margin 3.424e+08 kcells 6 t 16.0
+OK 0.147829425 0.137481365 share 1.003e-34 margin 5.26e+08 kcells 6 t 17.0
+OK 0.137481365 0.13 share 7.89e-36 margin 1.108e+09 kcells 6 t 17.7
+END 0.13

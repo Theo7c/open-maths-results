@@ -1,0 +1,10 @@
+SC n>=7 [] drop [false, false, false, false]: start boxes 0 evaluated 203 largest 0 | over budget 0 untouched 0 0s COMPLETE
+SD n>=7 [] drop [false, false, false, false]: start boxes 0 evaluated 523 largest 0 | over budget 0 untouched 0 0s COMPLETE
+VC n>=7 [] drop [false, false, false, false]: start boxes 0 evaluated 235 largest 0 | over budget 0 untouched 0 0s COMPLETE
+VD n>=7 [] drop [false, false, false, false]: start boxes 0 evaluated 901 largest 0 | over budget 0 untouched 0 0s COMPLETE
+ZA n>=7 [] drop [false, false, false, false]: start boxes 20000 evaluated 266531 largest 243 | over budget 0 untouched 0 5s COMPLETE
+WA n>=7 [] drop [false, false, false, false]: start boxes 0 evaluated 67489 largest 0 | over budget 0 untouched 0 2s COMPLETE
+WB n>=7 [] drop [false, false, false, false]: start boxes 20000 evaluated 257547 largest 401 | over budget 0 untouched 0 3s COMPLETE
+XA n>=7 [] drop [false, false, false, false]: start boxes 20000 evaluated 1303935 largest 3543 | over budget 0 untouched 0 21s COMPLETE
+XB n>=7 [] drop [false, false, false, false]: start boxes 20000 evaluated 3467161 largest 10761 | over budget 0 untouched 0 40s COMPLETE
+ZB n>=7 [] drop [false, false, false, false]: start boxes 20000 evaluated 3467241 largest 105629 | over budget 0 untouched 0 32s COMPLETE

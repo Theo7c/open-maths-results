@@ -1,0 +1,1 @@
+n=6 Y=157.96 parts 48 boxes 971901 wall 226s tiling True -> ALL COMPLETE

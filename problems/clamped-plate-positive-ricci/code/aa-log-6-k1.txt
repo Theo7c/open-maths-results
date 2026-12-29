@@ -1,0 +1,17 @@
+OK 128 129 128 n 6 Kh 10.34774 half reached strips 9 worst 0.9722 2.5
+OK 129 130 128 n 6 Kh 10.21289 half reached strips 8 worst 0.9714 2.5
+OK 130 131 128 n 6 Kh 10.08013 half reached strips 8 worst 0.9702 2.6
+OK 131 132 128 n 6 Kh 9.949401 J(b)>=0 from share 0.458 strips 7 worst 0.9769 2.5
+OK 132 133 128 n 6 Kh 9.820655 half reached strips 8 worst 0.9556 2.6
+OK 133 134 128 n 6 Kh 9.693851 half reached strips 8 worst 0.9344 2.6
+OK 134 135 128 n 6 Kh 9.568943 half reached strips 8 worst 0.9151 2.6
+OK 135 136 128 n 6 Kh 9.44589 J(b)>=0 from share 0.498 strips 7 worst 0.9856 2.6
+OK 136 137 128 n 6 Kh 9.324651 J(b)>=0 from share 0.498 strips 7 worst 0.9256 2.7
+OK 137 138 128 n 6 Kh 9.205185 J(b)>=0 from share 0.498 strips 7 worst 0.8848 2.8
+OK 138 139 128 n 6 Kh 9.087454 J(b)>=0 from share 0.498 strips 7 worst 0.8759 2.6
+OK 139 140 128 n 6 Kh 8.971421 J(b)>=0 from share 0.498 strips 7 worst 0.8671 2.6
+OK 140 141 128 n 6 Kh 8.857049 J(b)>=0 from share 0.498 strips 7 worst 0.8587 2.8
+OK 141 142 128 n 6 Kh 8.744301 J(b)>=0 from share 0.498 strips 7 worst 0.8503 2.8
+OK 142 143 128 n 6 Kh 8.633145 J(b)>=0 from share 0.498 strips 7 worst 0.842 2.8
+OK 143 144 128 n 6 Kh 8.523545 J(b)>=0 from share 0.498 strips 7 worst 0.8336 3.1
+n 6 P0 .2 CS -1: boxes 16 ok 16 worst 0.9856 43s

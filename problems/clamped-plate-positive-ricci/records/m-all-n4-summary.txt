@@ -1,0 +1,1 @@
+n=4 Y=85.63 parts 42 boxes 886975 wall 205s tiling True -> ALL COMPLETE

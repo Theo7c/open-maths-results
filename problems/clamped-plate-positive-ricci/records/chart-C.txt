@@ -1,0 +1,51 @@
+chart C n 4.0 4.0 xi0 0.05 leaves 53 evaluated 105 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 5.0 5.0 xi0 0.05 leaves 48 evaluated 95 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 6.0 6.0 xi0 0.05 leaves 51 evaluated 101 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 7.0 7.0 xi0 0.05 leaves 39 evaluated 77 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 8.0 8.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 9.0 9.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 10.0 10.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 11.0 11.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 12.0 12.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 13.0 13.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 14.0 14.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 15.0 15.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 16.0 16.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 17.0 17.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 18.0 18.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 19.0 19.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE
+chart C n 20.0 20.0 xi0 0.05 leaves 20 evaluated 39 open 0 COMPLETE
+  outer check k evaluated 1 open 0 COMPLETE
+  outer check v evaluated 1 open 0 COMPLETE

@@ -1,0 +1,36 @@
+969 leaves cover the region, 22 strips in nu, no gap
+lower bound / exact: 0.9695 0.9796 0.9858 0.9690 0.9698 0.9752 ok
+I grows with nu at 4000 volumes: True
+Gaussian profile inside [low,up]: True
+as-leaves-1.txt 170 of 170 leaves pass again with margin 1.5
+reference (0,.10)                                              margin 2.50  as expected
+eps .22, limit (Lam near 1; floating scheme fails below .82)   margin 0.00  as expected
+share .01 instead of .003 at (0,.10)                           margin 0.00  as expected
+no share at eps .01                                            margin 0.00  as expected
+k* four times larger in the losses                             margin 0.11  as expected
+gain gt ten times smaller                                      margin 0.62  as expected
+C2 sixty times larger                                          margin 0.74  as expected
+lower k* times .15                                             margin 0.13  as expected
+box 40 per cent wide in eps                                    margin 0.00  as expected
+nu 0.0019 in [0.0000,0.0020] eps 0.0018: all inside
+nu 0.0100 in [0.0100,0.0115] eps 0.00255: all inside
+nu 0.0307 in [0.0300,0.0317] eps 6.53e-05: all inside
+nu 0.1121 in [0.1111,0.1125] eps 0.0943: all inside
+nu 0.1415 in [0.1370,0.1429] eps 0.00486: all inside
+nu 0.0017 in [0.0000,0.0020] eps 0.00568: all inside
+nu 0.0112 in [0.0100,0.0115] eps 7.48e-05: all inside
+nu 0.0315 in [0.0300,0.0317] eps 0.0374: all inside
+nu 0.1115 in [0.1111,0.1125] eps 0.0309: all inside
+nu 0.1395 in [0.1370,0.1429] eps 0.0525: all inside
+ratio bound/value, min and max: Lam 1.0091..1.030 Lam- 1.0098..1.030 k 1.0451..1.069 k- 1.0411..1.068 M 1.0153..1.031 M+ 1.0010..1.031 n1 1.0679..4.505 C0 1.0016..1.086 C2 1.1261..1.453 E 1.5227..2.023 B 1.0063..1.088 lam 1.0123..1.112 gt 1.0052..9.000 h 1.0066..1.907 Th1 1.0055..1.033 hp 1.0034..1.065 lamV 1.0079..1.022 g 1.0092..1.041
+nu 0.0010 in [0.0010,0.0010] eps 0.00179: all inside
+nu 0.0107 in [0.0107,0.0107] eps 0.00249: all inside
+nu 0.0308 in [0.0308,0.0308] eps 6.49e-05: all inside
+nu 0.1118 in [0.1118,0.1118] eps 0.0928: all inside
+nu 0.1399 in [0.1399,0.1399] eps 0.00477: all inside
+nu 0.0010 in [0.0010,0.0010] eps 0.00558: all inside
+nu 0.0107 in [0.0107,0.0107] eps 7.33e-05: all inside
+nu 0.0308 in [0.0308,0.0308] eps 0.0365: all inside
+nu 0.1118 in [0.1118,0.1118] eps 0.0307: all inside
+nu 0.1399 in [0.1399,0.1399] eps 0.0516: all inside
+ratio bound/value, min and max: Lam 1.0036..1.008 Lam- 1.0002..1.004 k 1.0055..1.015 k- 1.0032..1.012 M 1.0019..1.008 M+ 1.0010..1.008 n1 1.0183..1.718 C0 1.0014..1.081 C2 1.0285..1.066 E 1.0543..1.149 B 1.0028..1.029 lam 1.0114..1.030 gt 1.0002..9.000 h 1.0000..1.871 Th1 1.0003..1.009 hp 1.0000..1.007 lamV 1.0077..1.018 g 1.0022..1.024

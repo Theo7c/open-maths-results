@@ -1,0 +1,11 @@
+OK 144 145 128 n 6 Kh 8.415469 J(b)>=0 from share 0.498 strips 7 worst 0.8251 2.8
+OK 145 146 128 n 6 Kh 8.308886 J(b)>=0 from share 0.498 strips 7 worst 0.8167 2.9
+OK 146 147 128 n 6 Kh 8.203765 J(b)>=0 from share 0.498 strips 7 worst 0.8082 2.9
+OK 147 148 128 n 6 Kh 8.100074 J(b)>=0 from share 0.498 strips 7 worst 0.7997 2.9
+OK 148 149 128 n 6 Kh 7.997786 J(b)>=0 from share 0.498 strips 7 worst 0.7911 2.9
+OK 149 150 128 n 6 Kh 7.896871 J(b)>=0 from share 0.498 strips 7 worst 0.7826 2.9
+OK 150 151 128 n 6 Kh 7.797302 J(b)>=0 from share 0.498 strips 7 worst 0.774 3.1
+OK 151 152 128 n 6 Kh 7.699051 J(b)>=0 from share 0.498 strips 7 worst 0.7653 3.2
+OK 152 153 128 n 6 Kh 7.602092 J(b)>=0 from share 0.498 strips 7 worst 0.7566 3.0
+OK 153 154 128 n 6 Kh 7.5064 J(b)>=0 from share 0.498 strips 7 worst 0.7479 3.1
+n 6 P0 .2 CS -.5: boxes 10 ok 10 worst 0.8251 30s

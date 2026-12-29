@@ -1,0 +1,21 @@
+OPEN 1570 1580 1000 ('two-cap step fails', '0.29709', '0.0004055')
+OPEN 1580 1590 1000 ('two-cap step fails', '0.30374', '0.0003074')
+OPEN 1590 1600 1000 ('two-cap step fails', '0.31071', '0.0002381')
+OPEN 1600 1610 1000 ('two-cap step fails', '0.31703', '0.0001844')
+OK 1610 1620 1000 fraction 0.533243 K 8.0920259 8.220323 J-ratio 1.536 share 0.000143 steps 47 worst 0.9844 4.4
+OK 1620 1630 1000 fraction 0.541698 K 7.9661745 8.0920259 J-ratio 1.571 share 0.000113 steps 42 worst 0.9994 4.3
+OK 1630 1640 1000 fraction 0.550136 K 7.8427102 7.9661745 J-ratio 1.606 share 8.94e-5 steps 41 worst 0.9606 4.2
+OK 1640 1650 1000 fraction 0.558555 K 7.721576 7.8427102 J-ratio 1.642 share 7.07e-5 steps 43 worst 0.9433 4.1
+OK 1650 1660 1000 fraction 0.56695 K 7.6027166 7.721576 J-ratio 1.678 share 5.72e-5 steps 43 worst 0.9362 4.4
+OK 1660 1670 1000 fraction 0.575318 K 7.4860784 7.6027166 J-ratio 1.714 share 4.52e-5 steps 44 worst 0.9241 4.1
+OK 1670 1680 1000 fraction 0.583657 K 7.3716093 7.4860784 J-ratio 1.751 share 3.65e-5 steps 45 worst 0.9186 4.2
+OK 1680 1690 1000 fraction 0.591962 K 7.2592589 7.3716093 J-ratio 1.788 share 2.95e-5 steps 45 worst 0.9137 3.9
+OK 1690 1700 1000 fraction 0.600231 K 7.1489782 7.2592589 J-ratio 1.825 share 2.38e-5 steps 46 worst 0.9127 3.8
+OK 1700 1710 1000 fraction 0.608461 K 7.0407194 7.1489782 J-ratio 1.862 share 1.93e-5 steps 47 worst 0.9593 4.1
+OK 1710 1720 1000 fraction 0.616648 K 6.9344365 7.0407194 J-ratio 1.9 share 1.56e-5 steps 47 worst 0.9568 4.0
+OK 1720 1730 1000 fraction 0.624789 K 6.8300844 6.9344365 J-ratio 1.937 share 1.26e-5 steps 48 worst 0.9546 4.1
+OK 1730 1740 1000 fraction 0.632882 K 6.7276196 6.8300844 J-ratio 1.975 share 1.01e-5 steps 48 worst 0.9527 4.0
+OK 1740 1750 1000 fraction 0.640922 K 6.6269996 6.7276196 J-ratio 2.013 share 8.19e-6 steps 49 worst 0.9508 4.2
+OK 1750 1760 1000 fraction 0.648908 K 6.5281833 6.6269996 J-ratio 2.051 share 6.61e-6 steps 50 worst 0.9306 4.1
+OK 1760 1770 1000 fraction 0.656836 K 6.4311306 6.5281833 J-ratio 2.089 share 5.33e-6 steps 50 worst 0.9312 4.1
+boxes 20 ok 16 86s
