@@ -12,7 +12,7 @@ This part of the conjecture is true.
 
 ## What is not claimed
 
-**Only part (3′) of Conjecture 6.3 is proved.** The data are the *universal* response matrix of the source, which records winding; part (3′) does not name the data, and it is read here as in part (2′) and the introduction of the source. With the ordinary response matrix, which adds up all windings, recovery can fail (Esser 2000, for 3 rays and 2 circles). Parts (1′), (2′) and (5′) are not; one step towards (2′) is included (the response determines how the wire ends are joined and the number of closed wires). The last step uses the source's own Theorem 6.2. The journal wording was not compared with the preprint.
+**Only part (3′) of Conjecture 6.3 is proved.** The data are the *universal* response matrix of the source, which records winding; part (3′) does not name the data, and it is read here as in part (2′) and the introduction of the source. With the ordinary response matrix, which adds up all windings, recovery can fail (Esser 2000, for 3 rays and 2 circles). Parts (1′), (2′) and (5′) are not; one step towards (2′) is included (the response determines how the wire ends are joined and the number of closed wires). Partial results on those three parts are on [a separate page](../cylindrical-networks-equivalence-and-strata/README.md). The last step uses the source's own Theorem 6.2. The journal wording was not compared with the preprint.
 
 ## Files
 
