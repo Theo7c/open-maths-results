@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on sixty-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on sixty-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](docs/RESULTS.md) · [Who checked what](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](CITATION.cff)
 
@@ -15,7 +15,7 @@ Proofs and partial results on sixty-one open problems, written by AI and coordin
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 4 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 26
+- [Further results of substance](#further-results-of-substance): 27
 - [Smaller questions](#smaller-questions): 23
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -57,6 +57,14 @@ These are the four we would most like a mathematician or physicist to check. Thr
 - **Limits.** Lean checks the key inequality for every spin and the finite-system results, not infinite systems or zero temperature. No human has checked the proof, or that the Lean statement matches the question. Nothing is claimed about infinite systems or phase transitions. The spin-1/2 inequalities were already known, and Benassi, Lees and Ueltschi obtained a spin-1 inequality in the ground state.
 
 ## Further results of substance
+
+### [How long are the queues inside a network switch?](problems/switch-queue-scaling/README.md)
+
+[![Paper](assets/status-paper.svg)](problems/switch-queue-scaling/PROVENANCE.md) · *work in progress*
+
+- **The question.** A switch with n inputs and n outputs can connect each port to only one other at a time, so packets wait. Shah, Tsitsiklis and Zhong conjectured that with the best scheduling the total wait grows essentially in proportion to n divided by the spare capacity ([2011](https://doi.org/10.1007/s11134-011-9234-1)).
+- **What is shown.** A claimed proof of that growth rate, up to logarithms, for every traffic pattern, when the schedule may use the arrival rates.
+- **Limits.** Paper proof only, reviewed by AI. Nothing about the MaxWeight rule, and the constant is far too large for practical use. It may not be new.
 
 ### [Stable norms on real matrices](problems/goldberg-stable-norms-real-matrices/README.md)
 
@@ -342,6 +350,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **29 December 2026.** One more note posted as **work in progress**: [queue size in an input-queued switch](problems/switch-queue-scaling/README.md), a claimed answer to the exponent question of Shah, Tsitsiklis and Zhong for rate-aware scheduling. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** The note on [partial subadditivity of quantum Tsallis entropy](problems/tsallis-partial-subadditivity/README.md) now has a [Lean proof](problems/tsallis-partial-subadditivity/lean/README.md) of the whole claim, for every real q > 1 and all finite dimensions. The 2013 paper does not print the range of q; q > 1 is our reading. No human has checked that the formal statement matches the question.
 - **29 December 2026.** One more note posted as **work in progress**: [aliasing rate of non-uniform FFT kernels](problems/nufft-kernel-aliasing-rate/README.md), a claimed counterexample to a conjecture of Barnett. Papers citing the source were not checked. No human has checked the note, and there is no Lean proof.
 - **29 December 2026.** The note on [a Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/README.md) now has a [Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) that such a curve exists, which answers the published question. The written proof as a whole is only partly checked: its general theorems and its explicit numbers are not in Lean. No human has checked that the formal statement matches the question, and three related papers are still not read in full.
