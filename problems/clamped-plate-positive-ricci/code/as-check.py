@@ -44,6 +44,7 @@ def exact():
     t=np.exp(-ndtri(v)**2/2)/np.sqrt(2*np.pi);print('Gaussian profile inside [low,up]:',np.all(P.low(v)<=t*(1+1e-13)) and np.all(t<=P.up(v)*(1+1e-13)))
 def retest(log,need=1.5):
     L=[tuple(map(float,x.split())) for x in open(log)];ok=sum(S.test(S.Box(*l,S.share(l[2],l[3])),need=need)>=1 for l in L);print(log,'%d of %d leaves pass again with margin %g'%(ok,len(L),need))
+    if not L or ok != len(L): raise SystemExit('AS leaf retest incomplete')
 def verify(logs,N0,N1,E0,E1,again=0):
     """the leaves tile [N0,N1]x[E0,E1] exactly (common refinement, exact float comparison); optionally re-test a random part"""
     L=[tuple(map(float,x.split())) for f in logs for x in open(f)];ns=sorted({x for l in L for x in l[:2]}|{N0,N1});cov=0

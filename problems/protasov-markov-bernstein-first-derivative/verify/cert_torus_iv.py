@@ -10,7 +10,7 @@ import sys, os, time, argparse, hashlib, itertools
 import numpy as np
 import mpmath
 from mpmath import iv, mp, libmp
-
+if not __debug__: raise SystemExit("Checks require assertions. Remove -O or -OO and unset PYTHONOPTIMIZE.")
 K = 36                       # last power of x kept in the divided-difference series
 INF = np.inf
 DPS = 50                     # working digits of mpmath.iv (169 bits)

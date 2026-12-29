@@ -43,6 +43,8 @@ The text from the title to the end of section 3 of [proof.md](proof.md) is byte-
 | `verify/verify.py`, original checker, unchanged | `87e609139f4484b04f376f98f680be328d55fd01bed61022fea66bdecbf3419d` |
 | `verify/independent_checker_v2.py`, separate checker, unchanged | `91b99239467fa6f90aae7dce38206fe3d6ded43f4e9fe740c2c253878040a0a1` |
 
+Later change (29 December 2026): `verify/verify.py` gained guards that refuse Python's optimised mode and a certificate of the wrong shape. The hash above is the earlier, reviewed version.
+
 ## Third-party material
 
 No third-party paper is reproduced. The Lean statement definitions reproduce the Apache-2.0 upstream registry definitions with attribution in the Lean package. Earlier work is cited and summarised in our own words.

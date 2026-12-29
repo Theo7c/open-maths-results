@@ -15,7 +15,7 @@ def part(j):                                                        # returns (o
     k=' '.join(map(str,j))
     if done.get(k): return [(j,done[k])]
     if time.time()-t0>budget: return [(j,None)]
-    o=subprocess.run([sys.executable,os.path.join(here,j[0]),*map(str,j[1:])],capture_output=True,text=True).stdout; L=[l for l in o.splitlines() if 'evaluated' in l]
+    o=subprocess.run([sys.executable,os.path.join(here,j[0]),*map(str,j[1:])],stdout=subprocess.PIPE,text=True,check=True).stdout; L=[l for l in o.splitlines() if 'evaluated' in l]
     ev=sum(int(l.split('evaluated ')[1].split()[0]) for l in L); ok=len(L)==(2 if j[0]=='m-chartC.py' else 1) and all('COMPLETE' in l for l in L)
     open(log,'a').write(f"{k}|{ev}|{'COMPLETE' if ok else 'OPEN'}\n")
     if ok: return [(j,ev)]
@@ -27,3 +27,4 @@ while y<Y: z=min(Y,y*rat); jobs.append(['m-box.py',n,n,'B',0,1,y,z,sec,0,1]); y=
 with ThreadPoolExecutor(procs) as p: R=[r for q in p.map(part,jobs) for r in q]
 B=sorted((j[6],j[7]) for j,e in R if j[0]=='m-box.py'); tile=B[0][0]==0 and B[-1][1]==Y and all(u[1]==v[0] for u,v in zip(B,B[1:])); bad=[j for j,e in R if e is None]
 print(f"n={n} Y={Y:.2f} parts {len(R)} boxes {sum(e or 0 for _,e in R)} wall {time.time()-t0:.0f}s tiling {tile} ->",'ALL COMPLETE' if tile and not bad else f'NOT COMPLETE, open parts {len(bad)}')
+if bad or not tile: raise SystemExit('incomplete certificate')

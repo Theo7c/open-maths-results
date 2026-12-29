@@ -62,8 +62,8 @@ else
       flags=(--target x86_64-unknown-linux-musl -C "linker=$lld" -C linker-flavor=ld.lld -C link-self-contained=yes); fi
     run u-compile  rustc -O -C target-cpu=native "${flags[@]}" -o u-cert u-cert.rs
     for c in SC SD VC VD ZA WA WB XA XB ZB; do run u-$c env TH=2 ./u-cert $c 7 7000 3000000; done
-  else echo 'u-cert: rustc not found, not run'; fi
+  else echo 'u-cert: rustc not found, not run' >&2; bad=$((bad+1)); fi
 fi
-echo "ran $n, nonzero exit $bad, outputs in $W/out"
+echo "ran $n, failed or missing $bad, outputs in $W/out"
 echo "A zero exit is not enough: read the outputs for OPEN, FAILED or a nonzero 'open' count."
 [ $bad = 0 ]

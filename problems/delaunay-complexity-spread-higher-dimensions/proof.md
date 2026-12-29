@@ -67,7 +67,7 @@ There are finitely many triples (p, q, j), so one eta makes every |y_j|^2 - L(y_
 ## Step 4: count
 Each slice gives M^2 edges, so there are at least (pi r/6)(5r^2/16)^2 > 0.051 r^5. For eta small the diameter is at most 2.01 r and the least distance at least 1.94, so Delta <= 1.1 r. Finally 0.051/1.1^5 > 0.03. **QED (Theorem)**
 
-**Other dimensions.** In R^d, d >= 3, slices are (d-2)-spheres. A 2-separated set has at least c_d r^(d-2) points, and steps 2 and 3 do not use the dimension. For r large (depending on d) this gives order r (r^(d-2))^2 = r^(2d-3) edges and Delta = O(r). The exponent 2d-3 exceeds d exactly when d > 3. At d = 3 it is Delta^3, in agreement with Erickson's theorem.
+**Other dimensions.** In R^d, d >= 3, slices are (d-2)-spheres. Choose a maximal 2-separated set on each slice, as in Step 1. Its chord-radius-2 caps cover the slice. Each cap has (d-2)-dimensional area bounded above by a constant depending only on d: its angular radius is 2 arcsin(1/rho), so its geodesic radius is at most pi for rho >= 1. The slice has area proportional to rho^(d-2), and rho >= (sqrt(3)/2) r. Thus the set has at least c_d r^(d-2) points. Steps 2 and 3 do not use the dimension. For r large (depending on d) this gives order r (r^(d-2))^2 = r^(2d-3) edges and Delta = O(r). The exponent 2d-3 exceeds d exactly when d > 3. At d = 3 it is Delta^3, in agreement with Erickson's theorem.
 
 ## Two loopholes closed (PROVED)
 - **General position.** Move all points very slightly. In the formula for L use the new points; the sphere through the new y_p, y_q changes continuously, so the finitely many strict inequalities survive. A generic small move therefore gives a set in general position with all these edges.

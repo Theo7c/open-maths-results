@@ -64,6 +64,8 @@ Apart from the formula correction above, no statement, proof step or number in t
 
 [verify/cert_torus_iv.py](verify/cert_torus_iv.py) is byte-identical to the reviewed program (sha256 `f153b4cfdb15ca2396b43fe53bd71bb48a6f40c62305d95f47de89316d2683d9`). `verify/cert_run_1.txt` is unchanged. `verify/cert_run_2.txt` is an excerpt of a longer log with directory paths and one state-file name shortened. Nothing was run for this page. The working repository is not published.
 
+Later change (29 December 2026): both certificate programs now refuse to run with assertions disabled, so the statement above describes `cert_torus_iv.py` before that guard. See [verify](verify/README.md).
+
 ## What it depends on
 
 Cited, not re-proved: Protasov's Theorem 2 (the real case); the Harish-Chandra–Itzykson–Zuber formula; the Laguerre bound, NIST DLMF (18.14.8); the Kusmin–Landau inequality (Graham–Kolesnik, Theorem 2.1, book not opened); Phragmén–Lindelöf and the two-constants theorem (Ransford, book not opened); IEEE double arithmetic, numpy's elementary operations, mpmath's basic interval arithmetic. The first certificate also needs the trust assumption above; the second does not. NOTE5b section 10 says which further tools are proved there.

@@ -133,4 +133,5 @@ def main():
         done+=1; area+=float((e1-e0)*(n1-n0)); mx=max(mx,inf[1])
         if r<W[0]: W=(r,inf[0])+tuple(float(x) for x in(e0,e1,n0,n1))
     print('eps %s..%s nu %s..%s share x%g: closed %d open %d area %.6f of 1; least T2/T1 %.4f at a=%.5f box eps %.5f %.5f nu %.5f %.5f; J(b)=0 by a=%.3f; %.0f s'%(*sys.argv[1:5],sf,done,bad,area/float((E1-E0)*(N1-N0)),*W,mx,time.process_time()-t),flush=True)
+    if bad or not done: raise SystemExit('AT coverage incomplete')
 if __name__=='__main__': main()

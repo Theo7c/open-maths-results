@@ -8,7 +8,9 @@
 
 The recorded runs took about 25 s. An uninterrupted run that prints `CERTIFIED (interval arithmetic)`, with Python's assertions on, proves what CERT-TAYLOR.md says, given its trust list. The rest of this page, up to the table, is about the first version.
 
-[cert_torus_iv.py](cert_torus_iv.py) is byte-identical to the reviewed program. It needs Python with numpy and mpmath:
+Both programs now refuse to run with Python assertions disabled. The published hashes and run logs in the certificate notes describe the versions before this guard. Start with a fresh state file because the code hash changes.
+
+[cert_torus_iv.py](cert_torus_iv.py) is the first version with this guard. It needs Python with numpy and mpmath:
 
     python cert_torus_iv.py run --limit 540
 

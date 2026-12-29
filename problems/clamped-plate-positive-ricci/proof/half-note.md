@@ -307,7 +307,7 @@ Python with numpy, sympy, Rust. They trust IEEE double rounding, widened outward
 
 | Step | n | Command | Size, all with 0 open |
 |---|---|---|---|
-| M0 | 4 | `d-all.py 4` | 245,520 boxes |
+| M0 | 4 | `d-all.py 4` | 245,742 boxes in the [release check](../CHECKS.md) and a repeat with one worker. The earlier count was 245,520. |
 | M0 | 5, 6 | `d-all.py n` | 282,485; 335,668 |
 | M0 | 7 to 20 | `d-all.py n` | 401,200 (n = 7) up to 1,952,425 (n = 20) |
 | M0 | all real n >= 21 | `l-cert.py C1 100 0 .25`; `C1 100 .25 .5`; `C1b 100`; `C2 900`; `C3 40` | 123,513; 81,921; 85,811; 33,913; 613 |

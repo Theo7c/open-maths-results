@@ -7,6 +7,7 @@ from itertools import combinations
 def adj(n,E):
     A=[set() for _ in range(n)]
     for a,b in E:
+        assert type(a) is type(b) is int and 0 <= a < n and 0 <= b < n
         assert a!=b and b not in A[a]; A[a].add(b);A[b].add(a)
     return A
 def closure(A,S):
@@ -50,6 +51,7 @@ def two_disjoint_forts(A,order=None):
         states=new
     return any(ha and hb for _,ha,hb in states)
 def main(p):
+    if not __debug__: raise SystemExit("Verification requires assertions. Disable Python optimization.")
     g=json.load(open(p));n=g['n'];A=adj(n,g['edges'])
     print('n',n,'m',len(g['edges']),'maxdeg',max(map(len,A)),'connected',end=' ')
     seen={0};st=[0]
@@ -59,9 +61,11 @@ def main(p):
     k,S=Z(A);print('Z =',k,S)
     tot=Fr(0);load=[Fr(0)]*n
     for F,w in g['packing']:
+        assert all(type(v) is int and 0 <= v < n for v in F), "invalid fort vertex"
         w=Fr(w);assert w>0 and len(set(F))==len(F) and is_fort(A,F);tot+=w
         for v in F:load[v]+=w
     assert max(load)<=1;print('packing total',tot,'max load',max(load),'forts',len(g['packing']))
     t=two_disjoint_forts(A);print('two disjoint forts exist:',t)
-    print('COUNTEREXAMPLE VERIFIED' if tot==k and k>2 and not t else 'NOT a (Z=3,ft=1) counterexample')
+    if tot!=k or k<=2 or t: raise SystemExit('Counterexample not verified')
+    print('COUNTEREXAMPLE VERIFIED')
 if __name__=='__main__':main(sys.argv[1])

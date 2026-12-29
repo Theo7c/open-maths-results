@@ -6,6 +6,7 @@ Done by the AI agent that assembled the folder. This is **not a review**: it che
 
 ## Files
 - All 52 `.py` and `.rs` files and all stored box logs in code/ compared byte for byte with commit c248076: identical.
+- Later change (29 December 2026): `ar-join.py`, `as-check.py`, `at-cap.py`, `d-all.py`, `m-all.py` and `reproduce.sh` now stop with an error on incomplete or failed runs, so the comparison above describes these files before that change.
 - All 51 Python files compile. All 28 with a `__main__` guard import. The other 23 are libraries imported by them or scripts run as commands.
 - Imports that do not resolve, all in modes not used here: aa-check.py (aa-map, kill_test, weights_test), as-check.py (an-ineq), y-check.py (t-scan).
 

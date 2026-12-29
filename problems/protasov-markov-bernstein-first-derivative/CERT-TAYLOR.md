@@ -28,7 +28,7 @@ Let W = 400 and u = 2^-W. A pair of integers (lo, hi) stands for the statement l
 | Log | [verify/taylor_run_1.txt](verify/taylor_run_1.txt) | [verify/taylor_run_2.txt](verify/taylor_run_2.txt) |
 | Start (UTC, 29 December 2026) | 10:05:34 | 10:08:47 |
 | python, numpy, mpmath | 3.12.5, 2.3.5, 1.3.0 | 3.12.5, 2.3.5, 1.4.1 |
-| sha256 of the program | c5c910fe2e597351b26b183ae66eba6196aee6e6d43822a6f55906383c2c7972 | the same |
+| sha256 for these runs, before the [assertion guard](verify/README.md) | c5c910fe2e597351b26b183ae66eba6196aee6e6d43822a6f55906383c2c7972 | the same |
 | Boxes certified, in the tube, split | 60854, 460, 9430 | the same |
 | Largest certified bound | -2.308e-06 | the same |
 | Time, exit code | 25.5 s, 0 | 24.9 s, 0 |

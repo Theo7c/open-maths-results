@@ -6,7 +6,7 @@ Update (29 December 2026, added later): a second version of the n = 3 certificat
 
 Written by Claude Opus 5.6, 28 Dec 2026. **This is CERT-IVb: a full copy of CERT-IV.md (frozen at the text the final review read) with the fixes of the final cross-family review (GPT Sol, AI review, not peer review: n = 3 HOLDS under the stated arithmetic assumptions). Changes are summarised in PROVENANCE.md and were checked by a fresh Claude reviewer (same family, AI review, not peer review) on 28 Dec 2026: all HOLD; a second GPT Sol check later that day agreed. No Lean.
 The full run has been made twice and printed CERTIFIED both times (section 4). The result rests on the TRUST ASSUMPTION of section 5.**
-Code: `cert_torus_iv.py`, unchanged, sha256 f153b4cfdb15ca2396b43fe53bd71bb48a6f40c62305d95f47de89316d2683d9. Tests: `test_iv.py`. Line numbers refer to that version.
+Code for the recorded runs, before the assertion guard in [verify](verify/README.md): `cert_torus_iv.py`, sha256 f153b4cfdb15ca2396b43fe53bd71bb48a6f40c62305d95f47de89316d2683d9. Tests: `test_iv.py`. Line numbers refer to that version.
 
 ## 1. What a CERTIFIED output proves, and what it does not
 

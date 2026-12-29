@@ -24,7 +24,7 @@ Labels: **[P]** proved on paper here. **[M]** machine-checked with exact integer
 - A ~ PAP by one move (R = AP, S = P).
 - Transposing a chain (and reversing the order of the factors) shows that A ~ B implies Aᵀ ~ Bᵀ. So any bridge proved between two matrices also holds for their P-images and their transposes.
 - Since det < 0, a nonnegative matrix [[a,b],[c,d]] in our range has b, c > 0.
-- If A and EAE⁻¹ are both nonnegative with E = U or L, then A ~ EAE⁻¹ by one move [C, earlier unpublished working-note audit].
+- If A = [[a,b],[c,d]] and EAE⁻¹ are both nonnegative with E = U or L, then A ~ EAE⁻¹ by one move [P]: take R = AE⁻¹, S = E. Only R ≥ 0 needs proof. For E = U, R = [[a,b−a],[c,d−c]]. Nonnegativity of UAU⁻¹ gives d ≥ c, and b < a would give ad ≥ ac > bc, contrary to det A < 0. For E = L, R = [[a−b,b],[c−d,d]]. Nonnegativity of LAL⁻¹ gives a ≥ b, and c < d would give ad ≥ bd > bc, again a contradiction.
 - K0 = [[0,1],[p,t]]. When p+t−1 is even, r = (p+t−1)/2 and R0 = [[1,2],[r,t−1]].
 
 ## 2. Cited inputs

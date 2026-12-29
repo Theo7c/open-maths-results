@@ -8,6 +8,7 @@ Certificate: sets C_0,C_1,C_2 of nets for S0={0,1,2,3}. Checks:
      bijection g:[8]->[8] with g(S0)=S', or g(S0)=complement(S') composed with reversal."""
 import json,time,sys
 from itertools import permutations,combinations
+if not __debug__: raise SystemExit("Verification requires assertions. Disable Python optimization.")
 t0=time.time()
 part=[int(x) for x in sys.argv[1:]] or [0,1,2]
 IJ=[(i,j) for i in range(8) for j in range(i+1,8)]
@@ -25,6 +26,8 @@ def weight(x):
     return w
 S0=(1,)*4+(-1,)*4
 raw=json.load(open('certificate_m8.json'))
+if len(raw)!=3 or any(len(r)!=28 or any(type(e) is not int for e in r) for c in raw for r in c):
+    raise ValueError("expected three classes of integer nets on 28 pairs")
 C=[sorted((sum(e*16**k for k,e in enumerate(r)) for r in c)) for c in raw]
 assert all(abs(e)<=6 for c in raw for r in c for e in r)
 # sparse arcs for relabelling

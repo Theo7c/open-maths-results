@@ -28,4 +28,4 @@ python indep_compact_check.py run
 
 `NEWSTATE` is a new file name for the resumable state (a Python pickle: only load state files you made yourself).
 
-On 29 December 2026 all four programs were run again in full from a copy of this folder (Python 3.12.5, numpy 2.3.5, scipy 1.17.0): exit 0, with the same cell counts and smallest margin for `trap_cert_exact.py`. The scripts are unchanged copies of those that were run, so some of their comments are out of date; see section 8 of proof.md.
+On 29 December 2026 all four programs were run again in full from a copy of this folder (Python 3.12.5, numpy 2.3.5, scipy 1.17.0): exit 0, with the same cell counts and smallest margin for `trap_cert_exact.py`. Since those runs, `trap_cert_exact.py` has gained a guard against disabled assertions. Start with a new state file because the code hash changed. Some original comments are out of date. See section 8 of proof.md.

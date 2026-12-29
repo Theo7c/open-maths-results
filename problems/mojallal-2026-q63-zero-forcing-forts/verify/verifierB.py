@@ -6,7 +6,10 @@ from pysat.solvers import Solver
 from pysat.card import CardEnc
 def nbrs(n,E):
     N=[[] for _ in range(n)]
-    for a,b in E:N[a].append(b);N[b].append(a)
+    for a,b in E:
+        if any(type(v) is not int or v not in range(n) for v in (a,b)) or a==b or b in N[a]:
+            raise ValueError("invalid simple graph edge")
+        N[a].append(b);N[b].append(a)
     return N
 def fort_cnf(N,off):
     x=lambda v:off+v+1;C=[[x(v) for v in range(len(N))]]
@@ -46,15 +49,20 @@ def zf(N):
                     if best.get(T,99)>r:best[T]=r
         if best.get(full,99)<=r:return r
 def main(p):
+    if not __debug__: raise SystemExit("Verification requires assertions. Disable Python optimization.")
     g=json.load(open(p));N=nbrs(g['n'],g['edges']);z=zf(N);print('Z (wavefront) =',z)
     from fractions import Fraction
     W=[Fraction(w) for _,w in g['packing']];D=lcm(*[w.denominator for w in W]);I=[int(w*D) for w in W];load=[0]*g['n']
     for (F,_),w in zip(g['packing'],I):
-        s=set(F);assert w>0 and s
+        s=set(F)
+        if not s or len(s)!=len(F) or any(type(v) is not int or v not in range(len(N)) for v in F):
+            raise ValueError("invalid fort vertex set")
+        assert w>0
         for v in range(g['n']):
             if v in s:load[v]+=w
             else:assert sum(u in s for u in N[v])!=1
     print('packing',sum(I),'/',D,'max load',max(load),'/',D);assert max(load)<=D
     r=[packs(N,2,s) for s in ('cadical153','glucose4')];print('SAT two disjoint forts:',r)
-    print('COUNTEREXAMPLE VERIFIED' if r==[None,None] and sum(I)==z*D and z>2 else 'not verified')
+    if r!=[None,None] or sum(I)!=z*D or z<=2: raise SystemExit('Counterexample not verified')
+    print('COUNTEREXAMPLE VERIFIED')
 if __name__=='__main__':main(sys.argv[1])

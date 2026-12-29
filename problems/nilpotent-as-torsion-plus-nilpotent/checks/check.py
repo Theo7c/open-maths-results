@@ -2,6 +2,7 @@
  (1) rank(A^j)=r-j+1, N^k=0, T^s=I ; (2) independently, charpoly(T) by Faddeev-LeVerrier = predicted product.
 Usage: check.py NMAX [SECONDS]"""
 import sys, time
+if not __debug__: raise SystemExit("Checks require assertions. Remove -O or -OO and unset PYTHONOPTIMIZE.")
 from fractions import Fraction as Q
 from math import factorial, lcm
 def mul(A,B):

@@ -11,7 +11,8 @@ for m in mods:
     if re.search(r"\b(sorry|admit|axiom|native_decide|bv_decide|unsafe|implemented_by|extern)\b",t):
         print("forbidden word in",m);bad=True
 with tempfile.TemporaryDirectory() as d:
-    env=dict(os.environ,LEAN_PATH=d)
+    # leanchecker launches lean by name. Keep both on the same toolchain.
+    env=dict(os.environ,LEAN_PATH=d,PATH=tc+os.pathsep+os.environ.get("PATH",os.defpath))
     def run(m,cmd):
         t=time.time();p=subprocess.run(cmd,cwd=here,env=env,capture_output=True,text=True,encoding="utf8",timeout=600)
         print(f"{m}: exit {p.returncode}, {time.time()-t:.0f}s\n{p.stdout}{p.stderr}",end="",flush=True)

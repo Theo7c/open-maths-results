@@ -8,10 +8,11 @@ x0=.05 if n<=40 else .02
 jobs=[['d-chartC.py',n,n,x0],['d-box2.py',n,n,'A',0,1,0,2,sec,x0,1]]; y=2.
 if n>=12: jobs+=[['d-box2.py',n,n,'A',0,1,2,n/6,sec,0,1]]; y=n/6      # chart A further out; range asserted in box0
 while y<Y: z=min(Y,y*2**.5 if n>8 else y*1.6); jobs+=[['d-box2.py',n,n,'B',0,1,y,z,sec,0,1]]; y=z
-f=lambda j:subprocess.run([sys.executable,*map(str,j)],capture_output=True,text=True).stdout
+f=lambda j:subprocess.run([sys.executable,*map(str,j)],stdout=subprocess.PIPE,text=True,check=True).stdout
 t=time.time()
 with ThreadPoolExecutor(procs) as p: out=''.join(p.map(f,jobs))
 L=[l for l in out.splitlines() if 'evaluated' in l]; ev=sum(int(l.split('evaluated ')[1].split()[0]) for l in L); done=all('COMPLETE' in l for l in L) and len(L)==len(jobs)+2
 print(f"n={n} Y={Y:.1f} parts {len(L)} boxes evaluated {ev} wall {time.time()-t:.0f}s ->",'ALL COMPLETE' if done else 'NOT COMPLETE')
 for l in L:
     if 'COMPLETE' not in l: print('   ',l)
+if not done: raise SystemExit('incomplete certificate')

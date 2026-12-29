@@ -4,6 +4,8 @@ L=[l.split() for f in sorted(glob.glob('ar-log-*.txt')) for l in open(f) if l.st
 for a,b in zip(ys,ys[1:]):
     for c,d in zip(ns,ns[1:]): miss+=not ((Q[:,0]<=a)&(Q[:,1]>=b)&(Q[:,2]<=c)&(Q[:,3]>=d)).any()
 print('boxes',len(L),'y',ys[0],ys[-1],'nu',ns[0],ns[-1],'uncovered cells',miss,'1/13 inside',ns[-1]>1/13)
+if miss or (ys[0],ys[-1],ns[0],ns[-1]) != (-1.39,0,0,.077):
+    raise SystemExit('AR coverage incomplete or bounds changed')
 g=lambda k:[float(l[l.index(k)+1]) for l in L]
 for k,f in(('sweep',min),('far',min),('c*/n>=',min),('a0',max),('caps',min),('lam<=',max)): v=g(k); i=v.index(f(v)); print(' ',f.__name__,k,v[i],'at y',Q[i,:2],'nu',Q[i,2:])
 c=importlib.import_module('ar-cap'); b=c.b; A=b.A; h=np.linspace(0,.077,41)

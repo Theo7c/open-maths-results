@@ -18,7 +18,7 @@ import numpy as np
 import trap_cert as fl                     # floating-point proposals only
 T0=time.time(); D=fl.D; KM=2*D+2           # powers t^0..t^(2D+1) occur in the moments
 SW=48; LB=80; SB=80; RB=20                 # binary digits: trial coefficients, lambda, square roots, directions
-
+if not __debug__: raise SystemExit("Checks require assertions. Remove -O or -OO and unset PYTHONOPTIMIZE.")
 # ---------- directed rational bounds
 PI_LO=Fr(314159265358979323846,10**20); PI_HI=PI_LO+Fr(1,10**20)
 def sq_lo(x): return Fr(isqrt((x.numerator<<(2*SB))//x.denominator),1<<SB)
