@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seventy-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy-three open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -17,7 +17,7 @@ Proofs and partial results on seventy-two open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 5 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 30
+- [Further results of substance](#further-results-of-substance): 31
 - [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -72,6 +72,12 @@ These are the five we would most like a mathematician or physicist to check. Fou
 [![Lean](../assets/status-lean.svg)](../problems/chen-chvatal-bounded-distances/lean/REPORT.md) · *work in progress* · *partial result*
 
 A conjecture of Chen and Chvátal says that n points in any metric space give at least n different "lines", unless one line contains them all. This note proves that when only a fixed number of different distances occur and n is large enough, there are in fact noticeably more than n lines. How large n must be is not computed, and the general conjecture stays open. Checked in Lean; written and reviewed by AI only. (Aboulker, Chen, Huzhang, Kapadia and Supko, [arXiv:1412.8283](https://arxiv.org/abs/1412.8283).)
+
+### [Lines when every distance is 1, 2 or 3](../problems/chen-chvatal-distances-one-two-three/README.md)
+
+[![Lean](../assets/status-lean.svg)](../problems/chen-chvatal-distances-one-two-three/README.md) · *work in progress* · *partial result*
+
+The Chen–Chvátal conjecture (described above) in the case where every distance between two points is 1, 2 or 3. Large spaces of this kind were already known to satisfy it; this note covers every size. It is a special case, not the conjecture. Checked in Lean; written and reviewed by AI only.
 
 ### [Fourier zeros and the second eigenvalue](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md)
 
@@ -381,6 +387,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [special case of the Chen–Chvátal conjecture](../problems/chen-chvatal-distances-one-two-three/README.md), for distances 1, 2 and 3. Written and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [disproof of a conjecture of Salce and Zanardo](../problems/salce-zanardo-idempotent-bezout/README.md) on idempotent matrices and Bezout domains. Found and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [partial result on the Chen–Chvátal conjecture](../problems/chen-chvatal-bounded-distances/README.md), for metric spaces with a bounded number of distances and large size. Written and reviewed by AI only.
 - **29 December 2026.** One more note posted as **work in progress**: a candidate [counterexample in dimension 6](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) to a conjecture of Benguria, Levitin and Parnovski on Fourier zeros and the second eigenvalue. AI review only; no Lean proof.

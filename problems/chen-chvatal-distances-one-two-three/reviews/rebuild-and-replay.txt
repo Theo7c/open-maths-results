@@ -1,0 +1,82 @@
+# Independent clean release build and one-module-at-a-time kernel replay, 30 Dec 2026 UTC.
+# Release lean/build.sh with RECHECK=1, empty output, Lean 4.34.1 and prebuilt Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612.
+START 2026-12-30T03:06:00Z slot 1 limit 12m: <temporary-release-copy>/lean/build.sh
+== Basic 03:06:01
+== Growth 03:06:05
+== Expand 03:06:09
+== Pure 03:06:12
+== Front 03:06:17
+== Cfgs 03:06:19
+== FrontData 03:06:21
+== Table1 03:06:31
+== Table2 03:06:48
+== Table3 03:06:52
+== Table4 03:06:59
+== Table5 03:07:08
+== Table6 03:07:12
+== Table7 03:07:17
+== Table8 03:07:27
+== Table9 03:07:36
+== Table10 03:07:42
+== Table11 03:07:48
+== Small7 03:07:54
+== Small8a 03:08:01
+== Small8b 03:08:17
+== Tree 03:08:28
+== Small 03:08:41
+== Main 03:08:57
+== Statement 03:08:59
+== AxiomCheck 03:09:01
+ChenChvatalConjecture.chen_chvatal_conjecture.variants.dist_one_two_three : ∀ (X : Type u_1) [inst : MetricSpace X]
+  [inst_1 : Fintype X],
+  2 ≤ Fintype.card X →
+    (∀ (u v : X), u ≠ v → dist u v = 1 ∨ dist u v = 2 ∨ dist u v = 3) →
+      ChenChvatalConjecture.HasUniversalLine X ∨ Fintype.card X ≤ (ChenChvatalConjecture.metricLines X).ncard
+ChenChvatalConjecture.card_le_ncard_metricLines : ∀ (X : Type u_1) [inst : MetricSpace X] [inst_1 : Fintype X],
+  9 ≤ Fintype.card X →
+    (∀ (u v : X), u ≠ v → dist u v = 1 ∨ dist u v = 2 ∨ dist u v = 3) →
+      Fintype.card X ≤ (ChenChvatalConjecture.metricLines X).ncard
+'ChenChvatalConjecture.chen_chvatal_conjecture.variants.dist_one_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenChvatalConjecture.card_le_ncard_metricLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.small_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Basic
+== leanchecker Growth
+== leanchecker Expand
+== leanchecker Pure
+== leanchecker Front
+== leanchecker Cfgs
+== leanchecker FrontData
+== leanchecker Table1
+== leanchecker Table2
+== leanchecker Table3
+== leanchecker Table4
+== leanchecker Table5
+== leanchecker Table6
+== leanchecker Table7
+== leanchecker Table8
+== leanchecker Table9
+== leanchecker Table10
+== leanchecker Table11
+== leanchecker Small7
+== leanchecker Small8a
+== leanchecker Small8b
+== leanchecker Tree
+== leanchecker Small
+== leanchecker Main
+== leanchecker Statement
+== leanchecker AxiomCheck
+ALL OK 03:12:35
+END 2026-12-30T03:12:35Z exit 0
+
+# Reviewer-authored CheckRelease.lean against the build above.
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'ChenChvatalConjecture.chen_chvatal_conjecture.variants.dist_one_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenChvatalConjecture.card_le_ncard_metricLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.small_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+END 2026-12-30T03:12:48Z exit 0

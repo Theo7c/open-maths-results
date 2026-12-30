@@ -1,0 +1,69 @@
+# Test build of this folder's sources, 30 Dec 2026 UTC, Lean 4.34.1: build.sh with RECHECK=1 (author run)
+== Basic 01:43:52
+== Growth 01:43:56
+== Expand 01:44:00
+== Pure 01:44:04
+== Front 01:44:08
+== Cfgs 01:44:11
+== FrontData 01:44:14
+== Table1 01:44:24
+== Table2 01:44:41
+== Table3 01:44:45
+== Table4 01:44:52
+== Table5 01:45:01
+== Table6 01:45:05
+== Table7 01:45:10
+== Table8 01:45:19
+== Table9 01:45:27
+== Table10 01:45:34
+== Table11 01:45:40
+== Small7 01:45:46
+== Small8a 01:45:54
+== Small8b 01:46:11
+== Tree 01:46:22
+== Small 01:46:36
+== Main 01:46:53
+== Statement 01:46:55
+== AxiomCheck 01:46:58
+ChenChvatalConjecture.chen_chvatal_conjecture.variants.dist_one_two_three : ∀ (X : Type u_1) [inst : MetricSpace X]
+  [inst_1 : Fintype X],
+  2 ≤ Fintype.card X →
+    (∀ (u v : X), u ≠ v → dist u v = 1 ∨ dist u v = 2 ∨ dist u v = 3) →
+      ChenChvatalConjecture.HasUniversalLine X ∨ Fintype.card X ≤ (ChenChvatalConjecture.metricLines X).ncard
+ChenChvatalConjecture.card_le_ncard_metricLines : ∀ (X : Type u_1) [inst : MetricSpace X] [inst_1 : Fintype X],
+  9 ≤ Fintype.card X →
+    (∀ (u v : X), u ≠ v → dist u v = 1 ∨ dist u v = 2 ∨ dist u v = 3) →
+      Fintype.card X ≤ (ChenChvatalConjecture.metricLines X).ncard
+'ChenChvatalConjecture.chen_chvatal_conjecture.variants.dist_one_two_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ChenChvatalConjecture.card_le_ncard_metricLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CC123.small_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Basic
+== leanchecker Growth
+== leanchecker Expand
+== leanchecker Pure
+== leanchecker Front
+== leanchecker Cfgs
+== leanchecker FrontData
+== leanchecker Table1
+== leanchecker Table2
+== leanchecker Table3
+== leanchecker Table4
+== leanchecker Table5
+== leanchecker Table6
+== leanchecker Table7
+== leanchecker Table8
+== leanchecker Table9
+== leanchecker Table10
+== leanchecker Table11
+== leanchecker Small7
+== leanchecker Small8a
+== leanchecker Small8b
+== leanchecker Tree
+== leanchecker Small
+== leanchecker Main
+== leanchecker Statement
+== leanchecker AxiomCheck
+ALL OK 01:50:30
