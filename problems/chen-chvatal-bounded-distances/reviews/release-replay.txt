@@ -1,0 +1,171 @@
+START 2026-12-30T00:49:12Z slot 1 limit 9m: bash -ec
+  cd "$1"
+  test ! -e .lake/build
+  echo "Release replay from empty build directory"
+  export MATHLIB_PACKAGES=/path/to/packages
+  git -C "$MATHLIB_PACKAGES/mathlib" rev-parse HEAD
+  lean="$HOME/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean"
+  "$lean" --version
+  RECHECK=1 ./build.sh
+  export LEAN_PATH="$PWD/.lake/build"
+  for d in "$MATHLIB_PACKAGES"/*/.lake/build/lib/lean; do LEAN_PATH="$LEAN_PATH:$d"; done
+  "$lean" -j2 ReviewAxioms.lean
+ release-review <temporary folder>
+Release replay from empty build directory
+d13f23b723b8a846827a245b89c10fc7d3f11612
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+== Statement 00:49:12
+== NonVacuous 00:49:14
+CCExt/NonVacuous.lean:39:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+CCExt/NonVacuous.lean:39:49: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:40:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:44:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:47:2: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== Relations 00:49:17
+CCExt/Relations.lean:188:21: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Relations.lean:209:63: warning: This simp argument is unused:
+  Bool.not_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_false] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CCExt/Relations.lean:210:20: warning: This simp argument is unused:
+  Bool.not_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_true] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== Matching 00:49:24
+CCExt/Matching.lean:159:0: warning: automatically included section variable(s) unused in theorem `CCExt.singP_of`:
+  h
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Matching.lean:226:72: warning: Variable name `hij'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hij'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Matching.lean:227:73: warning: Variable name `r4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Counting 00:49:50
+CCExt/Counting.lean:59:69: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:100:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_pairsAt`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:115:0: warning: automatically included section variable(s) unused in theorem `CCExt.two_gen`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:115:36: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:203:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_cls`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:211:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_bad`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:217:19: warning: Variable name `hm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:321:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Descent 00:49:57
+== Main 00:50:17
+'CCExt.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.exists_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.chen_chvatal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Audit 00:50:20
+'CCExt.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.exists_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.chen_chvatal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Statement 00:50:22
+== leanchecker NonVacuous 00:50:27
+== leanchecker Relations 00:50:31
+== leanchecker Matching 00:50:35
+== leanchecker Counting 00:50:41
+== leanchecker Descent 00:50:45
+== leanchecker Main 00:50:50
+== leanchecker Audit 00:50:54
+ALL OK 00:50:58
+def CCExt.MainStatement.{u} : Prop :=
+∀ (k : Nat),
+  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) k →
+    ∃ n₀,
+      ∀ (V : Type u) [inst : MetricSpace.{u} V] [inst_1 : Fintype.{u} V],
+        @LE.le.{0} Nat instLENat n₀ (@Fintype.card.{u} V inst_1) →
+          @LE.le.{0} Nat instLENat (@Set.ncard.{0} Real (@CCExt.distances.{u} V inst)) k →
+            @LE.le.{0} Real Real.instLE
+              (@HPow.hPow.{0, 0, 0} Real Real Real (@instHPow.{0, 0} Real Real Real.instPow)
+                (@Nat.cast.{0} Real Real.instNatCast (@Fintype.card.{u} V inst_1))
+                (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)) (CCExt.gamma k)))
+              (@Nat.cast.{0} Real Real.instNatCast (@Set.ncard.{u} (Set.{u} V) (@CCExt.lines.{u} V inst)))
+CCExt.exists_gamma.{u_1} : ∀ (k : ℕ),
+  LE.le.{0} 1 k →
+    ∃ γ,
+      LT.lt.{0} 0 γ ∧
+        ∃ n₀,
+          ∀ (V : Type u_1) [inst : MetricSpace.{u_1} V] [inst_1 : Fintype.{u_1} V],
+            LE.le.{0} n₀ (Fintype.card.{u_1} V) →
+              LE.le.{0} (Set.ncard.{0} (CCExt.distances.{u_1} V)) k →
+                LE.le.{0} (HPow.hPow.{0, 0, 0} (↑(Fintype.card.{u_1} V)) (HAdd.hAdd.{0, 0, 0} 1 γ))
+                  ↑(Set.ncard.{u_1} (CCExt.lines.{u_1} V))
+CCExt.chen_chvatal_large.{u_1} : ∀ (k : ℕ),
+  LE.le.{0} 1 k →
+    ∃ n₀,
+      ∀ (V : Type u_1) [inst : MetricSpace.{u_1} V] [inst_1 : Fintype.{u_1} V],
+        LE.le.{0} n₀ (Fintype.card.{u_1} V) →
+          LE.le.{0} (Set.ncard.{0} (CCExt.distances.{u_1} V)) k →
+            (∃ a b, Ne.{u_1 + 1} a b ∧ Eq.{u_1 + 1} (CCExt.line.{u_1} a b) Set.univ.{u_1}) ∨
+              LE.le.{0} (Fintype.card.{u_1} V) (Set.ncard.{u_1} (CCExt.lines.{u_1} V))
+CCExt.nonvacuous : ∀ (k n : Nat),
+  @LE.le Nat instLENat (@OfNat.ofNat Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) k →
+    @LT.lt Nat instLTNat k n →
+      ∃ V x x_1, And (@Eq Nat (@Fintype.card V x_1) n) (@Eq Nat (@Set.ncard Real (@CCExt.distances V x)) k)
+'CCExt.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.exists_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.chen_chvatal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CCExt.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+END 2026-12-30T00:51:03Z exit 0

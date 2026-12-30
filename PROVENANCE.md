@@ -442,6 +442,7 @@ No human verification, Lean proof or novelty claim. The question is due to Błas
 |---|---|---|
 | [Clamped plates on positively curved manifolds](problems/clamped-plate-positive-ricci/README.md) | Claude | Claude (same family); GPT Sol outside reads, several of which failed before repairs ([history](problems/clamped-plate-positive-ricci/README.md#review-history)) |
 | [Fourier zeros and the second eigenvalue](problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) | Claude | Claude (same family), GPT Sol, then GPT 6.2 Sol on the release text (two wording fixes not re-read) |
+| [More lines than points with few distances](problems/chen-chvatal-bounded-distances/README.md) | Claude | Claude (same family) and GPT Sol on the written proof; GPT 6.2 Sol on the Lean statement and proof (documentation fixes not re-read) |
 
 ## Human review and formal verification
 

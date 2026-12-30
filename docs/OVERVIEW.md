@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seventy open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -17,7 +17,7 @@ Proofs and partial results on seventy open problems, written by AI and coordinat
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 5 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 28
+- [Further results of substance](#further-results-of-substance): 29
 - [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -66,6 +66,12 @@ These are the five we would most like a mathematician or physicist to check. Fou
 - **Limits.** Lean checks the key inequality for every spin and the finite-system results, not infinite systems or zero temperature. No human has checked the proof, or that the Lean statement matches the question. Nothing is claimed about infinite systems or phase transitions. The spin-1/2 inequalities were already known, and Benassi, Lees and Ueltschi obtained a spin-1 inequality in the ground state.
 
 ## Further results of substance
+
+### [More lines than points with few distances](../problems/chen-chvatal-bounded-distances/README.md)
+
+[![Lean](../assets/status-lean.svg)](../problems/chen-chvatal-bounded-distances/lean/REPORT.md) · *work in progress* · *partial result*
+
+A conjecture of Chen and Chvátal says that n points in any metric space give at least n different "lines", unless one line contains them all. This note proves that when only a fixed number of different distances occur and n is large enough, there are in fact noticeably more than n lines. How large n must be is not computed, and the general conjecture stays open. Checked in Lean; written and reviewed by AI only. (Aboulker, Chen, Huzhang, Kapadia and Supko, [arXiv:1412.8283](https://arxiv.org/abs/1412.8283).)
 
 ### [Fourier zeros and the second eigenvalue](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md)
 
@@ -369,6 +375,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [partial result on the Chen–Chvátal conjecture](../problems/chen-chvatal-bounded-distances/README.md), for metric spaces with a bounded number of distances and large size. Written and reviewed by AI only.
 - **29 December 2026.** One more note posted as **work in progress**: a candidate [counterexample in dimension 6](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) to a conjecture of Benguria, Levitin and Parnovski on Fourier zeros and the second eigenvalue. AI review only; no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a computer-assisted candidate proof of a [clamped-plate inequality](../problems/clamped-plate-positive-ricci/README.md) on manifolds with positive Ricci curvature, in every dimension from 4 up, removing a volume restriction in a theorem of Kristály. No human has checked it, there is no Lean proof, and several outside AI reads of earlier versions failed before the faults were repaired.
 - **29 December 2026.** One more note posted as **work in progress**: [evenly spread points and percolation](../problems/sub-poisson-percolation-high-dimension/README.md), a claimed answer (no, in all large enough dimensions) to a question of Błaszczyszyn and Yogeshwaran. The plane is not answered. The proof relies on a published expansion that we did not check. No human has checked the note, and there is no Lean proof.
