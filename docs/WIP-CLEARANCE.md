@@ -43,3 +43,20 @@ Same reviewer and method, at commit `994de2e`. It reported that the saved build 
 | 41 | `LPMEAN.main` | none |
 
 Row 19 keeps the mark for now: its repository copy has no saved build record.
+
+## Batch 3, 30 December 2026
+
+Same reviewer and method, at commit `0ea9ec7`. It reported that all 92 Lean files matched their saved hashes and that all ten records show successful builds, kernel replay and only standard axioms. It did not rerun Lean. It read every source below directly.
+
+| Row | Lean statements checked | Change made |
+| --: | :-- | :-- |
+| 42 | `BAND67.main`, `BAND67.not_axiomatizable_among_magmas` | "inclusive" added to the claim |
+| 43 | `UNION2F.partA`, `UNION2F.partB`, `UNION2F.residuallyFinite` | disjointness stated in the claim |
+| 44 | `LCPERF.mainTheorem`, `LCPERF.notPerfect` | none |
+| 45 | `SHEST42.theoremA` | none |
+| 46 | `SII11.theorem2` | none |
+| 47 | `DPM.counterexample`, `DPM.not_erdos2` | prior-work note reworded |
+| 51 | `BERG21.corollary21`, `BERG21.explicitCounterexample` | none |
+| 52 | `UNIONSG.theorem1`, `UNIONSG.theorem5`, `UNIONSG.question51` | Question 5.3 removed from the source cell (written corollary only) |
+| 59 | `TORNIL.main` | none |
+| 60 | `ABSCEN.completely_realisable` | none |
