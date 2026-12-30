@@ -93,7 +93,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Stable norms on real matrices](../problems/goldberg-stable-norms-real-matrices/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/goldberg-stable-norms-real-matrices/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/goldberg-stable-norms-real-matrices/lean/README.md)
 
 - **The question.** A norm on matrices is *stable* if, after one fixed rescaling, no power of any matrix in the unit ball grows without limit. Which norms are stable? For complex matrices [Friedland and Zenger answered this in 1984](../problems/goldberg-stable-norms-real-matrices/PRIOR-ART.md). The real case was conjectured by Goldberg, Guralnick and Luxemburg (2003) and restated by [Goldberg in 2008](https://doi.org/10.13001/1081-3810.1269).
 - **What is shown.** The same answer holds for real matrices of every size: a norm is stable exactly when it is never smaller than the spectral radius.
@@ -149,7 +149,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Atomic algebras of exponential Puiseux monoids](../problems/puiseux-monoid-algebras-atomic/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/puiseux-monoid-algebras-atomic/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/puiseux-monoid-algebras-atomic/lean/README.md)
 
 - **The question.** Take all sums of powers of one positive rational number. If each splits into unsplittable pieces, does the same hold for polynomials with those sums as exponents? Gotti conjectured yes ([arXiv:1801.06779v4](https://arxiv.org/abs/1801.06779v4), Conjecture 4.11). [A 2026 paper](https://arxiv.org/abs/2612.21246v1) proved many cases and asked a related question (Question 4.2).
 - **What is shown.** Yes to both, over every field.
@@ -157,7 +157,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Lipschitzian matrices](../problems/lipschitzian-matrices-block-property/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/lipschitzian-matrices-block-property/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/lipschitzian-matrices-block-property/lean/README.md)
 
 - **The question.** In a linear complementarity problem, does a small change in the data move the solutions by at most a fixed multiple? Matrices for which it does are called Lipschitzian. Murthy, Parthasarathy and Sriparna found a necessary sign pattern, property (B), and conjectured that it is also sufficient ([1998](https://doi.org/10.1137/S0895479896313814), after Theorem 3.2).
 - **What is shown.** Yes, property (B) is sufficient, for matrices of every size.
@@ -165,7 +165,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [When flat overrings are only localizations](../problems/krull-domain-flat-overrings-class-group/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/krull-domain-flat-overrings-class-group/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/krull-domain-flat-overrings-class-group/lean/README.md)
 
 - **The question.** A Krull domain is a ring with a well-behaved theory of divisors, and its class group measures how far it is from unique factorisation. If every element of that group has finite order, then every flat overring comes from simply inverting some elements. Is the reverse true? Epstein and Shapiro raised this converse in [2015](https://arxiv.org/abs/1501.03411v4), and [Zafrullah asked it](https://lohar.com/researchpdf/Flat%2004.pdf) for all Krull domains in a later note.
 - **What is shown.** No. Over every field there is a Krull domain with class group ℤ in which every flat overring is a localization.
@@ -179,7 +179,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Treewidth of two graph products](../problems/treewidth-strong-versus-cartesian-products/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/treewidth-strong-versus-cartesian-products/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/treewidth-strong-versus-cartesian-products/lean/README.md)
 
 - **The question.** Treewidth measures how far a graph is from being a tree. The strong product of two graphs has all the edges of their Cartesian product, and more. Can its treewidth still be only a constant factor larger? Hickingbotham and Wood asked this in [2021](https://arxiv.org/abs/2110.00721v1), and Kaul asked it again in [2026](https://arxiv.org/abs/2607.16778v1).
 - **What is shown.** Yes: it is at most 16 times larger, and pathwidth is at most 4 times larger.
@@ -195,7 +195,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [An entropy inequality for two quantum systems](../problems/tsallis-partial-subadditivity/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/tsallis-partial-subadditivity/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/tsallis-partial-subadditivity/lean/README.md)
 
 - **The question.** Tsallis entropy is a family of entropies, one for each number q, that measure how mixed a quantum state is. Besenyei and Petz conjectured an inequality comparing the entropy of a pair of systems with that of its two parts, weighted by any positive operator on one part ([2013](https://doi.org/10.1016/j.laa.2013.03.035), inequality (8)). Ileri and Demir proved the case q = 2 in [2022](https://doi.org/10.7153/oam-2022-16-23) and called the other q > 1 the main problem left.
 - **What is shown.** A claimed proof for every real q > 1, in all finite dimensions.
@@ -203,7 +203,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Colouring graphs with no long path or diamond](../problems/pt-diamond-free-additive-chromatic-bound/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/pt-diamond-free-additive-chromatic-bound/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/pt-diamond-free-additive-chromatic-bound/lean/README.md)
 
 - **The question.** Can graphs that avoid a long induced path and the diamond be coloured with only a fixed number of colours more than their largest clique needs? [Problem 1.4 of a 2026 paper](https://arxiv.org/abs/2611.03083v1).
 - **What is shown.** Yes, for every path length. Earlier general bounds multiplied the clique size rather than adding to it.
@@ -219,7 +219,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Planes with exactly three points](../problems/three-point-planes-rank-4-gammoids/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/three-point-planes-rank-4-gammoids/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/three-point-planes-rank-4-gammoids/lean/README.md)
 
 - **The question.** Take finitely many points in space, not all in one plane. Must some plane contain exactly three of them? Not always: if the points lie on two lines that never meet, with at least three on each, no plane does. Geelen, Gerards and Whittle [guessed](https://arxiv.org/abs/2611.20960v2) (Conjecture 3.2) that this is the only exception when the points come from disjoint paths in a directed network, a structure called a rank-4 gammoid.
 - **What is shown.** The conjecture is true, for finite networks.
@@ -251,7 +251,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Near optimal colouring and linear forests](../problems/near-optimal-colouring-linear-forests/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/near-optimal-colouring-linear-forests/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/near-optimal-colouring-linear-forests/lean/README.md)
 
 - **The question.** A family of graphs is near optimal colourable if the number of colours needed is at most the largest clique size, or a fixed constant if that is greater. For which forests H does this hold for graphs with no induced H and no induced K<sub>n</sub> minus an edge (n ≥ 4)? Ju and Huang asked this ([arXiv:2303.18003v2](https://arxiv.org/abs/2303.18003v2), Problem 1; [2025 paper](https://doi.org/10.1016/j.dam.2025.01.042), Problem 2).
 - **What is shown.** Exactly when H is a disjoint union of paths, each on at most 8 vertices.
@@ -267,7 +267,7 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Forbidden backedge graphs](../problems/backedge-graphs-minimal-tournaments/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/backedge-graphs-minimal-tournaments/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/backedge-graphs-minimal-tournaments/lean/README.md)
 
 - **The question.** Order the players of a tournament and draw an edge for each game won by the later player. Fix a pattern B on at least three ordered points. Are there infinitely many minimal tournaments that show B in every order (minimal: removing any player breaks this)? [A 2026 paper](https://arxiv.org/abs/2611.36340v1) conjectured so (Conjecture 6.1).
 - **What is shown.** Yes, for every B.
