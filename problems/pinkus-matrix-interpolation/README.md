@@ -1,6 +1,6 @@
 # Two conjectures of Pinkus on interpolation by matrices
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Only the P-matrix counterexample is [Lean-verified](lean/README.md). Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*28 December 2026, updated 30 December 2026. AI-written and AI-reviewed. [Lean](lean/REPORT.md) verifies that both of Pinkus's proposed interpolation tests fail in general. The Section 4 failure was already known from Pavel Galashin's example, reported by Karp and Williams. AI wrote and reviewed the research notes. Claude wrote the Lean proofs, which received a separate AI review. The full parameter classifications have partial Lean coverage. This work has not been human peer reviewed and makes no novelty claim. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -19,7 +19,7 @@ A. Pinkus, *Interpolation by matrices*, Electronic Journal of Linear Algebra 11 
 - [p-matrices-counterexample.md](p-matrices-counterexample.md): P-matrices, k ≥ 3: counterexample and exact certificate
 - [p-matrices-two-vectors.md](p-matrices-two-vectors.md): P-matrices, k = 2: proof
 - [stp-matrices-classification.md](stp-matrices-classification.md): STP matrices: the list of cases, with credits first
-- [lean/](lean/README.md): Lean proof of the P-matrix counterexample, with what it does not cover
+- [lean/](lean/README.md): Lean proofs that both tests fail, with what they do not cover
 - `checks/`: exact checks of the P-matrix example, the two-vector construction and the STP examples; `stp2-search.py n m seconds seed` (for example `3 2 20 1`) is a numerical search used only as support.
 
 ## Background and credit

@@ -3,7 +3,7 @@
 Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
 
 **Theorem.** Let m >= 1 and 1 <= k <= n. Condition (4.1) with its end-sign rule is sufficient for an
-m x n strictly totally positive (STP) interpolant for *all* data (x_j, y_j), j=1..k, if and only if
+m x n strictly totally positive (STP) interpolant for *all* data (x_j, y_j), j=1..k, with x_1, …, x_k linearly independent, if and only if
 
     k = 1,  or  k = n,  or  m = 1,  or  (n,k) = (3,2).
 

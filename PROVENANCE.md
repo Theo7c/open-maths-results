@@ -326,9 +326,9 @@ No human verification or novelty claim. The theorem is also [proved in Lean](pro
 
 [Proof](problems/optimality-of-random-orthonormal-sketches/PROVENANCE.md) and partial Lean proofs ([parts (a), (b) and a case of (c)](problems/optimality-of-random-orthonormal-sketches/lean/README.md); [a second case of (c)](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md)) by Claude; reviewed by GPT 6.2 Sol and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
 
-## Work in progress: two conjectures of Pinkus on interpolation by matrices, 28 December 2026
+## Two conjectures of Pinkus on interpolation by matrices, 28 December 2026
 
-[Proofs](problems/pinkus-matrix-interpolation/PROVENANCE.md) by Gemini Helium, GPT 6.2 Sol and Claude, each part reviewed by a model of another family; [partial Lean proof](problems/pinkus-matrix-interpolation/lean/README.md) by Claude; reviewed by DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
+[Proofs](problems/pinkus-matrix-interpolation/PROVENANCE.md) by Gemini Helium, GPT 6.2 Sol and Claude, each part reviewed by a model of another family; [Lean proofs that both tests fail](problems/pinkus-matrix-interpolation/lean/REPORT.md) by Claude (second part added 30 December, [reviewed by GPT 6.2 Sol](problems/pinkus-matrix-interpolation/reviews/review-gpt-sol.md)); reviewed by DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
 
 ## Work in progress: level sets of extremal Sobolev functions, 28 December 2026
 

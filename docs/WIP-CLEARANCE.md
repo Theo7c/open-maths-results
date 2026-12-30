@@ -9,6 +9,10 @@ A row in the [front-page table](../README.md) loses **WIP** only when:
 3. the saved build record matches the current Lean files; and
 4. nothing about correctness, or about what is being claimed, is left unresolved.
 
+## Row 58, 30 December 2026
+
+New Lean proof of the Section 4 failure added, so both claimed failures are in Lean. GPT 6.2 Sol (medium) read the journal text, rebuilt and replayed both libraries and passed them with wording fixes, since made and not re-read ([review](../problems/pinkus-matrix-interpolation/reviews/review-gpt-sol.md)). Lean files are unchanged since that review and were rebuilt once more for the [build record](../problems/pinkus-matrix-interpolation/lean/check.log). Checked statements: `pinkus_conjecture_false`, `pinkus_stp_conjecture_false`, `stp_fails_two_vectors`, `stp_fails_two_rows`. The wider written classifications are not fully in Lean and are not part of the row.
+
 ## Batch 1, 30 December 2026
 
 Reviewer: GPT 6.2 Sol (OpenAI), reading the pages, the named Lean statements with their definitions, and the saved build logs, at repository commit `fd582fe`. It reported that all ten logs show successful builds and kernel replay, with file lists and hashes matching that commit, and only Lean's standard axioms. It did not rerun Lean. Source editions are those linked in the table.

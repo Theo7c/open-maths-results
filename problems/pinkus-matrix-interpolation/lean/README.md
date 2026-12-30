@@ -1,6 +1,6 @@
-# Partial Lean check: Pinkus's P-matrix interpolation conjecture is false
+# Lean check: the P-matrix library
 
-**Status: partial. Only the P-matrix counterexample is checked.** The case of two vectors, and everything about strictly totally positive matrices, are not. The Lean code was written by Claude. The formal statement was compared with the written one by another AI model, and not by a human.
+**Status: both conjectures are disproved in Lean.** This page describes the P-matrix library `PINKUS`; the strictly totally positive library `PINKUSSTP`, the current statements, limits and build command are in [REPORT.md](REPORT.md). The Lean code was written by Claude.
 
 ## Statements proved
 
@@ -15,24 +15,4 @@ The definitions are in [PINKUS/Defs.lean](PINKUS/Defs.lean) and the theorems in 
 
 ## Not covered by Lean
 
-- **The cases where the conjecture is true**: k = 1 and k = n (earlier results of others) and k = 2 ([proof](../p-matrices-two-vectors.md)).
-- **Strictly totally positive matrices**, the paper's other conjecture.
-- That the statement is the one conjectured in the source paper. That is a matter of reading the source.
-- Anything about earlier work.
-
-## Check it
-
-With elan installed and about 8 GB of disk for Mathlib:
-
-    lake exe cache get
-    lake build
-
-**Results, 28 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The log, with the checksum of each file, is [check.log](check.log).
-
-| Check | Result |
-|---|---|
-| `lake build` | passed |
-| Replay of all 5 modules in Lean's kernel | passed |
-| Axioms used by the main theorems | only `propext`, `Classical.choice` and `Quot.sound` |
-| `sorry`, `native_decide` or added axioms | none |
-| Statement compared with the paper | Gemini Helium (Google): matches, for the part covered |
+See [REPORT.md](REPORT.md).
