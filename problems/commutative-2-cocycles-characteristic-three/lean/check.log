@@ -1,0 +1,155 @@
+# Build record, 2026-12-30: build.sh with RECHECK=1, Lean 4.34.1, Mathlib d13f23b723 (compile, then leanchecker replay)
+14d7336f4bc4f0cc229a7f90184a00963b937c0525628ed95aaa4413a23335f9  Coc33/Audit.lean
+9c43898745f77938c252b8e28752e0faefbfd7bda55c55923776ba203cdc27d7  Coc33/Defs.lean
+5b800730058683e84c188c1aa847b8cacd6d65513c8df23afe752842c2132222  Coc33/Descent.lean
+26bc201edf22efa3380668e17aced7bc2452d0ab6f1127ce07f947b7493c12da  Coc33/Exist.lean
+381afe40acd4b5cd8fdc3d465657413850c1e04198e2520a58007f1b9a8e682a  Coc33/Forms.lean
+7a3c53392b478569b992641dd65bfe3967bef4c88fca2d0b25f7f3036bafa434  Coc33/Lattice.lean
+37d0566b9a4045a11fd1b730898f845703082db9656b6e7c445d1937963fa051  Coc33/Main.lean
+7bdd947834e755f9327c465a28291d4fe9f88c58b629ad7c06de2df5effc6f0c  Coc33/Roots.lean
+159fc7ad7a4336e1d495d8fab02a9a2dd6eaf5c51d963991f0bb2ad70e920c1b  Coc33/Strings.lean
+ee6aca824fe67760dbae8da230e4e5cf05e4435af2d964962a13da8d7faf3232  Coc33/Types.lean
+6300807abc869911a3e4b306d3fc13b6eafe8c9ee6af3d2ab13759ea289fadf2  Coc33/Vanish.lean
+a7e37cec1b62d0ea17a87504a5c8bfbc14ba27ddba71ec76c504d47bb9cb12ce  build.sh
+START 2026-12-30T12:58:26Z slot 1 limit 60m: bash build.sh
+== Defs 12:58:26
+== Roots 12:58:56
+== Vanish 12:59:06
+== Forms 12:59:17
+== Lattice 13:00:05
+Coc33/Lattice.lean:210:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+Coc33/Lattice.lean:214:24: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+Coc33/Lattice.lean:221:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+Coc33/Lattice.lean:225:24: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+Coc33/Lattice.lean:229:26: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+== Strings 13:00:58
+Coc33/Strings.lean:79:0: warning: automatically included section variable(s) unused in theorem `Coc33.string_lie`:
+  [P.IsReduced]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [P.IsReduced] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== Exist 13:01:59
+Coc33/Exist.lean:338:11: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Coc33/Exist.lean:338:13: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Coc33/Exist.lean:339:14: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Coc33/Exist.lean:340:12: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Coc33/Exist.lean:340:14: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Types 13:02:54
+== Descent 13:03:58
+== Main 13:04:47
+== Audit 13:05:37
+'Coc33.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.theorem1_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.theorem2_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.forms'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.exists_chevalley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coc33.all_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+@theorem1 : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3],
+      commTwoCocycles K (C.algebra K) = symmInvariantForms K (C.algebra K)
+@theorem1_quotient : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3] (I : LieIdeal K (C.algebra K)),
+      commTwoCocycles K (C.algebra K ⧸ I) = symmInvariantForms K (C.algebra K ⧸ I)
+@theorem2 : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3], Module.finrank K ↥(symmInvariantForms K (C.algebra K)) = 1
+@theorem2_quotient : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3] (I : LieIdeal K (C.algebra K)),
+      I ≠ ⊤ → Module.finrank K ↥(symmInvariantForms K (C.algebra K ⧸ I)) = 1
+@conjecture : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3] (I : LieIdeal K (C.algebra K)),
+      I ≠ ⊤ →
+        commTwoCocycles K (C.algebra K ⧸ I) = symmInvariantForms K (C.algebra K ⧸ I) ∧
+          Module.finrank K ↥(commTwoCocycles K (C.algebra K ⧸ I)) = 1
+@forms : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3] {E : Type u_7} {L' : Type u_8} [inst_14 : Field E]
+      [inst_15 : Algebra K E] [inst_16 : LieRing L'] [inst_17 : LieAlgebra K L'] (I : LieIdeal E (C.algebra E)),
+      I ≠ ⊤ →
+        ∀ (e : TensorProduct K E L' ≃ₗ⁅E⁆ C.algebra E ⧸ I),
+          commTwoCocycles K L' = symmInvariantForms K L' ∧ Module.finrank K ↥(commTwoCocycles K L') = 1
+@forms' : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} {𝔤 : Type u_5} [inst : Finite ι]
+  [inst_1 : Field F] [inst_2 : CharZero F] [inst_3 : AddCommGroup M] [inst_4 : Module F M] [inst_5 : AddCommGroup N]
+  [inst_6 : Module F N] {P : RootPairing ι F M N} [inst_7 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible]
+  {b : P.Base} [inst_10 : LieRing 𝔤] [inst_11 : LieAlgebra F 𝔤] (C : ChevalleyBasis b F 𝔤),
+  2 ≤ b.support.card →
+    ∀ (K : Type u_6) [inst_12 : Field K] [CharP K 3] {E : Type u_7} {L' : Type u_8} [inst_14 : Field E]
+      [inst_15 : Algebra K E] [inst_16 : LieRing L'] [inst_17 : LieAlgebra K L']
+      (e : TensorProduct K E L' ≃ₗ⁅E⁆ C.algebra E),
+      commTwoCocycles K L' = symmInvariantForms K L' ∧ Module.finrank K ↥(commTwoCocycles K L') = 1
+@exists_chevalley : ∀ {ι : Type u_1} {F : Type u_2} {M : Type u_3} {N : Type u_4} [inst : Fintype ι]
+  [inst_1 : DecidableEq ι] [inst_2 : Field F] [inst_3 : CharZero F] [IsAlgClosed F] [inst_5 : AddCommGroup M]
+  [inst_6 : Module F M] [inst_7 : AddCommGroup N] [inst_8 : Module F N] {P : RootPairing ι F M N}
+  [inst_9 : P.IsCrystallographic] [P.IsReduced] [P.IsIrreducible] [P.IsRootSystem] (b : P.Base),
+  Nonempty (ChevalleyBasis b F ↥(RootPairing.GeckConstruction.lieAlgebra b))
+all_types : (∀ (n : ℕ), 1 ≤ n → Realised (CartanMatrix.A n)) ∧
+  (∀ (n : ℕ), 1 ≤ n → Realised (CartanMatrix.B n)) ∧
+    (∀ (n : ℕ), 1 ≤ n → Realised (CartanMatrix.C n)) ∧
+      (∀ (n : ℕ), 3 ≤ n → Realised (CartanMatrix.D n)) ∧
+        Realised (CartanMatrix.E 6) ∧
+          Realised (CartanMatrix.E 7) ∧
+            Realised (CartanMatrix.E 8) ∧ Realised CartanMatrix.F₄ ∧ Realised CartanMatrix.G₂
+== leanchecker Defs 13:06:23
+== leanchecker Roots 13:07:03
+== leanchecker Vanish 13:07:44
+== leanchecker Forms 13:08:20
+== leanchecker Lattice 13:08:56
+== leanchecker Strings 13:09:31
+== leanchecker Exist 13:10:05
+== leanchecker Types 13:10:41
+== leanchecker Descent 13:11:20
+== leanchecker Main 13:11:59
+== leanchecker Audit 13:12:13
+ALL OK 13:12:19
+END 2026-12-30T13:12:21Z exit 0

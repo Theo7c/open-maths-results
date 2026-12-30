@@ -1,0 +1,14 @@
+A1: dim L=3, ideal=0, Jacobi triples=1, dim Z=5, dim B=1, 0.0s
+A2: dim L=8, ideal=0, Jacobi triples=56, dim Z=1, dim B=1, 0.0s
+A2/Z: dim L=8, ideal=1, Jacobi triples=56, dim Z=1, dim B=1, 0.0s
+A2ad: dim L=8, ideal=0, Jacobi triples=56, dim Z=1, dim B=1, 0.0s
+B2: dim L=10, ideal=0, Jacobi triples=120, dim Z=1, dim B=1, 0.0s
+C2: dim L=10, ideal=0, Jacobi triples=120, dim Z=1, dim B=1, 0.0s
+G2: dim L=14, ideal=0, Jacobi triples=364, dim Z=1, dim B=1, 0.0s
+G2/I: dim L=14, ideal=7, Jacobi triples=364, dim Z=1, dim B=1, 0.0s
+A3: dim L=15, ideal=0, Jacobi triples=455, dim Z=1, dim B=1, 0.0s
+B3: dim L=21, ideal=0, Jacobi triples=1330, dim Z=1, dim B=1, 0.0s
+C3: dim L=21, ideal=0, Jacobi triples=1330, dim Z=1, dim B=1, 0.0s
+A4: dim L=24, ideal=0, Jacobi triples=2024, dim Z=1, dim B=1, 0.0s
+D4: dim L=28, ideal=0, Jacobi triples=3276, dim Z=1, dim B=1, 0.0s
+A5: dim L=35, ideal=0, Jacobi triples=6545, dim Z=1, dim B=1, 0.1s

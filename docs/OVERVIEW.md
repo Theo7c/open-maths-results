@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seventy-five open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -19,7 +19,7 @@ Listed by how much we think each question matters, **if the result holds and is 
 - [Start here](#start-here): 5 results, one of them in our sister repository
 - [Further results of substance](#further-results-of-substance): 31
 - [Smaller questions](#smaller-questions): 29
-- [Small notes](#small-notes): 10
+- [Small notes](#small-notes): 11
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
 
 ## Start here
@@ -353,6 +353,7 @@ Leftover cases of mostly known results, and questions about one narrow definitio
 | **[Maximal common divisors in IDF-domains](../problems/idf-domain-d-property-not-mcd-finite/README.md)**  | A ring can have few irreducible divisors and good divisibility behaviour, yet three of its elements can have infinitely many different maximal common divisors. | **Claimed**, for Question 6.4 of [arXiv:2611.41221v1](https://arxiv.org/abs/2611.41221v1). The example has no irreducible elements at all | [![Lean](../assets/status-lean.svg)](../problems/idf-domain-d-property-not-mcd-finite/lean/README.md) |
 | **[Three-stage but not two-stage Euclidean](../problems/three-stage-euclidean-not-two-stage/README.md)**  | Some number systems allow division with remainder in up to three steps but, however size is measured, not in up to two. | **Claimed (yes, k = 3)**, for the closing question of Glivický and Šaroch, [arXiv:1410.6746](https://arxiv.org/abs/1410.6746) | [![Lean](../assets/status-lean.svg)](../problems/three-stage-euclidean-not-two-stage/README.md) |
 | **[n-torsion clean rings](../problems/n-torsion-clean-rings-two-questions/README.md)** | Two questions about rings in which every element is an idempotent plus a unit of bounded order. One has the answer yes, the other no. | **Claimed**, for Questions 2 and 3 of [arXiv:1801.04182v1](https://arxiv.org/abs/1801.04182). Parts were already known | [![Lean](../assets/status-lean.svg)](../problems/n-torsion-clean-rings-two-questions/lean/REPORT.md) |
+| **[Commutative 2-cocycles in characteristic 3](../problems/commutative-2-cocycles-characteristic-three/README.md)** | A question about which symmetric pairings on the classical Lie algebras satisfy a three-term identity in characteristic 3: only the familiar invariant ones. | **Claimed (yes)**, for Conjecture 3.3 of [arXiv:0907.4780v7](https://arxiv.org/abs/0907.4780v7), on our reading of “classical type”, rank 2 and up | [![Lean](../assets/status-lean.svg)](../problems/commutative-2-cocycles-characteristic-three/lean/REPORT.md) |
 | **[Gabriel quivers of graded algebras](../problems/graded-algebras-gabriel-quivers/README.md)**  | If two algebras are the same apart from their gradings, then the quivers (arrow diagrams) of their parts in degrees 0 and 1 agree too. | **Claimed**, for Question 6.5 of [arXiv:2609.03288v1](https://arxiv.org/abs/2609.03288v1). Known before when the degree 0 part is semisimple | [![Lean](../assets/status-lean.svg)](../problems/graded-algebras-gabriel-quivers/lean/README.md) |
 | **[Initial degrees of symbolic powers](../problems/symbolic-powers-initial-degrees/README.md)**  | For a nonzero proper graded ideal over a perfect field, the least degree of a polynomial in its symbolic powers rises at least once in every N − 1 steps (every step for N = 1). In characteristic p > 0 and N ≥ 3 it need not rise at every step. | **Claimed**, for Questions 4.6 and 4.7 of [arXiv:2612.31989v1](https://arxiv.org/abs/2612.31989v1). Characteristic 0 was already known | [![Lean](../assets/status-lean.svg)](../problems/symbolic-powers-initial-degrees/lean-theorem-a/README.md) <sup>7</sup> |
 | **[Subdirect products with a finite semigroup](../problems/subdirect-products-finite-semigroups/README.md)**  | Which finite semigroups S have only countably many subdirect products with every finitely generated commutative semigroup? Exactly the left groups and the right groups. Being regular is not enough, even with abelian groups. | **Claimed**, for the first two of the three closing questions of Clayton, Reilly and Ruškuc, [arXiv:2404.18122v1](https://arxiv.org/abs/2404.18122v1). One GitHub code search for earlier work timed out | [![Lean](../assets/status-lean.svg)](../problems/subdirect-products-finite-semigroups/lean/README.md) |
@@ -389,6 +390,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **30 December 2026.** One more note: a Lean-checked [answer to a conjecture on commutative 2-cocycles](../problems/commutative-2-cocycles-characteristic-three/README.md) in characteristic 3. Found and reviewed by AI only.
 - **30 December 2026.** One more note: Lean-checked answers to [two questions on n-torsion clean rings](../problems/n-torsion-clean-rings-two-questions/README.md). Parts were already known. Found and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [answer to a question of Glivický and Šaroch](../problems/three-stage-euclidean-not-two-stage/README.md) on stages of Euclidean domains. Found and reviewed by AI only.
 - **30 December 2026.** A [stronger bound](../problems/chen-chvatal-bounded-distances-exponent/README.md) for metric spaces with few distances: order n^(12/11) lines. Lean-checked; written and reviewed by AI only.
