@@ -60,3 +60,20 @@ Same reviewer and method, at commit `0ea9ec7`. It reported that all 92 Lean file
 | 52 | `UNIONSG.theorem1`, `UNIONSG.theorem5`, `UNIONSG.question51` | Question 5.3 removed from the source cell (written corollary only) |
 | 59 | `TORNIL.main` | none |
 | 60 | `ABSCEN.completely_realisable` | none |
+
+## Batch 4, 30 December 2026
+
+Same reviewer and method, at commit `8421de5`. It reported that every Lean file matched its recorded checksum and read every source below directly. It did not rerun Lean. Row 69 had no saved build record; one was added the same day ([build record](../problems/three-stage-euclidean-not-two-stage/lean/check.log): compile and kernel replay passed, standard axioms only), which was the only thing the reviewer asked for. Rows 9, 10 and 72 remain partial claims.
+
+| Row | Lean statements checked | Change made |
+| --: | :-- | :-- |
+| 9 | `NoDiam.main`, `consequence_a`, `consequence_b`, `nonvacuity` | none |
+| 10 | `dist_one_two_three`, `card_le_ncard_metricLines` | "at every size" made precise |
+| 65 | `UTC.conjecture_2_16`, `UTC.dim_bound` | none |
+| 66 | `H2ALG.main_A`, `H2ALG.main_B` | claim reworded |
+| 67 | `UFDN.main`, `UFDN.quasiTwo` | claim reworded |
+| 68 | `IDFD.mainTheorem` | claim reworded |
+| 69 | `k_stage_answer` | build record added |
+| 70 | `GQ65.main`, `GQ65.main_field` | claim reworded |
+| 71 | `SYMB47A.fullStatement`, `SYMB47.theoremB`, `SYMB47.question46Fails` | claim reworded; counterexample record linked |
+| 72 | `CSUBDIR.theoremB`, `CSUBDIR.question1No` | claim reworded |

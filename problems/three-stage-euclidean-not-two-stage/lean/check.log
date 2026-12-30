@@ -1,0 +1,17 @@
+# Build record, 2026-12-30, repository commit 487583f
+# build.sh with Mathlib 0df444a360, Lean 4.33.1; compile then leanchecker replay
+205ea4f09732df506cc74cc3e3568bc86bce0e37e3eb2a0a9f531d4e8260757a  Extend.lean
+c1ad734bbe18fe513b17070ca605eac882184b5cfee54142557ee579b1f727cc  Proof.lean
+890167d154d4193140b2cea81651b153253c8100adb90017fd980e204726cd71  Statement.lean
+d8eb73aa0a1cb66824d31c7a6448162bf4076bfb5c36e8fac14c065c23c45117  Steps.lean
+d572fb9ee6c70c88ef6a6980c1fdeeeee527c986d6c0dd46a212ac5ee71c53a0  build.sh
+== Statement
+== Steps
+== Extend
+== Proof
+'k_stage_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Statement
+== leanchecker Steps
+== leanchecker Extend
+== leanchecker Proof
+ALL OK
