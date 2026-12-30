@@ -4,7 +4,7 @@
 
 ## Main result: the band 3t < -det <= 4t
 
-For every trace t >= 1, two nonnegative 2 × 2 integer matrices with trace t and 3t < -det <= 4t that are similar over Z are strong shift equivalent over Z+. See the [note](band-3t-4t.md), the [Lean proof](lean-band/README.md) (AI-written, not yet independently reviewed), its [provenance](BAND-3T-4T-PROVENANCE.md) and the [prior art](BAND-3T-4T-PRIOR-ART.md).
+For every trace t >= 1, two nonnegative 2 × 2 integer matrices with trace t and 3t < -det <= 4t that are similar over Z are strong shift equivalent over Z+. See the [note](band-3t-4t.md), the [Lean proof](lean-band/README.md) (AI-written, [reviewed by GPT](reviews/review-gpt-sol-lean-band.md), no human review), its [provenance](BAND-3T-4T-PROVENANCE.md) and the [prior art](BAND-3T-4T-PRIOR-ART.md).
 
 This is one band only. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full primitive 2 × 2 problem awaits review of its statement; if confirmed, it covers this band.
 

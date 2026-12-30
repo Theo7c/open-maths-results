@@ -1,6 +1,6 @@
 # Lean verification: similar 2x2 matrices with 3t < −det ≤ 4t are strong shift equivalent
 
-**Status: complete for this one band. No unproved assumption is left.** Written by AI. Not yet independently reviewed, and not checked by a human mathematician. **No novelty or priority is claimed.** This does not settle the catalogue entry `similar-2x2-implies-sse`, which asks for every determinant, and it has not been submitted there. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full entry was accepted there on 27 December and awaits review of its statement; see the [prior-art note](../BAND-3T-4T-PRIOR-ART.md).
+**Status: complete for this one band. No unproved assumption is left.** Written by AI. Reviewed by GPT 6.2 Sol on 30 December 2026 ([review](../reviews/review-gpt-sol-lean-band.md)), not checked by a human mathematician. **No novelty or priority is claimed.** This does not settle the catalogue entry `similar-2x2-implies-sse`, which asks for every determinant, and it has not been submitted there. [Another contributor's Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/382907) of the full entry was accepted there on 27 December and awaits review of its statement; see the [prior-art note](../BAND-3T-4T-PRIOR-ART.md).
 
 ## Statement
 
@@ -35,7 +35,7 @@ All definitions are in [Statement.lean](SSEBand/Statement.lean). `Sanity.lean` a
 
 ## How the proof goes, and where it differs from the note
 
-The river is replaced by a map `nxt`, which conjugates a matrix with b, c > 0 by U or L according to the sign of (a+b) − (c+d). Two such matrices that are conjugate by determinant +1 are joined by repeating `nxt` (`river`). So it is enough to join each nonnegative matrix to the next nonnegative one on its walk. Determinant −1 is handled by the swap P.
+The river is replaced by a map `nxt`, which, for a matrix M with b, c > 0 and the matrices L and U of the note, is L⁻¹ M L when a+b < c+d, U⁻¹ M U when c+d < a+b, and M itself when the two sums are equal. (The note's convention is M ↦ E M E⁻¹, so these are the inverse shears.) Two such matrices that are conjugate by determinant +1 are joined by repeating `nxt` (`river`). So it is enough to join each nonnegative matrix to the next nonnegative one on its walk. Determinant −1 is handled by the swap P.
 
 - **t ≤ 21** (`small`): a finite census. The hints in `Census.lean` were generated from the note's certificate. They are not trusted: the checker is proved sound, and Lean's kernel runs it.
 - **t ≥ 22** (`large`): the bridges of sections 4 to 6 of the note, for every t.
@@ -65,7 +65,7 @@ From this folder, with elan installed and about 8 GB of disk for Mathlib:
 
 ## Limits
 
-- On 28 December 2026 a separate Claude Opus 5.6 session compared the statement and definitions with the note, found that they match, and rebuilt the package. That is the same model that wrote the proof, so it does not count as an independent review.
+- On 28 December 2026 a separate Claude Opus 5.6 session compared the statement and definitions with the note, found that they match, and rebuilt the package. That is the same model that wrote the proof, so it does not count as an independent review. A different-family review by GPT 6.2 Sol followed on 30 December ([review](../reviews/review-gpt-sol-lean-band.md)).
 - One band of determinants only.
 - Lean checks the theorem, not every sentence of the note. Corollary F1 and the note's remarks are not stated separately.
 - `Bridges`, `Chains`, `Jeandel` and `Census` were written out by scripts that are not included. Lean checks their output, so the proof does not rely on them.

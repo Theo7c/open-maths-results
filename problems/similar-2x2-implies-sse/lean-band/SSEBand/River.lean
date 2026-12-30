@@ -3,8 +3,8 @@ import SSEBand.Basic
 /-!
 The river of section 3 of the note, without topographs.
 
-A matrix with `b, c > 0` has one forward neighbour `nxt M`: conjugation by `L` or `U`, chosen by the sign of
-`c + d - a - b`. Theorem `river`: if two such matrices are conjugate by an integer matrix of determinant 1,
+A matrix with `b, c > 0` has one forward neighbour `nxt M`. In terms of the matrices `L` and `U` of the written
+note it is `L⁻¹ M L` when `a + b < c + d`, `U⁻¹ M U` when `c + d < a + b`, and `M` itself at equality. Theorem `river`: if two such matrices are conjugate by an integer matrix of determinant 1,
 then one is a forward iterate of the other. This replaces cited input 2 (Conway's topograph).
 -/
 

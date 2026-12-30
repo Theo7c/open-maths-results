@@ -2,7 +2,7 @@
 
 26 December 2026, Lean status updated 28 December. This page covers [band-3t-4t.md](band-3t-4t.md) only.
 
-**Status: computer-assisted paper proof, reviewed by AI only; the theorem is also [Lean-verified](lean-band/README.md) (AI-written Lean, not yet independently reviewed).** No human mathematician has checked it. Novelty is not established and no priority is claimed. It is a partial result on one band of determinants and does not settle the catalogue entry. It has not been submitted to the catalogue.
+**Status: computer-assisted paper proof, reviewed by AI only; the theorem is also [Lean-verified](lean-band/README.md) (AI-written Lean, [reviewed by GPT](reviews/review-gpt-sol-lean-band.md) on 30 December).** No human mathematician has checked it. Novelty is not established and no priority is claimed. It is a partial result on one band of determinants and does not settle the catalogue entry. It has not been submitted to the catalogue.
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -14,7 +14,8 @@
 | Second independent review, of the combined text | GPT 6.2 Sol (OpenAI) | READY AFTER LISTED FIXES: fixes [a] and [d], the even-t e = 7 closure, all 46 printed chain pairs, 2,330 replays of the case moves, the small-trace census (including that Jeandel's k = 3 case alone covers the 14 values that need it), the citations, the scope and the prior-art wording checked; exact replacement text supplied for eleven places in the note and three in the prior-art note | - |
 | Application of the second review's fixes | Claude Opus | replacement texts applied verbatim, by a script that checked each old fragment matched exactly | not re-reviewed |
 | Release check of the files and the diff | an OpenAI assistant acting as release coordinator | exact files and diff confirmed | a file check, not a mathematical review |
-| [Lean proof](lean-band/README.md) of the theorem (28 December) | Claude Opus 5.6 (Anthropic) | complete, standard axioms only, no cited input assumed | its statement and definitions have not been independently reviewed. On 28 December 2026 a separate Claude Opus 5.6 session compared the statement and definitions with the note, found that they match, and rebuilt the package. That is the same model that wrote the proof, so it does not count as an independent review. |
+| [Lean proof](lean-band/README.md) of the theorem (28 December) | Claude Opus 5.6 (Anthropic) | complete, standard axioms only, no cited input assumed | On 28 December 2026 a separate Claude Opus 5.6 session compared the statement and definitions with the note, found that they match, and rebuilt the package. That is the same model that wrote the proof, so it does not count as an independent review. |
+| Review of the Lean statement, definitions and proof route (30 December) | GPT 6.2 Sol (OpenAI) | PASS WITH FIXES: the Lean theorem is exactly the claimed band; clean build and kernel replay ([review](reviews/review-gpt-sol-lean-band.md)) | one wording fix applied, not re-read |
 
 **Changes after the last review.** The second review's replacement texts were applied verbatim and were not re-reviewed. For release, these were replaced by plain descriptions: internal file names, working labels and script names. The status lines were rewritten, as were section 10 (now "Checks") and the closing fix map, and a reference list was added. Two further wording changes were made: "independently audited" became "independently audited by AI", and the Jeandel citation gained a link. No statement, proof step, table entry or factor was changed. Later, section 10 was rewritten again to describe the standalone check scripts added with this release. That rewrite was not reviewed.
 

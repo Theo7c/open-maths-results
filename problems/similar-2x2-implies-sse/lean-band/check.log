@@ -1,0 +1,25 @@
+Rebuild from these sources with check.sh before publication, 30 December 2026 (result lines only).
+
+START 2026-12-30T16:25:19Z slot 1 limit 30m: bash check.sh axioms.new
+sources: no forbidden words
+Build completed successfully (3104 jobs).
+build ok, 156 s so far
+strict ok SSEBand/Basic.lean
+strict ok SSEBand/Bridges.lean
+strict ok SSEBand/Census.lean
+strict ok SSEBand/Checker.lean
+strict ok SSEBand/Chains.lean
+strict ok SSEBand/Large.lean
+strict ok SSEBand/Main.lean
+strict ok SSEBand/River.lean
+strict ok SSEBand/Sanity.lean
+strict ok SSEBand/Statement.lean
+strict ok SSEBand.lean
+strict ok SSEBand/Jeandel.lean
+'SSEBand.band_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.paper_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.jeandel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SSEBand.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED in 281 s
+END 2026-12-30T16:30:03Z exit 0

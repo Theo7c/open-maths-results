@@ -93,3 +93,7 @@ New Lean proof of both stated bounds and of the disproof of the conjecture (arXi
 ## Row 26, 30 December 2026
 
 The Lean proof now covers both statements under "What is claimed", including the Julia sets (`WidomJulia.claim`). GPT 6.2 Sol (medium) compared the statements with the claim and the survey, rebuilt and replayed all 41 modules and passed it with wording fixes, since made and not re-read ([review](../problems/jordan-curve-widom-factors-above-one/reviews/review-gpt-sol.md)). Some earlier papers remain unread; that concerns priority, not correctness.
+
+## Row 76, 30 December 2026
+
+GPT 6.2 Sol (medium) compared `SSEBand.band_statement` and its definitions with the claim and the catalogue question, rebuilt and replayed the modules and passed it with one wording fix, since made and not re-read ([review](../problems/similar-2x2-implies-sse/reviews/review-gpt-sol-lean-band.md)). The package was rebuilt after the fix (`lean-band/check.log`).
