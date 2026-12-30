@@ -445,6 +445,7 @@ No human verification, Lean proof or novelty claim. The question is due to Błas
 | [More lines than points with few distances](problems/chen-chvatal-bounded-distances/README.md) | Claude | Claude (same family) and GPT Sol on the written proof; GPT 6.2 Sol on the Lean statement and proof (documentation fixes not re-read) |
 | [More lines than points with few distances, exponent 12/11](problems/chen-chvatal-bounded-distances-exponent/README.md) | Claude | Claude (same family) on the written proof; GPT 6.2 Sol release review and recheck |
 | [Three-stage but not two-stage Euclidean](problems/three-stage-euclidean-not-two-stage/README.md) | Claude | GPT 6.2 Sol on the whole Lean statement and proof (fixes not re-read) |
+| [n-torsion clean rings](problems/n-torsion-clean-rings-two-questions/PROVENANCE.md) | Claude | GPT 6.2 Sol on the Lean statements and proof (fixes not re-read) |
 | [Lines when every distance is 1, 2 or 3](problems/chen-chvatal-distances-one-two-three/README.md) | Claude | GPT Sol (release review and recheck; last wording fix not re-read) |
 | [Idempotent matrices and Bezout domains](problems/salce-zanardo-idempotent-bezout/README.md) | Claude | Gemini Helium (statement and build), then GPT 6.2 Sol on the whole statement and proof (wording fixes not re-read) |
 

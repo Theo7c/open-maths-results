@@ -1,0 +1,103 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+edc50a535480b18b7f17ce00abdb08b65526f21348c6fbe4dfeea49dccca9ed5  ./TorClean/Axioms.lean
+f0b493c1c4bcfea2d133866fc6612c1d96b3a1fa000c905df396c0f9710409bf  ./TorClean/Defs.lean
+67ae63a7ed96ea5cd1bd0bc67c811b76c5264b91707a3af38da1733793bc4514  ./TorClean/Exponent.lean
+e5bcae413d613bdd6d83200ae5b3059bfd454127df4edd77ac893b40f4308cf2  ./TorClean.lean
+a7cef762f6ac604e411bf03fa6738cdb5428ec4268db59e552e1b1c4cc53e25d  ./TorClean/Main.lean
+0037fe01b7f24c7d7e17037fe1bb9b276469785a110a3c733a55c54afe1f7d68  ./TorClean/Matrix.lean
+✔ [8924/8929] Built TorClean.Defs (4.4s)
+⚠ [8925/8929] Built TorClean.Exponent (11s)
+warning: TorClean/Exponent.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: TorClean/Exponent.lean:235:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8926/8929] Built TorClean.Matrix (15s)
+warning: TorClean/Matrix.lean:114:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:116:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:255:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:257:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:258:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:260:54: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:260:65: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:263:60: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:263:71: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:263:82: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:266:54: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:266:65: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:266:76: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:272:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:284:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:297:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:327:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:353:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:353:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:353:61: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:354:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:354:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:354:51: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:359:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:360:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:362:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:363:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:363:36: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:366:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Matrix.lean:372:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:499:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Matrix.lean:500:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8927/8929] Built TorClean.Main (7.7s)
+warning: TorClean/Main.lean:15:0: automatically included section variable(s) unused in theorem `TorClean.splits_conj`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TorClean/Main.lean:133:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Main.lean:136:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Main.lean:139:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Main.lean:144:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Main.lean:157:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: TorClean/Main.lean:175:0: automatically included section variable(s) unused in theorem `TorClean.exists_unit_infinite_order`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TorClean/Main.lean:228:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Main.lean:228:70: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: TorClean/Main.lean:279:0: automatically included section variable(s) unused in theorem `TorClean.exponent_tail`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8928/8929] Built TorClean (3.5s)
+Build completed successfully (8929 jobs).
+lake build exit 0
+'TorClean.units_pow_eq_one_of_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.question_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.isStronglyTorsionClean_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.splits_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.prodRing_torsionClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.tailRing_torsionClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.not_strongly_prod_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.question_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.zmod_two_strongly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorClean.zmod_three_strongly' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel replay TorClean.Defs exit 0
+kernel replay TorClean.Exponent exit 0
+kernel replay TorClean.Matrix exit 0
+kernel replay TorClean.Main exit 0
+overall exit 0

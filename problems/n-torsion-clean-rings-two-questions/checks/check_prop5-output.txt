@@ -1,0 +1,16 @@
+19e64f2c76e20d1cc2eb3c4898555a50e547b460ca1a364cd64b5e384c177efd  check_prop5.py
+q=2 N=4 k=1: 2 constructions, 2 of 2 monic f realised
+q=2 N=4 k=2: 4 constructions, 4 of 4 monic f realised
+q=2 N=4 k=3: 8 constructions, 8 of 8 monic f realised, each once
+q=2 N=4 k=4: 16 constructions, 16 of 16 monic f realised, each once
+q=2 N=4 k=5: 32 constructions, 32 of 32 monic f realised, each once
+q=2 N=4 k=6: 64 constructions, 64 of 64 monic f realised, each once
+q=3 N=18 k=1: 3 constructions, 3 of 3 monic f realised
+q=3 N=18 k=2: 12 constructions, 9 of 9 monic f realised
+q=3 N=18 k=3: 36 constructions, 27 of 27 monic f realised
+q=3 N=18 k=4: 108 constructions, 81 of 81 monic f realised
+q=5 N=20 k=1: 5 constructions, 5 of 5 monic f realised
+q=5 N=20 k=2: 80 constructions, 25 of 25 monic f realised
+q=5 N=20 k=3: 200 constructions, 125 of 125 monic f realised
+PASS
+elapsed 0.21 s, maxrss 12268 KB
