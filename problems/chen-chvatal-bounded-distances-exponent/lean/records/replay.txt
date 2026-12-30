@@ -1,0 +1,142 @@
+START 2026-12-30T01:38:11Z slot 1 limit 15m: lean/build.sh
+== CCExt.Statement 01:38:11
+== CCExt.NonVacuous 01:38:13
+CCExt/NonVacuous.lean:39:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+CCExt/NonVacuous.lean:39:49: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:40:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:44:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+CCExt/NonVacuous.lean:47:2: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== CCExt.Relations 01:38:15
+CCExt/Relations.lean:188:21: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Relations.lean:209:63: warning: This simp argument is unused:
+  Bool.not_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_false] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CCExt/Relations.lean:210:20: warning: This simp argument is unused:
+  Bool.not_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_true] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== CCExt.Matching 01:38:22
+CCExt/Matching.lean:159:0: warning: automatically included section variable(s) unused in theorem `CCExt.singP_of`:
+  h
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Matching.lean:226:72: warning: Variable name `hij'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hij'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Matching.lean:227:73: warning: Variable name `r4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== CCExt.Counting 01:38:47
+CCExt/Counting.lean:59:69: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:100:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_pairsAt`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:115:0: warning: automatically included section variable(s) unused in theorem `CCExt.two_gen`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:115:36: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:203:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_cls`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:211:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_bad`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CCExt/Counting.lean:217:19: warning: Variable name `hm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CCExt/Counting.lean:321:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== NoDiam.Statement 01:38:54
+== NoDiam.Descent 01:38:56
+NoDiam/Descent.lean:50:0: warning: automatically included section variable(s) unused in theorem `NoDiam.mem_low`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== NoDiam.Core 01:39:00
+NoDiam/Core.lean:69:0: warning: automatically included section variable(s) unused in theorem `NoDiam.mem_far`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+NoDiam/Core.lean:112:0: warning: automatically included section variable(s) unused in theorem `NoDiam.mem_large`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+NoDiam/Core.lean:245:0: warning: automatically included section variable(s) unused in theorem `NoDiam.mem_uni`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== NoDiam.Main 01:39:13
+== NoDiam.Audit 01:39:18
+'NoDiam.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoDiam.consequence_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoDiam.consequence_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoDiam.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker CCExt.Statement 01:39:20
+== leanchecker CCExt.NonVacuous 01:39:24
+== leanchecker CCExt.Relations 01:39:28
+== leanchecker CCExt.Matching 01:39:32
+== leanchecker CCExt.Counting 01:39:37
+== leanchecker NoDiam.Statement 01:39:41
+== leanchecker NoDiam.Descent 01:39:45
+== leanchecker NoDiam.Core 01:39:49
+== leanchecker NoDiam.Main 01:39:53
+== leanchecker NoDiam.Audit 01:39:57
+ALL OK 01:40:01
+END 2026-12-30T01:40:02Z exit 0

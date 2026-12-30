@@ -1,0 +1,14 @@
+L=1 Q=3 counts={'R': 8, 'P': 0, 'G': 0, 'mixed': 0} min lines=4 need=3 failures=0
+L=2 Q=3 counts={'R': 36, 'P': 1, 'G': 0, 'mixed': 0} min lines=4 need=3 failures=0
+L=3 Q=3 counts={'R': 100, 'P': 8, 'G': 24, 'mixed': 0} min lines=4 need=3 failures=0
+L=4 Q=3 counts={'R': 212, 'P': 23, 'G': 72, 'mixed': 0} min lines=4 need=3 failures=0
+L=5 Q=3 counts={'R': 384, 'P': 48, 'G': 144, 'mixed': 0} min lines=4 need=3 failures=0
+L=1 Q=4 counts={'R': 64, 'P': 0, 'G': 0, 'mixed': 0} min lines=7 need=6 failures=0
+L=2 Q=4 counts={'R': 616, 'P': 1, 'G': 0, 'mixed': 0} min lines=7 need=6 failures=0
+L=3 Q=4 counts={'R': 4008, 'P': 64, 'G': 0, 'mixed': 0} min lines=7 need=6 failures=0
+L=4 Q=5 counts={'R': 724, 'P': 750, 'G': 0, 'mixed': 0} min lines=11 need=10 failures=0
+L=6 Q=5 counts={'R': 728, 'P': 750, 'G': 0, 'mixed': 0} min lines=11 need=10 failures=0
+L=12 Q=6 counts={'R': 470, 'P': 493, 'G': 0, 'mixed': 0} min lines=16 need=15 failures=0
+L=8 Q=7 counts={'R': 328, 'P': 345, 'G': 0, 'mixed': 0} min lines=22 need=21 failures=0
+L=2 Q=8 counts={'R': 200, 'P': 200, 'G': 0, 'mixed': 0} min lines=29 need=28 failures=0
+L=1 Q=8 counts={'R': 100, 'P': 0, 'G': 0, 'mixed': 0} min lines=67 need=28 failures=0

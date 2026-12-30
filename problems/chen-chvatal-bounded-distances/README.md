@@ -2,6 +2,8 @@
 
 **Status: partial claim on the Chen–Chvátal conjecture.** Checked in Lean. Written and reviewed by AI only; no human has reviewed it. No claim of novelty or priority.
 
+**Update, 30 December 2026:** a [stronger bound](../chen-chvatal-bounded-distances-exponent/README.md), of order n^(12/11) with an exponent that does not depend on k, is now posted.
+
 ## Claim
 
 In a finite metric space, the *line* through two points u and v is u, v and every point x for which u, v, x satisfy the triangle inequality with equality in some order. The Chen–Chvátal conjecture says that a space on n ≥ 2 points has a line containing every point, or at least n distinct lines.

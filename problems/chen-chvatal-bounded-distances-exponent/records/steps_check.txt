@@ -1,0 +1,17 @@
+grid 9 keys,incidences,lines (0, 0, 15)
+grid 9 keys,incidences,lines (0, 0, 15)
+grid 9 keys,incidences,lines (0, 0, 15)
+grid 16 keys,incidences,lines (0, 0, 48)
+grid 16 keys,incidences,lines (0, 0, 48)
+grid 16 keys,incidences,lines (0, 0, 48)
+grid 25 keys,incidences,lines (0, 0, 120)
+grid 25 keys,incidences,lines (0, 0, 120)
+grid 25 keys,incidences,lines (0, 0, 120)
+multi 12 keys,incidences,lines (108, 108, 18)
+multi 12 keys,incidences,lines (108, 108, 18)
+multi 18 keys,incidences,lines (270, 270, 33)
+multi 18 keys,incidences,lines (270, 270, 33)
+multi 25 keys,incidences,lines (1000, 3000, 60)
+multi 25 keys,incidences,lines (1000, 3000, 60)
+random spaces 23022 keys 393587 incidences 458276 no failure
+exit 0

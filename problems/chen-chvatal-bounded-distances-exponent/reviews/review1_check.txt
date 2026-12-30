@@ -1,0 +1,28 @@
+multipartite 4 parts of 2          n=   8 k=2 lines=     7 lines/n^(12/11)=0.724 lines/n^(4/3)=0.438
+multipartite 9 parts of 3          n=  27 k=2 lines=    63 lines/n^(12/11)=1.729 lines/n^(4/3)=0.778
+multipartite 16 parts of 4         n=  64 k=2 lines=   216 lines/n^(12/11)=2.312 lines/n^(4/3)=0.844
+multipartite 25 parts of 5         n= 125 k=2 lines=   550 lines/n^(12/11)=2.837 lines/n^(4/3)=0.880
+multipartite 36 parts of 6         n= 216 k=2 lines=  1170 lines/n^(12/11)=3.323 lines/n^(4/3)=0.903
+ultrametric 2^i (3, 3)             n=   9 k=2 lines=    36 lines/n^(12/11)=3.276 lines/n^(4/3)=1.923
+ultrametric 2^i (3, 3, 3)          n=  27 k=3 lines=   351 lines/n^(12/11)=9.634 lines/n^(4/3)=4.333
+ultrametric 2^i (2, 2, 2, 2, 2)    n=  32 k=5 lines=   496 lines/n^(12/11)=11.311 lines/n^(4/3)=4.882
+ultrametric 2^i (4, 4, 4)          n=  64 k=3 lines=  2016 lines/n^(12/11)=21.583 lines/n^(4/3)=7.875
+ultrametric 2^i (2, 3, 4, 3)       n=  72 k=4 lines=  2556 lines/n^(12/11)=24.065 lines/n^(4/3)=8.533
+l1 K5*2 x K2*4                     n=  10 k=3 lines=    11 lines/n^(12/11)=0.892 lines/n^(4/3)=0.511
+l1 K8*1 x K3*3                     n=  24 k=3 lines=   115 lines/n^(12/11)=3.589 lines/n^(4/3)=1.661
+l1 K6*2 x K4*6                     n=  24 k=3 lines=   111 lines/n^(12/11)=3.464 lines/n^(4/3)=1.603
+l1 K12*1 x K1*4                    n=  12 k=1 lines=    66 lines/n^(12/11)=4.388 lines/n^(4/3)=2.402
+l1 K6*3 x K1*8                     n=   6 k=1 lines=    15 lines/n^(12/11)=2.124 lines/n^(4/3)=1.376
+Hamming H(3,4)                     n=  64 k=3 lines=  1098 lines/n^(12/11)=11.755 lines/n^(4/3)=4.289
+l1 K3^3 x 2K3                      n=  81 k=5 lines=  2361 lines/n^(12/11)=19.548 lines/n^(4/3)=6.737
+linf multipartite 9,3 x 2K2        n=  54 k=2 lines=   855 lines/n^(12/11)=11.017 lines/n^(4/3)=4.189
+l1 multipartite 9,3 x 2K2          n=  54 k=4 lines=   766 lines/n^(12/11)=9.871 lines/n^(4/3)=3.753
+linf multipartite 16,4 x 2K2       n= 128 k=2 lines=  4528 lines/n^(12/11)=22.758 lines/n^(4/3)=7.019
+l1 multipartite 16,4 x 2K2         n= 128 k=4 lines=  4249 lines/n^(12/11)=21.356 lines/n^(4/3)=6.587
+path of 2 multipartites            n=  32 k=2 lines=   121 lines/n^(12/11)=2.759 lines/n^(4/3)=1.191
+path of 3 multipartites            n=  48 k=2 lines=   471 lines/n^(12/11)=6.901 lines/n^(4/3)=2.700
+path of 4 multipartites            n=  64 k=3 lines=  1076 lines/n^(12/11)=11.520 lines/n^(4/3)=4.203
+{'descent>1': 10.0, 'settings': 49.0, 'maxQ': 64, 'keys': 162776.0, 'max t': 15, 'incid': 580104.0, 'lemma3 used': 647.0, 'min lines/C(Q,2)': 1.0083333333333333}
+random 48772 {'descent>1': 27018.0, 'settings': 104800.0, 'maxQ': 64, 'keys': 1010790.0, 'max t': 15, 'incid': 6235242.0, 'lemma3 used': 1441.0, 'min lines/C(Q,2)': 1.0083333333333333} no failure
+final constant 10185634247.11111 ^(2/11)= 66.01371833999895
+cases: 512^(2/3)=64.000 96^(2/3)=20.966 12 ln3*.075=0.98875
