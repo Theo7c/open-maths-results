@@ -25,3 +25,21 @@ Reviewer: GPT 6.2 Sol (OpenAI), reading the pages, the named Lean statements wit
 | 25 | `gam_full` | Source read directly | none |
 | 29 | `forestStatement` | Original question read directly; the 2025 successor relies on this repository's account | "For forests H" added |
 | 31 | `full` | Source read directly | none |
+
+## Batch 2, 30 December 2026
+
+Same reviewer and method, at commit `994de2e`. It reported that the saved build hashes match every current Lean file for these rows and that the logs show successful builds, kernel replay and only standard axioms for the claimed results. It did not rerun Lean. It read every source below directly.
+
+| Row | Lean statements checked | Change made |
+| --: | :-- | :-- |
+| 32 | `TFD4.conjecture3` | claim reworded |
+| 33 | `MSM.msm_full` | claim reworded |
+| 34 | `WIT32.exact` | none |
+| 35 | `BERGQ16.question16`, `not_embeds_of_subsingleton` | none |
+| 37 | `BIWB7.exists_biorderable_weaklyBranch_full`, `FGBIWB.exists_three_generators`, `FGBIWB.exists_fg_biorderable_weaklyBranch` | none |
+| 38 | `CUBIT16.main`, `CUBIT16.question_1_9` | none |
+| 39 | `RADO.rado_conjecture` | none |
+| 40 | `MINCOMP.statement`, `MINCOMP.sourceQuestion` | none |
+| 41 | `LPMEAN.main` | none |
+
+Row 19 keeps the mark for now: its repository copy has no saved build record.
