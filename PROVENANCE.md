@@ -342,13 +342,13 @@ No human verification, Lean proof or novelty claim.
 
 [Proof](problems/lipschitzian-matrices-block-property/PROVENANCE.md) and [Lean proof](problems/lipschitzian-matrices-block-property/lean/README.md) by Claude; reviewed by GPT 6.2 Sol and Gemini Helium; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
 
-## Work in progress: Widom factors of Jordan curves, 28 December 2026
+## Widom factors of Jordan curves, 28 December 2026
 
-No human verification or novelty claim. Lean checks the answer to the question only, not the whole note. The problem is Rubin's.
+No human verification or novelty claim. Since 30 December Lean checks the whole public claim. The problem is Rubin's.
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [A Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) | Claude; also a [partial Lean proof](problems/jordan-curve-widom-factors-above-one/lean/README.md) | Claude (same family), GPT 6.2 Sol (before two added details, which Claude checked); Claude Sonnet and Gemini Helium compared the Lean statement with the source |
+| [A Jordan curve whose Widom factors stay above 1](problems/jordan-curve-widom-factors-above-one/PROVENANCE.md) | Claude; also a [Lean proof](problems/jordan-curve-widom-factors-above-one/lean/REPORT.md) | Claude (same family), GPT 6.2 Sol (before two added details, which Claude checked); Claude Sonnet and Gemini Helium compared the first Lean statement with the source; GPT 6.2 Sol reviewed the extended Lean statements |
 
 ## Work in progress: nilpotent matrices as torsion plus nilpotent, 28 December 2026
 

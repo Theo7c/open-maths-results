@@ -1,6 +1,6 @@
 # Prior art
 
-28 and 29 December 2026. A bounded search, not a novelty finding. "Nothing found" does not mean "new".
+28 to 30 December 2026. A bounded search, not a novelty finding. "Nothing found" does not mean "new".
 
 **Outcome.** No earlier answer to Problem 5.5, stated or implied, found in the sources listed. The survey (version 2) states the problem as open.
 
@@ -8,8 +8,8 @@
 |---|---|
 | [arXiv:2411.14175](https://arxiv.org/abs/2411.14175) v2 | the problem; version 1 said such curves were known, deducible from Kamo-Borodin; version 2 dropped that and calls it open |
 | Kamo-Borodin 1994 | W_{k d^m} = W_k on Julia sets: limsup > 1 only |
-| Stawiska 1996, as quoted by the survey and [arXiv:2505.03967](https://arxiv.org/abs/2505.03967) | even degrees only, no liminf statement |
-| [Xiao-Qiu 2009](https://doi.org/10.1017/S1446788708000098) | Chebyshev polynomials of degrees d^n only |
+| Stawiska 1996, as quoted by the survey and [arXiv:2505.03967](https://arxiv.org/abs/2505.03967) | degrees 2^k only, no liminf statement |
+| [Xiao-Qiu 2009](https://doi.org/10.1017/S1446788708000098) | Chebyshev polynomials of degrees d^n only (full text checked 30 December) |
 | Xiao-Qiu 2010, "Chebyshev polynomials on Julia set and equipotential curves", Acta Math. Sinica (Chinese Series) 53, 323-328, [zbMATH 5846340](https://zbmath.org/5846340), summary only | degrees d^n only, so nothing about the liminf |
 | [arXiv:2612.01919](https://arxiv.org/abs/2612.01919), Proposition 7.6 | unboundedness along a subsequence for disconnected-type cases, not Jordan curves |
 | [arXiv:2405.05067](https://arxiv.org/abs/2405.05067) | fractal Jordan domains with W_n >= 1 + delta along a subsequence |
@@ -23,4 +23,4 @@
 
 **Repeated on 29 December 2026, before the Lean proof was added.** The 14 newest arXiv results for "Widom factors" were listed (newest 1 December 2026), and the abstracts of six were read; the others were judged by title. GitHub repositories and issues were searched for "2411.14175", "Widom factors Jordan curve", "Widom factor", "Chebyshev polynomials Julia set" and "logarithmic capacity". The closest hits were opened: a report on [Jacobi Widom factors](https://github.com/jacksundaynature/discrete-notes/issues/80) (another paper's conjecture), and two repositories on logarithmic capacity (one read by its file list and introduction only). The rest, including most of the 367 issues for "logarithmic capacity", were judged by title or not looked at. Nothing seen answers the problem or states it in Lean. GitHub code was not searched again after 28 December, and the list of papers citing the survey could not be refreshed.
 
-**Not opened or not searched.** GitHub code search was narrowed: the phrase "Widom factors Jordan curve" was searched in repositories and issues only, and long files were searched by keyword, not read through. Stawiska's original work (no open copy found). The full texts of Xiao-Qiu 2009 and 2010. **These three could already contain the answer.** Citing lists of Kamo-Borodin are incomplete. MathOverflow and Math Stack Exchange: **not checked** (the public API refused the requests and web searches returned no threads, which shows little). Google Scholar and MathSciNet were not available.
+**Not opened or not searched.** GitHub code search was narrowed: the phrase "Widom factors Jordan curve" was searched in repositories and issues only, and long files were searched by keyword, not read through. Stawiska's original work (no open copy found). The full text of Xiao-Qiu 2010. **It and Stawiska's original could already contain the answer.** (Xiao-Qiu 2009 was checked on 30 December.) Citing lists of Kamo-Borodin are incomplete. MathOverflow and Math Stack Exchange: **not checked** (the public API refused the requests and web searches returned no threads, which shows little). Google Scholar and MathSciNet were not available.

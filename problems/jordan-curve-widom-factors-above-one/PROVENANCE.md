@@ -17,4 +17,6 @@ Every step below was done by AI models. No human mathematician has checked this 
 
 **Relies on (cited, not proved here).** The Grunsky inequality (checked through the restatement (1.3) of arXiv:1606.00553; Pommerenke not opened), the lambda-lemma of Mane-Sad-Sullivan, the Boettcher map and standard facts on hyperbolic polynomials (theorem numbers not all checked).
 
-**Lean.** Partial. Lean proves that some Jordan curve has liminf W_n > 1, which answers Problem 5.5, by a different argument from the written proof. Theorem 1, the constant and range of Theorem 2, and Theorem 3 with its corollary are not in Lean. See [what is and is not covered](lean/README.md).
+**Lean.** The first Lean proof (28 and 29 December) covered the published question only. On 30 December Claude Opus 5.6 extended it to both statements under "What is claimed" (`WidomJulia.claim`) and the explicit bound of Theorem 2 (`WidomJulia.quadratic`); see [lean/REPORT.md](lean/REPORT.md).
+
+**Release review, 30 December 2026.** GPT (OpenAI, gpt-6.2-sol, medium): pass with fixes. It compared the Lean statements and definitions with the public claim and the survey, rebuilt and replayed all 41 modules and found only the standard three axioms in the main theorems. Fixes (wording, written-proof justifications, prior-work notes) applied and not re-read; no Lean file changed. AI review only; no human peer review.

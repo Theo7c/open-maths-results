@@ -89,3 +89,7 @@ Same reviewer and method, at commit `8421de5`. It reported that every Lean file 
 ## Row 28, 30 December 2026
 
 New Lean proof of both stated bounds and of the disproof of the conjecture (arXiv v2), by a different construction from the written proof. GPT 6.2 Sol (medium) compared the definitions with the paper, rebuilt and replayed the modules and passed it with wording fixes, since made and not re-read ([review](../problems/nufft-kernel-aliasing-rate/reviews/review-gpt-sol.md)). The journal version was not checked.
+
+## Row 26, 30 December 2026
+
+The Lean proof now covers both statements under "What is claimed", including the Julia sets (`WidomJulia.claim`). GPT 6.2 Sol (medium) compared the statements with the claim and the survey, rebuilt and replayed all 41 modules and passed it with wording fixes, since made and not re-read ([review](../problems/jordan-curve-widom-factors-above-one/reviews/review-gpt-sol.md)). Some earlier papers remain unread; that concerns priority, not correctness.

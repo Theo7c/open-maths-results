@@ -1,6 +1,6 @@
 # Jordan curves whose Widom factors stay away from 1 (Rubin, Problem 5.5)
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. The answer to the published question is [Lean-verified](lean/README.md), by a different argument; the general theorems and the explicit numbers are not.*
+*28 December 2026, updated 30 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. A separate Lean 4 proof ([report](lean/REPORT.md)) checks Theorem 2 with its constant and Theorem 3, by a partly different argument; it does not check this text line by line, and Theorem 1 for an arbitrary continuum is not in it.*
 
 Labels: PROVED (here), CITED, GAP. "Number not checked" means the theorem number was not looked up.
 
@@ -105,16 +105,18 @@ b_{2n,m} = 0 for odd m, and eta_{2n} = eta_n.
 
 This argument is independent of Section 2 and does not use the Grunsky inequality. It gives no constant.
 
+Here P is *hyperbolic* if the closure of its postcritical set (the forward orbits of the critical values) does not meet J; this is a standard equivalent of uniform expansion on J (CITED: e.g. D. Cheraghi, *Complex Dynamics*, course notes, Theorem 3.5).
+
 **Theorem 3 (PROVED, using standard hyperbolic dynamics).** Let P be a hyperbolic polynomial of degree d >= 2 with connected
-Julia set J. If J is not a circle then inf_{n>=1} W_n(J) > 1. (If J is a circle then W_n = 1 for all n.)
+Julia set J. If J is not a circle then inf_{n>=1} W_n(J) > 1. (If J is a circle with centre a and radius R then W_n = 1 for all n: (z-a)^n has norm R^n = Cap(J)^n, and no monic polynomial does better, by the leading-coefficient bound below.)
 
 **Corollary.** For every c != 0 in the main cardioid, the quasicircle J_c has inf_n W_n(J_c) > 1.
-(J_c is a circle only for c = 0; this also comes out of Step 4.)
+(J_c is a circle only for c = 0: a circle of capacity 1 has exterior map psi(w) = w + a, and psi(w^2) = psi(w)^2 + c gives w^2 + a = w^2 + 2aw + a^2 + c, so a = 0 and c = 0.)
 
 *Proof.* Conjugate so that P is monic; then Cap(J) = 1 and psi(w^d) = P(psi(w)). Facts used (CITED, standard; numbers not
 checked): the closure of the postcritical set is disjoint from J; J is locally connected, so psi extends continuously to |w| >= 1
 with psi(unit circle) = J; the filled set K contains all critical points of P.
-Suppose inf W_n = 1. If W_n = 1 for some n, then W_{ln} <= W_n^l = 1 for all l. So in any case there are n_j -> infinity with
+For every monic T of degree n, T o psi has leading term w^n at infinity, so Parseval on |w| = r > 1 and r -> 1 give ||T||_J >= 1; thus W_n >= 1 for all n. Suppose inf W_n = 1. If W_n = 1 for some n, then W_{ln} <= W_n^l = 1 for all l. So in any case there are n_j -> infinity with
 W_{n_j} -> 1.
 
 *Step 1 (L^2 closeness).* Let u_j = T_{n_j} o psi. Its Laurent series starts with w^{n_j}, so Parseval on the circle gives
@@ -137,7 +139,7 @@ Averaging over omega, the mean over omega of (1/2r')int_{|t|<r'} |u_j - w^{n_j}|
 locally uniformly on D(psi(alpha), rho). By (3.1) and Step 2, after shrinking the arc, S(psi(alpha e^{it})) = beta e^{ixt}
 for almost every, hence (continuity) every, small real t. So S is not constant, and t -> psi(alpha e^{it}) is injective for small t.
 S' has finitely many zeros near psi(alpha), so there is t_0 with S'(psi(alpha e^{it_0})) != 0. Near v_0 = alpha e^{it_0}, |v| > 1, the functions
-S(psi(v)) and beta (v/alpha)^x are bounded, analytic and have the same boundary values, so they are equal. Inverting S locally,
+S(psi(v)) and beta (v/alpha)^x are bounded and analytic and have the same boundary values on an arc; their difference has boundary value zero there, so Schwarz reflection and the identity theorem show that they are equal. Inverting S locally,
 psi continues analytically to a full neighbourhood of v_0, hence across an arc I around v_0.
 
 *Step 4 (rigidity).* For large k the map v -> v^{d^k} sends I onto the whole circle, and psi(v) = P^k(psi(v^{1/d^k})) continues psi
@@ -147,8 +149,8 @@ P(psi(zeta v)) = P(psi(v)) there when zeta^d = 1, so psi(v) := P(psi(v^{1/d})) e
 psi has at worst a pole at 0.
 - *No pole.* psi is entire with psi(v) = v + O(1), so psi(v) = v + b_0 and J is a circle, a contradiction.
 - *Pole.* psi is rational, with infinity attained only at 0 and infinity, so psi(C\\{0}) = C. For 0 < |v| < 1,
-  P^k(psi(v)) = psi(v^{d^k}) -> infinity, so psi(v) is in Omega. So C = Omega u J, i.e. K = J. But P has a critical point, it lies in
-  K = J, and this contradicts hyperbolicity. QED
+  P^k(psi(v)) = psi(v^{d^k}) -> infinity, so psi(v) is in Omega. So C = Omega u J, i.e. K = J. But P has a critical point, and it lies in
+  K = J. J is completely invariant, so the corresponding critical value also lies in J, and this contradicts hyperbolicity. QED
 
 ## 4. Not proved
 

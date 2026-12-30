@@ -1,0 +1,125 @@
+Rebuild and kernel replay from these sources before publication, 30 December 2026 (result lines only).
+
+START 2026-12-30T15:05:33Z slot 2 limit 30m: bash build.sh
+== RUBIN55.Probe 15:05:33
+== RUBIN55.Green 15:05:38
+'RUBIN55.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Ext 15:05:45
+'RUBIN55.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.AreaMain 15:05:55
+'RUBIN55.areaIneq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Bridge 15:06:01
+== RUBIN55.Parseval 15:06:06
+'RUBIN55.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.BridgeMain 15:06:17
+'RUBIN55.coefIneq' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Curve 15:06:24
+== RUBIN55.CurveMain 15:06:34
+'RUBIN55.curveFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Final 15:06:41
+== RUBIN55.Cap 15:06:48
+== RUBIN55.CapUpper 15:06:53
+'RUBIN55.cap_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.CapLower 15:07:02
+'RUBIN55.one_le_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.CapMain 15:07:24
+'RUBIN55.capOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Lower 15:07:36
+== RUBIN55.Laurent 15:07:40
+== RUBIN55.Faber 15:07:46
+== RUBIN55.FirstOrder 15:07:52
+== RUBIN55.Expand 15:07:58
+== RUBIN55.LowerMain 15:08:04
+'RUBIN55.coefLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Pairing 15:08:10
+'RUBIN55.pairing_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RUBIN55.Main 15:08:20
+'RUBIN55.problem55' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Defs 15:08:29
+'WidomJulia.cap_eq_logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.QuadCurve 15:08:34
+'WidomJulia.exists_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Basin 15:08:44
+'WidomJulia.Boett.julia_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Cardioid 15:08:49
+'WidomJulia.zero_mem_filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Extend 15:08:54
+'WidomJulia.near_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Bound 15:09:01
+'WidomJulia.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Quad 15:09:13
+'WidomJulia.quadratic_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Lift 15:09:19
+'WidomJulia.exists_inverse_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.branch_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Bern 15:09:24
+'WidomJulia.wq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.montel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Blow 15:09:31
+'WidomJulia.blow' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Local 15:09:39
+'WidomJulia.exists_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.local_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Across 15:09:44
+'WidomJulia.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Rigid 15:09:55
+'WidomJulia.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Phi 15:10:03
+'WidomJulia.exists_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Exterior 15:10:15
+'WidomJulia.exists_boett' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.crit_mem_filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.CapD 15:10:25
+'WidomJulia.hyperbolic_centred' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Hyper 15:10:32
+'WidomJulia.hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.hyperbolic_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Example 15:10:38
+'WidomJulia.hyperbolic_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Main 15:10:43
+'WidomJulia.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomJulia.liminf_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker RUBIN55.Probe 15:10:48
+== leanchecker RUBIN55.Green 15:10:54
+== leanchecker RUBIN55.Ext 15:10:59
+== leanchecker RUBIN55.AreaMain 15:11:05
+== leanchecker RUBIN55.Bridge 15:11:10
+== leanchecker RUBIN55.Parseval 15:11:16
+== leanchecker RUBIN55.BridgeMain 15:11:21
+== leanchecker RUBIN55.Curve 15:11:27
+== leanchecker RUBIN55.CurveMain 15:11:33
+== leanchecker RUBIN55.Final 15:11:38
+== leanchecker RUBIN55.Cap 15:11:44
+== leanchecker RUBIN55.CapUpper 15:11:49
+== leanchecker RUBIN55.CapLower 15:11:55
+== leanchecker RUBIN55.CapMain 15:12:01
+== leanchecker RUBIN55.Lower 15:12:06
+== leanchecker RUBIN55.Laurent 15:12:11
+== leanchecker RUBIN55.Faber 15:12:17
+== leanchecker RUBIN55.FirstOrder 15:12:22
+== leanchecker RUBIN55.Expand 15:12:28
+== leanchecker RUBIN55.LowerMain 15:12:33
+== leanchecker RUBIN55.Pairing 15:12:39
+== leanchecker RUBIN55.Main 15:12:45
+== leanchecker WidomJulia.Defs 15:12:50
+== leanchecker WidomJulia.QuadCurve 15:12:56
+== leanchecker WidomJulia.Basin 15:13:01
+== leanchecker WidomJulia.Cardioid 15:13:07
+== leanchecker WidomJulia.Extend 15:13:13
+== leanchecker WidomJulia.Bound 15:13:18
+== leanchecker WidomJulia.Quad 15:13:24
+== leanchecker WidomJulia.Lift 15:13:30
+== leanchecker WidomJulia.Bern 15:13:35
+== leanchecker WidomJulia.Blow 15:13:41
+== leanchecker WidomJulia.Local 15:13:46
+== leanchecker WidomJulia.Across 15:13:52
+== leanchecker WidomJulia.Rigid 15:13:57
+== leanchecker WidomJulia.Phi 15:14:03
+== leanchecker WidomJulia.Exterior 15:14:09
+== leanchecker WidomJulia.CapD 15:14:15
+== leanchecker WidomJulia.Hyper 15:14:20
+== leanchecker WidomJulia.Example 15:14:26
+== leanchecker WidomJulia.Main 15:14:32
+ALL OK 15:14:37
+END 2026-12-30T15:14:41Z exit 0
