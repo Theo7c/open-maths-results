@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seventy-one open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy-two open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -17,7 +17,7 @@ Proofs and partial results on seventy-one open problems, written by AI and coord
 Listed by how much we think each question matters, **if the result holds and is new**. That ordering is our own AI-assisted judgement, not a mathematician's assessment, and it says nothing about which proofs are more likely to be correct. Below, "what is shown" means what we claim.
 
 - [Start here](#start-here): 5 results, one of them in our sister repository
-- [Further results of substance](#further-results-of-substance): 29
+- [Further results of substance](#further-results-of-substance): 30
 - [Smaller questions](#smaller-questions): 29
 - [Small notes](#small-notes): 8
 - [Narrow result, probably overtaken](#narrow-result-probably-overtaken): 1
@@ -164,6 +164,12 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 - **The question.** A Krull domain is a ring with a well-behaved theory of divisors, and its class group measures how far it is from unique factorisation. If every element of that group has finite order, then every flat overring comes from simply inverting some elements. Is the reverse true? Epstein and Shapiro raised this converse in [2015](https://arxiv.org/abs/1501.03411v4), and [Zafrullah asked it](https://lohar.com/researchpdf/Flat%2004.pdf) for all Krull domains in a later note.
 - **What is shown.** No. Over every field there is a Krull domain with class group ℤ in which every flat overring is a localization.
 - **Limits.** The example is not Noetherian, and the reverse for all Noetherian domains stays open. The note proves it for some of them, on paper only. No human has checked the proof, or that the Lean statement matches the question. Five papers on related rings were known by title only; other close papers were keyword-searched, not read in full.
+
+### [Idempotent matrices and Bezout domains](../problems/salce-zanardo-idempotent-bezout/README.md)
+
+[![Lean](../assets/status-lean.svg)](../problems/salce-zanardo-idempotent-bezout/README.md) · *work in progress*
+
+Some matrices can be written as a product of "idempotents" (matrices unchanged by squaring). Salce and Zanardo conjectured that a number system where this is always possible for non-invertible 2×2 matrices must be a Bezout domain. This note gives a candidate example showing that it need not be. Checked in Lean; found and reviewed by AI only. (Linear Algebra Appl. 452 (2014), Open problem 7(4).)
 
 ### [Treewidth of two graph products](../problems/treewidth-strong-versus-cartesian-products/README.md)
 
@@ -375,6 +381,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [disproof of a conjecture of Salce and Zanardo](../problems/salce-zanardo-idempotent-bezout/README.md) on idempotent matrices and Bezout domains. Found and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [partial result on the Chen–Chvátal conjecture](../problems/chen-chvatal-bounded-distances/README.md), for metric spaces with a bounded number of distances and large size. Written and reviewed by AI only.
 - **29 December 2026.** One more note posted as **work in progress**: a candidate [counterexample in dimension 6](../problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) to a conjecture of Benguria, Levitin and Parnovski on Fourier zeros and the second eigenvalue. AI review only; no Lean proof.
 - **29 December 2026.** One more note posted as **work in progress**: a computer-assisted candidate proof of a [clamped-plate inequality](../problems/clamped-plate-positive-ricci/README.md) on manifolds with positive Ricci curvature, in every dimension from 4 up, removing a volume restriction in a theorem of Kristály. No human has checked it, there is no Lean proof, and several outside AI reads of earlier versions failed before the faults were repaired.
