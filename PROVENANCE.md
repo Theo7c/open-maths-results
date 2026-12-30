@@ -422,9 +422,9 @@ No human verification, Lean proof or novelty claim. The conjecture is due to Lam
 |---|---|---|
 | [Equivalent networks on a cylinder](problems/cylindrical-networks-equivalence-and-strata/PROVENANCE.md) | Claude | Claude (same family), Gemini Helium (first note), GPT Sol (the other six) |
 
-## Work in progress: Delaunay triangulations and spread, 29 December 2026
+## Delaunay triangulations and spread, 29 December 2026
 
-No human verification, Lean proof or novelty claim. The conjecture is due to Erickson.
+[Lean proof](problems/delaunay-complexity-spread-higher-dimensions/lean/REPORT.md) added 30 December by Claude Opus 5.6, [reviewed by GPT 6.2 Sol](problems/delaunay-complexity-spread-higher-dimensions/reviews/review-gpt-sol.md). No human verification or novelty claim. The conjecture is due to Erickson.
 
 | Note | Written by | Reviewed by |
 |---|---|---|

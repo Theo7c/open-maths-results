@@ -1,0 +1,135 @@
+# Build record, 2026-12-30: build.sh with RECHECK=1, Lean 4.34.1, Mathlib d13f23b723 (compile, then leanchecker replay)
+6560a9f4f0b07f79e029cbfdde94285ea150f2374389a7349778541831aa1317  DelaunaySpread/Audit.lean
+3754ae4b65fc09c5f0b60917d4281e761b65660edceaacef77519e08d0b19953  DelaunaySpread/Config.lean
+7cf6f17fb1bd1530e26834edb53f01c066cb92160a50dc964da6350476918ea1  DelaunaySpread/Core.lean
+3dc8a20ca68370ef20f186a0463621740e344414ff9110ef44f9cb2ccc0b20a8  DelaunaySpread/General.lean
+7c2e2c0fdc6c0173fdfcbc3e0d94c17408ba2e22f995acc16b135dee8c69928b  DelaunaySpread/Grid.lean
+cf2186ee289cae6158f0985621d1e05e2a12d71d6c415893caa3220b1fb0725f  DelaunaySpread/Main.lean
+bc827a76ec0a1ab3dee2b20aa080ea7aa241cd2ca28d27b736a4228f69a64fc5  DelaunaySpread/Statement.lean
+2944e2c7f09c229a998336cb8b66708254e8e1fad00c32e374215552bb91c780  DelaunaySpread/Triangulation.lean
+bfb94fd6e15e2a01810692ad28aac0d8000f5f9a70e68821e26f2d79f87f8da6  build.sh
+START 2026-12-30T11:58:39Z slot 2 limit 30m: bash build.sh
+== Statement 11:58:39
+== Core 11:58:43
+== General 11:58:50
+== Triangulation 11:58:56
+DelaunaySpread/Triangulation.lean:190:15: warning: This simp argument is unused:
+  Finset.coe_inter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_inter_iff, Finset.mem_coe] at hy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== Grid 11:59:07
+== Config 11:59:18
+== Main 11:59:42
+== Audit 11:59:53
+DelaunaySpread/Audit.lean:16:4: warning: `EuclideanSpace.norm_single` has been deprecated: Use `PiLp.norm_single` instead
+
+Note: The updated constant has a different type:
+  ∀ (p : ENNReal) {ι : Type u_2} (β : ι → Type u_4) [hp : Fact (1 ≤ p)] [inst : Fintype ι]
+    [inst_1 : (i : ι) → SeminormedAddCommGroup (β i)] [inst_2 : DecidableEq ι] (i : ι) (b : β i),
+    ‖PiLp.single p i b‖ = ‖b‖
+instead of
+  ∀ {ι : Type u_1} {𝕜 : Type u_3} [inst : RCLike 𝕜] [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (i : ι) (a : 𝕜),
+    ‖EuclideanSpace.single i a‖ = ‖a‖
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.norm_single` to `PiLp.norm_single x`).
+def DelaunaySpread.spread : {d : ℕ} → Finset (Pt d) → ℝ :=
+fun {d} S => Metric.diam ↑S / (↑S).infsep
+def DelaunaySpread.GeneralPosition : {d : ℕ} → Finset (Pt d) → Prop :=
+fun {d} S =>
+  (∀ t ⊆ S, t.card ≤ d + 1 → AffineIndependent ℝ Subtype.val) ∧ ∀ t ⊆ S, (∃ c R, ∀ x ∈ t, dist x c = R) → t.card ≤ d + 1
+structure DelaunaySpread.IsDelaunayTriangulation {d : ℕ} (S : Finset (Pt d)) (K : Geometry.SimplicialComplex ℝ (Pt d)) :
+  Prop
+number of parameters: 3
+fields:
+  DelaunaySpread.IsDelaunayTriangulation.subset : ∀ s ∈ K.faces, s ⊆ S
+  DelaunaySpread.IsDelaunayTriangulation.space_eq : K.space = (convexHull ℝ) ↑S
+  DelaunaySpread.IsDelaunayTriangulation.empty_sphere : ∀ s ∈ K.faces,
+      ∃ c R, (∀ x ∈ s, dist x c = R) ∧ ∀ x ∈ S, R ≤ dist x c
+constructor:
+  DelaunaySpread.IsDelaunayTriangulation.mk {d : ℕ} {S : Finset (Pt d)} {K : Geometry.SimplicialComplex ℝ (Pt d)}
+    (subset : ∀ s ∈ K.faces, s ⊆ S) (space_eq : K.space = (convexHull ℝ) ↑S)
+    (empty_sphere : ∀ s ∈ K.faces, ∃ c R, (∀ x ∈ s, dist x c = R) ∧ ∀ x ∈ S, R ≤ dist x c) : IsDelaunayTriangulation S K
+def DelaunaySpread.complexity : {d : ℕ} → Geometry.SimplicialComplex ℝ (Pt d) → ℕ :=
+fun {d} K => K.faces.ncard
+def DelaunaySpread.numEdges : {d : ℕ} → Geometry.SimplicialComplex ℝ (Pt d) → ℕ :=
+fun {d} K => {s | s ∈ K.faces ∧ s.card = 2}.ncard
+def DelaunaySpread.EricksonConjecture : ℕ → Prop :=
+fun d =>
+  ∃ C,
+    ∀ (S : Finset (Pt d)),
+      (↑S).Nontrivial →
+        GeneralPosition S →
+          ∀ (K : Geometry.SimplicialComplex ℝ (Pt d)), IsDelaunayTriangulation S K → ↑(complexity K) ≤ C * spread S ^ d
+not_ericksonConjecture : ∀ (d : ℕ), 4 ≤ d → ¬EricksonConjecture d
+every_dim : ∀ (d : ℕ),
+  3 ≤ d →
+    ∃ c,
+      0 < c ∧
+        ∀ (B : ℝ),
+          ∃ S,
+            GeneralPosition S ∧
+              (↑S).Nontrivial ∧
+                B ≤ spread S ∧
+                  (∃ K, IsDelaunayTriangulation S K) ∧
+                    ∀ (K : Geometry.SimplicialComplex ℝ (Pt d)),
+                      IsDelaunayTriangulation S K → c * spread S ^ (2 * d - 3) ≤ ↑(numEdges K)
+dim_four : ∀ (B : ℝ),
+  ∃ S,
+    GeneralPosition S ∧
+      (↑S).Nontrivial ∧
+        B ≤ spread S ∧
+          (∃ K, IsDelaunayTriangulation S K) ∧
+            ∀ (K : Geometry.SimplicialComplex ℝ (Pt 4)),
+              IsDelaunayTriangulation S K → 3e-2 * spread S ^ 5 ≤ ↑(numEdges K)
+dim_four_explicit : ∀ (r : ℝ),
+  4 ≤ r →
+    ∃ S,
+      GeneralPosition S ∧
+        (↑S).Nontrivial ∧
+          r / 4 ≤ spread S ∧
+            spread S ≤ 1.1 * r ∧
+              (∃ K, IsDelaunayTriangulation S K) ∧
+                ∀ (K : Geometry.SimplicialComplex ℝ (Pt 4)), IsDelaunayTriangulation S K → 5e-2 * r ^ 5 ≤ ↑(numEdges K)
+dim_four_dense : ∃ c₁ c₂ c₃,
+  0 < c₁ ∧
+    0 < c₂ ∧
+      0 < c₃ ∧
+        ∀ (B : ℕ),
+          ∃ S,
+            B ≤ S.card ∧
+              GeneralPosition S ∧
+                c₁ * ↑S.card ^ (1 / 4) ≤ spread S ∧
+                  spread S ≤ c₂ * ↑S.card ^ (1 / 4) ∧
+                    (∃ K, IsDelaunayTriangulation S K) ∧
+                      ∀ (K : Geometry.SimplicialComplex ℝ (Pt 4)),
+                        IsDelaunayTriangulation S K → c₃ * ↑S.card ^ (5 / 4) ≤ ↑(numEdges K)
+@isDelaunayTriangulation_delaunayComplex : ∀ {d : ℕ} (S : Finset (Pt d)) (hS : GeneralPosition S),
+  d + 1 ≤ S.card → IsDelaunayTriangulation S (delaunayComplex S hS)
+@IsDelaunayTriangulation.edge_mem : ∀ {d : ℕ} {S : Finset (Pt d)} {K : Geometry.SimplicialComplex ℝ (Pt d)},
+  IsDelaunayTriangulation S K →
+    ∀ {p q : Pt d},
+      p ∈ S →
+        q ∈ S →
+          p ≠ q →
+            ∀ {c : Pt d} {R : ℝ},
+              dist p c = R → dist q c = R → (∀ z ∈ S, z ≠ p → z ≠ q → R < dist z c) → {p, q} ∈ K.faces
+'DelaunaySpread.not_ericksonConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.every_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.dim_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.dim_four_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.dim_four_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.isDelaunayTriangulation_delaunayComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunaySpread.IsDelaunayTriangulation.edge_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Statement 11:59:57
+== leanchecker Core 12:00:02
+== leanchecker General 12:00:08
+== leanchecker Triangulation 12:00:13
+== leanchecker Grid 12:00:19
+== leanchecker Config 12:00:24
+== leanchecker Main 12:00:30
+== leanchecker Audit 12:00:35
+ALL OK 12:00:41
+END 2026-12-30T12:00:46Z exit 0
