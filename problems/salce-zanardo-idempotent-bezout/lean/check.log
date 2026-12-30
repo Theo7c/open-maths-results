@@ -1,0 +1,14 @@
+# Build record, 2026-12-30, repository commit 8421de5
+# build.sh with Mathlib 0df444a360, Lean 4.33.1; compile then leanchecker replay
+92b7ad25d966f569bd14b9f5bb0f11c42d05f7422905b25b1612fc720052f5d5  Statement.lean
+a078d2f5a4dc0701d400f785ea43ef5138b663de8e077825b1875ef87fa4c403  Poly.lean
+88e21f39a47dfbc72944d82906a6c305249f56aea0a08fde2425db5913b85ea3  Proof.lean
+a2928eb3586e0dac6f708e687f66e09fc9d3c7619e28367498573228348b6a85  build.sh
+== Statement
+== Poly
+== Proof
+'salce_zanardo_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Statement
+== leanchecker Poly
+== leanchecker Proof
+ALL OK

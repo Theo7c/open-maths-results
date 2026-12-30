@@ -173,7 +173,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Idempotent matrices and Bezout domains](../problems/salce-zanardo-idempotent-bezout/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/salce-zanardo-idempotent-bezout/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/salce-zanardo-idempotent-bezout/README.md)
 
 Some matrices can be written as a product of "idempotents" (matrices unchanged by squaring). Salce and Zanardo conjectured that a number system where this is always possible for non-invertible 2×2 matrices must be a Bezout domain. This note gives a candidate example showing that it need not be. Checked in Lean; found and reviewed by AI only. (Linear Algebra Appl. 452 (2014), Open problem 7(4).)
 

@@ -42,7 +42,7 @@ Same reviewer and method, at commit `994de2e`. It reported that the saved build 
 | 40 | `MINCOMP.statement`, `MINCOMP.sourceQuestion` | none |
 | 41 | `LPMEAN.main` | none |
 
-Row 19 keeps the mark for now: its repository copy has no saved build record.
+Row 19 was held back here for lack of a saved build record. One was added the same day ([build record](../problems/salce-zanardo-idempotent-bezout/lean/check.log): compile and kernel replay passed, standard axioms only), and the mark was then removed. The statement checked was `salce_zanardo_false`, against the source read directly.
 
 ## Batch 3, 30 December 2026
 
