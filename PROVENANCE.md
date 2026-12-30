@@ -374,13 +374,13 @@ No human verification, Lean proof or novelty claim. The conjecture and its first
 |---|---|---|
 | [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before wording fixes, which Claude checked) |
 
-## Work in progress: aliasing rate of non-uniform FFT kernels, 29 December 2026
+## Aliasing rate of non-uniform FFT kernels, 29 December 2026
 
-No human verification, Lean proof or novelty claim. The conjecture and the error bound are due to Barnett.
+No human verification or novelty claim. Lean proof added 30 December (a different construction from the note). The conjecture and the error bound are due to Barnett.
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [Aliasing rate of non-uniform FFT kernels](problems/nufft-kernel-aliasing-rate/PROVENANCE.md) | Claude | Claude (same family), Gemini Helium (which could not open the source paper), Edi (OpenAI assistant; coordinator) |
+| [Aliasing rate of non-uniform FFT kernels](problems/nufft-kernel-aliasing-rate/PROVENANCE.md) | Claude | Claude (same family), Gemini Helium (which could not open the source paper), Edi (OpenAI assistant; coordinator), GPT 6.2 Sol (Lean statements and both routes) |
 
 ## Work in progress: queue size in an input-queued switch, 29 December 2026
 

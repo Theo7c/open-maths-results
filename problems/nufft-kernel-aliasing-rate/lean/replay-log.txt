@@ -1,0 +1,36 @@
+Rebuild and kernel replay from these sources before publication, 30 December 2026 (result lines only).
+
+START 2026-12-30T14:59:38Z slot 1 limit 30m: bash build.sh
+== Defs 14:59:38
+== CosSqrt 14:59:42
+== CosProd 14:59:48
+== PaleyWiener 14:59:53
+== Sinc 15:00:01
+== Construct 15:00:08
+== Quotient 15:00:17
+== General 15:00:25
+== Two 15:00:56
+== Trivial 15:01:37
+== Main 15:01:43
+== Audit 15:01:48
+'Nufft.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.rate_two_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.better_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.conjecture15_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.conjecture15_false_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nufft.trivial_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Defs 15:01:51
+== leanchecker CosSqrt 15:01:57
+== leanchecker CosProd 15:02:02
+== leanchecker PaleyWiener 15:02:08
+== leanchecker Sinc 15:02:13
+== leanchecker Construct 15:02:19
+== leanchecker Quotient 15:02:24
+== leanchecker General 15:02:30
+== leanchecker Two 15:02:35
+== leanchecker Trivial 15:02:41
+== leanchecker Main 15:02:47
+== leanchecker Audit 15:02:52
+ALL OK 15:02:57
+END 2026-12-30T15:03:01Z exit 0

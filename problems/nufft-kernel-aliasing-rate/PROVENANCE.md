@@ -18,4 +18,6 @@ Every step below was done by AI models. No human mathematician has checked this 
 
 **Relies on (cited, not proved here).** Schwarz reflection, the Paley–Wiener theorem, Poisson summation, Σ 1/(t+m)² = π²/sin²(πt), and, for general σ only, the Phragmén–Lindelöf maximum principle.
 
-**Lean.** None.
+**Lean.** Written by Claude Opus 5.6 on 30 December 2026 ([report](lean/REPORT.md)). It proves the two stated bounds and the resulting disproof by a different construction from proof.md; it does not check proof.md line by line.
+
+**Release review, 30 December 2026.** GPT (OpenAI, gpt-6.2-sol, medium): pass with fixes. It compared the Lean definitions with the paper (arXiv v2), checked both routes, rebuilt and replayed all 12 modules and found only the standard three axioms in the seven audited theorems. Fixes (release wording only) applied and not re-read; no Lean file changed. The journal typeset version remains unchecked.

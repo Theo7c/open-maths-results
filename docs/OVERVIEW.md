@@ -243,11 +243,11 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [How accurate can a fast Fourier kernel be?](../problems/nufft-kernel-aliasing-rate/README.md)
 
-[![Paper](../assets/status-paper.svg)](../problems/nufft-kernel-aliasing-rate/PROVENANCE.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/nufft-kernel-aliasing-rate/lean/REPORT.md)
 
 - **The question.** A fast Fourier transform for unevenly spaced points first spreads each point with a short bump, the kernel. The error shrinks exponentially as the kernel gets wider. Barnett conjectured the best possible exponent ([arXiv:2001.09405v2](https://arxiv.org/abs/2001.09405v2), Conjecture 15).
 - **What is shown.** A claimed proof that some kernels beat it, for every oversampling factor σ > 1, with one bound for every problem size. At σ = 2 the exponent is at least 3.2% larger.
-- **Limits.** Paper proof only, reviewed by AI. The best exponent is not found, and nothing is claimed about practical widths or speed. Papers citing the source were checked mostly by title, so an earlier answer could exist.
+- **Limits.** AI-reviewed only. Lean checks the two bounds by a different construction from the written proof. The best exponent is not found, and nothing is claimed about practical widths or speed. Papers citing the source were checked mostly by title, so an earlier answer could exist.
 
 ### [Near optimal colouring and linear forests](../problems/near-optimal-colouring-linear-forests/README.md)
 

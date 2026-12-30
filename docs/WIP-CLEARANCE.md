@@ -85,3 +85,7 @@ Same reviewer and method, at commit `8421de5`. It reported that every Lean file 
 | 70 | `GQ65.main`, `GQ65.main_field` | claim reworded |
 | 71 | `SYMB47A.fullStatement`, `SYMB47.theoremB`, `SYMB47.question46Fails` | claim reworded; counterexample record linked |
 | 72 | `CSUBDIR.theoremB`, `CSUBDIR.question1No` | claim reworded |
+
+## Row 28, 30 December 2026
+
+New Lean proof of both stated bounds and of the disproof of the conjecture (arXiv v2), by a different construction from the written proof. GPT 6.2 Sol (medium) compared the definitions with the paper, rebuilt and replayed the modules and passed it with wording fixes, since made and not re-read ([review](../problems/nufft-kernel-aliasing-rate/reviews/review-gpt-sol.md)). The journal version was not checked.
