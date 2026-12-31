@@ -137,3 +137,7 @@ Lean proves the upper bound, the uniform-traffic lower bound and the three expon
 ## Row 12, 31 December 2026
 
 The row claims only that both conjectures fail as worded in arXiv v2. Lean proves this (`Neumann.not_conjecture1`, `Neumann.not_conjecture2H`, standard three axioms). GPT 6.2 Sol (medium) compared the statements with arXiv v2, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/constant-neumann-data-2211-15110/reviews/review-gpt-sol.md)). All 31 modules were rebuilt and replayed again before publication ([record](../problems/constant-neumann-data-2211-15110/lean/check.log)). The note's Theorems 1 to 4 stay on paper and are not claimed in the row. The printed journal wording is unchecked.
+
+## Row 15, 31 December 2026 (stays work in progress)
+
+The row claims every finite number of planes through a common line. Lean proves exactly three planes (`ThreePlanes.hull_three_planes`, standard three axioms). GPT 6.2 Sol (medium) compared the statements with the source question, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/directional-hulls-planes-through-a-line/reviews/review-gpt-sol.md)). All 13 modules were rebuilt and replayed again before publication ([record](../problems/directional-hulls-planes-through-a-line/lean/check.log)). Because the general case is not in Lean, the row is not cleared.

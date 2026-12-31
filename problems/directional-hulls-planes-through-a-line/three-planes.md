@@ -1,6 +1,6 @@
 # Three-plane directional hulls of finite sets are semialgebraic
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. The three-plane theorem below is [Lean-verified](lean/REPORT.md) ([replay log](lean/replay-log.txt)). Novelty and priority are not established.
 
 Related prior work, not covering this case: Angulo and Garcia-Gutierrez, "The 2+1 convex hull of a finite set"
 (arXiv:1806.08447v3; Adv. Calc. Var., doi 10.1515/acv-2023-0077) prove the hull of a finite set is semialgebraic when D is

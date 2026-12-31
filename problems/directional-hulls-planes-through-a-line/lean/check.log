@@ -1,0 +1,33 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== Hull.Defs 14:03:20
+== Hull.Lattice 14:03:24
+== Hull.Box 14:03:40
+== Hull.Plane 14:03:47
+== Hull.LatProb 14:03:55
+== Hull.Limit 14:04:00
+== Hull.Local 14:04:10
+== Hull.HullB 14:04:31
+== Hull.Cells 14:04:40
+== Hull.Semialg 14:04:47
+== Hull.Coord 14:04:51
+== Hull.Main 14:04:56
+== Hull.Check 14:05:01
+'ThreePlanes.hull_three_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePlanes.no_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePlanes.not_semialgebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker 14:05:06
+leanchecker Hull.Defs: ok
+leanchecker Hull.Lattice: ok
+leanchecker Hull.Box: ok
+leanchecker Hull.Plane: ok
+leanchecker Hull.LatProb: ok
+leanchecker Hull.Limit: ok
+leanchecker Hull.Local: ok
+leanchecker Hull.HullB: ok
+leanchecker Hull.Semialg: ok
+leanchecker Hull.Cells: ok
+leanchecker Hull.Coord: ok
+leanchecker Hull.Main: ok
+leanchecker Hull.Check: ok
+ALL OK 14:05:46

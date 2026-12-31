@@ -1,0 +1,31 @@
+== Hull.Defs 13:55:05
+== Hull.Lattice 13:55:09
+== Hull.Box 13:55:25
+== Hull.Plane 13:55:33
+== Hull.LatProb 13:55:41
+== Hull.Limit 13:55:46
+== Hull.Local 13:55:55
+== Hull.HullB 13:56:17
+== Hull.Cells 13:56:25
+== Hull.Semialg 13:56:32
+== Hull.Coord 13:56:36
+== Hull.Main 13:56:41
+== Hull.Check 13:56:46
+'ThreePlanes.hull_three_planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePlanes.no_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreePlanes.not_semialgebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker 13:56:51
+leanchecker Hull.Defs: ok
+leanchecker Hull.Lattice: ok
+leanchecker Hull.Plane: ok
+leanchecker Hull.Box: ok
+leanchecker Hull.LatProb: ok
+leanchecker Hull.Limit: ok
+leanchecker Hull.Local: ok
+leanchecker Hull.HullB: ok
+leanchecker Hull.Semialg: ok
+leanchecker Hull.Cells: ok
+leanchecker Hull.Coord: ok
+leanchecker Hull.Main: ok
+leanchecker Hull.Check: ok
+ALL OK 13:57:31

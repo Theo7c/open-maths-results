@@ -141,11 +141,11 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Directional hulls for planes through a line](../problems/directional-hulls-planes-through-a-line/README.md)
 
-[![Paper](../assets/status-paper.svg)](../problems/directional-hulls-planes-through-a-line/PROVENANCE.md) · *work in progress*
+[![Part Lean](../assets/status-part.svg)](../problems/directional-hulls-planes-through-a-line/lean/REPORT.md) · *work in progress*
 
 - **The question.** Take a finite set of points in 3D and a chosen set of directions, and form the hull using only functions that are convex along those directions. Can that hull always be described by polynomial inequalities? Meroni and Raiță asked this for finitely many planes of directions through one line ([arXiv:2509.07541v2](https://arxiv.org/abs/2509.07541v2), Question 1).
 - **What is shown.** Yes, with pieces of degree at most 2.
-- **Limits.** Paper proof only. It does not cover the lamination hull or other sets of directions.
+- **Limits.** Lean checks the case of exactly three planes; any finite number of planes is a paper proof. It does not cover the lamination hull or other sets of directions.
 
 ### [Atomic algebras of exponential Puiseux monoids](../problems/puiseux-monoid-algebras-atomic/README.md)
 
