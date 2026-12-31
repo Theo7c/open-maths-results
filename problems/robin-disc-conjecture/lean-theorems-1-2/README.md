@@ -2,7 +2,7 @@
 
 **Status: partial.** Section 1.1 and Theorems 1 and 2 of the [note](../disproof.md) are proved in Lean, with C¹ trial functions. Theorem 3 and Corollary 4 are not. The Lean code was written by Claude. The formal statement was compared with the note by another AI model, and not by a human.
 
-This package extends the earlier one for α = 1 alone, which is still in [lean/](../lean/README.md); its Lean file is included here unchanged as `ROBIN/Alpha1.lean`.
+This package extends the earlier one for α = 1 alone, which is still in [lean-alpha1/](../lean-alpha1/README.md); its Lean file is included here unchanged as `ROBIN/Alpha1.lean`.
 
 ## Statements
 

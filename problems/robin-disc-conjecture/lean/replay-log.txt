@@ -1,0 +1,110 @@
+== Alpha1 23:19:20
+'RobinDisc.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Defs 23:19:32
+== Triangle 23:19:37
+ROBIN/Triangle.lean:239:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+== Disc 23:19:46
+== Negative 23:19:52
+'RobinDisc.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Positive 23:20:02
+'RobinDisc.section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Bessel 23:20:09
+== DiscBessel 23:20:18
+== Theorem2 23:20:28
+'RobinDisc.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Main 23:20:34
+'RobinDisc.robin_section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.robin_theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.robin_theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FE_eq_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Sobolev 23:20:39
+== Affine 23:20:44
+== Density 23:20:48
+ROBIN/Density.lean:16:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.eLpNorm_aff_le`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ROBIN/Density.lean:154:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.locInt_aff`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ROBIN/Density.lean:256:12: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ROBIN/Density.lean:329:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.restrict_ind_le`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== Dense 23:21:04
+== BoundaryTrace 23:21:10
+== Equal 23:21:20
+ROBIN/Equal.lean:59:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+ROBIN/Equal.lean:103:31: warning: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ROBIN/Equal.lean:202:13: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+== Scale 23:21:27
+ROBIN/Scale.lean:28:19: warning: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== Final 23:21:34
+'RobinDisc.smooth_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.trace_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.exists_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.IsTrace.ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.weakDeriv_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.lambda1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FH_eq_FE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FH_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.counterexample_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.section11_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.theorem1_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.theorem2_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.exists_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.triangle_beats_disc_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.admH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Alpha1 23:21:40
+== leanchecker Defs 23:21:46
+== leanchecker Triangle 23:21:52
+== leanchecker Disc 23:21:58
+== leanchecker Negative 23:22:03
+== leanchecker Positive 23:22:09
+== leanchecker Bessel 23:22:15
+== leanchecker DiscBessel 23:22:22
+== leanchecker Theorem2 23:22:28
+== leanchecker Main 23:22:34
+== leanchecker Sobolev 23:22:40
+== leanchecker Affine 23:22:45
+== leanchecker Density 23:22:51
+== leanchecker Dense 23:22:57
+== leanchecker BoundaryTrace 23:23:03
+== leanchecker Equal 23:23:09
+== leanchecker Scale 23:23:15
+== leanchecker Final 23:23:21
+ALL OK 23:23:27

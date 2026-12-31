@@ -1,8 +1,8 @@
 # Provenance
 
-28 December 2026. This page covers [disproof.md](disproof.md) and the Lean packages for [α = 1](lean/README.md) and for [Theorems 1 and 2](lean-theorems-1-2/README.md).
+28 December 2026. Updated 30 December 2026. This page covers [disproof.md](disproof.md) and the current Lean package, [lean/](lean/REPORT.md). Earlier packages are kept for [α = 1](lean-alpha1/README.md) and for [Theorems 1 and 2 with C¹ trial functions](lean-theorems-1-2/README.md).
 
-**Status: work in progress. No human has checked this.** Novelty is not established and no priority is claimed. The argument, text, script and Lean code were written by an AI model. Theo7c coordinated the research and does not claim human authorship of the proofs.
+**Status: AI work. No human has checked this.** Novelty is not established and no priority is claimed. The argument, text, script and Lean code were written by an AI model. Theo7c coordinated the research and does not claim human authorship of the proofs.
 
 | Step | By | Result | Limit |
 |---|---|---|---|
@@ -16,13 +16,15 @@
 | Lean proof of section 1.1 and Theorems 1 and 2 | Claude (Anthropic), 28 December 2026 | built, and replayed in Lean's kernel; three standard axioms | [partial](lean-theorems-1-2/README.md): C¹ trial functions; Theorem 3 and Corollary 4 not covered |
 | Formal statements of that package compared with the note | Gemini Helium (Google), 28 December 2026 | match, with limits | did not look at the proofs or the build |
 | Search for earlier work | Claude Opus 5.6 | nothing found that settles the conjecture for any range | bounded; see [RELATED-WORK.md](RELATED-WORK.md) |
+| Lean proof over H¹ of section 1.1 and Theorems 1 and 2 | Claude Opus 5.6, 30 December 2026 | 18 modules; disproves both arXiv formulations; Theorem 3 and Corollary 4 not covered |
+| Review of that package | GPT 6.2 Sol (OpenAI), 30 December 2026 | pass with fixes, since made to the texts; all 18 modules rebuilt and replayed in Lean's kernel; three standard axioms |
 | This folder: public wording | Claude Opus 5.6 | - | **not re-reviewed** |
 
 According to the dispatch log, the Gemini model requested was Gemini 4 Neon.
 
 ## What the proof depends on
 
-Cited, not proved here: the Payne-Weinberger inequality (Theorem 3 only) and standard facts on Bessel functions (Theorem 2). The counterexample in section 1.1 needs neither.
+Cited, not proved here: the Payne-Weinberger inequality (Theorem 3 only) and standard facts on Bessel functions (Theorem 2, in the written argument; Lean proves the comparisons needed for the disproof by a separate power-series argument). The counterexample in section 1.1 needs neither.
 
 ## Third-party material
 

@@ -105,3 +105,7 @@ The Lean proof now covers the whole claim (`TCHSH.conjecture1`), including the s
 ## Row 58, 31 December 2026
 
 The whole claim in the row is now in Lean: (a) and (b) (`SKETCH.partA`, `SKETCH.partB`) and the exact cases of (c) over both fields (`SketchReal.nystrom_iff`, `nystrom_false`). GPT 6.2 Sol (medium) compared the statements with the paper, rebuilt and replayed the new modules and passed them with wording fixes, since made and not re-read ([review](../problems/optimality-of-random-orthonormal-sketches/reviews/review-gpt-sol.md)). Both Lean packages for these were rebuilt and replayed before publication ([record](../problems/optimality-of-random-orthonormal-sketches/lean-c-d/check.log)). The dimension-free form of the extra generalised Nyström statement is a written proof only and is not in the row.
+
+## Row 11, 31 December 2026
+
+Lean now proves the disproof for the usual H¹ eigenvalue (`RobinDisc.conjecture_false_H1`, `theorem1_H1`, `theorem2_H1`). GPT 6.2 Sol (medium) compared the statements with both arXiv formulations, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/robin-disc-conjecture/reviews/review-gpt-sol.md)). All 18 modules were rebuilt and replayed again before publication ([record](../problems/robin-disc-conjecture/lean/check.log)). Theorem 3 and Corollary 4 are written proofs and are not part of the row.

@@ -1,6 +1,6 @@
 # The disc does not minimise the perimeter-scaled first Robin eigenvalue for small parameters
 
-*Work in progress, 28 December 2026. AI-written and reviewed by AI. **No human has checked it.** Section 1.1 and Theorems 1 and 2 are [checked in Lean](lean-theorems-1-2/README.md) with C¹ trial functions; Theorem 3 and Corollary 4 are not. Novelty is not established and no priority is claimed. See the [provenance](PROVENANCE.md).*
+*30 December 2026. AI-written and reviewed by AI. **No human has checked it.** Section 1.1 and Theorems 1 and 2 are [checked in Lean](lean/REPORT.md) for the H¹ eigenvalue; Theorem 3 and Corollary 4 are not. Novelty is not established and no priority is claimed. See the [provenance](PROVENANCE.md).*
 
 Labels: **PROVED** (full argument below), **CITED**, **COMPUTED** (floating point, not certified).
 
@@ -13,7 +13,7 @@ nonzero u in H¹(Ω) of (∫_Ω|∇u|² + β∫_∂Ω u²)/∫_Ω u², and put
 
 F is scale invariant. The conjecture says m(α) = D(α) for every real α.
 
-Let j' = j'₁,₁ = 1.8411838 (first positive zero of J₁') and **α\* = 2π j'² = 21.29973**.
+Let j' = j'₁,₁ ≈ 1.8411838 (first positive zero of J₁') and **α\* = 2π j'² ≈ 21.29973**.
 
 - **Theorem 1 (PROVED).** Let α < 0. Then m(α) = −∞. Explicitly, the triangle with vertices (0,0), (1,±h),
   h = |α|/(12+4|α|), has F < D(α).
@@ -65,7 +65,7 @@ It is **not** in arXiv v1 of the first paper, nor in its printed version (Canad.
 The printed version of the survey (J. Math. Phys. 60 (2019), 121507) was not read.
 
 Convexity is part of the statement: both arXiv texts report nonconvex counterexamples due to Bucur. Triangles are convex, bounded and Lipschitz, so they are in the stated class,
-which is not restricted to smooth domains. In any case, smoothing the corners changes F by an arbitrarily small amount for fixed α (standard continuity, not needed here).
+which is not restricted to smooth domains.
 The survey also says that the conjecture holds "on smooth domains as α → −∞". That is for a *fixed* smooth domain, so it does not conflict with Theorem 1, where Ω depends on α.
 
 ## 3. Related work
@@ -131,7 +131,7 @@ Fix convex Ω and 0 < α ≤ 1/25. Closures and traces are the usual ones; all i
 
 ### 5.1 Geometry
 
-Let ℓ be the diameter, attained by a segment, placed as [0,ℓ]×{0}. Then Ω lies in 0 ≤ x ≤ ℓ, as any point outside this strip
+Let ℓ be the diameter, attained by a segment whose endpoints lie in the closure of Ω, placed as [0,ℓ]×{0}. Then Ω lies in 0 ≤ x ≤ ℓ, as any point outside this strip
 is further than ℓ from one endpoint. Let H(x) be the length of the vertical slice, w = max H, and set
 
     p = H/w,   a = A/(wℓ),   ω = w/ℓ,   P = L/(2ℓ).

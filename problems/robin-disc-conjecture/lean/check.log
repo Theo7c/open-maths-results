@@ -1,0 +1,70 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== Alpha1 01:03:03
+'RobinDisc.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Defs 01:03:15
+== Triangle 01:03:20
+== Disc 01:03:28
+== Negative 01:03:36
+'RobinDisc.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Positive 01:03:47
+'RobinDisc.section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Bessel 01:03:54
+== DiscBessel 01:04:03
+== Theorem2 01:04:13
+'RobinDisc.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Main 01:04:20
+'RobinDisc.robin_section11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.robin_theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.robin_theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FE_eq_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Sobolev 01:04:25
+== Affine 01:04:31
+== Density 01:04:36
+== Dense 01:04:52
+== BoundaryTrace 01:04:58
+== Equal 01:05:07
+== Scale 01:05:14
+== Final 01:05:20
+'RobinDisc.smooth_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.trace_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.exists_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.IsTrace.ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.weakDeriv_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.lambda1_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FH_eq_FE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.FH_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.counterexample_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.section11_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.theorem1_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.theorem2_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.exists_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.alphaStar_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.triangle_beats_disc_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.admH_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinDisc.conjecture_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Alpha1 01:05:27
+== leanchecker Defs 01:05:33
+== leanchecker Triangle 01:05:39
+== leanchecker Disc 01:05:44
+== leanchecker Negative 01:05:50
+== leanchecker Positive 01:05:55
+== leanchecker Bessel 01:06:01
+== leanchecker DiscBessel 01:06:07
+== leanchecker Theorem2 01:06:13
+== leanchecker Main 01:06:18
+== leanchecker Sobolev 01:06:24
+== leanchecker Affine 01:06:29
+== leanchecker Density 01:06:35
+== leanchecker Dense 01:06:41
+== leanchecker BoundaryTrace 01:06:47
+== leanchecker Equal 01:06:52
+== leanchecker Scale 01:06:58
+== leanchecker Final 01:07:04
+ALL OK 01:07:10
+END 2026-12-31T01:07:11Z exit 0

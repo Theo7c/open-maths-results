@@ -109,7 +109,7 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Robin eigenvalue and the disc](../problems/robin-disc-conjecture/README.md)
 
-[![Part Lean](../assets/status-part.svg)](../problems/robin-disc-conjecture/lean-theorems-1-2/README.md) <sup>3</sup> · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/robin-disc-conjecture/lean/REPORT.md)
 
 - **The question.** Among convex shapes, is the disc always the one with the smallest first Robin eigenvalue, scaled by perimeter? Freitas and Laugesen conjectured so ([arXiv v2, 2019](https://arxiv.org/abs/1811.05573v2)).
 - **What is shown.** No: thin triangles beat the disc.<sup>3</sup>
@@ -371,7 +371,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 <sup>1</sup> The K<sub>10,n</sub> [Lean proof](../problems/brualdi-shen-directed-four-cycle-decomposition/ten-rows/lean-d8/README.md) uses `native_decide`, so it also trusts Lean's compiler.
 <sup>2</sup> The plane case is checked in full. In 3D only [one step](../problems/floating-body-homothety-conjecture/lean-twocap/README.md) is.
-<sup>3</sup> Lean checks that the disc is beaten for every α < 0 (not claimed as new) and every 0 < α < 21.28, using smooth trial functions. The exact minimum for small α is a paper proof.<br>
+<sup>3</sup> Lean checks, for the usual H¹ eigenvalue, that the disc is beaten for every α < 0 (not claimed as new) and every 0 < α < α∗ ≈ 21.30. The exact minimum for small α is a paper proof.<br>
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](../problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
 <sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
 <sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](../problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>

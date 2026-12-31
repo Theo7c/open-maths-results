@@ -1,6 +1,6 @@
 # Related work
 
-**Status.** Bounded searches of free public sources, last refreshed on 28 December 2026. No proof or disproof of the conjecture treated here was found, for any range of α. That is a search result, not evidence of novelty.
+**Status.** Bounded searches of free public sources, last refreshed on 28 December 2026. No earlier proof or disproof of the conjecture for the positive range of α was found. The negative range already follows from Kielty's thin-domain estimate (arXiv:2105.02323, equations (15)-(16)) with monotonicity in the parameter. That is a search result, not evidence of novelty.
 
 ## Source of the conjecture
 
