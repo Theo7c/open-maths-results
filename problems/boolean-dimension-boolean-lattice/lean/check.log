@@ -1,27 +1,37 @@
-result BDIM commit a6cbb75e3f2b34bbffc7280c44aaabdcbb8e1635
-Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
-mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-ca2286c9024da9da2bb2070a97eada40322a9765bfff0361e43318227e6f1a07  ./BDIM/Split.lean
-b80d1a266ad86742368ba507e74bf6231667fbcec60b9f099944e0a7c2d1005f  ./BDIM/Main.lean
-843c221a7636a0b91a46fc69283583bcd54c34deb031f8fe15ade1c0cc73f8f1  ./BDIM/Area.lean
-98ac0fb30b1bc5bf434d34caa9e22d2d8bbe0f27ba0ce68ceb411a5474300f30  ./BDIM/Count.lean
-5d2547e232615d3360ab931b98ae1ba2965044e93bd3f298447285d4d94f559a  ./BDIM/Real.lean
-f296fb99cd5e60f93df65443f6fcaf17f81563afa7c89eeaab31f70294e0c952  ./BDIM/Upper.lean
-6339a76f5f4c2e8d247c2d4871eb591150f03c1dcabfc8293aeefaafb721303b  ./BDIM/Refine.lean
-2d081f9586afddb436aa68e1f6415cc8b6e4cdecdc13e76f6ef13fbc6c6ab352  ./BDIM/Defs.lean
-744a2e2a3c58f597e58d8a6611634e3c8511d7229022d5c53eb31226cbe2ecec  ./BDIM.lean
-ℹ [8931/8933] Built BDIM.Main (4.5s)
-info: BDIM/Main.lean:66:0: 'BDIM.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: BDIM/Main.lean:67:0: 'BDIM.upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: BDIM/Main.lean:68:0: 'BDIM.orderOfMagnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (8933 jobs).
-lake build exit 0
-kernel replay BDIM.Area exit 0
-kernel replay BDIM.Count exit 0
-kernel replay BDIM.Defs exit 0
-kernel replay BDIM.Main exit 0
-kernel replay BDIM.Real exit 0
-kernel replay BDIM.Refine exit 0
-kernel replay BDIM.Split exit 0
-kernel replay BDIM.Upper exit 0
-overall exit 0
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== BDIM.Defs
+== BDIM.Real
+== BDIM.Split
+== BDIM.Area
+== BDIM.Count
+== BDIM.Refine
+== BDIM.Upper
+== BDIM.Main
+'BDIM.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.orderOfMagnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+== BDIM.Numeric
+'BDIM.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.numericBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.numericBdim' depends on axioms: [propext, Classical.choice, Quot.sound]
+== BDIM
+== leanchecker BDIM.Defs
+passed
+== leanchecker BDIM.Real
+passed
+== leanchecker BDIM.Split
+passed
+== leanchecker BDIM.Area
+passed
+== leanchecker BDIM.Count
+passed
+== leanchecker BDIM.Refine
+passed
+== leanchecker BDIM.Upper
+passed
+== leanchecker BDIM.Main
+passed
+== leanchecker BDIM.Numeric
+passed
+ALL OK 2026-12-31T03:05:00Z

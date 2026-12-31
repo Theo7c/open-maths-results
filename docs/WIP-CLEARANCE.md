@@ -125,3 +125,7 @@ The row claims only the average-degree half, and all of it is now proved in Lean
 ## Row 57, 31 December 2026
 
 Lean now proves the negative answers, the criteria (Theorems A, B, C and Corollary B1), the stated answers for E1 to E6 in explicit ring models and the low-dimensional cases. GPT 6.2 Sol (medium) compared the statements with the source, rebuilt and replayed the modules and passed them with fixes, since made and not re-read ([review](../problems/trace-canonical-module-annihilator-ext/reviews/review-gpt-sol.md)). All 38 modules were rebuilt and replayed again before publication ([record](../problems/trace-canonical-module-annihilator-ext/lean/check.log)). The identification of the models with the named rings is written, not Lean; the row's claim is about the existence of the counterexamples, which the models themselves give.
+
+## Row 21, 31 December 2026
+
+The row claims the order of magnitude. Lean proves 0.0126 n ≤ bdim(B_n) ≤ n and Θ(n). The sharper bound ⌈5n/6⌉ is the source paper's and is marked cited; the claim does not depend on it. GPT 6.2 Sol (medium) compared the statements with the source, rebuilt and replayed the modules and passed them with fixes, since made and not re-read ([review](../problems/boolean-dimension-boolean-lattice/reviews/review-gpt-sol.md)). All modules were rebuilt and replayed again before publication ([record](../problems/boolean-dimension-boolean-lattice/lean/check.log)).

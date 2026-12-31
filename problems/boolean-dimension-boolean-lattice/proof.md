@@ -1,6 +1,6 @@
 # A linear lower bound for the Boolean dimension of the Boolean lattice
 
-Status: AI-written proof, checked by one AI reviewer of the author's model family and by a cross-family AI final review (GPT 6.2 Sol, OpenAI), which found it holds; see PROVENANCE.md. Not peer reviewed. Theorem 7.1 and the order of magnitude Θ(n) also have a [Lean proof](lean/README.md). Novelty and priority are not established.
+Status: AI-written proof, checked by one AI reviewer of the author's model family and by a cross-family AI final review (GPT 6.2 Sol, OpenAI), which found it holds; see PROVENANCE.md. Not peer reviewed. [Lean](lean/README.md) verifies the general bound of Theorem 7.1, that at α = 13/25 the coefficient lies strictly between 0.0126 and 0.01261 (so 0.0126 n ≤ bdim(B_n)), and that bdim(B_n) = Θ(n), using n orders for the upper bound. Novelty and priority are not established.
 
 Labels: PROVED / CITED (source and number) / COMPUTED (script and range) / HEURISTIC / GAP. No GAP is known in the proof of Theorem 7.1. Section numbers (3, 6, 7, 8) are those of the reviewed notes; the sections left out are not used in the proof.
 
@@ -24,7 +24,7 @@ Notation as in arXiv 2307.16671v2: a Boolean realizer of $B_n$ of size $d$ is $(
 **Credit and scope.** This theorem is a short corollary of Chattopadhyay, Lovett and Vinyals (CCC 2019, LIPIcs 137:14): their Lemma 3.5 holds for GT oracles (stated after their Lemma 3.7), and the proof of their Lemma 4.9 then gives P^GT(DISJ_n) = Ω(n) at once. The linear lower bound is theirs in substance; what is added here is only the translation to Boolean dimension (§3) and a self-contained write-up. Earlier work on the same query model: according to a December 2026 note by T. Werby (Zenodo, doi 10.5281/zenodo.25293439), Gröger and Turán ("On linear decision trees computing Boolean functions", ICALP 1991, LNCS 510, 707-718) already had the four-rectangle split behind Lemma 7.2 and linear lower bounds for inner product; Werby cites it from the 1990 preliminary report (University of Illinois at Chicago, Research Report in Computer Science No. 44). A September 1990 report version is hosted by G. Turán (https://homepages.math.uic.edu/~gyt/papers/GrogerTuranICALP.pdf); the cross-family final reviewer read it and reports that its Lemma 1 has the equal-side split and its §5 extends the inner-product bounds to arbitrary separable tests, and found no disjointness or Boolean-dimension result in it. We have not read it ourselves, nor the 1991 proceedings text. The Stabbing Planes paper (arXiv 1710.03219v3, Theorem 20; statement and surrounding text read, proof not checked) gives a real-communication lower bound for disjointness of about n^(1/5) rounds, which it says CLV improved to Ω(n/log² n); both are weaker than linear. Related, not read: the literature on real communication complexity (Krajíček 1998; Hrubeš-Pudlák), where comparisons of real numbers are the basic step. The first reviewer found a rounding slip in CLV's printed proof of their Lemma 3.6 (at a = 5, b = 3); we do not rely on it and use our own Lemma 7.2. Not checked: whether the bound also follows directly from those real-communication results; Nešetřil-Pudlák 1989 and Gambosi-Nešetřil-Talamo were not read.
 **Theorem 7.1.** For every n ≥ 1 and every α∈(1/2, log2(3)−1),
   bdim(B_n) ≥ n·(log2 3 − 1 − α) / log2 κ_α,  where κ_α = 2/(4^α − 2).
-With α=0.52 this is about 0.0126·n. Together with ⌈5n/6⌉ (CITED 2307.16671v2), **bdim(B_n)=Θ(n)**. This answers q:bdim_lat for order of magnitude, against the authors' stated belief of o(n).
+With α = 13/25 = 0.52 the coefficient lies strictly between 0.0126 and 0.01261, so 0.0126·n ≤ bdim(B_n) (Lean). The explicit coefficient is a specialisation of CLV's method; Lemma 7.2 is the independent proof of the split used here. Lean obtains Θ(n) from the upper bound n. Together with ⌈5n/6⌉ (CITED 2307.16671v2), **bdim(B_n)=Θ(n)**. This answers q:bdim_lat for order of magnitude, against the authors' stated belief of o(n).
 
 Setup. Take a realizer ((L_1..L_d),φ). Let I be the 2^n×2^n inclusion matrix, I(A,B)=[A⊆B], and M_i(A,B)=[A ≤_{L_i} B]. Then I = φ(M_1,…,M_d) entrywise.
 
@@ -62,7 +62,7 @@ On the published B_6 realizer (5 orders), area_check.py builds the Lemma 7.4 par
 - the 1-rectangles cover exactly 3^6 entries, each of size ≤ 2^6;
 - 1-area ≥ 3^n2^{n(α−1)}, and total ≤ κ_α^5 4^{nα}.
 
-All checks pass. Negative control: with only the first 4 orders, the inclusion-monochromatic assertion fails, as it should. The scripted best constant is c=0.01262 at α=0.5184.
+All checks pass. Negative control: with only the first 4 orders, the inclusion-monochromatic assertion fails, as it should. The best value found by the script is c = 0.01262 at α = 0.5184.
 
 At n=6 the bound itself is vacuous (it gives d ≥ 0.08), so this tests the logic of the lemmas on real data, not the strength of the bound.
 

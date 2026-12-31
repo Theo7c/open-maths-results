@@ -1,6 +1,6 @@
 # Lean check: the Boolean dimension of the Boolean lattice has order n
 
-**Status: complete for the published question and for Theorem 7.1 of the [written proof](../proof.md).** The Lean code was written by Claude. The formal statements were compared with the source paper by two other AI runs, and not by a human.
+**Status: complete for the published question and for Theorem 7.1 of the [written proof](../proof.md).** The Lean code was written by Claude. The earlier statements (all but those in `BDIM/Numeric.lean`) were compared with the source paper by two other AI runs. On 31 December 2026 GPT 6.2 Sol (OpenAI) compared all of them, the ones about 0.0126 included. No human has.
 
 **Credit.** The method is that of Chattopadhyay, Lovett and Vinyals, ["Equality alone does not simulate randomness"](https://doi.org/10.4230/LIPIcs.CCC.2019.14) (CCC 2019). The linear lower bound is theirs in substance: see the [note](../README.md).
 
@@ -22,13 +22,15 @@ theorem upperBound : UpperBound
 theorem orderOfMagnitude : OrderOfMagnitude
 ```
 
-The question is Question 1 of Briański, Hodor, La, Micek and Michno, [arXiv:2307.16671v2](https://arxiv.org/abs/2307.16671v2): "What is the order of magnitude of bdim(B_n)?" The definitions and statements are in [BDIM/Defs.lean](BDIM/Defs.lean). The theorems are in [BDIM/Main.lean](BDIM/Main.lean) and [BDIM/Upper.lean](BDIM/Upper.lean).
+The question is Question 1 of Briański, Hodor, La, Micek and Michno, [arXiv:2307.16671v2](https://arxiv.org/abs/2307.16671v2): "What is the order of magnitude of bdim(B_n)?" The definitions and statements are in [BDIM/Defs.lean](BDIM/Defs.lean). The theorems are in [BDIM/Main.lean](BDIM/Main.lean), [BDIM/Upper.lean](BDIM/Upper.lean) and [BDIM/Numeric.lean](BDIM/Numeric.lean).
 
 | Lean theorem | Content |
 |---|---|
 | `lowerBound` | Theorem 7.1: every Boolean realizer of B_n has size at least n(log₂3 − 1 − α)/log₂(2/(4^α − 2)), for every α in (1/2, log₂3 − 1) |
 | `upperBound` | B_n has a Boolean realizer of size n |
 | `orderOfMagnitude` | the minimum that defines bdim(B_n) is attained, and bdim(B_n) = Θ(n) |
+| `numericBound`, `numericBdim` | every realizer of B_n has size at least 0.0126 n, so bdim(B_n) ≥ 0.0126 n, for every n |
+| `rounding` | the lower-bound formula at α = 0.52, divided by n, lies strictly between 0.0126 and 0.01261 |
 
 ## Points to check
 
@@ -39,7 +41,7 @@ The question is Question 1 of Briański, Hodor, La, Micek and Michno, [arXiv:230
 ## Not covered by Lean
 
 - The paper's better upper bound ⌈5n/6⌉. Lean proves the weaker bound n, which is enough for Θ(n).
-- The numerical constant 0.0126. Lean proves the formula it comes from.
+- That α = 0.52 is close to the best α, and the best value 0.01262 at α = 0.5184: these stay computed.
 - The communication-complexity statements (Lemma 3.1 and Remark (a)), Remark (b) and the n = 6 computation.
 - Lemmas 7.3 and 7.4 as worded: see below.
 - Whether the result is new: see [prior art](../PRIOR-ART.md).
@@ -48,17 +50,8 @@ The question is Question 1 of Briański, Hodor, La, Micek and Michno, [arXiv:230
 
 ## Check it
 
-With elan installed and about 8 GB of disk for Mathlib:
+With the packages folder of a built Mathlib at commit `d13f23b723b8a846827a245b89c10fc7d3f11612` (Lean 4.34.1):
 
-    lake exe cache get
-    lake build
+    MATHLIB_PACKAGES=<that folder> RECHECK=1 ./build.sh
 
-**Results, 28 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The log, with the checksum of each Lean file, is [check.log](check.log).
-
-| Check | Result |
-|---|---|
-| `lake build` in a fresh folder | passed |
-| Replay of all 8 modules in Lean's kernel | passed |
-| Axioms used by the three theorems | only `propext`, `Classical.choice` and `Quot.sound` |
-| `sorry`, `native_decide` or added axioms | none |
-| Statements compared with the source | Claude Sonnet (Anthropic, same family as the author) and Gemini Helium (Google) each read the arXiv text and say the statements match, with notes only. The notes are included above |
+The script builds from an empty `.lake/build`, replays the modules in Lean's kernel with `leanchecker`, and writes [replay-log.txt](replay-log.txt). See [REPORT.md](REPORT.md).

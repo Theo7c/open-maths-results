@@ -6,3 +6,4 @@ import BDIM.Count
 import BDIM.Refine
 import BDIM.Upper
 import BDIM.Main
+import BDIM.Numeric

@@ -1,0 +1,47 @@
+Lean (version 4.34.1, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+706c5f98726350c183c7ac5706440c146c42b8bdd84ade25a199b1d1e97544fe  BDIM.lean
+843c221a7636a0b91a46fc69283583bcd54c34deb031f8fe15ade1c0cc73f8f1  BDIM/Area.lean
+98ac0fb30b1bc5bf434d34caa9e22d2d8bbe0f27ba0ce68ceb411a5474300f30  BDIM/Count.lean
+2d081f9586afddb436aa68e1f6415cc8b6e4cdecdc13e76f6ef13fbc6c6ab352  BDIM/Defs.lean
+b80d1a266ad86742368ba507e74bf6231667fbcec60b9f099944e0a7c2d1005f  BDIM/Main.lean
+7333a56742e64721a4df10fd529e955019f6bf835f5ac47bcb5616477938e153  BDIM/Numeric.lean
+5d2547e232615d3360ab931b98ae1ba2965044e93bd3f298447285d4d94f559a  BDIM/Real.lean
+6339a76f5f4c2e8d247c2d4871eb591150f03c1dcabfc8293aeefaafb721303b  BDIM/Refine.lean
+ca2286c9024da9da2bb2070a97eada40322a9765bfff0361e43318227e6f1a07  BDIM/Split.lean
+f296fb99cd5e60f93df65443f6fcaf17f81563afa7c89eeaab31f70294e0c952  BDIM/Upper.lean
+== BDIM.Defs
+== BDIM.Real
+== BDIM.Split
+== BDIM.Area
+== BDIM.Count
+== BDIM.Refine
+== BDIM.Upper
+== BDIM.Main
+'BDIM.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.orderOfMagnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+== BDIM.Numeric
+'BDIM.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.numericBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BDIM.numericBdim' depends on axioms: [propext, Classical.choice, Quot.sound]
+== BDIM
+== leanchecker BDIM.Defs
+passed
+== leanchecker BDIM.Real
+passed
+== leanchecker BDIM.Split
+passed
+== leanchecker BDIM.Area
+passed
+== leanchecker BDIM.Count
+passed
+== leanchecker BDIM.Refine
+passed
+== leanchecker BDIM.Upper
+passed
+== leanchecker BDIM.Main
+passed
+== leanchecker BDIM.Numeric
+passed
+ALL OK 2026-12-31T02:56:22Z

@@ -236,11 +236,11 @@ No human verification or novelty claim. Both bounds are also [proved in Lean](pr
 
 ## Work in progress: Boolean dimension, 28 December 2026
 
-No human verification or novelty claim. The lower bound and the order of magnitude are also [proved in Lean](problems/boolean-dimension-boolean-lattice/lean/README.md), by Claude; Claude and Gemini Helium compared the formal statements with the source. The main method is that of Chattopadhyay, Lovett and Vinyals (2019).
+No human verification or novelty claim. The lower bound and the order of magnitude are also [proved in Lean](problems/boolean-dimension-boolean-lattice/lean/README.md), by Claude; Claude and Gemini Helium, and later GPT 6.2 Sol, compared the formal statements with the source. The main method is that of Chattopadhyay, Lovett and Vinyals (2019).
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [The Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before small wording fixes) |
+| [The Boolean dimension of the Boolean lattice](problems/boolean-dimension-boolean-lattice/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before small wording fixes); the Lean extension reviewed by GPT 6.2 Sol on 31 December |
 
 ## Work in progress: unions of commutative semigroups, 28 December 2026
 
