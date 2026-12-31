@@ -1,0 +1,202 @@
+== Defs 22:02:42
+== Scalar 22:03:16
+== Gauss1 22:04:18
+== Gauss2 22:06:19
+== Meas 22:08:28
+== Nuc 22:10:40
+== Tail 22:12:54
+== Nys 22:15:10
+== Err 22:17:32
+== Expect 22:19:52
+== Main 22:22:10
+== Mat 22:24:23
+== Nuc2 22:26:43
+SketchReal/Nuc2.lean:107:12: warning: This simp argument is unused:
+  ← he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [← h]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== GaussM 22:29:04
+== Haar 22:31:27
+== Proj 22:33:41
+== GaussUp 22:35:56
+== Schur 22:38:17
+== TrueC 22:40:40
+SketchReal/TrueC.lean:222:4: warning: Unused tactic linter: `change _ ≤ nuclearNorm _ + nuclearNorm _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+== Weights 22:43:07
+SketchReal/Weights.lean:321:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SketchReal/Weights.lean:322:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SketchReal/Weights.lean:328:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SketchReal/Weights.lean:313:38: warning: This simp argument is unused:
+  hT'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hT.ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SketchReal/Weights.lean:464:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+SketchReal/Weights.lean:464:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+SketchReal/Weights.lean:464:16: warning: Unused tactic linter: `refine Finset.sum_congr rfl fun i _ => ?_` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SketchReal/Weights.lean:464:62: warning: Unused tactic linter: `simp [top, bot, mul_apply]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SketchReal/Weights.lean:684:39: warning: `if_true` has been deprecated: Use `ite_true` instead
+== HaarMore 22:43:52
+== Comb 22:44:06
+== GenAvg 22:44:26
+SketchReal/GenAvg.lean:201:53: warning: This simp argument is unused:
+  Matrix.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_assoc, Matrix.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SketchReal/GenAvg.lean:219:5: warning: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SketchReal/GenAvg.lean:363:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+SketchReal/GenAvg.lean:415:44: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SketchReal/GenAvg.lean:502:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== Gain 22:45:50
+== GenNys 22:46:15
+SketchReal/GenNys.lean:251:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+SketchReal/GenNys.lean:442:15: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.zero_apply, ENNReal.ofReal_eq_zero] at hg
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== Near1 22:46:44
+SketchReal/Near1.lean:165:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+SketchReal/Near1.lean:249:8: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+== Core 22:47:06
+SketchReal/Core.lean:375:8: warning: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [app_apply, mulVec, dotProduct, conjTranspose_apply, hVy, star_mul', star_sum, RCLike.star_def,
+    RCLike.conj_ofReal, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SketchReal/Core.lean:376:58: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [RCLike.conj_conj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== NearZ 22:47:19
+SketchReal/NearZ.lean:237:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+== NearQ 22:47:48
+== Full 22:48:27
+== Audit 22:48:33
+SketchReal.not_nystromOptimalAt : ∀ (𝕜 : Type) [inst : RCLike 𝕜] (q k : ℕ),
+  q + SketchReal.alpha 𝕜 < k → ¬SketchReal.NystromOptimalAt 𝕜 (k + 1) k (k + 1) q
+SketchReal.fails_for_every_q : ∀ (𝕜 : Type) [inst : RCLike 𝕜] (q : ℕ),
+  ∃ n l r, q + SketchReal.alpha 𝕜 < l ∧ l ≤ r ∧ r ≤ n ∧ ¬SketchReal.NystromOptimalAt 𝕜 n l r q
+SketchReal.partC : ¬SketchReal.NystromOptimal ℝ ∧ ¬SketchReal.NystromOptimal ℂ
+SketchReal.partC_pos : ¬SketchReal.NystromOptimalPos ℝ ∧ ¬SketchReal.NystromOptimalPos ℂ
+'SketchReal.not_nystromOptimalAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.fails_for_every_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.partC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.partC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.tailNuc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+SketchReal.nystrom_iff : ∀ (𝕜 : Type) [inst : RCLike 𝕜] {n l r q : ℕ},
+  q + SketchReal.alpha 𝕜 < l → l ≤ r → r ≤ n → (SketchReal.NystromOptimalAt 𝕜 n l r q ↔ r = l ∨ q = 0 ∧ 2 * r ≤ n)
+SketchReal.nystrom_false : ∀ (𝕜 : Type) [inst : RCLike 𝕜] {n l r q : ℕ},
+  q + SketchReal.alpha 𝕜 < l → l < r → r ≤ n → 0 < q ∨ n < 2 * r → ¬SketchReal.NystromOptimalAt 𝕜 n l r q
+SketchReal.genNys_not_optimal : ∀ (𝕜 : Type) [inst : RCLike 𝕜] {d n k l r q : ℕ},
+  q + SketchReal.alpha 𝕜 < l →
+    l + SketchReal.alpha 𝕜 < k →
+      k ≤ d →
+        l < r →
+          r ≤ d →
+            r ≤ n →
+              ∃ Θ x P,
+                ∃ (_ : IsProbabilityMeasure P),
+                  ∃ Ω Ψ,
+                    Measurable Ω ∧
+                      Measurable Ψ ∧
+                        (∀ (θ : Θ), (Ω θ).rank = l) ∧
+                          (∀ (θ : Θ), (Ψ θ).rank = k) ∧
+                            (Measurable fun x => SketchReal.gnp x.1 x.2.1 x.2.2) ∧
+                              ∃ ρ,
+                                0 ≤ ρ ∧
+                                  ρ < 1 ∧
+                                    (SketchReal.worst P r q fun θ A => SketchReal.gnp (Ψ θ) (A * Ω θ) ((Ψ θ)ᴴ * A)) ≠
+                                        ∞ ∧
+                                      ∀ (Θ' : Type) [inst_1 : MeasurableSpace Θ'] (P' : Measure Θ')
+                                        [IsProbabilityMeasure P'] (Ω' : Θ' → Matrix (Fin n) (Fin l) 𝕜)
+                                        (Ψ' : Θ' → Matrix (Fin d) (Fin k) 𝕜),
+                                        Measurable Ω' →
+                                          Measurable Ψ' →
+                                            (∀ᵐ (θ : Θ') ∂P', (Ω' θ).rank = l) →
+                                              (∀ᵐ (θ : Θ') ∂P', (Ψ' θ).rank = k) →
+                                                ((SketchReal.worst P r q fun θ A =>
+                                                      SketchReal.gnp (Ψ θ) (A * Ω θ) ((Ψ θ)ᴴ * A)) ≤
+                                                    ENNReal.ofReal ρ *
+                                                      SketchReal.worst P' r q fun θ =>
+                                                        SketchReal.genNys (Ω' θ) (Ψ' θ)) ∧
+                                                  (SketchReal.worst P r q fun θ A =>
+                                                      SketchReal.gnp (Ψ θ) (A * Ω θ) ((Ψ θ)ᴴ * A)) <
+                                                    SketchReal.worst P' r q fun θ => SketchReal.genNys (Ω' θ) (Ψ' θ)
+'SketchReal.nystrom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.nystrom_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.true_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.true_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.genNys_not_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.gnp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.pinv_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Defs 22:48:39
+== leanchecker Scalar 22:48:44
+== leanchecker Gauss1 22:48:50
+== leanchecker Gauss2 22:48:55
+== leanchecker Meas 22:49:01
+== leanchecker Nuc 22:49:06
+== leanchecker Tail 22:49:12
+== leanchecker Nys 22:49:17
+== leanchecker Err 22:49:22
+== leanchecker Expect 22:49:28
+== leanchecker Main 22:49:34
+== leanchecker Mat 22:49:39
+== leanchecker Nuc2 22:49:45
+== leanchecker GaussM 22:49:51
+== leanchecker Haar 22:50:33
+== leanchecker Proj 22:51:25
+== leanchecker GaussUp 22:52:14
+== leanchecker Schur 22:53:05
+== leanchecker TrueC 22:53:56
+== leanchecker Weights 22:54:47
+== leanchecker HaarMore 22:55:40
+== leanchecker Comb 22:56:30
+== leanchecker GenAvg 22:57:22
+== leanchecker Gain 22:58:10
+== leanchecker GenNys 22:59:01
+== leanchecker Near1 22:59:54
+== leanchecker Core 23:00:46
+== leanchecker NearZ 23:01:37
+== leanchecker NearQ 23:02:25
+== leanchecker Full 23:03:12
+== leanchecker Audit 23:03:59
+ALL OK 23:04:49

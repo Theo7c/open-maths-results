@@ -322,9 +322,9 @@ No human verification or novelty claim. The theorem is also [proved in Lean](pro
 
 [Proofs and computations](problems/trace-canonical-module-annihilator-ext/PROVENANCE.md) and [partial Lean proof](problems/trace-canonical-module-annihilator-ext/lean/README.md) (the answers to both parts) by Claude; reviewed by Gemini 4 Neon and DeepSeek V4.1 Flash; Claude Sonnet and Gemini Helium compared the formal statement with the published question. No human verification or novelty claim.
 
-## Work in progress: optimality of random orthonormal sketches, 28 December 2026
+## Optimality of random orthonormal sketches, 28 December 2026
 
-[Proof](problems/optimality-of-random-orthonormal-sketches/PROVENANCE.md) and partial Lean proofs ([parts (a), (b) and a case of (c)](problems/optimality-of-random-orthonormal-sketches/lean/README.md); [a second case of (c)](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md)) by Claude; reviewed by GPT 6.2 Sol and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
+[Proof](problems/optimality-of-random-orthonormal-sketches/PROVENANCE.md) and partial Lean proofs ([parts (a), (b) and a case of (c)](problems/optimality-of-random-orthonormal-sketches/lean/README.md); [a second case of (c)](problems/optimality-of-random-orthonormal-sketches/lean-c-q1/README.md)) by Claude; reviewed by GPT 6.2 Sol and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. On 30 December Claude proved the exact list for (c) and the fixed-size statement (d) [in Lean](problems/optimality-of-random-orthonormal-sketches/lean-c-d/REPORT.md), and GPT 6.2 Sol [reviewed it](problems/optimality-of-random-orthonormal-sketches/reviews/review-gpt-sol.md). No human verification or novelty claim.
 
 ## Two conjectures of Pinkus on interpolation by matrices, 28 December 2026
 

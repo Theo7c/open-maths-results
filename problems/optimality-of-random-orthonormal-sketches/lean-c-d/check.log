@@ -1,0 +1,101 @@
+Rebuild and kernel replay before publication, 31 December 2026 UTC (result lines only).
+Covers ../lean/ (lines 'replay SKETCH.M': leanchecker on that module) and this folder.
+
+replay SKETCH.Defs
+replay SKETCH.Mat
+replay SKETCH.Gauss1
+replay SKETCH.CounterC
+replay SKETCH.Meas
+replay SKETCH.Gauss2
+replay SKETCH.Gauss3
+replay SKETCH.Sanity
+replay SKETCH.Haar
+replay SKETCH.Common
+replay SKETCH.PartB1
+replay SKETCH.PartA1
+replay SKETCH.PartB2
+replay SKETCH.PartA2
+replay SKETCH.PartB
+replay SKETCH.PartA
+replay SKETCH.Main
+== Defs 00:50:44
+== Scalar 00:50:49
+== Gauss1 00:50:59
+== Gauss2 00:51:06
+== Meas 00:51:13
+== Nuc 00:51:17
+== Tail 00:51:26
+== Nys 00:51:35
+== Err 00:51:48
+== Expect 00:51:58
+== Main 00:52:07
+== Mat 00:52:16
+== Nuc2 00:52:29
+== GaussM 00:52:43
+== Haar 00:52:58
+== Proj 00:53:08
+== GaussUp 00:53:16
+== Schur 00:53:28
+== TrueC 00:53:49
+== Weights 00:54:18
+== HaarMore 00:54:43
+== Comb 00:54:55
+== GenAvg 00:55:14
+== Gain 00:56:36
+== GenNys 00:56:49
+== Near1 00:57:17
+== Core 00:57:38
+== NearZ 00:57:52
+== NearQ 00:58:22
+== Full 00:58:59
+== Audit 00:59:04
+'SketchReal.not_nystromOptimalAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.fails_for_every_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.partC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.partC_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.tailNuc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.nystrom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.nystrom_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.true_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.true_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.genNys_not_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.gnp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SketchReal.pinv_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Defs 00:59:09
+== leanchecker Scalar 00:59:15
+== leanchecker Gauss1 00:59:21
+== leanchecker Gauss2 00:59:27
+== leanchecker Meas 00:59:33
+== leanchecker Nuc 00:59:39
+== leanchecker Tail 00:59:44
+== leanchecker Nys 00:59:50
+== leanchecker Err 00:59:56
+== leanchecker Expect 01:00:02
+== leanchecker Main 01:00:08
+== leanchecker Mat 01:00:14
+== leanchecker Nuc2 01:00:20
+== leanchecker GaussM 01:00:26
+== leanchecker Haar 01:00:32
+== leanchecker Proj 01:00:38
+== leanchecker GaussUp 01:00:43
+== leanchecker Schur 01:00:49
+== leanchecker TrueC 01:00:55
+== leanchecker Weights 01:01:01
+== leanchecker HaarMore 01:01:07
+== leanchecker Comb 01:01:13
+== leanchecker GenAvg 01:01:19
+== leanchecker Gain 01:01:25
+== leanchecker GenNys 01:01:31
+== leanchecker Near1 01:01:38
+== leanchecker Core 01:01:44
+== leanchecker NearZ 01:01:50
+== leanchecker NearQ 01:01:56
+== leanchecker Full 01:02:02
+== leanchecker Audit 01:02:07
+ALL OK 01:02:13
+'SKETCH.partA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SKETCH.partB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SKETCH.partC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SKETCH.lsq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SKETCH.tailSq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL58 OK

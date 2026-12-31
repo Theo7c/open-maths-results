@@ -101,3 +101,7 @@ GPT 6.2 Sol (medium) compared `SSEBand.band_statement` and its definitions with 
 ## Row 3, 30-31 December 2026
 
 The Lean proof now covers the whole claim (`TCHSH.conjecture1`), including the step from the operator inequality to the conjecture. GPT 6.2 Sol (medium) compared the statements with the published paper, rebuilt and replayed the modules and passed it with wording fixes, since made and not re-read ([review](../problems/tilted-chsh-robust-self-testing/reviews/review-gpt-sol.md)). All 162 modules were compiled from scratch and replayed again before publication ([record](../problems/tilted-chsh-robust-self-testing/lean/check.log)).
+
+## Row 58, 31 December 2026
+
+The whole claim in the row is now in Lean: (a) and (b) (`SKETCH.partA`, `SKETCH.partB`) and the exact cases of (c) over both fields (`SketchReal.nystrom_iff`, `nystrom_false`). GPT 6.2 Sol (medium) compared the statements with the paper, rebuilt and replayed the new modules and passed them with wording fixes, since made and not re-read ([review](../problems/optimality-of-random-orthonormal-sketches/reviews/review-gpt-sol.md)). Both Lean packages for these were rebuilt and replayed before publication ([record](../problems/optimality-of-random-orthonormal-sketches/lean-c-d/check.log)). The dimension-free form of the extra generalised Nyström statement is a written proof only and is not in the row.

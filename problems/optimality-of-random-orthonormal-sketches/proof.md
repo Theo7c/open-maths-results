@@ -2,7 +2,7 @@
 
 Source: arXiv:2605.19096v2 (TeX read directly).
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for parts (a) and (b) and one complex counterexample to (c) with q = 0 ([details](lean/README.md)), and for one with q = 1 by a different argument ([details](lean-c-q1/README.md)); the rest is not. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for parts (a) and (b) ([details](lean/README.md)) and for the exact list in (c) and the fixed-size statement (d) ([details](lean-c-d/REPORT.md)); Theorem D2 and the separate error formulas are not. Not peer reviewed. Novelty and priority are not established.
 
 **Notation.** K = R or C, α = 1 or 0. Haar = invariant law on the orthogonal/unitary group. Π_X = projection onto range X. ‖·‖ is Frobenius or Euclidean, ‖·‖_* nuclear. H/Ω = H − HΩ(Ω*HΩ)⁺Ω*H. "tail" = tail_q = the squared Frobenius error (for A) or trace error (for H) of the best rank-q approximation. ALG is assumed measurable, so that the expectations are defined (they may be infinite); it may also use independent randomness.
 
@@ -27,7 +27,7 @@ So no algorithm beats the randomized SVD on this prior. Also ‖(I−P)A‖² = 
 
 ## (a) Sketch-and-solve: PROVED
 
-Here r + α < ℓ ≤ n, as the source's formula needs. Take A = Q[I_r 0] with [Q Q_⊥] Haar, and B = b e₁*, b = Qx + Q_⊥z, with z uniform on the unit sphere of K^{n−r} and x uniform on the ball B_τ of K^r, all independent. Then rank A = r and ‖B−AA⁺B‖ = 1. The error is at least 1 + ‖x−g‖², where g is the top r-block of the first column of ALG.
+Here r + α < ℓ ≤ n, as the source's formula needs. Here the data have p ≥ 1 columns, as in the source and in Lean (with p = 0 no input has a nonzero residual). Take A = Q[I_r 0] with [Q Q_⊥] Haar, and B = b e₁*, b = Qx + Q_⊥z, with z uniform on the unit sphere of K^{n−r} and x uniform on the ball B_τ of K^r, all independent. Then rank A = r and ‖B−AA⁺B‖ = 1. The error is at least 1 + ‖x−g‖², where g is the top r-block of the first column of ALG.
 
 Put M = Ω*Q, N = Ω*Q_⊥, so MM* + NN* = I; M has rank r a.s. Let Π = Π_M. It commutes with NN* = I − MM*. Hence N⁺ΠN is an orthogonal projection and W = I − 2N⁺ΠN is a unitary involution with NW = (I−2Π)N. Let δ = 2M⁺Nz and T(Q,x,z) = (Q, x+δ, Wz).
 
@@ -77,7 +77,7 @@ Example: K = C, n = r = 2, ℓ = 1, q = 0 (r = n is allowed by "ℓ ≤ r ≤ n"
 Let GN = AΩ(Ψ*AΩ)⁺Ψ*A, k > ℓ+α.
 
 ### Theorem D1 (fixed d): PROVED
-All comparisons in (d) are within full-rank embeddings (with a zero right embedding and q = 0 the ratio is 1, so the unrestricted comparison fails). Let Ω be full rank and rotation invariant, Ψ ∈ K^{d×k} an independent random orthonormal embedding, and
+All comparisons in (d) are within full-rank embeddings. Let Ω be full rank and rotation invariant, Ψ ∈ K^{d×k} an independent random orthonormal embedding, and
 GN⁺ = GN + Ψ(Ψ*A − Ψ*GN).
 For every A of rank ≥ ℓ, with R = (I−Π_{AΩ})A,
 E‖A−GN⁺‖² = ((d−k)/(d−ℓ))·((k−α)/(k−ℓ−α))·E‖R‖²,
@@ -86,7 +86,7 @@ The factors differ by exactly (k−ℓ)/(d−ℓ) > 0. So for r ≥ k the worst-
 
 *Proof.* A−GN⁺ = (I−ΨΨ*)(A−GN), so ‖A−GN‖² − ‖A−GN⁺‖² = ‖Ψ*(A−GN)‖². With Y = AΩ, A = YY⁺A + R and Ψ*GN = Π_{Ψ*Y}Ψ*A, so Ψ*(A−GN) = (I−Π_{Ψ*Y})Ψ*R. Let [Q Q_⊥] be unitary with range Q = range Y, M = Ψ*Q, N = Ψ*Q_⊥. Conditionally on Ω, rotation invariance on Q^⊥ gives E‖(I−Π_M)NQ_⊥*R‖² = ‖R‖²·E tr((I−Π_M)NN*)/(d−ℓ). Since NN* = I−MM*, the trace is k−ℓ. The GN formula is CITED (Theorem 2.1 applied given Ω). Finally 1 + ((d−k)/(d−ℓ))ℓ/(k−ℓ−α) − (k−ℓ)/(d−ℓ) = ((d−k)/(d−ℓ))(1+ℓ/(k−ℓ−α)). ∎
 
-The correction is the projection onto {X : Ψ*X = Ψ*A}. That projecting onto a convex set containing A never hurts is known (Tropp–Yurtsever–Udell–Cevher, arXiv:1609.00048, §5.1). As d → ∞ this gain vanishes, hence D2.
+The correction is the projection onto {X : Ψ*X = Ψ*A}. That projecting onto a convex set containing A never hurts is known (Tropp–Yurtsever–Udell–Cevher, arXiv:1609.00048, §5.1). For fixed sketch widths this gain vanishes as d → ∞, hence D2.
 
 ### Theorem D2 (dimension-free): PROVED
 Let q+α < ℓ, ℓ+α < k, Ω and Ψ independent Gaussian (full rank), GN_q the best rank-q approximation of GN, and C = (1+q/(ℓ−q−α))(1+ℓ/(k−ℓ−α)). There are λ, η > 0 depending only on (q,ℓ,k,K) such that for all d ≥ k, n ≥ ℓ and all A of rank > q,
@@ -95,7 +95,7 @@ C is the supremum for GN over all dimensions, and by the source's Theorem 4.2(b)
 
 *Proof.* Normalise tail = 1; by invariance A = diag(Λ,D), Λ the top q singular values, ‖D‖ = 1.
 
-*Step 1 (near-extremal inputs).* Inputs with rank A ≤ ℓ are recovered exactly by GN, so assume rank A > ℓ. When q = 0, the statements about σ_q in Steps 1 and 3 are omitted and GN₀ = 0. E‖A−GN‖² ≤ (1+ℓ/(k−ℓ−α))·E tr(A*A/Ω) (by the formula in Theorem D1, since (d−k)/(d−ℓ) ≤ 1 and E‖R‖² = E tr(A*A/Ω)). Let Ω₁ be the top q rows of Ω, Ω₂ the rest, T = Ω₂*D²Ω₂, so E T = I. The variational formula tr(H/Ω) = min_X tr((I−ΩX)*H(I−ΩX)) gives two bounds.
+*Step 1 (near-extremal inputs).* Inputs with rank A ≤ ℓ are recovered exactly by GN, so assume rank A > ℓ. When q = 0, the statements about σ_q in Steps 1 and 3 are omitted and GN₀ = 0. E‖A−GN‖² ≤ (1+ℓ/(k−ℓ−α))·E tr(A*A/Ω) (by the formula for E‖A−GN‖² in Theorem D1, which for a Gaussian Ψ is the Gaussian case of the source's Theorem 2.1 applied conditionally on the right sketch and has no larger factor; since (d−k)/(d−ℓ) ≤ 1 and E‖R‖² = E tr(A*A/Ω)). Let Ω₁ be the top q rows of Ω, Ω₂ the rest, T = Ω₂*D²Ω₂, so E T = I. The variational formula tr(H/Ω) = min_X tr((I−ΩX)*H(I−ΩX)) gives two bounds.
  (i) With X = 0 on the D-columns, and since replacing T by T+εI only raises the minimum over the top columns (T may be singular): E tr(A*A/Ω) ≤ 1 + E tr(Λ⁻² + Ω₁(T+εI)⁻¹Ω₁*)⁻¹ ≤ 1 + E tr(Λ⁻² + Ω₁Ω₁*/(1+ε))⁻¹, by Jensen, as T ↦ (Λ⁻²+Ω₁(T+εI)⁻¹Ω₁*)⁻¹ is concave, T is independent of Ω₁ and E(T+εI) = (1+ε)I. Let ε ↓ 0: E tr(A*A/Ω) ≤ 1 + E tr(Λ⁻² + Ω₁Ω₁*)⁻¹. If σ_q(A) ≤ L this is below 1+q/(ℓ−q−α) by a margin depending only on L, q, ℓ, K.
  (ii) With Λ = ∞ and D-columns of X in ker Ω₁ (orthonormal basis Z₀, dimension ℓ−q ≥ 1): Z₀*TZ₀ is invertible since rank D > ℓ−q; the D-columns cost 1 − tr((Z₀*TZ₀)⁻¹Z₀*Ω₂*D⁴Ω₂Z₀). If D² has an entry x, let w₀ be the matching Gaussian vector in K^{ℓ−q}. Jensen over the other rows bounds the expected subtracted term below by E[x²|w₀|²/(1−x+x|w₀|²)] > 0, a bound that stays away from 0 for x ∈ [ε,1].
 So if E‖A_j−GN‖² → C along inputs of any dimensions, then σ_q(A_j) → ∞ and σ_{q+1}(A_j) → 0.
