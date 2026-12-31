@@ -1,0 +1,43 @@
+== RUBIN55.Final 00:14:45
+== RUBIN55.Cap 00:14:49
+== RUBIN55.CapUpper 00:14:53
+'RUBIN55.cap_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Defs 00:14:59
+'WidomJulia.cap_eq_logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomTree.Cover 00:15:05
+== WidomTree.Dat 00:15:12
+WidomTree/Dat.lean:139:31: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+== WidomTree.Cut 00:15:18
+WidomTree/Cut.lean:204:74: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== WidomTree.Interp 00:15:31
+== WidomTree.Upper 00:15:37
+== WidomTree.Circ 00:15:50
+== WidomTree.Lower 00:15:56
+== WidomTree.CapE 00:16:05
+== WidomTree.Affine 00:16:12
+== WidomTree.Main 00:16:17
+'WidomTree.shabat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.widom_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.widom_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.logCap_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.chebNorm_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker RUBIN55.Final 00:16:23
+== leanchecker RUBIN55.Cap 00:16:29
+== leanchecker RUBIN55.CapUpper 00:16:34
+== leanchecker WidomJulia.Defs 00:16:40
+== leanchecker WidomTree.Cover 00:16:46
+== leanchecker WidomTree.Dat 00:16:55
+== leanchecker WidomTree.Cut 00:17:00
+== leanchecker WidomTree.Interp 00:17:07
+== leanchecker WidomTree.Upper 00:17:12
+== leanchecker WidomTree.Circ 00:17:19
+== leanchecker WidomTree.Lower 00:17:24
+== leanchecker WidomTree.CapE 00:17:30
+== leanchecker WidomTree.Affine 00:17:36
+== leanchecker WidomTree.Main 00:17:42
+ALL OK 00:17:47

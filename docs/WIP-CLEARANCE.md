@@ -113,3 +113,7 @@ Lean now proves the disproof for the usual H¹ eigenvalue (`RobinDisc.conjecture
 ## Row 56, 31 December 2026
 
 Lean now covers every global Dedekind domain, including function fields (`DENSQ2.main_b`, `main_b_ff`). GPT 6.2 Sol (medium) compared the statements with arXiv version 6, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/openly-eulerian-sets-density-zero/reviews/review-gpt-sol.md)). All 19 modules were rebuilt and replayed again before publication ([record](../problems/openly-eulerian-sets-density-zero/lean/check.log)).
+
+## Row 27, 31 December 2026
+
+Lean now proves the claim, including both published versions of the conjecture (`WidomTree.shabat`, `widom_segment`, `widom_preim`). GPT 6.2 Sol (medium) compared the statements with both versions of the source, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/widom-factors-shabat-preimages/reviews/review-gpt-sol.md)). All 14 modules were rebuilt and replayed again before publication ([record](../problems/widom-factors-shabat-preimages/lean/check.log)). An unread 2026 chapter concerns priority, not correctness.

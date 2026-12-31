@@ -1,0 +1,38 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== RUBIN55.Final 01:11:37
+== RUBIN55.Cap 01:11:41
+== RUBIN55.CapUpper 01:11:45
+'RUBIN55.cap_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomJulia.Defs 01:11:52
+'WidomJulia.cap_eq_logCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+== WidomTree.Cover 01:11:57
+== WidomTree.Dat 01:12:03
+== WidomTree.Cut 01:12:09
+== WidomTree.Interp 01:12:23
+== WidomTree.Upper 01:12:28
+== WidomTree.Circ 01:12:40
+== WidomTree.Lower 01:12:46
+== WidomTree.CapE 01:12:55
+== WidomTree.Affine 01:13:01
+== WidomTree.Main 01:13:06
+'WidomTree.shabat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.widom_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.widom_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.logCap_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WidomTree.chebNorm_preim' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker RUBIN55.Final 01:13:12
+== leanchecker RUBIN55.Cap 01:13:18
+== leanchecker RUBIN55.CapUpper 01:13:24
+== leanchecker WidomJulia.Defs 01:13:30
+== leanchecker WidomTree.Cover 01:13:35
+== leanchecker WidomTree.Dat 01:13:41
+== leanchecker WidomTree.Cut 01:13:46
+== leanchecker WidomTree.Interp 01:13:52
+== leanchecker WidomTree.Upper 01:13:58
+== leanchecker WidomTree.Circ 01:14:04
+== leanchecker WidomTree.Lower 01:14:10
+== leanchecker WidomTree.CapE 01:14:16
+== leanchecker WidomTree.Affine 01:14:22
+== leanchecker WidomTree.Main 01:14:27
+ALL OK 01:14:33

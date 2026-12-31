@@ -235,11 +235,11 @@ Some matrices can be written as a product of "idempotents" (matrices unchanged b
 
 ### [Smallest polynomials on tree-shaped sets](../problems/widom-factors-shabat-preimages/README.md)
 
-[![Paper](../assets/status-paper.svg)](../problems/widom-factors-shabat-preimages/PROVENANCE.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/widom-factors-shabat-preimages/lean/REPORT.md)
 
 - **The question.** For a set in the plane and each degree, take the polynomial with leading coefficient 1 that stays smallest on the set. The *Widom factor* compares its size with the least value any set of that size allows. On a line segment it is always 2. Christiansen, Eichinger and Rubin conjectured that it tends to 2 for certain tree-shaped sets, the preimages of a segment under Shabat polynomials ([arXiv:2312.12992](https://arxiv.org/abs/2312.12992), Section 7, Conjecture 1).
-- **What is shown.** A claimed proof of the conjecture, for a slightly larger class of polynomials.
-- **Limits.** Paper proof only, reviewed by AI. No rate of convergence is given. The authors had proved some cases, and one star-shaped family already follows from work of Widom (1969). A 2026 survey chapter by Alpan on lower bounds was not read, so part of the answer could be there.
+- **What is shown.** A claimed proof of the conjecture, for a slightly larger class of polynomials, checked in Lean.
+- **Limits.** Checked in Lean and reviewed by AI only. No rate of convergence is given. The authors had proved some cases, and one star-shaped family already follows from work of Widom (1969). A 2026 survey chapter by Alpan on lower bounds was not read, so part of the answer could be there.
 
 ### [How accurate can a fast Fourier kernel be?](../problems/nufft-kernel-aliasing-rate/README.md)
 

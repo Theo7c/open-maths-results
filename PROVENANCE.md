@@ -372,7 +372,7 @@ No human verification, Lean proof or novelty claim. The conjecture and its first
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before wording fixes, which Claude checked) |
+| [Widom factors of Shabat polynomial preimages](problems/widom-factors-shabat-preimages/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before wording fixes, which Claude checked); Lean proof by Claude, reviewed by GPT 6.2 Sol on 31 December |
 
 ## Aliasing rate of non-uniform FFT kernels, 29 December 2026
 

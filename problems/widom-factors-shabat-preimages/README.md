@@ -1,6 +1,6 @@
 # Widom factors of Shabat polynomial preimages tend to 2
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0.*
+*28 December 2026, updated 31 December 2026. AI-written; the written proof is AI-reviewed. Everything under "What is claimed" is proved in Lean 4 (`WidomTree.widom_preim`, [Lean report](lean/REPORT.md)) by a different route from the written proof. The Lean statements and proof were reviewed by GPT 6.2 Sol (31 December 2026); no human has reviewed any of it. Not peer reviewed; novelty and priority are not established. Research coordinated by Theo7c. See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -8,7 +8,7 @@ Christiansen, Eichinger and Rubin, [arXiv:2312.12992](https://arxiv.org/abs/2312
 
 ## What is claimed
 
-The conjecture is true. The same proof covers every monic polynomial whose critical values all lie in [-2,2].
+The conjecture is true in both versions: arXiv v1, Conjecture 1 (`shabat`), and the journal's Conjecture 7.1 (`widom_segment`). More generally, the sup-norm Widom factors tend to 2 for the preimage of a segment with distinct endpoints under any nonconstant complex polynomial whose critical values lie on the segment.
 
 ## What is not claimed
 
@@ -20,7 +20,9 @@ G. Alpan, "Lower Bounds for Extremal Polynomials" (2026), [doi 10.1007/978-3-031
 
 ## Files
 
-- [proof.md](proof.md): the proof. There is no code; no numerical check is part of it.
+- [proof.md](proof.md): the written proof. No numerical check is part of it.
+- [lean/](lean/): the Lean proof, with its [report](lean/REPORT.md).
+- [reviews/review-gpt-sol.md](reviews/review-gpt-sol.md): the AI review of the Lean statements.
 
 ## Background and credit
 

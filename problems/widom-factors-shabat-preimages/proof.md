@@ -1,12 +1,12 @@
 # Widom factors of polynomial preimages of [-2,2] tend to 2
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established.*
+*31 December 2026. The theorem has a kernel-checked [Lean proof](lean/REPORT.md) by a separate route. This written argument was AI-reviewed; sections 3.3-3.6 are outside the Lean check. Not peer reviewed; novelty and priority are not established.*
 
 **Theorem.** Let P be a monic polynomial of degree N >= 1 whose critical values all lie in [-2,2], and E = P^{-1}([-2,2]). Let T_n be the monic polynomial of degree n of least sup norm on E. Then Cap(E) = 1 and ||T_n||_E -> 2.
 
 Conjecture 1 is the case where the critical values lie in {-2,2} (Shabat polynomials). The theorem also covers the "generalised Shabat" class, to which the authors suggest extending it.
 
-The journal version (Conjecture 7.1) allows any segment [c_1,c_2] for the range. An affine normalisation of the range followed by a dilation and rotation of the variable makes P monic with range [-2,2], and Widom factors do not change under the resulting similarity, so the theorem covers that statement too.
+The journal version (Conjecture 7.1) allows any nondegenerate segment [c_1,c_2] for the range. An affine map sending the target segment to [-2,2], followed by a dilation and rotation of the variable, makes P monic, and Widom factors do not change under the resulting similarity, so the theorem covers that statement too.
 
 The bounds are independent: section 2 proves liminf >= 2, section 3 proves limsup <= 2.
 
@@ -69,7 +69,7 @@ For z in E\V let m_z be the Stieltjes measure d_theta arg(psi(e^{i theta}) - z).
 
   Q_n(z) = (1/pi) ∫ q dm_z for n > K.   (3)
 
-*Proof.* log((psi(w)-z)/w) = -sum_{m>=1} F_m(z) w^{-m}/m in |w|>1, by integrating the generating function psi'/(psi-z) = sum_{m>=0} F_m(z) w^{-m-1}. Its imaginary part is bounded, with boundary function B(theta) = Im log((psi(e^{i theta})-z)/e^{i theta}) (the branch of the logarithm that vanishes at infinity), periodic and of bounded variation (3.4). Put m_z = dB + d theta. Therefore (1/2pi)∫ B e^{im theta} dtheta = -F_m(z)/(2im), and integration by parts gives F_m(z) = (1/pi)∫ e^{im theta} dB. The -dtheta part contributes 0. QED
+*Proof.* log((psi(w)-z)/w) = -sum_{m>=1} F_m(z) w^{-m}/m in |w|>1, by integrating the generating function psi'/(psi-z) = sum_{m>=0} F_m(z) w^{-m-1}. Its imaginary part is bounded, with boundary function B(theta) = Im log((psi(e^{i theta})-z)/e^{i theta}) (the branch of the logarithm that vanishes at infinity), periodic and of bounded variation (3.4). Put m_z = dB + d theta. Therefore (1/2pi)∫ B e^{im theta} dtheta = -F_m(z)/(2im), and integration by parts gives F_m(z) = (1/pi)∫ e^{im theta} dB. The dtheta term contributes 0. QED
 
 At the two parameters w_± of z, psi is analytic and conformal across the circle, and w passes each of them on the outer side: near such a point w_0 the local factor is w - w_0 = w_0(rho + it + O(rho|t| + t^2)) with rho > 0, whose argument increases by pi as t passes 0 with rho -> 0+. So m_z has an atom +pi at both preimages, including the one whose image runs along the edge in the reverse direction. Elsewhere m_z has a density.
 
@@ -117,7 +117,7 @@ Apply 3.6 at each of the finitely many vertices, then 3.5 on the remaining compa
 Plain Faber polynomials (p = 1) have corner values w_j^n that can differ between the sectors at v when N does not divide n (not always: for z^4-4z^2+2, v = 0, they agree when n = 2 mod 4). The rays in 3.6 then no longer cancel, and an error of fixed size in the scaled variable can remain. The correction p removes the phase differences at the corners while keeping |p| close to 1.
 
 ## 5. Self-checks
-- N = 1: E = [-2,2], both bounds give 2, the classical value.
+- N = 1, P(z) = z+b: E = [-2,2] - b, a translate of the interval; both bounds give 2, the classical value.
 - lambda = 0 in 3.6: the total turning of arg over all traversals is 2 pi, giving 2 = 2cos 0.
 - d = 4 by hand: the two perpendicular rays contribute opposite terms, and the opposite ray contributes nothing.
 - p = 1, n = Nk: Q_n = Phi^n + Phi^{-n} identically. When P(v) = ±2, q(w_j) = w_j^{Nk} is the same at every corner of v, as (4) predicts up to that common sign. (For P(v) = 2 cos tau strictly inside (-2,2) it alternates between e^{ik tau} and e^{-ik tau}.)
