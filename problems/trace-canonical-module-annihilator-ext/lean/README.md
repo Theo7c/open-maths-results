@@ -1,6 +1,8 @@
-# Partial Lean check: both answers to Question 2.16
+# Lean check: Question 2.16, the criteria and the examples
 
-**Status: the answer "no" to each of the two parts of the published question is checked in full. The rest of the [written proof](../proof.md) is not.** The Lean code was written by Claude. The formal statement was compared with the paper by two AI models, one of them from another company, and not by a human.
+**Status: the claims of the [written proof](../proof.md) are checked in Lean: both answers "no", Theorems A, B and C, Corollary B1, the answers for examples E1 to E6 and the low-dimensional cases.** What stays on paper, and the exact statements, are in [REPORT.md](REPORT.md). The Lean code was written by Claude. For the first theorem below, the formal statement was compared with the paper by two AI models, one of them from another company, and not by a human. The statements in `CRIT/` were compared with the paper by GPT 6.2 Sol (OpenAI), not by a human.
+
+The `TRACE216/` folder is the earlier direct proof of the two answers. The `CRIT/` folder adds the rest. The sections below describe the earlier part.
 
 ## Statement proved
 
@@ -33,26 +35,24 @@ There is one ring for each part, both of dimension 1 over D = ℚ[[t]], given by
 
 - **Canonical modules.** Lean defines a canonical module ω of a d-dimensional ring as a finitely generated module with Ext^i(k, ω) equal to k for i = d and 0 for every other i, where k is the residue field. The two AI models argued on paper, from textbook facts, that such a module is canonical in the usual sense, which is the direction needed here. That is not proved in Lean.
 - **The two rings.** Lean does not prove that they are isomorphic to the quotient rings written above. The two AI models compared the multiplication rules by hand. The theorem does not depend on this: it needs only that the rings have the properties in the statement, and Lean proves those.
-- **Not in Lean:** Theorems A, B and C and Corollary B1 of the written proof, examples E3 to E6, the positive halves of E1 and E2 (that the other part holds there), and the remarks on sharp bounds. So Lean has no counterexample that is a domain or a normal domain. The Lean proof is direct and does not use Theorems A, B or C.
 - Only modules that are finitely generated are treated, as in the source.
 - That the statement is the question asked in the source paper is a matter of reading the source.
 - Lean says nothing about earlier work.
 
 ## Check it
 
-With elan installed and about 8 GB of disk for Mathlib:
+With a built Mathlib at the commit below:
 
-    lake exe cache get
-    lake build
+    MATHLIB_PACKAGES=<packages folder> RECHECK=1 ./build.sh
 
-Our own check called Lean directly on each file, in order, in a fresh folder; `lake build` itself has not been run for this package.
+The log of the full run is [replay-log.txt](replay-log.txt). The table is about the earlier part only.
 
-**Results, 29 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The log, with the checksum of each file, is [check.log](check.log).
+**Results, 31 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The [replay log](replay-log.txt) has the checksum of each file.
 
 | Check | Result |
 |---|---|
-| Compiling all 15 files | passed |
-| Replay of all 14 modules under `TRACE216/` in Lean's kernel | passed |
+| Compiling and kernel replay of all 38 modules, rebuilt from scratch by a second AI model | passed |
 | Axioms used by the main theorems | only `propext`, `Classical.choice` and `Quot.sound` |
 | `sorry`, `native_decide` or added axioms | none |
-| Statement compared with the paper | Claude Sonnet and Gemini Helium (Google): matches, with the limits above |
+
+A comment in `TRACE216/Defs.lean` mentions a working note `SOURCE-MAP.md` that is not part of this package; the file is left unchanged so that its checksum matches the log.

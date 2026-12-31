@@ -1,75 +1,101 @@
-result TRACE216 commit 003656ecc97414e71385e7f2256f6b0190f2d7ea (oracle, aarch64, lean called directly, no lake)
-Lean (version 4.34.1, aarch64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
-mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-package Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204 in manifest
-package LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707 in manifest
-package Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259 in manifest
-package aesop 355695d523e41d0554926416cba2a2b3544fbbc9 in manifest
-package batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2 in manifest
-package importGraph e928b72544873815af278d38681b31c0293588e3 in manifest
-package mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 in manifest
-package plausible 118aa17ee84656b8bd727fef7c458ee8c833385c in manifest
-package proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5 in manifest
-66b77cc93a55039ac9978a0744c92c21e063e6dbfd6cd21211b7bf86932dfcfd  ./TRACE216/Loc2.lean
-1ad68ab6c12fc28231ebc0e4c73b497b74ca918d58582da4f939021158b5aa61  ./TRACE216/Gor.lean
-2b238738e1f8593152aa313b939b039bfe1b6b3c68a0c84e4b38f49f44c3ffe9  ./TRACE216/Canon.lean
-03d7759f929253f89cdcacea9fc4cf21dc6b2060648cf31605ab0b8675985f54  ./TRACE216/Transpose.lean
-6d5b5e519342bc9c1ccaf1c49511fb20ea83b95941f0196e5f77aeb0a91130d0  ./TRACE216/Dual.lean
-9e8630733eed5bc357c2dea1f6c8bf93e9480e3924cd4a8e30c0afef8bb3b2f0  ./TRACE216/ExtLem.lean
-d9f22f9dcefa75d940b2c6f4c5d1b3e543d8ddcb5b6a9dade0cbe5d85fdeebc6  ./TRACE216/Ring2.lean
-2fc206eee5a7e16ae7329f6c188722b5a9ba924ed267f6ec87059458b5664e8c  ./TRACE216/Core1.lean
-04503e12818a1970ec7311143bb2dc03631479f509d2dc904a377a3066aaa8ce  ./TRACE216/Main.lean
-3c78946d609f2940527ffbeab8d539f56064447e234d340840a5194cae97b76b  ./TRACE216/Canon2.lean
-b8ad3399d97ed9afcab8106214b007b5ecd0be0768e90e42f68d840b94d0d354  ./TRACE216/Defs.lean
-e55dab3b69a8159282087db6532dbfaf20648f1f8081d6d3dc82c040dd8cef9b  ./TRACE216/Part1.lean
-ff6da19d8edc155e09ce86f25d2f3f583cd24f4b13585b267c27fe8c471cac94  ./TRACE216/Part2.lean
-4a18230c8cbda55b92bb1996b40381735238a5f516b98037e155533320e28166  ./TRACE216/Ring1.lean
-1bbc8b026e9933cd83e3ca66cd24f63591d199a2e35c66aa8a174179d68e55f6  ./TRACE216.lean
-compile TRACE216.Defs exit 0
-compile TRACE216.ExtLem exit 0
-compile TRACE216.Dual exit 0
-compile TRACE216.Canon exit 0
-compile TRACE216.Canon2 exit 0
-compile TRACE216.Core1 exit 0
-compile TRACE216.Ring1 exit 0
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== TRACE216.Defs 02:52:22
+== TRACE216.ExtLem 02:52:28
+== TRACE216.Dual 02:52:35
+== TRACE216.Canon 02:52:42
+== TRACE216.Canon2 02:52:48
+== TRACE216.Core1 02:52:54
+== TRACE216.Gor 02:53:00
+== TRACE216.Ring2 02:53:05
+== TRACE216.Loc2 02:53:18
+== TRACE216.Ring1 02:53:25
+== TRACE216.Part1 02:53:36
 'TRACE216.not_yes1' depends on axioms: [propext, Classical.choice, Quot.sound]
-compile TRACE216.Part1 exit 0
-compile TRACE216.Gor exit 0
-compile TRACE216.Transpose exit 0
-compile TRACE216.Ring2 exit 0
-compile TRACE216.Part2 exit 0
-compile TRACE216.Loc2 exit 0
+== TRACE216.Transpose 02:53:41
+== TRACE216.Part2 02:53:47
+== TRACE216.Main 02:53:53
 'TRACE216.not_yes1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TRACE216.not_yes2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TRACE216.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
-compile TRACE216.Main exit 0
-compile TRACE216 exit 0
-
-kernel replay TRACE216.Defs exit 0
-
-kernel replay TRACE216.ExtLem exit 0
-
-kernel replay TRACE216.Dual exit 0
-
-kernel replay TRACE216.Canon exit 0
-
-kernel replay TRACE216.Canon2 exit 0
-
-kernel replay TRACE216.Core1 exit 0
-
-kernel replay TRACE216.Ring1 exit 0
-
-kernel replay TRACE216.Part1 exit 0
-
-kernel replay TRACE216.Gor exit 0
-
-kernel replay TRACE216.Transpose exit 0
-
-kernel replay TRACE216.Ring2 exit 0
-
-kernel replay TRACE216.Part2 exit 0
-
-kernel replay TRACE216.Loc2 exit 0
-
-kernel replay TRACE216.Main exit 0
-overall exit 0
+== CRIT.ExtTools 02:53:58
+== CRIT.Stable 02:54:09
+== CRIT.Local 02:54:15
+== CRIT.Prime 02:54:26
+== CRIT.Canonical 02:54:34
+== CRIT.ThmA 02:54:46
+== CRIT.LocalSD 02:54:55
+== CRIT.ThmB 02:55:01
+== CRIT.ThmC 02:55:08
+== CRIT.Criterion 02:55:20
+== CRIT.Ser 02:55:33
+== CRIT.ExTools 02:55:52
+== CRIT.ExLem 02:56:00
+== CRIT.Normal 02:56:08
+== CRIT.ExFive 02:56:17
+== CRIT.X2 02:56:40
+== CRIT.ExFour 02:56:44
+== CRIT.ExOneTwo 02:57:09
+== CRIT.Layers 02:57:17
+== CRIT.ExSix 02:57:30
+== CRIT.ExSixB 02:57:59
+== CRIT.ExThree 02:58:29
+== CRIT.LowDim 02:58:55
+== CRIT.Final 02:59:00
+'TRACE216.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremB_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.corollaryB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.corollaryB1_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.exists_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E3.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E4.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E5.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E6.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker TRACE216.Defs 02:59:09
+== leanchecker TRACE216.ExtLem 02:59:15
+== leanchecker TRACE216.Dual 02:59:21
+== leanchecker TRACE216.Canon 02:59:27
+== leanchecker TRACE216.Canon2 02:59:32
+== leanchecker TRACE216.Core1 02:59:38
+== leanchecker TRACE216.Gor 02:59:43
+== leanchecker TRACE216.Ring2 02:59:49
+== leanchecker TRACE216.Loc2 02:59:55
+== leanchecker TRACE216.Ring1 03:00:01
+== leanchecker TRACE216.Part1 03:00:06
+== leanchecker TRACE216.Transpose 03:00:12
+== leanchecker TRACE216.Part2 03:00:18
+== leanchecker TRACE216.Main 03:00:23
+== leanchecker CRIT.ExtTools 03:00:29
+== leanchecker CRIT.Stable 03:00:35
+== leanchecker CRIT.Local 03:00:41
+== leanchecker CRIT.Prime 03:00:47
+== leanchecker CRIT.Canonical 03:00:52
+== leanchecker CRIT.ThmA 03:01:00
+== leanchecker CRIT.LocalSD 03:01:06
+== leanchecker CRIT.ThmB 03:01:12
+== leanchecker CRIT.ThmC 03:01:17
+== leanchecker CRIT.Criterion 03:01:24
+== leanchecker CRIT.Ser 03:01:30
+== leanchecker CRIT.ExTools 03:01:36
+== leanchecker CRIT.ExLem 03:01:42
+== leanchecker CRIT.Normal 03:01:48
+== leanchecker CRIT.ExFive 03:01:54
+== leanchecker CRIT.X2 03:02:02
+== leanchecker CRIT.ExFour 03:02:07
+== leanchecker CRIT.ExOneTwo 03:02:15
+== leanchecker CRIT.Layers 03:02:21
+== leanchecker CRIT.ExSix 03:02:26
+== leanchecker CRIT.ExSixB 03:02:39
+== leanchecker CRIT.ExThree 03:02:47
+== leanchecker CRIT.LowDim 03:02:54
+== leanchecker CRIT.Final 03:03:00
+ALL OK 03:03:05

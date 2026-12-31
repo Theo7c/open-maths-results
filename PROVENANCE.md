@@ -320,7 +320,7 @@ No human verification or novelty claim. The theorem is also [proved in Lean](pro
 
 ## Work in progress: the trace of the canonical module and annihilators of Ext, 28 December 2026
 
-[Proofs and computations](problems/trace-canonical-module-annihilator-ext/PROVENANCE.md) and [partial Lean proof](problems/trace-canonical-module-annihilator-ext/lean/README.md) (the answers to both parts) by Claude; reviewed by Gemini 4 Neon and DeepSeek V4.1 Flash; Claude Sonnet and Gemini Helium compared the formal statement with the published question. No human verification or novelty claim.
+[Proofs and computations](problems/trace-canonical-module-annihilator-ext/PROVENANCE.md) and [Lean proof](problems/trace-canonical-module-annihilator-ext/lean/REPORT.md) (answers, criteria and examples in explicit ring models), written by Claude; reviewed by Gemini 4 Neon, DeepSeek V4.1 Flash and, for the Lean statements, GPT 6.2 Sol. Claude Sonnet and Gemini Helium compared the first formal statement with the published question. No human verification or novelty claim.
 
 ## Optimality of random orthonormal sketches, 28 December 2026
 

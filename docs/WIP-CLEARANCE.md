@@ -121,3 +121,7 @@ Lean now proves the claim, including both published versions of the conjecture (
 ## Row 64, 31 December 2026
 
 The row claims only the average-degree half, and all of it is now proved in Lean (`CIS.connected_inseparable_of_average_degree`, with the edge bound and sharpness). GPT 6.2 Sol (medium) compared the statements with the sources, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/connected-inseparable-sets-average-degree/reviews/review-gpt-sol.md)). All six modules were rebuilt and replayed again before publication ([record](../problems/connected-inseparable-sets-average-degree/lean/check.log)). The row stays "Partial claim": the minimum-degree question is open in general.
+
+## Row 57, 31 December 2026
+
+Lean now proves the negative answers, the criteria (Theorems A, B, C and Corollary B1), the stated answers for E1 to E6 in explicit ring models and the low-dimensional cases. GPT 6.2 Sol (medium) compared the statements with the source, rebuilt and replayed the modules and passed them with fixes, since made and not re-read ([review](../problems/trace-canonical-module-annihilator-ext/reviews/review-gpt-sol.md)). All 38 modules were rebuilt and replayed again before publication ([record](../problems/trace-canonical-module-annihilator-ext/lean/check.log)). The identification of the models with the named rings is written, not Lean; the row's claim is about the existence of the counterexamples, which the models themselves give.

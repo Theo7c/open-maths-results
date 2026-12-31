@@ -1,0 +1,266 @@
+== TRACE216.Defs 01:54:48
+== TRACE216.ExtLem 01:54:52
+== TRACE216.Dual 01:54:59
+== TRACE216.Canon 01:55:07
+== TRACE216.Canon2 01:55:13
+== TRACE216.Core1 01:55:19
+== TRACE216.Gor 01:55:25
+== TRACE216.Ring2 01:55:31
+== TRACE216.Loc2 01:55:45
+== TRACE216.Ring1 01:55:54
+== TRACE216.Part1 01:56:05
+'TRACE216.not_yes1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TRACE216.Transpose 01:56:11
+== TRACE216.Part2 01:56:17
+== TRACE216.Main 01:56:24
+'TRACE216.not_yes1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.not_yes2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CRIT.ExtTools 01:56:28
+== CRIT.Stable 01:56:40
+== CRIT.Local 01:56:46
+== CRIT.Prime 01:56:56
+== CRIT.Canonical 01:57:01
+== CRIT.ThmA 01:57:13
+== CRIT.LocalSD 01:57:23
+== CRIT.ThmB 01:57:30
+== CRIT.ThmC 01:57:38
+== CRIT.Criterion 01:57:51
+== CRIT.Ser 01:58:04
+== CRIT.ExTools 01:58:25
+== CRIT.ExLem 01:58:34
+== CRIT.Normal 01:58:42
+== CRIT.ExFive 01:58:52
+== CRIT.X2 01:59:14
+== CRIT.ExFour 01:59:19
+== CRIT.ExOneTwo 01:59:44
+== CRIT.Layers 01:59:52
+== CRIT.ExSix 02:00:06
+== CRIT.ExSixB 02:00:37
+== CRIT.ExThree 02:01:15
+== CRIT.LowDim 02:01:46
+CRIT/LowDim.lean:44:0: warning: automatically included section variable(s) unused in theorem `TRACE216.genGor_of_domain`:
+  [IsLocalRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsLocalRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== CRIT.Final 02:01:54
+@theoremA : ∀ {R : Type u_1} [inst : CommRing R] [inst_1 : IsLocalRing R] [IsNoetherianRing R] {d : ℕ},
+  ringKrullDim R = ↑d →
+    IsCM R →
+      ∀ {W : Type u_1} [inst_3 : AddCommGroup W] [inst_4 : Module R W],
+        IsCanonical R d W →
+          ∀ (n : ℕ) {Y : Type u_1} [inst_5 : AddCommGroup Y] [inst_6 : Module R Y],
+            IsSyzygy R n W Y →
+              (∀ (N : Type u_1) [inst_7 : AddCommGroup N] [inst_8 : Module R N] [Module.Finite R N],
+                  stAnn R Y ≤ annExt R N R (d + (n + 1))) ∧
+                ∀ a ∉ stAnn R Y, ∃ N x x_1, IsFiniteLength R N ∧ a ∉ annExt R N R (d + (n + 1))
+@theoremB : ∀ {R : Type u_1} [inst : CommRing R] [IsNoetherianRing R] [inst_2 : IsLocalRing R] {W : Type u_1}
+  [inst_3 : AddCommGroup W] [inst_4 : Module R W] {d : ℕ},
+  ringKrullDim R = ↑d →
+    IsCM R →
+      IsCanonical R d W →
+        ((∃ M x x_1, Module.Finite R M ∧ traceIdeal R W = annExt R M R (d + 1)) ↔
+          ∀ (p : PrimeSpectrum R),
+            p.asIdeal ∈ associatedPrimes R (R ⧸ traceIdeal R W) →
+              ∀ (Y : Type u_1) [inst_5 : AddCommGroup Y] [inst_6 : Module (Localization.AtPrime p.asIdeal) Y],
+                IsSyzygy (Localization.AtPrime p.asIdeal) (d - p.asIdeal.height.toNat)
+                    (LocalizedModule p.asIdeal.primeCompl W) Y →
+                  traceIdeal (Localization.AtPrime p.asIdeal) (LocalizedModule p.asIdeal.primeCompl W) =
+                    stAnn (Localization.AtPrime p.asIdeal) Y)
+@corollaryB1 : ∀ {R : Type u_1} [inst : CommRing R] [IsNoetherianRing R] [inst_2 : IsLocalRing R] {W : Type u_1}
+  [inst_3 : AddCommGroup W] [inst_4 : Module R W] {d : ℕ},
+  ringKrullDim R = ↑d →
+    IsCM R →
+      IsCanonical R d W →
+        (∀ (p : PrimeSpectrum R),
+            p.asIdeal ∈ associatedPrimes R (R ⧸ traceIdeal R W) →
+              p.asIdeal ≠ IsLocalRing.maximalIdeal R →
+                IsLocalRing.maximalIdeal (Localization.AtPrime p.asIdeal) ≤
+                  traceIdeal (Localization.AtPrime p.asIdeal) (LocalizedModule p.asIdeal.primeCompl W)) →
+          ∃ M x x_1, Module.Finite R M ∧ traceIdeal R W = annExt R M R (d + 1)
+@corollaryB1_radical : ∀ {R : Type u_1} [inst : CommRing R] [IsNoetherianRing R] [inst_2 : IsLocalRing R] {W : Type u_1}
+  [inst_3 : AddCommGroup W] [inst_4 : Module R W] {d : ℕ},
+  ringKrullDim R = ↑d →
+    IsCM R →
+      IsCanonical R d W →
+        (traceIdeal R W).IsRadical → ∃ M x x_1, Module.Finite R M ∧ traceIdeal R W = annExt R M R (d + 1)
+@theoremC : ∀ {R : Type u_1} [inst : CommRing R] [IsNoetherianRing R] [inst_2 : IsLocalRing R] {W : Type u_1}
+  [inst_3 : AddCommGroup W] [inst_4 : Module R W] {d : ℕ},
+  ringKrullDim R = ↑d →
+    IsCM R →
+      IsCanonical R d W →
+        ∀ {T : Type u_1} [inst_5 : AddCommGroup T] [inst_6 : Module R T],
+          IsTranspose R W T →
+            ∀ {h : ℕ},
+              codimNG R = ↑h →
+                (∀ p ∈ associatedPrimes R (ExtM R T R (h + 1)), p.height = ↑h) ∧
+                  annExt R T R (h + 1) = heightPart (traceIdeal R W) h ∧
+                    (traceIdeal R W = annExt R T R (h + 1) ↔
+                      ∀ p ∈ associatedPrimes R (R ⧸ traceIdeal R W), p.height = ↑h)
+E1.main : ∀ (k : Type) [inst : Field k] (t : PowerSeries k),
+  Irreducible t →
+    ∃ (x : IsLocalRing (R2 t)) (_ : IsNoetherianRing (R2 t)),
+      ringKrullDim (R2 t) = ↑1 ∧
+        IsCM (R2 t) ∧
+          IsCanonical (R2 t) 1 (Om (PowerSeries k) (R2 t)) ∧
+            (∃ M x x_2,
+                Module.Finite (R2 t) M ∧
+                  traceIdeal (R2 t) (Om (PowerSeries k) (R2 t)) = annExt (R2 t) M (R2 t) (1 + 1)) ∧
+              ∃ h,
+                codimNG (R2 t) = ↑h ∧
+                  ∀ (T : Type) [inst_1 : AddCommGroup T] [inst_2 : Module (R2 t) T],
+                    IsTranspose (R2 t) (Om (PowerSeries k) (R2 t)) T →
+                      traceIdeal (R2 t) (Om (PowerSeries k) (R2 t)) ≠ annExt (R2 t) T (R2 t) (h + 1)
+E2.main : ∀ (k : Type) [inst : Field k],
+  ∃ (x : IsLocalRing (R1 (PowerSeries k))) (_ : IsNoetherianRing (R1 (PowerSeries k))),
+    ringKrullDim (R1 (PowerSeries k)) = ↑1 ∧
+      IsCM (R1 (PowerSeries k)) ∧
+        IsCanonical (R1 (PowerSeries k)) 1 (Om (PowerSeries k) (R1 (PowerSeries k))) ∧
+          (¬∃ M x x_2,
+                Module.Finite (R1 (PowerSeries k)) M ∧
+                  traceIdeal (R1 (PowerSeries k)) (Om (PowerSeries k) (R1 (PowerSeries k))) =
+                    annExt (R1 (PowerSeries k)) M (R1 (PowerSeries k)) (1 + 1)) ∧
+            ∃ h,
+              codimNG (R1 (PowerSeries k)) = ↑h ∧
+                ∀ (T : Type) [inst_1 : AddCommGroup T] [inst_2 : Module (R1 (PowerSeries k)) T],
+                  IsTranspose (R1 (PowerSeries k)) (Om (PowerSeries k) (R1 (PowerSeries k))) T →
+                    traceIdeal (R1 (PowerSeries k)) (Om (PowerSeries k) (R1 (PowerSeries k))) =
+                      annExt (R1 (PowerSeries k)) T (R1 (PowerSeries k)) (h + 1)
+E3.main : ∀ (k : Type u_1) [inst : Field k],
+  IsDomain (E3.R k) ∧
+    ringKrullDim (E3.R k) = ↑2 ∧
+      IsCM (E3.R k) ∧
+        IsCanonical (E3.R k) 2 (E3.W k) ∧
+          (¬∃ M x x_1, Module.Finite (E3.R k) M ∧ traceIdeal (E3.R k) (E3.W k) = annExt (E3.R k) M (E3.R k) (2 + 1)) ∧
+            ∃ h,
+              codimNG (E3.R k) = ↑h ∧
+                ∀ (T : Type u_1) [inst_1 : AddCommGroup T] [inst_2 : Module (E3.R k) T],
+                  IsTranspose (E3.R k) (E3.W k) T → traceIdeal (E3.R k) (E3.W k) = annExt (E3.R k) T (E3.R k) (h + 1)
+E4.main : ∀ (k : Type u_1) [inst : Field k],
+  IsDomain (E4.R k) ∧
+    ringKrullDim (E4.R k) = ↑2 ∧
+      IsCM (E4.R k) ∧
+        IsCanonical (E4.R k) 2 (E4.W k) ∧
+          (∃ M x x_1, Module.Finite (E4.R k) M ∧ traceIdeal (E4.R k) (E4.W k) = annExt (E4.R k) M (E4.R k) (2 + 1)) ∧
+            ∃ h,
+              codimNG (E4.R k) = ↑h ∧
+                ∀ (T : Type u_1) [inst_1 : AddCommGroup T] [inst_2 : Module (E4.R k) T],
+                  IsTranspose (E4.R k) (E4.W k) T → traceIdeal (E4.R k) (E4.W k) ≠ annExt (E4.R k) T (E4.R k) (h + 1)
+E5.main : ∀ (k : Type u_1) [inst : Field k],
+  IsDomain (E5.R k) ∧
+    IsIntegrallyClosed (E5.R k) ∧
+      ringKrullDim (E5.R k) = ↑5 ∧
+        IsCM (E5.R k) ∧
+          IsCanonical (E5.R k) 5 (E5.W k) ∧
+            (∃ M x x_1, Module.Finite (E5.R k) M ∧ traceIdeal (E5.R k) (E5.W k) = annExt (E5.R k) M (E5.R k) (5 + 1)) ∧
+              ∃ h,
+                codimNG (E5.R k) = ↑h ∧
+                  ∀ (T : Type u_1) [inst_1 : AddCommGroup T] [inst_2 : Module (E5.R k) T],
+                    IsTranspose (E5.R k) (E5.W k) T → traceIdeal (E5.R k) (E5.W k) ≠ annExt (E5.R k) T (E5.R k) (h + 1)
+E6.main : ∀ (k : Type u_1) [inst : Field k],
+  IsDomain (E6.R k) ∧
+    IsIntegrallyClosed (E6.R k) ∧
+      ringKrullDim (E6.R k) = ↑6 ∧
+        IsCM (E6.R k) ∧
+          IsCanonical (E6.R k) 6 (E6.W k) ∧
+            ¬∃ M x x_1, Module.Finite (E6.R k) M ∧ traceIdeal (E6.R k) (E6.W k) = annExt (E6.R k) M (E6.R k) (6 + 1)
+'TRACE216.fullStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremB_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.corollaryB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.corollaryB1_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.lowDim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.exists_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E3.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E4.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E5.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TRACE216.E6.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker TRACE216.Defs 02:02:05
+== leanchecker TRACE216.ExtLem 02:02:12
+== leanchecker TRACE216.Dual 02:02:18
+== leanchecker TRACE216.Canon 02:02:24
+== leanchecker TRACE216.Canon2 02:02:29
+== leanchecker TRACE216.Core1 02:02:34
+== leanchecker TRACE216.Gor 02:02:40
+== leanchecker TRACE216.Ring2 02:02:45
+== leanchecker TRACE216.Loc2 02:02:51
+== leanchecker TRACE216.Ring1 02:02:56
+== leanchecker TRACE216.Part1 02:03:02
+== leanchecker TRACE216.Transpose 02:03:07
+== leanchecker TRACE216.Part2 02:03:13
+== leanchecker TRACE216.Main 02:03:18
+== leanchecker CRIT.ExtTools 02:03:23
+== leanchecker CRIT.Stable 02:03:29
+== leanchecker CRIT.Local 02:03:35
+== leanchecker CRIT.Prime 02:03:40
+== leanchecker CRIT.Canonical 02:03:46
+== leanchecker CRIT.ThmA 02:03:52
+== leanchecker CRIT.LocalSD 02:03:58
+== leanchecker CRIT.ThmB 02:04:04
+== leanchecker CRIT.ThmC 02:04:09
+== leanchecker CRIT.Criterion 02:04:16
+== leanchecker CRIT.Ser 02:04:22
+== leanchecker CRIT.ExTools 02:04:27
+== leanchecker CRIT.ExLem 02:04:33
+== leanchecker CRIT.Normal 02:04:39
+== leanchecker CRIT.ExFive 02:04:44
+== leanchecker CRIT.X2 02:04:51
+== leanchecker CRIT.ExFour 02:04:57
+== leanchecker CRIT.ExOneTwo 02:05:05
+== leanchecker CRIT.Layers 02:05:11
+== leanchecker CRIT.ExSix 02:05:17
+== leanchecker CRIT.ExSixB 02:05:36
+== leanchecker CRIT.ExThree 02:05:46
+== leanchecker CRIT.LowDim 02:05:54
+== leanchecker CRIT.Final 02:06:00
+ALL OK 02:06:06
+
+sha256 of the files checked:
+3c78946d609f2940527ffbeab8d539f56064447e234d340840a5194cae97b76b  TRACE216/Canon2.lean
+2b238738e1f8593152aa313b939b039bfe1b6b3c68a0c84e4b38f49f44c3ffe9  TRACE216/Canon.lean
+2fc206eee5a7e16ae7329f6c188722b5a9ba924ed267f6ec87059458b5664e8c  TRACE216/Core1.lean
+b8ad3399d97ed9afcab8106214b007b5ecd0be0768e90e42f68d840b94d0d354  TRACE216/Defs.lean
+6d5b5e519342bc9c1ccaf1c49511fb20ea83b95941f0196e5f77aeb0a91130d0  TRACE216/Dual.lean
+9e8630733eed5bc357c2dea1f6c8bf93e9480e3924cd4a8e30c0afef8bb3b2f0  TRACE216/ExtLem.lean
+1ad68ab6c12fc28231ebc0e4c73b497b74ca918d58582da4f939021158b5aa61  TRACE216/Gor.lean
+66b77cc93a55039ac9978a0744c92c21e063e6dbfd6cd21211b7bf86932dfcfd  TRACE216/Loc2.lean
+04503e12818a1970ec7311143bb2dc03631479f509d2dc904a377a3066aaa8ce  TRACE216/Main.lean
+e55dab3b69a8159282087db6532dbfaf20648f1f8081d6d3dc82c040dd8cef9b  TRACE216/Part1.lean
+ff6da19d8edc155e09ce86f25d2f3f583cd24f4b13585b267c27fe8c471cac94  TRACE216/Part2.lean
+4a18230c8cbda55b92bb1996b40381735238a5f516b98037e155533320e28166  TRACE216/Ring1.lean
+d9f22f9dcefa75d940b2c6f4c5d1b3e543d8ddcb5b6a9dade0cbe5d85fdeebc6  TRACE216/Ring2.lean
+03d7759f929253f89cdcacea9fc4cf21dc6b2060648cf31605ab0b8675985f54  TRACE216/Transpose.lean
+95bc6809053248a5e1e112a138a2bd238ebb8d222c63c93f38bd990ac1ed8586  CRIT/Canonical.lean
+881c7eb580cf87614880d4ed7ee5249892719a2c05c2606fc6aac5a731de3108  CRIT/Criterion.lean
+54b72de19a970118a935010b86baf37a4948f0541adb470771822ba137b97d04  CRIT/ExFive.lean
+a3450751e19090798e03508be23cac2a1d895054842b6e7b64c355ae40ec7dcd  CRIT/ExFour.lean
+861e4e6444d9efd194a3d1e1dd2765a803de8ad17403b57dbe1e2a7c82c31fec  CRIT/ExLem.lean
+ee3ab97b1408e279664a0c76e5b53cf3e9dbf50be04c32e4e3ad0f87b13e6e66  CRIT/ExOneTwo.lean
+cb85580960d45844b424b902b64ddee78a46e945ca2dd6fd22a7b2914942f97d  CRIT/ExSixB.lean
+036e529cc55f02b551e552da021de2d561e94002ac1bfaf268ea876b50346347  CRIT/ExSix.lean
+2915572e50d1fd75edc959ee16855112fab89fcd0f93012878820e058057ba02  CRIT/ExThree.lean
+b441dcdaddc52c92d943c41fc88206eb1cef5f7f0fbcc08a95e0c59e6769fe07  CRIT/ExTools.lean
+addff345776586231d287cf3a716e4ca9e4e0d351533f6386b6c4545c9ef77aa  CRIT/ExtTools.lean
+ecb8393ba49ca708eab1d52248e14c831b47b8de47fdea2f11328700b1aeeef8  CRIT/Final.lean
+6fc17532e152b272e98a61c81ea76383da5ccb7d9e8b683ff3a02cfce6548be0  CRIT/Layers.lean
+4912a2d5d7269f77d74569037346cbaccbe0c1f1eb8d754708ca664a478162d1  CRIT/Local.lean
+5e4cf675f520a62372d27b9885b59d7e262953378e70f21a3b7280ee8427557d  CRIT/LocalSD.lean
+81e52eb49da5c438b3f5bc7d2df699c8e2bf62ada5da5b6007da7e4a629b42d3  CRIT/LowDim.lean
+2d69e724b437d5d7ba4c86f0439dbd0b60ae0c9f12578b5cc70c7f8d1f3cc04e  CRIT/Normal.lean
+a08977d085d693e371b208b8b476f683afafdd520051ca2ca3c4ea0cc3d01c9e  CRIT/Prime.lean
+73e2e8e7750d3ed6b070cd70f04286ba393e34ba1dc88c3557252ab3eff500c3  CRIT/Ser.lean
+171675aea1b51aabe6316beb54c6e0353d5900fabd442ffea21f65d5c2a10b46  CRIT/Stable.lean
+4a57e4048ae1685dfc7c9b592355faa81b6dbfa61c76cd172a0f4235727fcb46  CRIT/ThmA.lean
+17ae206a0eb2bc888f98f67d58fe1b932e70ac758a1ae70daab426894e853557  CRIT/ThmB.lean
+e6c7e55671ac4f3c9a68a7a93c718730e2fbdf626e8ebfd6d063c7f597aacf6b  CRIT/ThmC.lean
+3e5b70b7197d2dd7a773992d3c3c224c83bd87f7e67c8438548597533e3d01ea  CRIT/X2.lean
+cdc93ed593433d10714d7f37feda49511ca98e51670513746eeeb3ae77a3d5c1  build.sh

@@ -1,10 +1,10 @@
 # When does tr ω = ann Ext hold? (Dao-Kobayashi-Takahashi Question 2.16)
 
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. The answer no to both parts of the question is Lean-verified ([details](lean/README.md)); Theorems A, B and C, examples E3 to E6 and the rest are not. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. Lean proves both negative answers in general, Theorems A, B and C, Corollary B1, the stated answers for examples E1 to E6 in explicit ring models, the low-dimensional results and the sharpness of the first two bounds. That these models are the rings named here, and that the definition of a canonical module used in Lean agrees with the usual one, is checked in writing, not in Lean. ([details](lean/README.md)). The computations section is not covered. Novelty and priority are not established.
 
 Conventions (as in the source, Section 2): rings commutative noetherian, modules finitely generated. R is CM local, d = dim R,
 ω canonical, NG(R) = {p : R_p not Gorenstein} = V(tr ω), h = codim NG(R) = least height of a prime in NG(R)
-(R non-Gorenstein from now on; if R is Gorenstein both answers are trivially yes, M = R). Tr = Auslander transpose,
+(R non-Gorenstein from now on. If R is Gorenstein, (1) is yes with M = R. In (2) the non-Gorenstein locus is then empty and h has no finite value; separately, the trace is the unit ideal and Tr ω is projective, so every positive-degree Ext with it vanishes and the annihilator is R.) Tr = Auslander transpose,
 Ω = syzygy, \underline{End} = End modulo maps through free modules, X† = Hom(X,ω). "DKT" = arXiv:2005.02263v2.
 
 Used from DKT (CITED, read in the .tex): Thm 2.3: tr ω = ann \underline{End}(ω) = ann Ext^{d+1}(mod R,R) (the intersection over ALL modules);
@@ -75,7 +75,7 @@ It is free over k[[z,w]] on 1,x,y. ω ≅ the fractional ideal with generators o
 socle element of R/tr ω, h=1. C: (2) fails. At p=(x,y,z), tr ω_p = p_p, so B1 gives (1).
 E5 (PROVED), NORMAL domain, d=5, (2) NO, (1) yes: completion, at the homogeneous maximal ideal, of the normal semigroup ring A⊗B (it stays a normal domain), A = k[x1,x2]^{(3)}, B = k[y1,y2,y3]^{(2)}; tr ω_A = m_A, tr ω_B = m_B
 (ω·ω^{-1} = (x)(x)² and (y)(y)). ω_{A⊗B}=ω_A⊗ω_B and Hom splits, so tr ω = m_A·m_B = m_A R ∩ m_B R, primes of heights 2 and 3: radical, not height-unmixed.
-E6 (PROVED), NORMAL domain, d=6, (1) NO: R = D[[u]], D = k[[X_{2x4}]]/I_2. Grade P=k[s,t,y1..y4] by deg s=t=1, y=-1, M_a = weight-a part; D=M_0, ω=M_2,
+E6 (PROVED), NORMAL domain, d=6, (1) NO: R = D[[u]], D = k[[X_{2x4}]]/I_2. Grade P=k[s,t,y1..y4] by deg s=t=1, y=-1, and let M_a be the completion of the weight-a part of P at the ideal of matrix entries (do the polynomial calculations first, then complete the finite modules and exact sequences); D=M_0 is the completion of the weight-zero part, ω=M_2,
 tr ω = M_2M_{-2} = m². The syzygies of (s²,st,t²) over P are free on (t,−s,0) and (0,t,−s); their weight-0 part gives Ωω = M_{-1}², with End(M_{-1})=D and tr M_{-1} = M_1M_{-1} = m. So 𝔞_2(D)=m≠m².
 Let p = mR. Then ht p = 5, R/tr ω_R = (D/m²)[[u]] has p as its only associated prime, and D→R_p is flat with field fibre, so 𝔞_2(R_p) = pR_p ≠ p²R_p = tr ω_{R_p}.
 Here d+1−ht p = 2, so B fails at p and (1) fails.
@@ -83,6 +83,24 @@ Here d+1−ht p = 2, so B fails at p and (1) fails.
 Low dimension: h=d gives both yes (DKT). So (1),(2) hold for d=0; for generically Gorenstein R with d<=1; for R Gorenstein in codimension 1 with d<=2.
 E1, E2 show failure for d=1; E3, E4 show failure for generically Gorenstein (even domains) at d=2. So the bounds d=0 (general) and d<=1 (generically Gorenstein) are sharp.
 Sharpness of d<=2 for R Gorenstein in codimension 1 is not claimed.
+
+## Matching the Lean models with this text (checked in writing, not in Lean)
+
+**Canonical module.** Lean calls a finitely generated W canonical for a d-dimensional ring R with residue field k when Ext^d(k,W) ≅ k and Ext^i(k,W) = 0 for i ≠ d. The first nonvanishing degree of Ext^i(k,W) is the depth of W and the last is its injective dimension (Bruns and Herzog, *Cohen-Macaulay Rings*, Section 3.1, in particular Proposition 3.1.14). So W is maximal Cohen-Macaulay of type one and injective dimension d, which is their characterisation of the canonical module (Section 3.3). Conversely a canonical module completes to the dualizing module of the completion, which has these Ext groups against k by local duality; flat base change along a finite free resolution of k and faithful flatness give them over R. The isomorphism in degree d is R-linear because that Ext group is killed by the maximal ideal.
+
+**E1.** In Lean the basis over k[[t]] is 1, x, x², x³, y, xy with x⁴ = t x³ and y² = x²y = 0: the free module for the monic one-variable quotient on 1, x, x², x³ plus the square-zero module on y, xy, with the same multiplication as k[[t]][x,y]/(y², x²y, x³(x−t)). The formal change z = x − t, with t as the chosen generator, gives the ring named above.
+
+**E2.** The basis 1, x, y, x², xy, y² discards exactly the terms of degree at least three.
+
+For E1 and E2 the quotient is finite over k[[t]], hence complete, and its maximal-ideal topology is the t-adic one because x and y are nilpotent modulo t; this justifies the power-series presentations. The dual over k[[t]] is a canonical module by finite Cohen-Macaulay duality, and canonical modules are unique up to isomorphism.
+
+**E3.** The generators 5, 6, 13, 14 give 10, 11, 12, 13, 14, hence every larger exponent by adding 5; the only smaller ones are 0, 5, 6. Arbitrary coefficients in z give the Lean support condition. The module's support is H ∪ (1+H) ∪ (2+H).
+
+**E4.** Put z = s³, w = t³, x = s⁴t², y = s⁵t. The three relations hold and reduce products in x, y to the span of 1, x, y over k[z,w]; the images have disjoint exponent classes modulo 3, so they are independent. Completing at the origin (the weights 1, 1, 2, 2 on z, w, x, y give a filtration cofinal with the maximal-ideal one) gives the three classes in Lean. The module has generators s, t, s⁵t² over k[[z,w]]; dividing by s identifies it with the fractional ideal generated by 1, t/s.
+
+**E5.** Monomials of x-degree divisible by 3 and y-degree divisible by 2 are products of monomials of degrees 3 and 2, so the tensor product has exactly these as a basis; the grading is (x-degree)/3 + (y-degree)/2 and completion allows any series on the same support. Dividing the interior monomials by x1x2y1y2y3 (Danilov-Stanley) gives the module support in Lean, of residue 1 in both degrees.
+
+**E6.** Send the first row of the matrix to s·y_i and the second to t·y_i. Every balanced monomial is a product of these. Two products with the same image have the same column indices and the same number of first-row factors, and the minors exchange which columns carry them, so they agree modulo the minors: this is the kernel and image on polynomials. Completion at the matrix entries and u gives the weight-zero series with any power of u. Dividing the interior balanced monomials by st·y1y2y3y4 gives weight two, and adjoining u gives the module support in Lean.
 
 ## Computations (COMPUTED)
 - tor_check.py 40 16: F_101. 40 random finite length N over A: n·Tor_2(N,ω)=0 in all; control n·Tor_1≠0 in 23; n²Tor_1=0 in all.

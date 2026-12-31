@@ -1,5 +1,5 @@
 name = "TRACE216"
-defaultTargets = ["TRACE216"]
+defaultTargets = ["TRACE216", "CRIT"]
 
 [[require]]
 name = "mathlib"
@@ -8,3 +8,6 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "TRACE216"
+
+[[lean_lib]]
+name = "CRIT"
