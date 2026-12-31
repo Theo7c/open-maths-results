@@ -1,33 +1,74 @@
-result NEUMANN commit e31d644641a36e34702f7c5cce6fcc7f890bb9ee
-Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
-mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-9128fdf156ca944baac4d4cfb3e7ec79d38f16f56f0f5b84df1c688a2b299b4b  ./NEUMANN.lean
-90c4b11d53a7bf5442e55778fad56dc3ad897a143ddb6f8da4bd6a6cec3330c6  ./NEUMANN/Algebra.lean
-5f71781006be7b7ef9f99139999f2def59980248b52b183c2568864301d8829e  ./NEUMANN/Green.lean
-40a085740bd3ae0836c6169eb1ea906e8e6124f6ce67b9022963116159ba3626  ./NEUMANN/AlgKey.lean
-a82a1faaa1c0f72856a633d3ecb6a3295c0f2323049b52b7b6d2efa8987ff97e  ./NEUMANN/Main.lean
-3c18d5f67d91564ed1b3ef1d76aefb578095eee9212832e5611e0c01e82f35ed  ./NEUMANN/Poinc.lean
-5d3852e71637e3eec509c85a1bf8fd5a27afb3bf53e5d9bb01f2502b8312529b  ./NEUMANN/System.lean
-eac7e005a19c16777817931022eff760930ddec2ce87d7607097b002d3d00899  ./NEUMANN/Wirt.lean
-58d3e1c6c32baa7346ed0723c7055a2c8bef48898f5d484b35541bbfc15a5850  ./NEUMANN/AlgSol.lean
-311c511e85663cf97423a5bf44ec27c191537cdb299466ef43f90a06f0d57053  ./NEUMANN/Defs.lean
-ef787a397400a907c723d924a36a22689f39be5406c50358f0bab729ede37532  ./NEUMANN/Rint.lean
-ℹ [8933/8935] Built NEUMANN.Main (25s)
-info: NEUMANN/Main.lean:151:0: 'Neumann.lemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NEUMANN/Main.lean:152:0: 'Neumann.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NEUMANN/Main.lean:153:0: 'Neumann.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NEUMANN/Main.lean:154:0: 'Neumann.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: NEUMANN/Main.lean:155:0: 'Neumann.not_conjecture2' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (8935 jobs).
-lake build exit 0
-kernel replay NEUMANN.Algebra exit 0
-kernel replay NEUMANN.AlgKey exit 0
-kernel replay NEUMANN.AlgSol exit 0
-kernel replay NEUMANN.Defs exit 0
-kernel replay NEUMANN.Green exit 0
-kernel replay NEUMANN.Main exit 0
-kernel replay NEUMANN.Poinc exit 0
-kernel replay NEUMANN.Rint exit 0
-kernel replay NEUMANN.System exit 0
-kernel replay NEUMANN.Wirt exit 0
-overall exit 0
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== ROBIN.Alpha1 04:04:20
+'RobinDisc.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ROBIN.Defs 04:04:31
+== ROBIN.Sobolev 04:04:35
+== ROBIN.Affine 04:04:39
+== ROBIN.Density 04:04:43
+== ROBIN.Dense 04:04:58
+== ROBIN.BoundaryTrace 04:05:03
+== ROBIN.Equal 04:05:12
+== NEUMANN.Defs 04:05:19
+== NEUMANN.Algebra 04:05:23
+== NEUMANN.AlgKey 04:05:27
+== NEUMANN.AlgSol 04:05:34
+== NEUMANN.AlgMin 04:05:38
+== NEUMANN.System 04:05:43
+== NEUMANN.Wirt 04:05:50
+== NEUMANN.Rint 04:05:55
+== NEUMANN.Poinc 04:06:01
+== NEUMANN.Green 04:06:06
+== NEUMANN.Main 04:06:12
+'Neumann.lemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.not_conjecture2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NEUMANN.H1 04:06:17
+== NEUMANN.Conj2 04:06:26
+'Neumann.not_conjecture2H' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NEUMANN.Cert 04:06:33
+== NEUMANN.Radial 04:06:41
+== NEUMANN.Arc 04:06:49
+== NEUMANN.Sector 04:06:54
+== NEUMANN.Fiber 04:07:00
+== NEUMANN.Bounds 04:07:09
+== NEUMANN.Trial 04:07:19
+== NEUMANN.SectorC1 04:07:31
+== NEUMANN.SectorH1 04:07:36
+== NEUMANN.Conj1 04:07:42
+'Neumann.sector_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.not_conjecture1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker ROBIN.Alpha1 04:07:46
+== leanchecker ROBIN.Defs 04:07:52
+== leanchecker ROBIN.Sobolev 04:07:57
+== leanchecker ROBIN.Affine 04:08:03
+== leanchecker ROBIN.Density 04:08:08
+== leanchecker ROBIN.Dense 04:08:14
+== leanchecker ROBIN.BoundaryTrace 04:08:19
+== leanchecker ROBIN.Equal 04:08:25
+== leanchecker NEUMANN.Defs 04:08:31
+== leanchecker NEUMANN.Algebra 04:08:36
+== leanchecker NEUMANN.AlgKey 04:08:42
+== leanchecker NEUMANN.AlgSol 04:08:47
+== leanchecker NEUMANN.AlgMin 04:08:52
+== leanchecker NEUMANN.System 04:08:58
+== leanchecker NEUMANN.Wirt 04:09:04
+== leanchecker NEUMANN.Rint 04:09:09
+== leanchecker NEUMANN.Poinc 04:09:15
+== leanchecker NEUMANN.Green 04:09:20
+== leanchecker NEUMANN.Main 04:09:26
+== leanchecker NEUMANN.H1 04:09:31
+== leanchecker NEUMANN.Conj2 04:09:37
+== leanchecker NEUMANN.Cert 04:09:43
+== leanchecker NEUMANN.Radial 04:09:49
+== leanchecker NEUMANN.Arc 04:09:54
+== leanchecker NEUMANN.Sector 04:10:00
+== leanchecker NEUMANN.Fiber 04:10:05
+== leanchecker NEUMANN.Bounds 04:10:11
+== leanchecker NEUMANN.Trial 04:10:16
+== leanchecker NEUMANN.SectorC1 04:10:22
+== leanchecker NEUMANN.SectorH1 04:10:28
+== leanchecker NEUMANN.Conj1 04:10:33
+ALL OK 04:10:39

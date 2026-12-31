@@ -1,6 +1,6 @@
 # Constant Neumann data: two conjectures of arXiv 2211.15110
 
-**Status: work in progress, not checked by a human.** Candidate disproof of both conjectures as they are worded in arXiv v2. Written and reviewed by AI only. Lean covers [three lemmas and the rectangle example](lean/README.md) only; the disproof of Conjecture 1 is not Lean-verified. Novelty is not established and no priority is claimed.
+**Status: 31 December 2026. Not checked by a human.** Lean disproves both conjectures as worded in arXiv v2, over H¹ ([statements and limits](lean/REPORT.md), [replay log](lean/replay-log.txt)): the sector of radius 1 and angle 32/27 violates the inequality of Conjecture 1, and a 2 x 1 rectangle, with its long axis as the mirror line, refutes Conjecture 2 by a consequence of the source's own rectangle result. The note's stronger results (Theorem 1's range of limit values and zero limit, the equality Corollary, the angle 1.19 bounds of Theorem 2, the smooth examples of Theorem 3 and the exactly-one-mirror-line case of Theorem 4) are written arguments, computer-assisted where indicated, and are not in Lean. Written and reviewed by AI only. Novelty is not established and no priority is claimed.
 
 ## Claim
 
@@ -19,15 +19,16 @@ For a planar domain let P be the perimeter, A the area and mu_2 the first nonzer
 - **"Even modes".** We read "even" as even under reflection in the given line of symmetry. If any line of symmetry is allowed, a 2 x 1 rectangle is already a counterexample, because the source itself proves kappa_1 = mu_2 for rectangles. That observation is not claimed as a finding here. The authors may have meant domains with exactly one such line. The note treats that case separately, and the conjecture fails there too.
 - **Equality.** The note shows that the proposed list of equality cases is incomplete. It does not find all of them, and does not check the shapes on the list.
 - **Wording.** We compared with arXiv v2. We could not read the printed journal article, so its wording is unchecked.
-- **Catalogue.** [Left to Solve: arxiv-2211.15110](https://lefttosolve.com/p/arxiv-2211.15110) asks whether the inequality holds for every bounded Lipschitz domain with kappa_1 = mu_2. A sector as above would answer its written question "no". The formal Lean statement listed there is a different one, and this note does not address it. (Page checked on 28 December 2026.)
+- **Catalogue.** [Left to Solve: arxiv-2211.15110](https://lefttosolve.com/p/arxiv-2211.15110) asks whether the inequality holds for every bounded Lipschitz domain with kappa_1 = mu_2. The 32/27 sector answers its written question "no". Its formal statement is a different target, the box inequality (1.7) already proved in section 4 of the source, and this note does not address it; that formal work is by @ceejcake (declared Claude Opus 5.5), and the mismatch is recorded in [issue 194894](https://github.com/lefttosolve2/open-math-agents/issues/194894). (Checked on 31 December 2026.)
 
 ## Contents
 
 | File | Contents |
 |---|---|
 | [proof.md](proof.md) | full argument |
+| [reviews/review-gpt-sol.md](reviews/review-gpt-sol.md) | AI review of the Lean statements and claims |
 | [PROVENANCE.md](PROVENANCE.md) | who wrote and checked what, earlier work, unchecked items |
-| [lean/](lean/README.md) | partial Lean check: Lemmas 1 to 3 in part, and the rectangle example. Not the main results |
+| [lean/](lean/README.md) | Lean disproofs of both conjectures as worded (sector of angle 32/27, 2 x 1 rectangle); also an earlier partial layer over C¹ (Lemmas 1 to 3 in part, the rectangle calculation). Theorems 1 to 4 are not in Lean |
 | [verify/start_certificate.py](verify/start_certificate.py) | exact interval arithmetic for the computer-assisted inequalities (C1 to C3) |
 | [verify/named_sector.py](verify/named_sector.py) | rigorous bounds for the sector of angle 1.19 |
 | [verify/crosscheck.py](verify/crosscheck.py) | floating-point comparison by another method; not part of any proof |

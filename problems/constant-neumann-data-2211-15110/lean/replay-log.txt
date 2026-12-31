@@ -1,0 +1,171 @@
+Command: MATHLIB_PACKAGES=<packages> CLEAN=1 RECHECK=1 ./build.sh
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+
+START 2026-12-31T03:48:40Z
+== ROBIN.Alpha1 03:48:40
+'RobinDisc.not_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ROBIN.Defs 03:48:51
+== ROBIN.Sobolev 03:48:55
+== ROBIN.Affine 03:48:59
+== ROBIN.Density 03:49:03
+ROBIN/Density.lean:16:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.eLpNorm_aff_le`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ROBIN/Density.lean:154:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.locInt_aff`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ROBIN/Density.lean:256:12: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ROBIN/Density.lean:329:0: warning: automatically included section variable(s) unused in theorem `RobinDisc.restrict_ind_le`:
+  [NormedSpace ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+== ROBIN.Dense 03:49:18
+== ROBIN.BoundaryTrace 03:49:23
+== ROBIN.Equal 03:49:32
+ROBIN/Equal.lean:59:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+ROBIN/Equal.lean:103:31: warning: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ROBIN/Equal.lean:202:13: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+== NEUMANN.Defs 03:49:38
+== NEUMANN.Algebra 03:49:42
+== NEUMANN.AlgKey 03:49:47
+== NEUMANN.AlgSol 03:49:53
+== NEUMANN.AlgMin 03:49:58
+NEUMANN/AlgMin.lean:50:59: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== NEUMANN.System 03:50:03
+== NEUMANN.Wirt 03:50:10
+== NEUMANN.Rint 03:50:15
+== NEUMANN.Poinc 03:50:20
+== NEUMANN.Green 03:50:26
+== NEUMANN.Main 03:50:31
+'Neumann.lemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.not_conjecture2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NEUMANN.H1 03:50:37
+== NEUMANN.Conj2 03:50:45
+'Neumann.not_conjecture2H' depends on axioms: [propext, Classical.choice, Quot.sound]
+== NEUMANN.Cert 03:50:52
+NEUMANN/Cert.lean:83:4: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== NEUMANN.Radial 03:51:01
+== NEUMANN.Arc 03:51:09
+NEUMANN/Arc.lean:47:44: warning: Variable name `hd1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NEUMANN/Arc.lean:132:40: warning: Variable name `hb0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== NEUMANN.Sector 03:51:14
+== NEUMANN.Fiber 03:51:20
+== NEUMANN.Bounds 03:51:28
+== NEUMANN.Trial 03:51:38
+== NEUMANN.SectorC1 03:51:50
+== NEUMANN.SectorH1 03:51:55
+== NEUMANN.Conj1 03:52:01
+'Neumann.sector_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Neumann.not_conjecture1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker ROBIN.Alpha1 03:52:06
+== leanchecker ROBIN.Defs 03:52:11
+== leanchecker ROBIN.Sobolev 03:52:17
+== leanchecker ROBIN.Affine 03:52:22
+== leanchecker ROBIN.Density 03:52:27
+== leanchecker ROBIN.Dense 03:52:33
+== leanchecker ROBIN.BoundaryTrace 03:52:39
+== leanchecker ROBIN.Equal 03:52:44
+== leanchecker NEUMANN.Defs 03:52:50
+== leanchecker NEUMANN.Algebra 03:52:55
+== leanchecker NEUMANN.AlgKey 03:53:00
+== leanchecker NEUMANN.AlgSol 03:53:06
+== leanchecker NEUMANN.AlgMin 03:53:11
+== leanchecker NEUMANN.System 03:53:17
+== leanchecker NEUMANN.Wirt 03:53:22
+== leanchecker NEUMANN.Rint 03:53:28
+== leanchecker NEUMANN.Poinc 03:53:33
+== leanchecker NEUMANN.Green 03:53:39
+== leanchecker NEUMANN.Main 03:53:44
+== leanchecker NEUMANN.H1 03:53:50
+== leanchecker NEUMANN.Conj2 03:53:55
+== leanchecker NEUMANN.Cert 03:54:01
+== leanchecker NEUMANN.Radial 03:54:07
+== leanchecker NEUMANN.Arc 03:54:12
+== leanchecker NEUMANN.Sector 03:54:18
+== leanchecker NEUMANN.Fiber 03:54:23
+== leanchecker NEUMANN.Bounds 03:54:28
+== leanchecker NEUMANN.Trial 03:54:34
+== leanchecker NEUMANN.SectorC1 03:54:40
+== leanchecker NEUMANN.SectorH1 03:54:45
+== leanchecker NEUMANN.Conj1 03:54:51
+ALL OK 03:54:56
+END 2026-12-31T03:55:00Z exit 0
+
+SHA-256 of the source files
+7656b7e9b858f28894f56d1897444c99f5535eef12eff745fb27987fd1a2d47f  NEUMANN.lean
+90c4b11d53a7bf5442e55778fad56dc3ad897a143ddb6f8da4bd6a6cec3330c6  NEUMANN/Algebra.lean
+40a085740bd3ae0836c6169eb1ea906e8e6124f6ce67b9022963116159ba3626  NEUMANN/AlgKey.lean
+a1ce414a67d9ab5f1efbbd10927647f528c60a6af75bf5c25d97baf2eed484b6  NEUMANN/AlgMin.lean
+58d3e1c6c32baa7346ed0723c7055a2c8bef48898f5d484b35541bbfc15a5850  NEUMANN/AlgSol.lean
+2b2d528cb8f7c903a8a81f4f3eefbdd44434c0e0b9e204eb86b131345dae15c5  NEUMANN/Arc.lean
+1d07e451f87fe80f35b230f6bbfa05ab96a3c9dc5a3460c8d3c6364a8cde1daa  NEUMANN/Bounds.lean
+0a6b8b09458639c1813ca7432cc250332d11389aee9f705b71442d1a553a93cc  NEUMANN/Cert.lean
+d9421a7cc40c165caaf3ef3f7c3c75caf8baa4fb6cb85b198792b2e18fcf8b53  NEUMANN/Conj1.lean
+454d8f5e8c484d26149fd5d4c72c4dc1431a2121c006f5233600b2960ce52186  NEUMANN/Conj2.lean
+311c511e85663cf97423a5bf44ec27c191537cdb299466ef43f90a06f0d57053  NEUMANN/Defs.lean
+1cfed4b228a2d06c210d6d3976741d49791d6988aeea9a491eaed1a0e8ef6f86  NEUMANN/Fiber.lean
+5f71781006be7b7ef9f99139999f2def59980248b52b183c2568864301d8829e  NEUMANN/Green.lean
+567f74a34b600d21aab12d63babf9d35f3c706242f5d235bfb1acab81f39f184  NEUMANN/H1.lean
+a82a1faaa1c0f72856a633d3ecb6a3295c0f2323049b52b7b6d2efa8987ff97e  NEUMANN/Main.lean
+3c18d5f67d91564ed1b3ef1d76aefb578095eee9212832e5611e0c01e82f35ed  NEUMANN/Poinc.lean
+38efaed6f2464ff219d3b9d043bb2d43ab27277c19e59512602ca8d99fd8111d  NEUMANN/Radial.lean
+ef787a397400a907c723d924a36a22689f39be5406c50358f0bab729ede37532  NEUMANN/Rint.lean
+d547fd51146a3a276fed428cc8a3eeeb61d15a97007adf5f7ddf1fd2bb00e0c1  NEUMANN/SectorC1.lean
+0b14c8f2e272bb3dadd4dd622dfd59f3c81c51f8188b2c48655d68986d5f7961  NEUMANN/SectorH1.lean
+8b065e7920455e6afc143fd4541fbafb153401926d9bb645965636448f2f3bdf  NEUMANN/Sector.lean
+5d3852e71637e3eec509c85a1bf8fd5a27afb3bf53e5d9bb01f2502b8312529b  NEUMANN/System.lean
+375877f4e8eb6a724adea640a19d65b7c4268b0305840c7ac06b4201f9a2a51c  NEUMANN/Trial.lean
+eac7e005a19c16777817931022eff760930ddec2ce87d7607097b002d3d00899  NEUMANN/Wirt.lean
+83f620b493346b49e2ec04bd4406ea81be82c6b6a7df605e9dd9a9216b2efee2  ROBIN/Affine.lean
+595fd554fc87bf53cad6add5c2170032148d1cd9f34ec9f6cf370dcce77c95df  ROBIN/Alpha1.lean
+7f4c6b152c4765bce2107f5a4dc31c79c1f742ed27a7fa16b3b2f99a7430f139  ROBIN/BoundaryTrace.lean
+e4ee6282cd62d8723f13e4da177a12a0717e6f9a961eb128d8293bc90525617c  ROBIN/Defs.lean
+5d33ac84685fcf38144253c3d755ca27e9ba6402404f9cea627b7a98268c395d  ROBIN/Dense.lean
+58cdb73d5c3b1afb17592d0dd39181afb9a799cadcefe97b6e44ad1b4097cfe8  ROBIN/Density.lean
+33e7467a4541b7105d33261342c8086d9a951f77129e72355ab192ca1713c190  ROBIN/Equal.lean
+9ca28dc6ad8864b8878b51b12e2923e4c6ec65307217d820241ad0ca6db45efe  ROBIN/Sobolev.lean
+282bff58fbd2b0e483f0222955a39ff046d586f078dd2bc443bafeb6791397e4  build.sh
+d25364bb0642e3059a56ea819f722b5762d700a6cd8b9303d2e185c9cfd3bc2f  modules.txt

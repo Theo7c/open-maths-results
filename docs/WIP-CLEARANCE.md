@@ -133,3 +133,7 @@ The row claims the order of magnitude. Lean proves 0.0126 n ≤ bdim(B_n) ≤ n 
 ## Row 6, 31 December 2026
 
 Lean proves the upper bound, the uniform-traffic lower bound and the three exponents for optimal policies (`SwitchQ.switch_queue_scaling`). GPT 6.2 Sol (medium) compared the definitions and statements with the journal text, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/switch-queue-scaling/reviews/review-gpt-sol.md)). All 20 modules were rebuilt and replayed again before publication ([record](../problems/switch-queue-scaling/lean/check.log)). The MaxWeight conjecture is outside the claim.
+
+## Row 12, 31 December 2026
+
+The row claims only that both conjectures fail as worded in arXiv v2. Lean proves this (`Neumann.not_conjecture1`, `Neumann.not_conjecture2H`, standard three axioms). GPT 6.2 Sol (medium) compared the statements with arXiv v2, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/constant-neumann-data-2211-15110/reviews/review-gpt-sol.md)). All 31 modules were rebuilt and replayed again before publication ([record](../problems/constant-neumann-data-2211-15110/lean/check.log)). The note's Theorems 1 to 4 stay on paper and are not claimed in the row. The printed journal wording is unchecked.

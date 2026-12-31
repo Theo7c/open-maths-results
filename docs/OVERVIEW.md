@@ -117,11 +117,11 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [Constant Neumann data](../problems/constant-neumann-data-2211-15110/README.md)
 
-[![Part Lean](../assets/status-part.svg)](../problems/constant-neumann-data-2211-15110/lean/README.md) <sup>5</sup> · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/constant-neumann-data-2211-15110/lean/REPORT.md) <sup>5</sup>
 
 - **The question.** Huang, Li, Li and Yao posed two conjectures about an equation with constant boundary data ([arXiv](https://arxiv.org/abs/2211.15110v2), published in *Math. Ann.* 2024).
-- **What is shown.** Both are false as worded. For the first, no positive constant can replace the conjectured one.<sup>5</sup>
-- **Limits.** Mostly a paper proof with computer calculations.
+- **What is shown.** Both are false as worded: a narrow circular sector breaks the first, a 2×1 rectangle the second.<sup>5</sup>
+- **Limits.** The second relies on the loose wording and follows from the source's own rectangle result. The note's wider results are on paper only.
 
 ### [Directed 4-cycles](../problems/brualdi-shen-directed-four-cycle-decomposition/README.md)
 
@@ -373,7 +373,7 @@ These are short descriptions. The exact statements, with every assumption and li
 <sup>2</sup> The plane case is checked in full. In 3D only [one step](../problems/floating-body-homothety-conjecture/lean-twocap/README.md) is.
 <sup>3</sup> Lean checks, for the usual H¹ eigenvalue, that the disc is beaten for every α < 0 (not claimed as new) and every 0 < α < α∗ ≈ 21.30. The exact minimum for small α is a paper proof.<br>
 <sup>4</sup> Lean checks that the first group exists and that it is neither finitely generated nor branch, and, [separately](../problems/finitely-generated-biorderable-weakly-branch-group/lean/README.md), that three elements can generate such a group.<br>
-<sup>5</sup> Lean checks three supporting lemmas in part, and a rectangle example that is not ours. The main counterexamples are a paper proof with computer calculations.<br>
+<sup>5</sup> Lean proves both literal disproofs. The claim that no positive constant can replace the conjectured one, and the other wider results, are written proofs with computer calculations.<br>
 <sup>6</sup> Lean checks the bound in two forms: with the spread of the whole matrix A, as the Left to Solve version states it, and with the sharper spread of A compressed to X + Y, [as Knyazev and Argentati state it](../problems/g-knyazev-argentati-sine/lean-three-changes/README.md#the-sharper-spread).<br>
 <sup>7</sup> Two Lean proofs: that N − 1 steps are enough, and, [separately](../problems/symbolic-powers-initial-degrees/lean/README.md), the counterexamples, which also show that no smaller number works (N ≥ 3, characteristic p).<br>
 <sup>8</sup> Superseded on 31 December: every global Dedekind domain is now [checked in Lean](../problems/openly-eulerian-sets-density-zero/lean/README.md).<br>
