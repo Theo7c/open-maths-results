@@ -16,4 +16,4 @@ Every step below was done by AI models. No human mathematician has checked this 
 
 **Relies on (cited, not proved here).** Kőnig's edge-colouring theorem for bipartite multigraphs, max-flow min-cut, Bernstein's inequality, Euler splitting and standard facts on Markov decision processes; most were checked by argument, not against a textbook page.
 
-**Lean.** None.
+**Lean.** Written by Claude Opus 5.6, 31 December 2026 (Lean 4.34.1, Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`): `switch_queue_scaling`, `exponents_eq_one` and `nonvacuous` in [Main.lean](lean/SwitchQ/Main.lean). Release review by GPT 6.2 Sol (OpenAI), 31 December 2026: pass with fixes; it compared the Lean definitions and statements with Sections 2 and 3 of the journal text, rebuilt all 20 modules with kernel replay, and found only Lean's three standard axioms. The wording fixes it asked for are applied and were not reviewed again. See the [report](lean/REPORT.md) and [replay log](lean/replay-log.txt). The written proof and the Lean proof are two proofs of the stated results; their differences are listed in the report.

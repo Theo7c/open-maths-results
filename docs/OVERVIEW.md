@@ -85,11 +85,11 @@ A 2009 conjecture said that for a convex, centrally symmetric domain, the neares
 
 ### [How long are the queues inside a network switch?](../problems/switch-queue-scaling/README.md)
 
-[![Paper](../assets/status-paper.svg)](../problems/switch-queue-scaling/PROVENANCE.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/switch-queue-scaling/lean/REPORT.md)
 
 - **The question.** A switch with n inputs and n outputs can connect each port to only one other at a time, so packets wait. Shah, Tsitsiklis and Zhong conjectured that with the best scheduling the total wait grows essentially in proportion to n divided by the spare capacity ([2011](https://doi.org/10.1007/s11134-011-9234-1)).
-- **What is shown.** A claimed proof of that growth rate, up to logarithms, for every traffic pattern, when the schedule may use the arrival rates.
-- **Limits.** Paper proof only, reviewed by AI. Nothing about the MaxWeight rule, and the constant is far too large for practical use. It may not be new.
+- **What is shown.** That growth rate holds up to logarithms, for every pattern of independent random arrivals, when the best schedule may use the arrival rates. For uniform traffic a lower bound of the same order, without the logarithms, is also proved.
+- **Limits.** Checked in Lean and reviewed by AI; no human has checked it. Nothing about the MaxWeight rule, and the constant is far too large for practical use. It may not be new.
 
 ### [Stable norms on real matrices](../problems/goldberg-stable-norms-real-matrices/README.md)
 

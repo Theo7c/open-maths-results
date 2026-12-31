@@ -1,0 +1,328 @@
+== Defs 03:02:38
+== Konig 03:02:41
+== Strength 03:02:54
+== Cuts 03:03:00
+== MDP 03:03:07
+SwitchQ/MDP.lean:52:2: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+SwitchQ/MDP.lean:95:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/MDP.lean:277:34: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SwitchQ/MDP.lean:338:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/MDP.lean:390:4: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+SwitchQ/MDP.lean:434:51: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/MDP.lean:435:53: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+== Dev 03:03:14
+SwitchQ/Dev.lean:180:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:207:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.signed_eq`:
+  [Fintype ι]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Dev.lean:286:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:286:37: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:286:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:301:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Dev.lean:307:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:307:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:307:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Dev.lean:341:10: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:341:46: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:342:6: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:345:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Dev.lean:345:44: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:346:8: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:348:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Dev.lean:348:43: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Dev.lean:350:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Dev.lean:496:32: warning: `if_true` has been deprecated: Use `ite_true` instead
+== Prob 03:03:30
+SwitchQ/Prob.lean:69:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.restr_meas`:
+  [MeasurableSingletonClass Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Prob.lean:73:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.Loc.measurable`:
+  [∀ (i : ι), IsProbabilityMeasure (ν i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : ι), IsProbabilityMeasure (ν i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Prob.lean:87:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.sh_preserving`:
+  [Fintype Y]
+  [Nonempty Y]
+  [MeasurableSingletonClass Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Nonempty Y] [MeasurableSingletonClass Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Prob.lean:141:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.slot_preserving`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Prob.lean:178:20: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Prob.lean:180:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Prob.lean:255:78: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Rec 03:03:37
+SwitchQ/Rec.lean:18:27: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Rec.lean:53:21: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SwitchQ/Rec.lean:96:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Rec.lean:96:48: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Rec.lean:109:13: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Rec.lean:182:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Rec.lean:205:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Rec.lean:214:33: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SwitchQ/Rec.lean:331:20: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Rec.lean:378:23: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Rec.lean:379:23: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Rec.lean:383:21: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Rec.lean:433:52: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Rec.lean:434:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Rec.lean:511:87: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Rec.lean:552:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== Scales 03:03:48
+SwitchQ/Scales.lean:133:12: warning: `Finset.sum_sq_le_sum_mul_sum_of_sq_eq_mul` has been deprecated: Use `Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {R : Type u_2} [inst : CommSemiring R] [inst_1 : LinearOrder R] [IsStrictOrderedRing R]
+    [ExistsAddOfLE R] (s : Finset ι) {r f g : ι → R},
+    (∀ i ∈ s, 0 ≤ f i) →
+      (∀ i ∈ s, 0 ≤ g i) → (∀ i ∈ s, r i ^ 2 ≤ f i * g i) → (∑ i ∈ s, r i) ^ 2 ≤ (∑ i ∈ s, f i) * ∑ i ∈ s, g i
+instead of
+  ∀ {ι : Type u_1} {R : Type u_2} [inst : CommSemiring R] [inst_1 : LinearOrder R] [IsStrictOrderedRing R]
+    [ExistsAddOfLE R] (s : Finset ι) {r f g : ι → R},
+    (∀ i ∈ s, 0 ≤ f i) →
+      (∀ i ∈ s, 0 ≤ g i) → (∀ i ∈ s, r i ^ 2 = f i * g i) → (∑ i ∈ s, r i) ^ 2 ≤ (∑ i ∈ s, f i) * ∑ i ∈ s, g i
+== Symbols 03:03:58
+== Hier 03:04:02
+SwitchQ/Hier.lean:42:52: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Hier.lean:42:34: warning: This simp argument is unused:
+  Sum.elim_inr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [deg, Sum.elim_inl, hi, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SwitchQ/Hier.lean:52:52: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Hier.lean:52:20: warning: This simp argument is unused:
+  Sum.elim_inl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [deg, Sum.elim_inr, hi, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SwitchQ/Hier.lean:90:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+== Sched 03:04:09
+SwitchQ/Sched.lean:17:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Sched.lean:17:41: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Sched.lean:51:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:58:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:86:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:89:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:93:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:93:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:93:43: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:99:96: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:102:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:104:82: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:107:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:107:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:107:51: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:114:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:116:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:121:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:122:80: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:123:68: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:125:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:140:13: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:141:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:144:44: warning: Variable name `hF0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SwitchQ/Sched.lean:194:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:194:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:198:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:198:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:198:34: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:198:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:207:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Sched.lean:207:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:207:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:207:45: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:210:68: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:211:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:212:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Sched.lean:212:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== Targets 03:04:14
+SwitchQ/Targets.lean:51:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:70:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:75:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:75:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:87:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:96:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:110:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:122:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:203:94: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:214:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:215:34: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:258:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:265:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:266:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:313:69: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:325:54: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Targets.lean:336:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:336:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Targets.lean:337:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== HierE 03:04:22
+== Clean 03:04:31
+SwitchQ/Clean.lean:91:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Clean.lean:156:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Clean.lean:153:0: warning: automatically included section variable(s) unused in theorem `SwitchQ.block_end`:
+  hRb
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hRb in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+SwitchQ/Clean.lean:169:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Clean.lean:177:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Clean.lean:180:35: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Clean.lean:230:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Clean.lean:238:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Clean.lean:250:14: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Clean.lean:250:56: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Clean.lean:252:20: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Clean.lean:253:20: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Clean.lean:270:14: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Clean.lean:288:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Clean.lean:291:42: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Clean.lean:259:19: warning: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SwitchQ/Clean.lean:285:6: warning: Unused tactic linter: `push_cast at hβ` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SwitchQ/Clean.lean:309:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+== Path 03:04:39
+SwitchQ/Path.lean:28:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+SwitchQ/Path.lean:169:59: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Path.lean:176:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:180:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:196:13: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:237:54: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:246:97: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:252:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:259:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:260:33: warning: `if_false` has been deprecated: Use `ite_false` instead
+SwitchQ/Path.lean:269:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:271:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:275:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:279:79: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:281:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:287:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:288:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:364:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Path.lean:365:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Path.lean:364:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+== Cost 03:04:46
+SwitchQ/Cost.lean:118:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Cost.lean:126:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:174:62: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Cost.lean:175:4: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Cost.lean:176:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Cost.lean:176:39: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Cost.lean:178:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Cost.lean:186:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Cost.lean:188:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:189:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Cost.lean:190:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:198:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:262:11: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:287:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Cost.lean:299:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:308:41: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Cost.lean:317:41: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Cost.lean:362:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+SwitchQ/Cost.lean:374:15: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+SwitchQ/Cost.lean:396:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+== Upper 03:04:55
+SwitchQ/Upper.lean:46:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Upper.lean:47:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Upper.lean:52:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+SwitchQ/Upper.lean:53:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Upper.lean:74:65: warning: `if_true` has been deprecated: Use `ite_true` instead
+SwitchQ/Upper.lean:86:6: warning: `MeasureTheory.lintegral_finset_sum` has been deprecated: Use `MeasureTheory.lintegral_finsetSum` instead
+SwitchQ/Upper.lean:86:46: warning: `MeasureTheory.lintegral_finset_sum` has been deprecated: Use `MeasureTheory.lintegral_finsetSum` instead
+== Lower 03:05:01
+SwitchQ/Lower.lean:29:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Lower.lean:37:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+SwitchQ/Lower.lean:101:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+SwitchQ/Lower.lean:101:34: warning: Unused tactic linter: `exact Nat.zero_le _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SwitchQ/Lower.lean:148:43: warning: Variable name `hκ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hκ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Main 03:05:08
+'SwitchQ.switch_queue_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchQ.exponents_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchQ.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Defs 03:05:12
+== leanchecker Konig 03:05:18
+== leanchecker Strength 03:05:23
+== leanchecker Cuts 03:05:29
+== leanchecker MDP 03:05:34
+== leanchecker Dev 03:05:40
+== leanchecker Prob 03:05:45
+== leanchecker Rec 03:05:51
+== leanchecker Scales 03:05:56
+== leanchecker Symbols 03:06:02
+== leanchecker Hier 03:06:07
+== leanchecker Sched 03:06:13
+== leanchecker Targets 03:06:19
+== leanchecker HierE 03:06:24
+== leanchecker Clean 03:06:30
+== leanchecker Path 03:06:35
+== leanchecker Cost 03:06:42
+== leanchecker Upper 03:06:47
+== leanchecker Lower 03:06:53
+== leanchecker Main 03:06:58
+ALL OK 03:07:04

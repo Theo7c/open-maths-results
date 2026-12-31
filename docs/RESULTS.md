@@ -516,11 +516,11 @@ With the asymptotic note above, both the supremum over s >= 2 of the failure pro
 
 **Verification and limits.** Reviewed by AI models only (Claude, Gemini, GPT and Edi, an OpenAI assistant); Gemini could not open the source paper. Both bounds and the disproof are [Lean-verified](../problems/nufft-kernel-aliasing-rate/lean/REPORT.md), by a different construction from the note; the note itself is not formalised. Read literally, with N fixed and integer k, the conjecture also fails for a trivial reason, which is stated separately. The best exponent is not found, and nothing is claimed about practical widths. Papers citing the source were checked mostly by title, and the classical literature on several intervals was not checked, so an earlier answer could exist.
 
-### 62. Queue size in an input-queued switch (work in progress)
+### 62. Queue size in an input-queued switch
 
-**Claim (29 December 2026).** There is an absolute constant C such that for every n ≥ 1 and every matrix of independent Bernoulli arrival rates λ with load ρ in (0,1), Q*(n,λ) ≤ C·n·(1+ln n)³/(1−ρ). Hence the infimum exponent β*₀ in Section 3 of Shah, Tsitsiklis and Zhong, [doi 10.1007/s11134-011-9234-1](https://doi.org/10.1007/s11134-011-9234-1), equals 1, for optimal policies, which may depend on the rates. See [the note](../problems/switch-queue-scaling/README.md).
+**Claim (29 December 2026).** There is an absolute constant C such that for every n ≥ 1 and every matrix of independent Bernoulli arrival rates λ with load ρ in (0,1), Q*(n,λ) ≤ C·n·(1+ln n)³/(1−ρ). Hence the infimum exponent β*₀ in Section 3 of Shah, Tsitsiklis and Zhong, [doi 10.1007/s11134-011-9234-1](https://doi.org/10.1007/s11134-011-9234-1), equals 1, for optimal policies, which may depend on the rates. For uniform traffic ρ/n with n ≥ 2 and 1/2 ≤ ρ < 1 there is a lower bound n/(16(1−ρ)). See [the note](../problems/switch-queue-scaling/README.md).
 
-**Verification and limits.** Reviewed by AI models only (Claude, GPT and Edi, an OpenAI assistant). Not Lean-verified. It does not cover MaxWeight, does not remove the logarithms, and gives no explicit or practical policy. The search for earlier work was limited; see [prior art](../problems/switch-queue-scaling/PRIOR-ART.md).
+**Verification and limits.** Reviewed by AI models only (Claude, GPT and Edi, an OpenAI assistant). Since 31 December the bound, the uniform-traffic lower bound and the three exponents are [Lean-verified](../problems/switch-queue-scaling/lean/REPORT.md), and GPT 6.2 Sol reviewed the Lean statements. It does not cover MaxWeight, does not remove the logarithms, and gives no explicit or practical policy. The search for earlier work was limited; see [prior art](../problems/switch-queue-scaling/PRIOR-ART.md).
 
 ### 63. Few subdirect products of infinite non-periodic semigroups (work in progress)
 

@@ -129,3 +129,7 @@ Lean now proves the negative answers, the criteria (Theorems A, B, C and Corolla
 ## Row 21, 31 December 2026
 
 The row claims the order of magnitude. Lean proves 0.0126 n ≤ bdim(B_n) ≤ n and Θ(n). The sharper bound ⌈5n/6⌉ is the source paper's and is marked cited; the claim does not depend on it. GPT 6.2 Sol (medium) compared the statements with the source, rebuilt and replayed the modules and passed them with fixes, since made and not re-read ([review](../problems/boolean-dimension-boolean-lattice/reviews/review-gpt-sol.md)). All modules were rebuilt and replayed again before publication ([record](../problems/boolean-dimension-boolean-lattice/lean/check.log)).
+
+## Row 6, 31 December 2026
+
+Lean proves the upper bound, the uniform-traffic lower bound and the three exponents for optimal policies (`SwitchQ.switch_queue_scaling`). GPT 6.2 Sol (medium) compared the definitions and statements with the journal text, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/switch-queue-scaling/reviews/review-gpt-sol.md)). All 20 modules were rebuilt and replayed again before publication ([record](../problems/switch-queue-scaling/lean/check.log)). The MaxWeight conjecture is outside the claim.

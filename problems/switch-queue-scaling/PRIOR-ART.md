@@ -17,3 +17,13 @@
 | Citation lists (OpenAlex and Semantic Scholar), arXiv, Zenodo, OpenReview, Crossref, GitHub, public AI registries, web | No match |
 
 **Not searched or not complete:** Google Scholar, MathSciNet, conference programmes one by one, thesis repositories, lefttosolve.com. Older results on online edge colouring were checked only by web search, not read.
+
+## Added after the release review (31 December 2026)
+
+Precedents for the limiting regimes, pointed out by the review (GPT 6.2 Sol); they concern what was already known about the exponents when n or the load is held fixed:
+
+- Shah, Walton and Zhong, [arXiv:1110.4697](https://arxiv.org/abs/1110.4697), Theorem 5.2 and Corollary 5.6: with Poisson arrivals, a bound n/(1−ρ) + (n² + 2)n, a heavy-traffic result for fixed n.
+- Section 4.3 of the source and Neely, Modiano and Cheng: fixed-load batching bounds of order n log n, which give the large-n limit where their policies compare with Q*.
+- Maguluri and Srikant ([arXiv:1503.05872](https://arxiv.org/abs/1503.05872)) and Maguluri, Burle and Srikant ([arXiv:1611.00745](https://arxiv.org/abs/1611.00745)): MaxWeight heavy traffic along given saturation paths.
+
+The claim here is one bound holding at once for every n, every load in (0,1) and every Bernoulli rate matrix. A further bounded search found no independent match for it. The Zenodo record 25212400 could not be opened in that review. This establishes neither novelty nor priority.

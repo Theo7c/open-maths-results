@@ -1,0 +1,46 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== Defs 03:15:03
+== Konig 03:15:09
+== Strength 03:15:40
+== Cuts 03:16:02
+== MDP 03:16:23
+== Dev 03:16:41
+== Prob 03:17:01
+== Rec 03:17:08
+== Scales 03:17:19
+== Symbols 03:17:29
+== Hier 03:17:33
+== Sched 03:17:39
+== Targets 03:17:44
+== HierE 03:17:52
+== Clean 03:18:00
+== Path 03:18:09
+== Cost 03:18:16
+== Upper 03:18:24
+== Lower 03:18:30
+== Main 03:18:37
+'SwitchQ.switch_queue_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchQ.exponents_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchQ.nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Defs 03:18:42
+== leanchecker Konig 03:18:48
+== leanchecker Strength 03:18:53
+== leanchecker Cuts 03:18:58
+== leanchecker MDP 03:19:04
+== leanchecker Dev 03:19:09
+== leanchecker Prob 03:19:15
+== leanchecker Rec 03:19:20
+== leanchecker Scales 03:19:27
+== leanchecker Symbols 03:19:33
+== leanchecker Hier 03:19:39
+== leanchecker Sched 03:19:45
+== leanchecker Targets 03:19:52
+== leanchecker HierE 03:19:58
+== leanchecker Clean 03:20:04
+== leanchecker Path 03:20:10
+== leanchecker Cost 03:20:17
+== leanchecker Upper 03:20:23
+== leanchecker Lower 03:20:28
+== leanchecker Main 03:20:34
+ALL OK 03:20:40

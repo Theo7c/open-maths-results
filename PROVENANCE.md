@@ -388,7 +388,7 @@ No human verification, Lean proof or novelty claim. The question and conjecture 
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [Queue size in an input-queued switch](problems/switch-queue-scaling/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol, Edi (OpenAI assistant; coordinator) |
+| [Queue size in an input-queued switch](problems/switch-queue-scaling/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol, Edi (OpenAI assistant; coordinator); Lean proof by Claude, reviewed by GPT 6.2 Sol on 31 December |
 
 ## Work in progress: subdirect products of infinite non-periodic semigroups, 29 December 2026
 
