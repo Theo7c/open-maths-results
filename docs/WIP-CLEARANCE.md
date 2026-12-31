@@ -97,3 +97,7 @@ The Lean proof now covers both statements under "What is claimed", including the
 ## Row 76, 30 December 2026
 
 GPT 6.2 Sol (medium) compared `SSEBand.band_statement` and its definitions with the claim and the catalogue question, rebuilt and replayed the modules and passed it with one wording fix, since made and not re-read ([review](../problems/similar-2x2-implies-sse/reviews/review-gpt-sol-lean-band.md)). The package was rebuilt after the fix (`lean-band/check.log`).
+
+## Row 3, 30-31 December 2026
+
+The Lean proof now covers the whole claim (`TCHSH.conjecture1`), including the step from the operator inequality to the conjecture. GPT 6.2 Sol (medium) compared the statements with the published paper, rebuilt and replayed the modules and passed it with wording fixes, since made and not re-read ([review](../problems/tilted-chsh-robust-self-testing/reviews/review-gpt-sol.md)). All 162 modules were compiled from scratch and replayed again before publication ([record](../problems/tilted-chsh-robust-self-testing/lean/check.log)).

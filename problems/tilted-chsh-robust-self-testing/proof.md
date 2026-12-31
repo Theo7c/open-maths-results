@@ -22,7 +22,7 @@ By the paper's symmetry T(π/2−a,b) = U T(a,b) U†, U=(X+Z)/√2⊗X, take a�
   eigenstate of both. The channels are self-dual and leave |+,0><+,0| fixed, so <ψ|K(a,b)|ψ> = <ψ|Φ_α|ψ> = 1/4+(c+S)/(4√2) is constant.
   Hence <ψ|dK|ψ>=0, although dK itself is not 0 there.
 - At a zero, dF = tr(adj T·dT)/s³ with adj T ∝ |ψ><ψ| (or 0). At P2 <ψ|T|ψ> is quadratic. At P1 ∇<ψ|W|ψ>=∇λ1=0 (interior maximum) and
-  dK=0 because g'(π/4)=0. F≡0 along the curve too, so the full 3-variable gradient vanishes, in every chart.
+  the derivatives of K in the angles a, b at fixed α are 0 because g'(π/4)=0. F≡0 along the curve too, so the full 3-variable gradient vanishes, in every chart.
 - Extra, double zeros exist only at α=0: P2 and P3 (a=b=0).
 
 **3. Charts covering a∈[0,π/4], b∈[0,π/2], γ∈(0,π/2]** (ffun.py)
@@ -38,7 +38,7 @@ For n≥3, use G≤1, tr(W²(q+W))=2q³, S₂≥0, det G≥0, adj G≤1, and [..
 **4. What the computer proves** [PROVED by outward-rounded interval arithmetic; ivjet.py]
 - (F) F>0 on each chart minus patches: mean-value/natural enclosures, branch and bound.
 - (H) On patches around P1 and P2 the interval Hessian of F in the two transversal coordinates is positive definite. With F=0, ∇F=0 at the
-  centre, Taylor gives F>0 off the curve. Patches are convex and contain the centre. (P1 patches; P2 patch n,e≤0.3, γ≤1.2.)
+  centre, Taylor gives F>0 off the curve. Patches are convex and contain the centre. (P1 patches, one on each side of the break in Bob's piecewise angle map, b≤b* and b≥b*; P2 patch n,e≤0.3, γ≤1.2.)
 - (S) Near P2 and P3 for γ≥1.2, including the double zeros at α=0: with (a,d)=r(cosφ,sinφ), r≤0.3, the Schur complement of the 2x2 low block,
   divided by r², is positive definite and the high block is positive definite, so T>0 for r>0 (schur.py). Low-block constants D≥0 enter as
   D/r²≥D/r0²: P2: 0 and 2cosγ(2s−1/(4√(1+cos²γ))); P3: [c+(1−S)/√2]/4 and (1−S)/(4√2)+cosγ(4s−(2+√2)/(4√(1+cos²γ))).

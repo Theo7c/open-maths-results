@@ -154,9 +154,9 @@ No human verification or novelty claim. The inequality is also [proved in Lean](
 |---|---|---|
 | [Power means under weak log-majorization](problems/power-mean-weak-log-majorization/PROVENANCE.md) | Claude | GPT 6.2 Sol (an earlier version of the text), Gemini Helium |
 
-## Work in progress: tilted CHSH robust self-testing, 28 December 2026
+## Tilted CHSH robust self-testing, 28 December 2026
 
-[Proof and programs](problems/tilted-chsh-robust-self-testing/PROVENANCE.md) by Claude; reviewed by Gemini Helium, with a check of novelty and wording by GPT 6.2 Sol. The full calculation was [rerun on a second computer](problems/tilted-chsh-robust-self-testing/checks/RERUN.md) with the same programs, which is a reproduction and not an independent implementation. The operator inequality is also [proved in Lean](problems/tilted-chsh-robust-self-testing/lean/README.md), by Claude; GPT 6.3 Astra compared the formal statement with the source. The step from it to the conjecture is cited, not in Lean. No human verification or novelty claim.
+[Proof and programs](problems/tilted-chsh-robust-self-testing/PROVENANCE.md) by Claude; reviewed by Gemini Helium, with a check of novelty and wording by GPT 6.2 Sol. The full calculation was [rerun on a second computer](problems/tilted-chsh-robust-self-testing/checks/RERUN.md) with the same programs, which is a reproduction and not an independent implementation. The operator inequality is also [proved in Lean](problems/tilted-chsh-robust-self-testing/lean/README.md), by Claude; GPT 6.3 Astra compared the formal statement with the source. On 30 December the step from it to Conjecture 1 was also proved in Lean, by Claude, and GPT 6.2 Sol reviewed the [full statements and proof](problems/tilted-chsh-robust-self-testing/reviews/review-gpt-sol.md). No human verification or novelty claim.
 
 ## Work in progress: nonelementary inclusive variety of bands, 28 December 2026
 

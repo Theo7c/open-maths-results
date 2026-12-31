@@ -1,6 +1,6 @@
-# Lean check: the tilted CHSH operator inequality
+# Lean check: tilted CHSH, operator inequality and Conjecture 1
 
-**Status: the operator inequality is checked for every α ∈ [0, 2) and all angles. The step from it to Conjecture 1 is not in Lean.** The Lean code was written by Claude.
+**Status: Conjecture 1 of the source is proved in Lean for every α ∈ [0, 2).** This page describes the operator inequality; [REPORT.md](REPORT.md) describes the step from it to the conjecture, which was added on 30 December 2026. The Lean code was written by Claude.
 
 ## Statement proved
 
@@ -25,23 +25,11 @@ It follows [the paper proof](../proof.md), with a different computation:
 
 ## Not covered by Lean
 
-- Section III of the source, which turns the operator inequality into the bound on extractability (Conjecture 1). It is cited. It reduces general measurements to pairs of qubits, builds the extraction channels from the blocks, and passes from the inequality to the fidelity. The source works in finite dimensions.
-- That the statement is the one in the source. That is a matter of reading the source.
+- That the statements are the ones in the source. That is a matter of reading the source; [REPORT.md](REPORT.md) lists the reading choices.
 - Anything about earlier work.
 
 ## Check it
 
-With elan installed and about 8 GB of disk for Mathlib:
+    MATHLIB_PACKAGES=<packages folder of a built Mathlib at commit d13f23b723> RECHECK=1 ./build.sh
 
-    lake exe cache get
-    lake build
-
-**Results, 28 and 29 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The log, with the checksum of each file, is [check.log](check.log). `lake build` was run only as a trial of two parts (`TCHSH.Sanity` and `TCHSH.Funcs3`), and passed; the whole package was compiled file by file.
-
-| Check | Result |
-|---|---|
-| All 157 files compiled from an empty folder, one by one with `lean` | passed |
-| Replay of all 157 files in Lean's kernel (`leanchecker`) | passed |
-| Axioms used by the theorem | only `propext`, `Classical.choice` and `Quot.sound` |
-| `sorry`, `native_decide` or added axioms | none |
-| Statement compared with the source | GPT 6.3 Astra (OpenAI) and Claude (the author of the Lean code): every definition, the constants and the ranges match the operator inequality in the source. GPT did not run Lean or check the proof |
+Lean 4.34.1. The output of the last clean run, with the checksum of each file, is [replay-log.txt](replay-log.txt). The operator inequality alone was compared with the source on 29 December 2026 by GPT 6.3 Astra (OpenAI), which did not run Lean, and by Claude, the author of the Lean code. The statement of the conjecture was compared with the source on 30 December 2026 by GPT 6.2 Sol (OpenAI), which also rebuilt and replayed all 162 modules.

@@ -11,10 +11,12 @@ Every step below was done by AI models. No human mathematician has checked this 
 | Separate check of the formula in the programs | Claude (Anthropic), 28 December 2026 | `check_formula.py` rebuilds the operator from the channel definitions in arXiv:1902.00870v4 with 60 digits; at 1,500 random points the value lay inside the programs' enclosure every time. This is a sample, not a proof |
 | Lean proof of the operator inequality | Claude Opus 5.6 (Anthropic), 28 December 2026 | all α in [0, 2) and all angles; all 157 files built from an empty folder and replayed in Lean's kernel |
 | Lean statement compared with the source | GPT 6.3 Astra (OpenAI) and Claude (the author of the Lean code), 29 December 2026 | every definition, the constants and the ranges match the operator inequality in the source; neither formalised the step from it to Conjecture 1. GPT did not run Lean or check the proof |
+| Lean proof of the step to Conjecture 1 | Claude (Anthropic), 30 December 2026 | 162 modules; compiled from an empty folder and replayed in Lean's kernel |
+| Review of the full Lean proof, statements compared with the source | GPT 6.2 Sol (OpenAI), 30 December 2026 | pass with fixes, since made to the texts; all 162 modules compiled from scratch and replayed one by one (in two runs, after a time limit); main theorems use only Lean's three standard axioms |
 | Search for earlier work | Claude (several models) | see [prior art](PRIOR-ART.md); public web only |
 
 **Text changes after review.** Only the status line was added. In `check_logs.py` the log file names were corrected to match the supplied files. `killscan.py`, which two of the self-tests need, had been left out and was added; one line of `audit.py` was changed so that it runs with current numpy; `check_formula.py` is new. The programs that make up the proof were not changed.
 
-**Relies on (cited, not proved here).** Section III of the source. The written proof also relies on the interval arithmetic library; the Lean proof does not.
+**Relies on (cited, not proved here).** The written proof relies on Section III of the source and on the interval arithmetic library. The Lean proof of Conjecture 1 relies on neither.
 
-**Lean.** The operator inequality is proved in Lean. The step from it to the conjecture is not. See [what is and is not covered](lean/README.md).
+**Lean.** Conjecture 1 is proved in Lean. See [what is and is not covered](lean/REPORT.md).

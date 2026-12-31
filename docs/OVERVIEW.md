@@ -43,11 +43,11 @@ These are the five we would most like a mathematician or physicist to check. Fou
 
 ### [Tilted CHSH robust self-testing](../problems/tilted-chsh-robust-self-testing/README.md)
 
-[![Part Lean](../assets/status-part.svg)](../problems/tilted-chsh-robust-self-testing/lean/README.md) · *work in progress*
+[![Lean](../assets/status-lean.svg)](../problems/tilted-chsh-robust-self-testing/lean/REPORT.md)
 
 - **The question.** In a Bell test, a score close to the quantum maximum should mean that the shared quantum state is close to the ideal one. Coopmans, Kaniewski and Schaffner conjectured an explicit linear bound for the tilted CHSH test ([arXiv:1902.00870v4](https://arxiv.org/abs/1902.00870v4), Conjecture 1).
-- **What is claimed.** The conjectured bound, for every tilt α in [0, 2). We prove the operator inequality behind it; the final step from there to the conjecture is cited from the source paper (Section III), not re-proved here.
-- **Limits.** Lean checks the operator inequality, for every tilt and all angles. It does not check the final step to the conjecture. No human has checked the proof, or that the Lean statement matches the source.
+- **What is claimed.** The conjectured bound, for every tilt α in [0, 2): every finite-dimensional state, pure or mixed, with any two-outcome measurements.
+- **Limits.** Lean checks the whole claim. Infinite-dimensional systems are not covered. No human has checked the proof, or that the Lean statement matches the source.
 
 ### [Ritz-value sine bound](../problems/g-knyazev-argentati-sine/README.md)
 

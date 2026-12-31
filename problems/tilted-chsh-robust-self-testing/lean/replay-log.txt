@@ -1,0 +1,650 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+162 modules
+a444c5fd54e67f89219fb0c04fdf4679c914584c256093fd6a58a5178c2844db  TCHSH.lean
+af27a951f10b9e9a590299829308d577db1fc71c8f0789ec51ad793e36845de6  TCHSH/Base.lean
+fcea214c0b1f4b7a693779ee405eb6690099d845deab1c45cb8d0286694cfb9a  TCHSH/BC2dEx0.lean
+83340e84a787eae94ca84bd6622dee5aba97f7afc6a3b5c26e7df70f87086d83  TCHSH/BC2dEx10.lean
+86f99c020027f7d042f0a1671bd9aaf80dd073d34b65669170431944f7382de6  TCHSH/BC2dEx1.lean
+3f374b57f895a7b31b753c61ce01e73133fa6e3be5191f83beb63e749df9435f  TCHSH/BC2dEx2.lean
+15ba81862c6de2f0af541d7b8c686b9a2eefd9f38fc8aa8f34950df69a8c3376  TCHSH/BC2dEx3.lean
+33405249af74cba81b9d7468ccbce89e4e323db65a2296742d196ce431e2ae5b  TCHSH/BC2dEx4.lean
+4b99e9426c02d93114252d511494795c4dbb6574108ea34ec451bc7ba41837c6  TCHSH/BC2dEx5.lean
+7216080c414268f00812c2be007bd22889b1ea27f7f3d239702fef63e44353a5  TCHSH/BC2dEx6.lean
+ad9ab272fd01b3bdca6545330b0d2ffc78c42691fb0ccd75ad913608fda3cce0  TCHSH/BC2dEx7.lean
+2faf5aec86a9dd57eaaff290a9586b0edf00baf2dc1d3a082e0e7a153ff4b84f  TCHSH/BC2dEx8.lean
+d0320513b7b677fc90453765a6da56f7f12716bed914e80c820bd61a762b26b0  TCHSH/BC2dEx9.lean
+10c7d91ec23711c4000af5c1d1430113df9a16e3ccdf4de7daf348e6eac75d3b  TCHSH/BC2dHx0.lean
+7bfcdc6312010b6f3713ce4164b4440c6ff7ed8ea307f991032424f6bcc9ae51  TCHSH/BC2E11x0.lean
+7a304f6b72e2aea8285975a159c0c74b100000175040e718ca5b0cd9cfcdb458  TCHSH/BC2E11x1.lean
+46d2c11a88000d46ecfaad8b7601fb7bc1ad15ffb7439f992fccded0b735f802  TCHSH/BC2h1x0.lean
+4a11a69782430150e841a17297522a78e728101991f374b289ee1acee91be3cf  TCHSH/BC3dEx0.lean
+3a94c4e57564451deebfca5315e92276b595531bdd79f7c414fadbcc6ba7943b  TCHSH/BC3dEx1.lean
+38a55721b3e779997568ee94d2bfc0ea0917dc3499e01d70278262c49194f953  TCHSH/BC3dEx2.lean
+257eaba11b058b484e217e5045470ee5593322712aecb943bc2dad751635b20f  TCHSH/BC3dEx3.lean
+9a4f136a43d9dd237bfce50f65fac6fcd6006fa721d1923c8d18729d9bbc5740  TCHSH/BC3dEx4.lean
+f8b87f63517da20342b10b0d58a4d1053bdd162e332bba9ca7b26b56e67ba56f  TCHSH/BC3dEx5.lean
+78e7314a546fad0433759972e2a5008f8af02aa5d326bec447145243202089fc  TCHSH/BC3dEx6.lean
+4158d88f0d680e4b9502b640dd05d3fa3064622293e86517683a52dd6329c6dd  TCHSH/BC3dEx7.lean
+f992c6dbcb6f6c28f8fedce024deeac339619098a8c772ca5bf5a115e2f6bb6a  TCHSH/BC3dHx0.lean
+9234e54498fc09001f30642b987ba20b0dbc5c5f79f74e9560785954f94457f3  TCHSH/BC3E11x0.lean
+d74ab3230bd6268e9732ec530ab8176fb4004026271aa0966d51ec524fadf924  TCHSH/BC3E11x1.lean
+bfd5f28ac344f8edf7684cbcf61268233ef93c2a473f6e6b122b2f60a68e3153  TCHSH/BC3h1x0.lean
+58579deadedda723e2598e3b8d6781534860a8f37f0c206bbfb4be12107583fe  TCHSH/BI0.lean
+a8c1eb20b78e8729b482bd94f4caabc0f9e973f757b7eb730c76d9d4080fce81  TCHSH/BI1.lean
+507a990ec09649e79fa36076d14193ceaa8ef2aec3485038a2e74377a93bf9b1  TCHSH/BI2.lean
+cc49cce3e7d3e51d0908f11e92e8e26490ea5a03ee05dbba48326f1bc921cbed  TCHSH/BI3.lean
+383ec23d1548f9b54ece931c6cf856fe87b2c1805b120acd51c4e973387d9194  TCHSH/BI4.lean
+bfbc4691e38af39a92fe5b0bc011567c783326b0739ed7b04106ef9197f0dc90  TCHSH/BI5.lean
+c74ec83549da9b0aa82f00cda7195e3ec35f03dd0a95d2a5c798852bc8f73edd  TCHSH/BI6.lean
+532b4a46d1a7eef5d2e9b3f49ab69a419846466c5e97c39dd5fbfabdadabfd70  TCHSH/BI7.lean
+6c9e7b900955f1b1f5616ff2c60afe6e1e987812e836527eabfb246458f5def1  TCHSH/BI8.lean
+162043f9c92c879e58113a177b0d582f6fe744f4f77cde584b25febea9ff5d2c  TCHSH/BI9.lean
+662655db0bf9e7c0ce2a9368585d1b83b0d6f36555419bef505ad7a1fede712e  TCHSH/BIIA0.lean
+948f82ef0c6e857384f73f98372828806d7baf6b725dffde0902969f759b7213  TCHSH/BIIA10.lean
+eb8a86ee585ee00a82c6edce751fe8c9650de9133256778fda5678e6a41ea6bb  TCHSH/BIIA1.lean
+a92ee383af8ac4752fd95fae370f4126e199bed6df409815cb1c898e3a71421b  TCHSH/BIIA2.lean
+b47947b85d74a7c27defbd4ad93c0df37c61cc0d09d152def9d451dfb5f4cb70  TCHSH/BIIA3.lean
+7f65e6778c94501fe03271cfd786e3049af4ef0a9da4b4548ef232dd46071108  TCHSH/BIIA4.lean
+da93a450bb1327c8948c69ee3d8c746436d74570330bac4309095d061bcab454  TCHSH/BIIA5.lean
+e388e3cd7b6faf7e3afa62c49917b8776c5168f708bd3096be5d9780c6bc795d  TCHSH/BIIA6.lean
+561869ce791fa69fe5c4549002a62cdedec57f6354c67392305f24a830627f5b  TCHSH/BIIA7.lean
+819a9e81b2d1ab97519379e3786b07899273a43745ae18577e221c8b0046355b  TCHSH/BIIA8.lean
+dae38a8a1fba26b2067a59c95b1d6951460e5279388cbf0016d2a6accd25b909  TCHSH/BIIA9.lean
+2d3d2531bc1109824ca651d9c2d7c6f7402132f72a28102c7f41308cb92356c2  TCHSH/BIIB0.lean
+f776714b3ae4948c7e4b7d6ff8deee1d303da3c0cc747179b95937ff5139c16d  TCHSH/BIIB1.lean
+9468442c19d7af2e8746a6bcb9f1dc702cee1cc3a4a3d8c4df646db0eda23b7d  TCHSH/BIIBt0.lean
+5cfc7f89a1fe81e66e2f13a71c2cd8398a671896eee8d5c548dcbfe58b604876  TCHSH/BIICn0.lean
+e20485d31944dc41e144d4a5d48ec8b687a19e1edf7ab55d4a0a1f4eb065104c  TCHSH/BIICt0.lean
+7f34d05733e251bc448d5416d7fa34363089baa45b56eb28d109d3633e75421c  TCHSH/BIr0x0.lean
+41275ee530daaf2a4b0c55e0c19b221faa70f888e5c17709315d99bc3916a1f7  TCHSH/BIr1x0.lean
+8534786006771588c632c99a9ea24f26341394810312616bb79e0cb3e1d2bffc  TCHSH/BIr1x1.lean
+ef440f1c7683083dcc78ba189d5cf11af4c9a383fada690b34432721951b9607  TCHSH/BoxG.lean
+07a55e18a204c526f18456a012ed349d933f62673c2ea99ea6609524025d5468  TCHSH/BoxP1L0.lean
+cbd3b31481eb6bbd399ab8a2a027325beec6d8c4ca055de3cdd44e394b49b202  TCHSH/BoxP1L1.lean
+bd95aec1868ca2134ccab6cd14d44cefe037dedeb67f7373c5cfcb23251407bb  TCHSH/BoxP1L2.lean
+1fba7b35f9754db4231b1fff9f907899535574c5f9f5c4121113f6f3f9157b23  TCHSH/BoxP1L3.lean
+0577e7b0fd9b043448bb109f990a1d5f798e4bda95e838b83c08e19021076e9c  TCHSH/BoxP1L4.lean
+8ace6102456db771f533df82bff9d7ed3ef5b79a53e85bc4d4d523ac6a8555d2  TCHSH/BoxP1R0.lean
+3722d8a26300c830da28cfda1acf847a5011dece47edd7adfd7eccb36a5bb1ed  TCHSH/BoxP1R1.lean
+de9d4a34ad74836bd671d8c4f5dc2d0feccad562658605eaecec19952121bb23  TCHSH/BoxP1R2.lean
+7b4d48426db8932dddad1b3a7efe02a94a4409596a885b3aace1367882b194b5  TCHSH/BoxP1R3.lean
+595f853b722a20bb8c32327aad7b7fad8edccb196f2144e1e78cd1e5bfef2a4e  TCHSH/BoxP1R4.lean
+2146dbe67941be2f4f219fed8881be5bcf9cb9c430cab9b10da5daf3d18a9fd4  TCHSH/BoxP20.lean
+ad5216d83fc8a20dd037eb2b27915d39763e0b3f89a6114a779f141b328ac0ed  TCHSH/BoxP21.lean
+c14e55da2d79774dea2a5aca5edbab1ee899909f8634bd0e78e08c24ca106a63  TCHSH/BoxP22.lean
+52ab905b5072f79f4dd5d13d3afda0dba347b3a76a31ffeb04ecb3e2de10705c  TCHSH/BoxP23.lean
+6916c871d81bf481f6fcb7b040fc3d818ee7e36401afe263b78012f9aa953f27  TCHSH/Chart.lean
+de5a1c147acaf2e58426998a05d464fed76a230e9b3f17b20e1195c0d2739686  TCHSH/Charts2.lean
+b8fd7817601c758fc6313bb7f539d9eaff6a5b4e17e87fff3de296babea0808d  TCHSH/Conjecture.lean
+231928465712b7391e84d4935498a1e037dce05fa766f8c6a50ed95f4fc5f167  TCHSH/Core.lean
+7edfcdac0ece1a068b9acc1fa317065cfdaa16cf68f92cd2daf4dd5ddaf40411  TCHSH/CornerDef.lean
+75f94f8436ad76094d6cadbbd4b3ded63f88ca0eb2cf153bc5d63e6a17260c04  TCHSH/Corner.lean
+63df35d4a408f65dcbc24b9d95df82cc7f75c594a763d7327b38fd976d86953b  TCHSH/CornerPos.lean
+9a32aab027779cf27db3f330289db34398c06132d1491638f1d01a00fbe8f8d8  TCHSH/CovC2dE.lean
+a35979b54d001dc8d71547f8bcb9d8d9799d92d41ed4214417aa307a64b79fd7  TCHSH/CovC2dH.lean
+ad7b625fbf6334025133cf52de8f6eb5629487a2817d62fea5c976b1da4b5116  TCHSH/CovC2E11.lean
+21fb16125232fcba8b106babb791a217c5d79927f4b2a842a8e5dea8033e9f0e  TCHSH/CovC2h1.lean
+8a2b54b16465ba3da5307fe47f937f38c9e652267f87932614800ab6310be444  TCHSH/CovC3dE.lean
+fae19c081de347868ec135fba0f858957be1a530eaedde6977a553f5dfcc65c9  TCHSH/CovC3dH.lean
+cfea367428846afc1a3295898795a2eba79c1da61eb2417ecffa5b9797ba1a8b  TCHSH/CovC3E11.lean
+afc4368411521ef29be93fed71a0fa7d771de6960b06c21d7f06b868706f3ba3  TCHSH/CovC3h1.lean
+0bcbbb4719b2d5512aad7ef2840598828d735ce3813cba4a8a879b6abc95444a  TCHSH/Cover.lean
+22569e26f06d03e6c8c8a54078a192a60b9a2181ade175ab6b1c6eb0914c5724  TCHSH/CovIIA.lean
+2120e18df55eb9846a7542b8791d74d31cbe7f08f3e3e2fe079f84cede75cdcc  TCHSH/CovIIB.lean
+4c5acb454166190676828d7904ca2da241112630494429a80cbe85e14abaaa73  TCHSH/CovIIBt.lean
+7f9f8f34b98637d581a9b60c06d874074b6d131ba046fb7011c1a9ae35872b23  TCHSH/CovIICn.lean
+22865539e6d3d1ef2c2caa73e8c2b75cd55449658c965d0f82c0619a2710da36  TCHSH/CovIICt.lean
+3175e804ee1837159aafaed0dee7c58cfe67158b2c9964552dbace38021b3419  TCHSH/CovI.lean
+eec4fb1e50665a1691046d68d2ce73a5a6918b0fd2649a750166186a204b2365  TCHSH/CovIr0.lean
+53ffdc172fd871b91df25a2cedc9ba10f336982082d5fa5a324cdd7293896d4d  TCHSH/CovIr1.lean
+f2315eb770bf1833f31d01ea9de194a50363a30aa79084be38fbc874550eb493  TCHSH/Curve.lean
+92ab80ebd60085d5ff5a492cddcf4e3e83e928e6003078ef1ce75673d6f5d577  TCHSH/Defs.lean
+0279a08d8bed007b63e5fc9613b761833c3bc08b2bb57276054ce914373212f3  TCHSH/Det.lean
+d9ab29bfc1e49566a4ae64654ef73b723372a95a5d28a6f7c990df39bc893136  TCHSH/EvalJ.lean
+6e1abe35cd78d72ea0ed58598de58578d02649b01d38230f5cbed44013e4dc03  TCHSH/Eval.lean
+980388f4f7e58f93b623d4345bc55bbf2dfd8283a07071918af1d07c3e64a0ee  TCHSH/Extract.lean
+8fe94f34e5d451fa957a1ec59447438c09e589bcbee534c0784f71100ec20b34  TCHSH/Final.lean
+d4dc92fa85c9e3f25e6161c0563290f4e96002a1a1fd15ef9ac3ac7f3b49fb12  TCHSH/Funcs2.lean
+0dd30b8ea284496803edcd6ada2b7fbc329e3e0985ee5a5862d534f02fcb5999  TCHSH/Funcs3.lean
+cc82a96768c62c3db0f6e19f8afc48dc2cd2f49909dcae8300b5e4cde4d56db8  TCHSH/Funcs.lean
+efb201d46efcd241e8479bb0c781c2a13e7ea2487d3e2021b57192167a091c07  TCHSH/JCore.lean
+56006213269b6df24259efc83fc0b1d264aa8afc274e77365fcfb54ddf94fe01  TCHSH/Jet.lean
+0086ad77b7909ffba203398a4b2ef61778d270bf59b769f988a66bbe94ed5fe1  TCHSH/Link.lean
+9424686612512a21362989bf842c36d25980a43864e20498fa3ee6fd8da8542f  TCHSH/Ops.lean
+922e42aee8678d36b8d983742f265d56cd024f4b74d1f0e1433def8ea98123a0  TCHSH/Packed.lean
+f7f2b93b80b06340210877b8d72ad7cb89eb9d5126799baaab16d3780a03cd64  TCHSH/PatchA.lean
+2d099be226f75d98f0683612e3d41ab7222b68d4ebb451a5863cb0e6ecd7f597  TCHSH/PatchB.lean
+75317b92f3ebe3921b200aa0fd0c02868ab85a19b657320f59bba1f71b97f55c  TCHSH/PatchP1L.lean
+cee6307d1dc01b68a7d3862e95463996c8c975e541769c09a82bffb5ea7fdfad  TCHSH/PatchP1R.lean
+b6e36c4124b8486e972dccd5514d9c3006bf1d9446d7fb2e64ca3cd00f49613f  TCHSH/PatchP2.lean
+1349b22e716be60ab566787eaf178898dc3f7c48eb2c9002769bbdf8b206b502  TCHSH/Pos.lean
+507daf55765f54a258116e6509bab567d64ba519f51b450fed0eb93b83bc57d5  TCHSH/ProgC2dE.lean
+686048dff1e6caccaa3a922faf4cb5c8a75821db5c06f2185cc71c2c95dd940e  TCHSH/ProgC2dH.lean
+abd73f05558e85fd82c2551d5d7deed526d17d8ddea5d4a0f62b9e3599c3897a  TCHSH/ProgC2E11.lean
+fe50d1a6837c9988840ac67b99f7898e90ff307cb67c037795187cdaff59a8a7  TCHSH/ProgC2h1.lean
+e36469abff574ce6bfaeff7ae67ffabc129b4091cfa31b0997860635de2d51f9  TCHSH/ProgC3dE.lean
+98c807e9e3c8f9f534991a9e0e0ece1cc9f60359aac914c71b76d90215aedc78  TCHSH/ProgC3dH.lean
+6de3989b6fdf5c7da257583a00109a0ccf0820232b31f50a4ca527f9d55bc7f1  TCHSH/ProgC3E11.lean
+3e752451e0ff3c6c7d253d2ded2853072d82e8957c2cddad95bb91592d16aaba  TCHSH/ProgC3h1.lean
+fca35742d8a4a52743fb929ae63d74908014ffd1874bfb983f5e719797af41b8  TCHSH/ProgIIA.lean
+dcae73b2a39648ecccb7af435a6f58be6c021ad50db934e40ea9bf6e7a922c64  TCHSH/ProgIIB.lean
+5214aa0cdb282089446ad11276b71780f1c5d0a194727dab6167f9d117271a20  TCHSH/ProgIIBt.lean
+631c9ccdf279eb3d773972afeac136f7ff2665a003702177c648018d4a5b02e5  TCHSH/ProgIICn.lean
+928e52a79dffadc100a292487edc8c69db43ec93b0dd5aa3f5a28765cd041450  TCHSH/ProgIICt.lean
+7f8038c7273ee7dffc3aab564362636fd05b1ae04b16ca18f1402bee93172a7a  TCHSH/ProgI.lean
+4ba4ed5905f02f4c3da5aaaf395dc134e9bb23961e83339b14739b65788bc6be  TCHSH/ProgIr.lean
+7c4d32d9b9cae55ad50cdf98017c89f742247d8bdb6db6675a3cc3aaccb059b3  TCHSH/ProgP1L.lean
+bb3e386d18dda05219121157a429a216fd0bd17f5d68cc0fa9b57b1db3405bca  TCHSH/ProgP1R.lean
+9826668833d0825948f80eb29410999d490a56cc227ea98e559e725f52ba4c6d  TCHSH/ProgP2.lean
+ca5b48c758b72af718749d6a798b5d43be43980942a8c1b4039aa7bb0287a752  TCHSH/Reduction.lean
+09e54cef74f3d64bad2bf341d24ba3f68751c6ed3f6bf04c9de44bbb55203fa3  TCHSH/Rep.lean
+d1bbd13728e2e70ba5ca2cdfc2b59baa71cb4a2e3348d82c3756c2830b29c946  TCHSH/Right.lean
+c2f69f6518e0adac1709b999821df471d88659b0a03b186a45a9d470f4859786  TCHSH/RunC2dE.lean
+43ff761233ef562aea56a9fa90dd69f6767d5e4f2ae2bec0aa17d435bd03eb79  TCHSH/RunC2dH.lean
+cbf6cada62cfa48de4cae37e097eea76d98cd6d4cfe903f234526b2663d5a007  TCHSH/RunC2E11.lean
+9f7a2960e2b6af9c1dd8e5bdf1e9bba5e3a99b6464c99953667ff015801b8359  TCHSH/RunC2h1.lean
+772cbc1c49f0209e811a5418afd07555621f84770e9e8984252f6c1074797587  TCHSH/RunC3dE.lean
+8a5144bb83fffba111437c7e8e7065c71c66248fef1b9b049812de14790089c2  TCHSH/RunC3dH.lean
+e89e64b4abd093ce6e44a41a7c0b79f737bf2443495e7503fd49b347912efde4  TCHSH/RunC3E11.lean
+e7e06709db2c3b206bc1d59665a2291dbb3781cc299089c0fbd10611db0fb88f  TCHSH/RunC3h1.lean
+69b8a7da56cc8c4f1c1c64251004651c7df5d6bd6f34ddc6fa5944adbaa09970  TCHSH/RunIIA.lean
+66cf7e02eade3b1f8906c4bb130ebebea193e9b0299d235b6fe10056df40d7e5  TCHSH/RunIIB.lean
+bea889b41bbf3d1364b1a09cf759c9a502aae6c7c233f077cabd393c7da2d3cc  TCHSH/RunIIBt.lean
+efc044c8300625158e2f02b893f5af1a561f1a121a1e96f3ecaa772dccdfe5cb  TCHSH/RunIICn.lean
+6ad17c9da804e01c414cef4d601e5a0bf9935c3014e69a9ce8ddad6d084aeca7  TCHSH/RunIICt.lean
+7d2e921ae737db029096006a6c6ed36dbd587723e42778739cec131757ea1c37  TCHSH/RunI.lean
+6cc4e59472d03d3744dddad1c68ea8c4c46e986441eaf5ee278c76adb111801b  TCHSH/RunIr.lean
+c9c31cf19121a0a970a92f313024802ea85d580abff6c36f676116d3d622794d  TCHSH/RunP1L.lean
+5abc07a1cd01ab1985b849470282ddbaf04f338cd05b9dd282ebd5045691e59d  TCHSH/RunP1R.lean
+fe8eea127e7842e45b55ab3f0dfc5e6ed52ce515e078c5286232a7ce34eae66f  TCHSH/RunP2.lean
+3fabba34f15f40ca93ce16d8022b958600c90d69b6c4c5e6d3944558183cb09c  TCHSH/Sanity.lean
+230aa198706f7b29d2372b9240f1e96bfabbfcd7d79b378a3b8eda449ed3cdff  TCHSH/SelfTest.lean
+919390d2831a88bd42c6638a64ebd3db11718cddfa3fe4fac4a99465d210b48e  TCHSH/Slots.lean
+8065a835408a20c2cd0d21d6d7c00d2ed388d16827bf5f7e8613106bfafe1e2a  TCHSH/Stage.lean
+abdf22f3f6856692b1643ec04b82fd78e41736331600af0ddbcfa1672b2cc844  TCHSH/Sym.lean
+5ae300618b25ab7b09d55d8fb0f2ad569eec179c45323b6b14afa309f211151c  TCHSH/Topo.lean
+== Defs exit 0 15:48:29
+== Det exit 0 15:48:36
+'TCHSH.det_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Link exit 0 15:51:08
+'TCHSH.T_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Packed exit 0 15:51:15
+'TCHSH.val_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.val_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Eval exit 0 15:51:15
+== Rep exit 0 15:51:23
+'TCHSH.rep_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.asum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.rep_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.ev_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Slots exit 0 15:51:29
+'TCHSH.withCst_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Ops exit 0 15:51:40
+'TCHSH.mul_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.scale_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.addc_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.con_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.addm_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Funcs exit 0 15:51:47
+'TCHSH.trig_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.arcsin_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.series_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Funcs2 exit 0 15:51:54
+'TCHSH.sin_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.cos_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.inv_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Funcs3 exit 0 15:52:00
+'TCHSH.checkBox_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Core exit 0 15:52:06
+== Chart exit 0 15:52:13
+'TCHSH.det_coreV' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Base exit 0 15:52:23
+'TCHSH.det_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.lin_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.det_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.T_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.hasDerivAt_FF' depends on axioms: [propext, Classical.choice, Quot.sound]
+== ProgC2dE exit 0 15:52:23
+== BC2dEx0 exit 0 15:52:41
+'TCHSH.Eval.bC2dE_0' depends on axioms: [propext]
+== BC2dEx10 exit 0 15:52:52
+'TCHSH.Eval.bC2dE_60' depends on axioms: [propext]
+== BC2dEx1 exit 0 15:53:10
+'TCHSH.Eval.bC2dE_6' depends on axioms: [propext]
+== BC2dEx2 exit 0 15:53:27
+'TCHSH.Eval.bC2dE_12' depends on axioms: [propext]
+== BC2dEx3 exit 0 15:53:44
+'TCHSH.Eval.bC2dE_18' depends on axioms: [propext]
+== BC2dEx4 exit 0 15:54:02
+'TCHSH.Eval.bC2dE_24' depends on axioms: [propext]
+== BC2dEx5 exit 0 15:54:19
+'TCHSH.Eval.bC2dE_30' depends on axioms: [propext]
+== BC2dEx6 exit 0 15:54:37
+'TCHSH.Eval.bC2dE_36' depends on axioms: [propext]
+== BC2dEx7 exit 0 15:54:54
+'TCHSH.Eval.bC2dE_42' depends on axioms: [propext]
+== BC2dEx8 exit 0 15:55:12
+'TCHSH.Eval.bC2dE_48' depends on axioms: [propext]
+== BC2dEx9 exit 0 15:55:30
+'TCHSH.Eval.bC2dE_54' depends on axioms: [propext]
+== ProgC2dH exit 0 15:55:30
+== BC2dHx0 exit 0 15:55:33
+'TCHSH.Eval.bC2dH_0' depends on axioms: [propext]
+== ProgC2E11 exit 0 15:55:33
+== BC2E11x0 exit 0 15:55:50
+'TCHSH.Eval.bC2E11_0' depends on axioms: [propext]
+== BC2E11x1 exit 0 15:55:55
+'TCHSH.Eval.bC2E11_6' depends on axioms: [propext]
+== ProgC2h1 exit 0 15:55:55
+== BC2h1x0 exit 0 15:55:58
+'TCHSH.Eval.bC2h1_0' depends on axioms: [propext]
+== ProgC3dE exit 0 15:55:58
+== BC3dEx0 exit 0 15:56:16
+'TCHSH.Eval.bC3dE_0' depends on axioms: [propext]
+== BC3dEx1 exit 0 15:56:33
+'TCHSH.Eval.bC3dE_6' depends on axioms: [propext]
+== BC3dEx2 exit 0 15:56:51
+'TCHSH.Eval.bC3dE_12' depends on axioms: [propext]
+== BC3dEx3 exit 0 15:57:09
+'TCHSH.Eval.bC3dE_18' depends on axioms: [propext]
+== BC3dEx4 exit 0 15:57:26
+'TCHSH.Eval.bC3dE_24' depends on axioms: [propext]
+== BC3dEx5 exit 0 15:57:44
+'TCHSH.Eval.bC3dE_30' depends on axioms: [propext]
+== BC3dEx6 exit 0 15:58:02
+'TCHSH.Eval.bC3dE_36' depends on axioms: [propext]
+== BC3dEx7 exit 0 15:58:05
+'TCHSH.Eval.bC3dE_42' depends on axioms: [propext]
+== ProgC3dH exit 0 15:58:05
+== BC3dHx0 exit 0 15:58:08
+'TCHSH.Eval.bC3dH_0' depends on axioms: [propext]
+== ProgC3E11 exit 0 15:58:08
+== BC3E11x0 exit 0 15:58:25
+'TCHSH.Eval.bC3E11_0' depends on axioms: [propext]
+== BC3E11x1 exit 0 15:58:31
+'TCHSH.Eval.bC3E11_6' depends on axioms: [propext]
+== ProgC3h1 exit 0 15:58:31
+== BC3h1x0 exit 0 15:58:33
+'TCHSH.Eval.bC3h1_0' depends on axioms: [propext]
+== ProgI exit 0 15:58:34
+== BI0 exit 0 15:58:58
+'TCHSH.Eval.bI_0' depends on axioms: [propext]
+== BI1 exit 0 15:59:21
+'TCHSH.Eval.bI_6' depends on axioms: [propext]
+== BI2 exit 0 15:59:45
+'TCHSH.Eval.bI_12' depends on axioms: [propext]
+== BI3 exit 0 16:00:08
+'TCHSH.Eval.bI_18' depends on axioms: [propext]
+== BI4 exit 0 16:00:31
+'TCHSH.Eval.bI_24' depends on axioms: [propext]
+== BI5 exit 0 16:00:55
+'TCHSH.Eval.bI_30' depends on axioms: [propext]
+== BI6 exit 0 16:01:18
+'TCHSH.Eval.bI_36' depends on axioms: [propext]
+== BI7 exit 0 16:01:41
+'TCHSH.Eval.bI_42' depends on axioms: [propext]
+== BI8 exit 0 16:02:04
+'TCHSH.Eval.bI_48' depends on axioms: [propext]
+== BI9 exit 0 16:02:20
+'TCHSH.Eval.bI_54' depends on axioms: [propext]
+== ProgIIA exit 0 16:02:21
+== BIIA0 exit 0 16:02:44
+'TCHSH.Eval.bIIA_0' depends on axioms: [propext]
+== BIIA10 exit 0 16:02:56
+'TCHSH.Eval.bIIA_60' depends on axioms: [propext]
+== BIIA1 exit 0 16:03:20
+'TCHSH.Eval.bIIA_6' depends on axioms: [propext]
+== BIIA2 exit 0 16:03:43
+'TCHSH.Eval.bIIA_12' depends on axioms: [propext]
+== BIIA3 exit 0 16:04:07
+'TCHSH.Eval.bIIA_18' depends on axioms: [propext]
+== BIIA4 exit 0 16:04:30
+'TCHSH.Eval.bIIA_24' depends on axioms: [propext]
+== BIIA5 exit 0 16:04:54
+'TCHSH.Eval.bIIA_30' depends on axioms: [propext]
+== BIIA6 exit 0 16:05:18
+'TCHSH.Eval.bIIA_36' depends on axioms: [propext]
+== BIIA7 exit 0 16:05:41
+'TCHSH.Eval.bIIA_42' depends on axioms: [propext]
+== BIIA8 exit 0 16:06:04
+'TCHSH.Eval.bIIA_48' depends on axioms: [propext]
+== BIIA9 exit 0 16:06:28
+'TCHSH.Eval.bIIA_54' depends on axioms: [propext]
+== ProgIIB exit 0 16:06:28
+== BIIB0 exit 0 16:06:53
+'TCHSH.Eval.bIIB_0' depends on axioms: [propext]
+== BIIB1 exit 0 16:07:18
+'TCHSH.Eval.bIIB_6' depends on axioms: [propext]
+== ProgIIBt exit 0 16:07:18
+== BIIBt0 exit 0 16:07:22
+'TCHSH.Eval.bIIBt_0' depends on axioms: [propext]
+== ProgIICn exit 0 16:07:23
+== BIICn0 exit 0 16:07:39
+'TCHSH.Eval.bIICn_0' depends on axioms: [propext]
+== ProgIICt exit 0 16:07:40
+== BIICt0 exit 0 16:07:44
+'TCHSH.Eval.bIICt_0' depends on axioms: [propext]
+== ProgIr exit 0 16:07:45
+== BIr0x0 exit 0 16:08:08
+'TCHSH.Eval.bIr0_0' depends on axioms: [propext]
+== BIr1x0 exit 0 16:08:32
+'TCHSH.Eval.bIr1_0' depends on axioms: [propext]
+== BIr1x1 exit 0 16:08:36
+'TCHSH.Eval.bIr1_6' depends on axioms: [propext]
+== Curve exit 0 16:09:11
+'TCHSH.curve1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.curve2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PatchA exit 0 16:09:19
+== EvalJ exit 0 16:09:19
+== Pos exit 0 16:09:33
+'TCHSH.positive_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Jet exit 0 16:09:50
+'TCHSH.checkJ_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PatchB exit 0 16:09:55
+== BoxG exit 0 16:09:59
+== Stage exit 0 16:10:02
+== ProgP1L exit 0 16:10:02
+== BoxP1L0 exit 0 16:10:51
+'TCHSH.Eval.boxP1L0' depends on axioms: [propext, Quot.sound]
+== BoxP1L1 exit 0 16:11:40
+'TCHSH.Eval.boxP1L1' depends on axioms: [propext, Quot.sound]
+== BoxP1L2 exit 0 16:12:30
+'TCHSH.Eval.boxP1L2' depends on axioms: [propext, Quot.sound]
+== BoxP1L3 exit 0 16:13:17
+'TCHSH.Eval.boxP1L3' depends on axioms: [propext, Quot.sound]
+== BoxP1L4 exit 0 16:13:58
+'TCHSH.Eval.boxP1L4' depends on axioms: [propext, Quot.sound]
+== ProgP1R exit 0 16:13:58
+== BoxP1R0 exit 0 16:14:42
+'TCHSH.Eval.boxP1R0' depends on axioms: [propext, Quot.sound]
+== BoxP1R1 exit 0 16:15:28
+'TCHSH.Eval.boxP1R1' depends on axioms: [propext, Quot.sound]
+== BoxP1R2 exit 0 16:16:13
+'TCHSH.Eval.boxP1R2' depends on axioms: [propext, Quot.sound]
+== BoxP1R3 exit 0 16:16:59
+'TCHSH.Eval.boxP1R3' depends on axioms: [propext, Quot.sound]
+== BoxP1R4 exit 0 16:17:38
+'TCHSH.Eval.boxP1R4' depends on axioms: [propext, Quot.sound]
+== ProgP2 exit 0 16:17:39
+== BoxP20 exit 0 16:18:04
+'TCHSH.Eval.boxP20' depends on axioms: [propext, Quot.sound]
+== BoxP21 exit 0 16:18:29
+'TCHSH.Eval.boxP21' depends on axioms: [propext, Quot.sound]
+== BoxP22 exit 0 16:18:54
+'TCHSH.Eval.boxP22' depends on axioms: [propext, Quot.sound]
+== BoxP23 exit 0 16:19:18
+'TCHSH.Eval.boxP23' depends on axioms: [propext, Quot.sound]
+== JCore exit 0 16:20:47
+== RunP1L exit 0 16:22:32
+'TCHSH.runP1L' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PatchP1L exit 0 16:24:11
+'TCHSH.posP1L' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunP1R exit 0 16:26:01
+'TCHSH.runP1R' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PatchP1R exit 0 16:26:50
+'TCHSH.posP1R' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunP2 exit 0 16:27:42
+'TCHSH.runP2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== PatchP2 exit 0 16:28:22
+'TCHSH.posP2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunI exit 0 16:29:21
+'TCHSH.runI' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIr exit 0 16:30:04
+'TCHSH.runIr' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIIA exit 0 16:30:38
+'TCHSH.runIIA' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIIB exit 0 16:31:15
+'TCHSH.runIIB' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIIBt exit 0 16:31:48
+'TCHSH.runIIBt' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIICn exit 0 16:32:16
+'TCHSH.runIICn' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunIICt exit 0 16:32:39
+'TCHSH.runIICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Right exit 0 16:32:48
+'TCHSH.det_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.VV_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.half_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Charts2 exit 0 16:32:59
+'TCHSH.pos_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.pos_IICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.patch_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.patch_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CornerDef exit 0 16:33:05
+== Corner exit 0 16:33:30
+'TCHSH.consts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.form3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.form2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC2h1 exit 0 16:33:35
+'TCHSH.runC2h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC2h1 exit 0 16:33:39
+'TCHSH.covC2h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC2dH exit 0 16:33:45
+'TCHSH.runC2dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC2dH exit 0 16:33:50
+'TCHSH.covC2dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC2E11 exit 0 16:33:57
+'TCHSH.runC2E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC2E11 exit 0 16:34:06
+'TCHSH.covC2E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC2dE exit 0 16:34:14
+'TCHSH.runC2dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC2dE exit 0 16:35:07
+'TCHSH.covC2dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC3h1 exit 0 16:35:15
+'TCHSH.runC3h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC3h1 exit 0 16:35:19
+'TCHSH.covC3h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC3dH exit 0 16:35:25
+'TCHSH.runC3dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC3dH exit 0 16:35:29
+'TCHSH.covC3dH' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC3E11 exit 0 16:35:37
+'TCHSH.runC3E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC3E11 exit 0 16:35:45
+'TCHSH.covC3E11' depends on axioms: [propext, Classical.choice, Quot.sound]
+== RunC3dE exit 0 16:35:55
+'TCHSH.runC3dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovC3dE exit 0 16:36:31
+'TCHSH.covC3dE' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CornerPos exit 0 16:36:49
+'TCHSH.corner3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.corner2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovI exit 0 16:37:33
+'TCHSH.covI' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIr0 exit 0 16:37:41
+'TCHSH.covIr0' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIr1 exit 0 16:37:48
+'TCHSH.covIr1' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIIA exit 0 16:38:53
+'TCHSH.covIIA' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIIB exit 0 16:39:05
+'TCHSH.covIIB' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIIBt exit 0 16:39:09
+'TCHSH.covIIBt' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIICn exit 0 16:39:15
+'TCHSH.covIICn' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CovIICt exit 0 16:39:19
+'TCHSH.covIICt' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Cover exit 0 16:39:49
+'TCHSH.det_pos_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Topo exit 0 16:39:58
+'TCHSH.posDef_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.cont_RR' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Sym exit 0 16:40:06
+'TCHSH.Cj_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.Cj_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Final exit 0 16:40:14
+'TCHSH.operatorInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+== SelfTest exit 0 16:40:21
+== Sanity exit 0 16:40:42
+== Extract exit 0 16:40:58
+== Reduction exit 0 16:41:13
+'TCHSH.dec_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Conjecture exit 0 16:41:35
+'TCHSH.conjecture1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.conjecture1_measurements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCHSH.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Base exit 0 16:41:41
+== leanchecker BC2dEx0 exit 0 16:42:01
+== leanchecker BC2dEx10 exit 0 16:42:14
+== leanchecker BC2dEx1 exit 0 16:42:33
+== leanchecker BC2dEx2 exit 0 16:42:53
+== leanchecker BC2dEx3 exit 0 16:43:12
+== leanchecker BC2dEx4 exit 0 16:43:31
+== leanchecker BC2dEx5 exit 0 16:43:51
+== leanchecker BC2dEx6 exit 0 16:44:10
+== leanchecker BC2dEx7 exit 0 16:44:29
+== leanchecker BC2dEx8 exit 0 16:44:48
+== leanchecker BC2dEx9 exit 0 16:45:07
+== leanchecker BC2dHx0 exit 0 16:45:13
+== leanchecker BC2E11x0 exit 0 16:45:31
+== leanchecker BC2E11x1 exit 0 16:45:39
+== leanchecker BC2h1x0 exit 0 16:45:44
+== leanchecker BC3dEx0 exit 0 16:46:03
+== leanchecker BC3dEx1 exit 0 16:46:23
+== leanchecker BC3dEx2 exit 0 16:46:42
+== leanchecker BC3dEx3 exit 0 16:47:01
+== leanchecker BC3dEx4 exit 0 16:47:20
+== leanchecker BC3dEx5 exit 0 16:47:39
+== leanchecker BC3dEx6 exit 0 16:47:58
+== leanchecker BC3dEx7 exit 0 16:48:04
+== leanchecker BC3dHx0 exit 0 16:48:09
+== leanchecker BC3E11x0 exit 0 16:48:27
+== leanchecker BC3E11x1 exit 0 16:48:35
+== leanchecker BC3h1x0 exit 0 16:48:40
+== leanchecker BI0 exit 0 16:49:05
+== leanchecker BI1 exit 0 16:49:30
+== leanchecker BI2 exit 0 16:49:55
+== leanchecker BI3 exit 0 16:50:19
+== leanchecker BI4 exit 0 16:50:44
+== leanchecker BI5 exit 0 16:51:09
+== leanchecker BI6 exit 0 16:51:34
+== leanchecker BI7 exit 0 16:51:58
+== leanchecker BI8 exit 0 16:52:23
+== leanchecker BI9 exit 0 16:52:40
+== leanchecker BIIA0 exit 0 16:53:05
+== leanchecker BIIA10 exit 0 16:53:19
+== leanchecker BIIA1 exit 0 16:53:45
+== leanchecker BIIA2 exit 0 16:54:10
+== leanchecker BIIA3 exit 0 16:54:35
+== leanchecker BIIA4 exit 0 16:54:59
+== leanchecker BIIA5 exit 0 16:55:24
+== leanchecker BIIA6 exit 0 16:55:49
+== leanchecker BIIA7 exit 0 16:56:14
+== leanchecker BIIA8 exit 0 16:56:38
+== leanchecker BIIA9 exit 0 16:57:03
+== leanchecker BIIB0 exit 0 16:57:29
+== leanchecker BIIB1 exit 0 16:57:55
+== leanchecker BIIBt0 exit 0 16:58:02
+== leanchecker BIICn0 exit 0 16:58:21
+== leanchecker BIICt0 exit 0 16:58:28
+== leanchecker BIr0x0 exit 0 16:58:53
+== leanchecker BIr1x0 exit 0 16:59:19
+== leanchecker BIr1x1 exit 0 16:59:26
+== leanchecker BoxG exit 0 16:59:32
+== leanchecker BoxP1L0 exit 0 17:00:02
+== leanchecker BoxP1L1 exit 0 17:00:31
+== leanchecker BoxP1L2 exit 0 17:01:00
+== leanchecker BoxP1L3 exit 0 17:01:28
+== leanchecker BoxP1L4 exit 0 17:01:54
+== leanchecker BoxP1R0 exit 0 17:02:21
+== leanchecker BoxP1R1 exit 0 17:02:50
+== leanchecker BoxP1R2 exit 0 17:03:19
+== leanchecker BoxP1R3 exit 0 17:03:49
+== leanchecker BoxP1R4 exit 0 17:04:14
+== leanchecker BoxP20 exit 0 17:04:31
+== leanchecker BoxP21 exit 0 17:04:49
+== leanchecker BoxP22 exit 0 17:05:06
+== leanchecker BoxP23 exit 0 17:05:23
+== leanchecker Chart exit 0 17:05:39
+== leanchecker Charts2 exit 0 17:05:53
+== leanchecker Conjecture exit 0 17:06:00
+== leanchecker Core exit 0 17:06:06
+== leanchecker CornerDef exit 0 17:06:12
+== leanchecker Corner exit 0 17:06:18
+== leanchecker CornerPos exit 0 17:06:24
+== leanchecker CovC2dE exit 0 17:06:29
+== leanchecker CovC2dH exit 0 17:06:34
+== leanchecker CovC2E11 exit 0 17:06:40
+== leanchecker CovC2h1 exit 0 17:06:45
+== leanchecker CovC3dE exit 0 17:06:50
+== leanchecker CovC3dH exit 0 17:06:56
+== leanchecker CovC3E11 exit 0 17:07:01
+== leanchecker CovC3h1 exit 0 17:07:07
+== leanchecker Cover exit 0 17:07:13
+== leanchecker CovIIA exit 0 17:07:18
+== leanchecker CovIIB exit 0 17:07:24
+== leanchecker CovIIBt exit 0 17:07:29
+== leanchecker CovIICn exit 0 17:07:34
+== leanchecker CovIICt exit 0 17:07:40
+== leanchecker CovI exit 0 17:07:45
+== leanchecker CovIr0 exit 0 17:07:51
+== leanchecker CovIr1 exit 0 17:07:56
+== leanchecker Curve exit 0 17:08:02
+== leanchecker Defs exit 0 17:08:08
+== leanchecker Det exit 0 17:08:13
+== leanchecker EvalJ exit 0 17:08:16
+== leanchecker Eval exit 0 17:08:19
+== leanchecker Extract exit 0 17:08:26
+== leanchecker Final exit 0 17:08:31
+== leanchecker Funcs2 exit 0 17:08:37
+== leanchecker Funcs3 exit 0 17:08:42
+== leanchecker Funcs exit 0 17:08:48
+== leanchecker JCore exit 0 17:08:53
+== leanchecker Jet exit 0 17:08:59
+== leanchecker Link exit 0 17:09:07
+== leanchecker Ops exit 0 17:09:13
+== leanchecker Packed exit 0 17:09:19
+== leanchecker PatchA exit 0 17:09:24
+== leanchecker PatchB exit 0 17:09:30
+== leanchecker PatchP1L exit 0 17:09:35
+== leanchecker PatchP1R exit 0 17:09:41
+== leanchecker PatchP2 exit 0 17:09:47
+== leanchecker Pos exit 0 17:09:54
+== leanchecker ProgC2dE exit 0 17:09:57
+== leanchecker ProgC2dH exit 0 17:10:00
+== leanchecker ProgC2E11 exit 0 17:10:03
+== leanchecker ProgC2h1 exit 0 17:10:06
+== leanchecker ProgC3dE exit 0 17:10:09
+== leanchecker ProgC3dH exit 0 17:10:12
+== leanchecker ProgC3E11 exit 0 17:10:15
+== leanchecker ProgC3h1 exit 0 17:10:18
+== leanchecker ProgIIA exit 0 17:10:21
+== leanchecker ProgIIB exit 0 17:10:24
+== leanchecker ProgIIBt exit 0 17:10:27
+== leanchecker ProgIICn exit 0 17:10:30
+== leanchecker ProgIICt exit 0 17:10:33
+== leanchecker ProgI exit 0 17:10:36
+== leanchecker ProgIr exit 0 17:10:39
+== leanchecker ProgP1L exit 0 17:10:41
+== leanchecker ProgP1R exit 0 17:10:44
+== leanchecker ProgP2 exit 0 17:10:47
+== leanchecker Reduction exit 0 17:10:53
+== leanchecker Rep exit 0 17:10:59
+== leanchecker Right exit 0 17:11:06
+== leanchecker RunC2dE exit 0 17:11:12
+== leanchecker RunC2dH exit 0 17:11:17
+== leanchecker RunC2E11 exit 0 17:11:23
+== leanchecker RunC2h1 exit 0 17:11:28
+== leanchecker RunC3dE exit 0 17:11:34
+== leanchecker RunC3dH exit 0 17:11:40
+== leanchecker RunC3E11 exit 0 17:11:45
+== leanchecker RunC3h1 exit 0 17:11:51
+== leanchecker RunIIA exit 0 17:11:58
+== leanchecker RunIIB exit 0 17:12:05
+== leanchecker RunIIBt exit 0 17:12:12
+== leanchecker RunIICn exit 0 17:12:19
+== leanchecker RunIICt exit 0 17:12:27
+== leanchecker RunI exit 0 17:12:34
+== leanchecker RunIr exit 0 17:12:41
+== leanchecker RunP1L exit 0 17:12:48
+== leanchecker RunP1R exit 0 17:12:55
+== leanchecker RunP2 exit 0 17:13:02
+== leanchecker Sanity exit 0 17:13:09
+== leanchecker SelfTest exit 0 17:13:15
+== leanchecker Slots exit 0 17:13:21
+== leanchecker Stage exit 0 17:13:25
+== leanchecker Sym exit 0 17:13:31
+== leanchecker Topo exit 0 17:13:36
+ALL OK 17:13:36
