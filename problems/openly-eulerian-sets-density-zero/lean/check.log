@@ -1,55 +1,48 @@
-result DENSQ2 commit 4314957e08dd4373f2dbd37158bd867ff319dba6
-Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
-mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
-1035ab93be1225b97ad5bf3a6d1a178c1b9f7c12711d98b3a1c6a4a5a15cbbe8  ./DENSQ2.lean
-c3962471e5f59c1169194eb500a1871d0f50e0d86c7a7e3cdd50ecbb3f4e6615  ./DENSQ2/Integers.lean
-91ca8536a4e915a692f554ce7d7d7639ed6834a55d969bc4f33de0c0ee767dac  ./DENSQ2/SDefs.lean
-f143e0cf56b72f0ef5e197e449a62e73648c6f5fd18bfa724cfc73f484d5fd9e  ./DENSQ2/SMain.lean
-7fd44af928e4f0aebaaa6ead7a3f570c8e0feb24ef84eeb5c1f0740814f34d4f  ./DENSQ2/Defs.lean
-f6f0cc31a123c4ecd18149ed10d7ce84a88e07bc04d1991d514e88ca4ef9219c  ./DENSQ2/SRing.lean
-a275230f182adf02d31e49dd415f91e863fe51654d55c56940978a2db8a9ec7b  ./DENSQ2/SLoc.lean
-d87cd87708d7be8f54caabfd9efe0d38ca116b6e45971cca7c10e07aada8c127  ./DENSQ2/Core.lean
-c1c9c2ca342444537e917cf5f31f86b85985b93f7d7f0e029c429123a6ae71f5  ./DENSQ2/Haar.lean
-669bac590c70ae257dfe0d2448129964dd92f631f261109be08cf669cc13a655  ./DENSQ2/Master.lean
-745b12cfffa65c3c1e5d98b98e6c04cda4df2498fc74c47266862f8bde5fe0f3  ./DENSQ2/Interval.lean
-785d9f1260a27f78af9eea2cb1e4e9ddca64e2acb62105bad953321470f0dcdc  ./DENSQ2/Main.lean
-ffb6a50a58868ecf5ba2c59039c699edef345d8f3deb470cfedd65c7dba63c8e  ./DENSQ2/Count.lean
-783c15eee249c19542a1a54febcb93aecfd653c51f41d07b8d7e6b1740d0d2f5  ./DENSQ2/Dedekind.lean
-⚠ [8924/8938] Built DENSQ2.Count (6.6s)
-warning: DENSQ2/Count.lean:82:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
-warning: DENSQ2/Count.lean:98:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
-warning: DENSQ2/Count.lean:106:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
-ℹ [8936/8938] Built DENSQ2.Main (4.0s)
-info: DENSQ2/Main.lean:27:0: 'DENSQ2.main_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: DENSQ2/Main.lean:28:0: 'DENSQ2.answer_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: DENSQ2/Main.lean:29:0: 'DENSQ2.main_a' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: DENSQ2/Main.lean:30:0: 'DENSQ2.main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (8938 jobs).
-lake build exit 0
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
 
-kernel replay DENSQ2.Core exit 0
-
-kernel replay DENSQ2.Count exit 0
-
-kernel replay DENSQ2.Dedekind exit 0
-
-kernel replay DENSQ2.Defs exit 0
-
-kernel replay DENSQ2.Haar exit 0
-
-kernel replay DENSQ2.Integers exit 0
-
-kernel replay DENSQ2.Interval exit 0
-
-kernel replay DENSQ2.Main exit 0
-
-kernel replay DENSQ2.SDefs exit 0
-
-kernel replay DENSQ2.Master exit 0
-
-kernel replay DENSQ2.SLoc exit 0
-
-kernel replay DENSQ2.SMain exit 0
-
-kernel replay DENSQ2.SRing exit 0
-overall exit 0
+== Core 01:07:36
+== Defs 01:07:41
+== Haar 01:07:46
+== Master 01:07:49
+== Count 01:07:55
+== Integers 01:08:00
+== Interval 01:08:08
+== Dedekind 01:08:12
+== SLoc 01:08:19
+== SRing 01:08:25
+== SDefs 01:08:30
+== SMain 01:08:35
+== FAlg 01:08:45
+== FPole 01:08:53
+== FDefs 01:09:02
+== FRing 01:09:07
+== FMain 01:09:13
+== FLine 01:09:20
+== Main 01:09:27
+'DENSQ2.main_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.answer_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.main_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.main_b_ff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.places_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DENSQ2.answer_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Core 01:09:34
+== leanchecker Defs 01:09:40
+== leanchecker Haar 01:09:46
+== leanchecker Master 01:09:52
+== leanchecker Count 01:09:57
+== leanchecker Integers 01:10:03
+== leanchecker Interval 01:10:09
+== leanchecker Dedekind 01:10:15
+== leanchecker SLoc 01:10:21
+== leanchecker SRing 01:10:26
+== leanchecker SDefs 01:10:32
+== leanchecker SMain 01:10:37
+== leanchecker FAlg 01:10:43
+== leanchecker FPole 01:10:49
+== leanchecker FDefs 01:10:55
+== leanchecker FRing 01:11:01
+== leanchecker FMain 01:11:07
+== leanchecker FLine 01:11:12
+== leanchecker Main 01:11:18
+ALL OK 01:11:24

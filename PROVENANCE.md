@@ -314,9 +314,9 @@ No human verification or novelty claim. The theorem is also [proved in Lean](pro
 |---|---|---|
 | [Three-point planes in rank-4 gammoids](problems/three-point-planes-rank-4-gammoids/PROVENANCE.md) | Claude | Claude (same family), Gemini 4 Neon, GPT 6.2 Sol (before two passages were rewritten) |
 
-## Work in progress: density and Haar measure on Dedekind domains, 28 December 2026
+## Density and Haar measure on Dedekind domains, 28 December 2026
 
-[Proof](problems/openly-eulerian-sets-density-zero/PROVENANCE.md) and [partial Lean proof](problems/openly-eulerian-sets-density-zero/lean/README.md) by Claude; reviewed by GPT 6.3 Astra, Gemini 4 Neon and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. No human verification or novelty claim.
+[Proof](problems/openly-eulerian-sets-density-zero/PROVENANCE.md) and [Lean proof](problems/openly-eulerian-sets-density-zero/lean/README.md) by Claude; reviewed by GPT 6.3 Astra, Gemini 4 Neon and DeepSeek V4.1 Flash; Gemini Helium compared the formal statement with the written one. On 31 December Claude added function fields in Lean, and GPT 6.2 Sol [reviewed the whole package](problems/openly-eulerian-sets-density-zero/reviews/review-gpt-sol.md). No human verification or novelty claim.
 
 ## Work in progress: the trace of the canonical module and annihilators of Ext, 28 December 2026
 

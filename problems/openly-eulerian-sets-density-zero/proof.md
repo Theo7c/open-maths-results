@@ -1,7 +1,7 @@
 # A closed, openly Eulerian set of density 0 whose closure has measure close to 1
 
 Answers (Q2) of L. Demangos and I. Longhi, *Densities on Dedekind domains, completions and Haar measure*, arXiv:2009.04229v6 (Math. Z.), negatively in both forms.
-Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified for the integers and all number fields ([details](lean/README.md)); the function field case of Theorem 1(b) is not. Not peer reviewed. Novelty and priority are not established.
+Status: AI-written proof, checked by AI reviewers only (see PROVENANCE.md). Lean-verified ([details](lean/README.md)): Theorem 1(a) for the stated Dedekind domains, 1(b) for every global Dedekind domain (bounded shapes), and Theorem 2 for D = Z, n = 1; the remarks are not. Not peer reviewed. Novelty and priority are not established.
 
 ## Setting (definitions from the source)
 D is a Dedekind domain satisfying their Assumption: D is countable and all nonzero ideals have finite index. Assume D has infinitely many nonzero primes. D^ = prod_p D_p is the profinite completion, mu is Haar measure on D^^n with total mass 1, and X^ is the closure of X in D^^n. ||a|| = |D/a|.
@@ -14,9 +14,11 @@ Let n >= 1 and 0 < eps < 1.
 
 (a) Let D be as above, and for each j let E_j be a subset of D^n containing no set c + bD^n (c in D^n, b a nonzero ideal). Then there is a closed, openly Eulerian X in D^n with mu(X^) >= 1 - eps, all of whose points are values k_j with k_j not in E_j (for j in some subset of N).
 
-(b) If D is global, X can be chosen so that also |X ∩ rB| = O(1 + log N(r)) for every bounded B. So X has asymptotic density 0 for every bounded B satisfying (B1), while mu(X^) >= 1 - eps.
+(b) If D is global, there is a closed, openly Eulerian X in D^n with mu(X^) >= 1 - eps and |X ∩ rB| = O(1 + log N(r)) (for N(r) >= 1) for every bounded B. So X has asymptotic density 0 for every bounded B satisfying (B1), while mu(X^) >= 1 - eps.
 
 So for every global Dedekind domain and every n, mu(X^) need not be the upper asymptotic density of X, nor its density.
+
+A bounded shape satisfying both (B1) and (B2) exists in every global field: a product of local norm balls (source, Remark 4.10).
 
 ### Construction
 Enumerate the basic open sets c + aD^^n (c in D^n, a a nonzero ideal; countably many) as B_1, B_2, ..., and enumerate D^n as z_1, z_2, .... Start with K_0 empty and C_0 = D^^n. At stage j >= 1, C_{j-1} = prod_p U_p with all U_p clopen and U_p = D_p^n except at finitely many "used" primes, and K_{j-1} is a finite subset of D^n ∩ C_{j-1}.
@@ -40,13 +42,13 @@ Let C = ∩ C_j = prod_p U_p, where U_p = D_p^n if p is never used. Let X = D^n 
 **Measure.** The prime used at stage j has mu_p(U_p) = 1 - ||p||^{-en} >= 1 - eps 2^{-j}. By the product formula (source, Cor. 4.2), mu(X^) >= prod_j (1 - eps 2^{-j}) >= 1 - eps. ∎(a)
 
 ### Proof of (b)
-For k in F_S^n let H(k) = prod_{v in S} max_i |k_i|_v. Let E_j = {k in D^n : H(k) < 2^j}. We show that E_j contains no c' + bD^n. D is a cocompact lattice in F_S (CITED, standard), so some s in D has |s|_v > 1 for all v in S. Take 0 ≠ a in b and k(m) = c' + a s^m (1,...,1). Every coordinate satisfies |k(m)_i|_v -> infinity for every v in S, so H(k(m)) -> infinity. So we may choose H(k_j) >= 2^j.
+For k in F_S^n let H(k) = prod_{v in S} max_i |k_i|_v. Let E_j = {k in D^n : H(k) < 2^j}. We show that E_j contains no c' + bD^n. D is a cocompact lattice in F_S (CITED, standard), so F_S = D + K with K compact. Take a point of F_S that is large at every v in S and write it as s + k with s in D and k in K; the local coordinates of k are uniformly bounded, so some s in D has |s|_v > 1 for all v in S. The sets E_j are then used in the construction of 1(a). Take 0 ≠ a in b and k(m) = c' + a s^m (1,...,1). Every coordinate satisfies |k(m)_i|_v -> infinity for every v in S, so H(k(m)) -> infinity. So we may choose H(k_j) >= 2^j.
 
 Let B be bounded, |b_i|_v <= R_v for b in B, and R = prod R_v. If k is in rB then max_i |k_i|_v <= |r|_v R_v for each v, so H(k) <= R N(r). Since X = {k_j}, |X ∩ rB| <= #{j : 2^j <= R N(r)} = O(1 + log N(r)). Divide by |D^n ∩ rB| = (c+o(1)) N(r)^n, with N(r) -> infinity. The quotient tends to 0. ∎
 
 **Remarks.**
 - For D = Z, n = 1 the set satisfies |X ∩ [-N,N]| = O(log N). The same holds in N, and sum over nonzero k in X of 1/|k| converges, so logarithmic and analytic densities are 0 too.
-- Consistency with the source: Prop. 6.18 (Poonen-Stoll type) is not contradicted, because the Poonen-Stoll condition (ps) fails for X. If it held, the density would be mu(X^). The source's proposition on sets with d^+(X) = mu(X^) (TeX label p:d>mc; compiled number not checked) has a hypothesis on d^+(X) that fails here. "Openly" is used exactly as defined (each X(p) open).
+- Consistency with the source: Prop. 6.18 (Poonen-Stoll type) is not contradicted, because the Poonen-Stoll condition (ps) fails for X. If it held, the density would be mu(X^). The source's proposition on sets with d^+(X) = mu(X^) (Proposition 6.4 in v6) has a hypothesis on d^+(X) that fails here. "Openly" is used exactly as defined (each X(p) open).
 - Upper Buck density satisfies the source's axioms and always equals mu(X^), so no X can have density 0 for *every* density in their sense. The question is about asymptotic density.
 
 ## Theorem 2 (D = Z, n = 1): the density is almost unconstrained
@@ -59,6 +61,6 @@ most 2T/q_j + 1 <= 4T/q_j of them. The total is at most 4T sum_j eps 2^{-j-1} = 
 So the lower and upper densities of X are within eps of those of A. In particular closed openly Eulerian sets of measure close to 1 may have density near any chosen value, or no density.
 
 ## What was already known or implicit (credit)
-- **A related example by F. Araújo**, *Sarnak's program for Erdos sieves I*, arXiv:2602.24031v1 (27 Feb 2026), Proposition 3.24. Let S be the union of the intervals ]2^{2^{2i}}, 2^{2^{2i+1}}] and remove the classes i*1_S(i) + p_i^4 Z. He shows the remaining set has no logarithmic density; he does not mention Q2 or Eulerian sets. A footnote there credits an independent example to the user "Leeham", found with a language model. Araújo's example may already imply a negative answer to the more optimistic form; we have not established the translation to Q2 or what it says about the upper-density form. Theorem 1 gives a direct counterexample to both.
+- **A related example by F. Araújo**, *Sarnak's program for Erdos sieves I*, arXiv:2602.24031v1 (27 Feb 2026), Proposition 3.24. Let S be the union of the intervals ]2^{2^{2i}}, 2^{2^{2i+1}}] and remove the classes i*1_S(i) + p_i^4 Z. He shows the remaining set has no logarithmic density; he does not mention Q2 or Eulerian sets. A footnote there credits an independent example to the user "Leeham", found with a language model. Araújo's example implicitly answers the density form over the integers: with symmetric intervals (admissible by the source's Remark 4.10), the corresponding sieved set in Z is closed and openly Eulerian with measure prod_i (1 - p_i^-4) > 0 but has no density (checked in the AI review of 31 December 2026). It was not found to answer the upper-density form. Theorem 1 gives a direct counterexample to both.
 - **The source's remark** (find a closed X and a density d with d(X) ≠ mu(X^)) has a very short answer, essentially noted by Araújo (his remark that no Erdős sieve has weak light tails for every Følner sequence). Take the squarefree integers X and intervals I_N of length N with no squarefree number (Chinese remainder theorem). Limsup/liminf of |Y ∩ I_N|/|I_N| satisfies (Dn1)-(Dn7), gives d(X) = 0, and mu(X^) = 6/pi^2. Theorem 1 gives such an example for ordinary asymptotic density.
-- Using primes to remove integers one at a time is classical (Stoll; Gundlach-Klüners arXiv:2407.08438). The source's own counterexample 1 uses powers of one fixed element, not successive distinct primes; credit it for the related small-measure covering idea only. The added step here is protecting a sparse set that is dense in the final product.
+- Using primes to remove integers one at a time is classical (Gundlach-Klüners, arXiv:2407.08438, §3). The source's own counterexample 1 uses powers of one fixed element, not successive distinct primes; credit it for the related small-measure covering idea only. The added step here is protecting a sparse set that is dense in the final product.

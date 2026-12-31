@@ -1,6 +1,6 @@
-# Partial Lean check: closed, openly Eulerian sets of density zero
+# Lean check: closed, openly Eulerian sets of density zero
 
-**Status: partial. The integers and all number fields are checked. Global function fields are not.** The Lean code was written by Claude. The formal statement was compared with the paper by another AI model, and not by a human.
+**Status: Theorems 1 and 2 are checked, over number fields and function fields.** The Lean code was written by Claude. The formal statements were compared with the paper by other AI models (function fields: GPT 6.2 Sol, 31 December 2026, arXiv v6). No human has checked them. Details are in [REPORT.md](REPORT.md).
 
 ## Statements proved
 
@@ -20,27 +20,28 @@ This is in [DENSQ2/Defs.lean](DENSQ2/Defs.lean). The version for the S-integers 
 - `main_Z`: Theorem 1(a) and (b) over the integers in every dimension, and Theorem 2.
 - `main_a`: Theorem 1(a) for every countable Dedekind domain with finite quotients and infinitely many primes.
 - `main_b`: Theorem 1(b) for the S-integers of every number field.
+- `main_b_ff`: Theorem 1(b) for the S-integers of every global function field, S any finite nonempty set of places. The definitions are in [DENSQ2/FDefs.lean](DENSQ2/FDefs.lean).
+- `places_complete`: the places used there are all the valuation rings of the field except the field itself.
+- `answer_line`: an example over k[X] where every hypothesis is met.
 
 ## Not covered by Lean
 
-- **Theorem 1(b) for global function fields.** So "every global Dedekind domain" is checked for number fields only.
 - The remarks and the comparisons with the source and with Araújo's example.
 - That the statements answer (Q2) of the source paper. That is a matter of reading the source.
 - Anything about earlier work.
 
 ## Check it
 
-With elan installed and about 8 GB of disk for Mathlib:
+With Lean 4.34.1 and a built Mathlib at commit `d13f23b723b8a846827a245b89c10fc7d3f11612`:
 
-    lake exe cache get
-    lake build
+    MATHLIB_PACKAGES=<packages folder> RECHECK=1 ./build.sh
 
-**Results, 28 December 2026** (Lean 4.34.1, Mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612`). The log, with the checksum of each file, is [check.log](check.log).
+**Results, 31 December 2026.** The log, with the checksum of each file, is [replay-log.txt](replay-log.txt).
 
 | Check | Result |
 |---|---|
-| `lake build` | passed |
-| Replay of all 13 modules in Lean's kernel | passed |
+| Clean build of all 19 modules | passed |
+| Replay of all 19 modules in Lean's kernel | passed |
 | Axioms used by the main theorems | only `propext`, `Classical.choice` and `Quot.sound` |
 | `sorry`, `native_decide` or added axioms | none |
-| Statement compared with the paper | Gemini Helium (Google): matches, for the parts covered |
+| Statement compared with the paper | integers and number fields: Gemini Helium (Google), matches. Function fields: GPT 6.2 Sol (OpenAI), pass with text fixes |

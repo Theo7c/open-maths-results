@@ -109,3 +109,7 @@ The whole claim in the row is now in Lean: (a) and (b) (`SKETCH.partA`, `SKETCH.
 ## Row 11, 31 December 2026
 
 Lean now proves the disproof for the usual H¹ eigenvalue (`RobinDisc.conjecture_false_H1`, `theorem1_H1`, `theorem2_H1`). GPT 6.2 Sol (medium) compared the statements with both arXiv formulations, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/robin-disc-conjecture/reviews/review-gpt-sol.md)). All 18 modules were rebuilt and replayed again before publication ([record](../problems/robin-disc-conjecture/lean/check.log)). Theorem 3 and Corollary 4 are written proofs and are not part of the row.
+
+## Row 56, 31 December 2026
+
+Lean now covers every global Dedekind domain, including function fields (`DENSQ2.main_b`, `main_b_ff`). GPT 6.2 Sol (medium) compared the statements with arXiv version 6, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/openly-eulerian-sets-density-zero/reviews/review-gpt-sol.md)). All 19 modules were rebuilt and replayed again before publication ([record](../problems/openly-eulerian-sets-density-zero/lean/check.log)).
