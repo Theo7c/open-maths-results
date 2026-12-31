@@ -1,0 +1,122 @@
+== Basic 01:07:59
+== Blocks 01:08:13
+CIS/Blocks.lean:132:17: warning: Variable name `hXS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hXS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CIS/Blocks.lean:418:5: warning: Variable name `sep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _sep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CIS/Blocks.lean:879:5: warning: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Counter 01:08:28
+== Side 01:08:48
+CIS/Side.lean:111:38: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CIS/Side.lean:111:56: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Count 01:09:06
+CIS/Count.lean:311:80: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, va, vB, vU, vW, and_true, and_false, false_and, or_true, true_or,
+    or_false, false_or, not_true, not_false_eq_true] at bw bu uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:312:12: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, va, vB, vU, vW, and_true, true_and, and_false, or_true, true_or,
+    or_false, false_or, not_true, not_false_eq_true] at bw bu uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:312:32: warning: This simp argument is unused:
+  true_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, va, vB, vU, vW, and_true, true_and, and_false, false_and, or_true,
+    or_false, false_or, not_true, not_false_eq_true] at bw bu uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:312:51: warning: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, va, vB, vU, vW, and_true, true_and, and_false, false_and, or_true,
+    true_or, or_false, not_true, not_false_eq_true] at bw bu uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:316:84: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, ab.1, ab.2, vU, vW, and_true, and_false, false_and, or_true,
+    true_or, or_false, false_or, not_true, not_false_eq_true] at uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:317:12: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, ab.1, ab.2, vU, vW, and_true, true_and, and_false, or_true,
+    true_or, or_false, false_or, not_true, not_false_eq_true] at uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:317:32: warning: This simp argument is unused:
+  true_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, ab.1, ab.2, vU, vW, and_true, true_and, and_false, false_and,
+    or_true, or_false, false_or, not_true, not_false_eq_true] at uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:317:51: warning: This simp argument is unused:
+  false_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_union, mem_inter, mem_sdiff, ab.1, ab.2, vU, vW, and_true, true_and, and_false, false_and,
+    or_true, true_or, or_false, not_true, not_false_eq_true] at uw ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CIS/Count.lean:996:17: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+== Main 01:11:40
+CIS/Main.lean:86:0: warning: automatically included section variable(s) unused in theorem `CIS.e2_univ`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CIS.connected_inseparable_of_average_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIS.edge_bound_of_no_connected_inseparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIS.average_degree_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Basic 01:11:49
+== leanchecker Blocks 01:11:55
+== leanchecker Counter 01:12:01
+== leanchecker Side 01:12:08
+== leanchecker Count 01:12:14
+== leanchecker Main 01:12:22
+ALL OK 01:12:28

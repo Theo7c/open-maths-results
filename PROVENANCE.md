@@ -404,7 +404,7 @@ No human verification, Lean proof or novelty claim. Most of the method is J. Dev
 
 | Note | Written by | Reviewed by |
 |---|---|---|
-| [Connected inseparable sets from average degree](problems/connected-inseparable-sets-average-degree/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before two wording changes) |
+| [Connected inseparable sets from average degree](problems/connected-inseparable-sets-average-degree/PROVENANCE.md) | Claude | Claude (same family), GPT 6.2 Sol (before two wording changes); Lean proof of the average-degree half by Claude, reviewed by GPT 6.2 Sol on 31 December |
 
 ## Work in progress: triangles and trapezoids, 29 December 2026
 

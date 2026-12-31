@@ -1,12 +1,12 @@
 # Partial answer (average degree only; the minimum-degree half is open): proof
 
-*Work in progress, 28 December 2026.* AI-written, reviewed by AI only (Claude, then GPT Sol). Not peer reviewed, no Lean, novelty not established. See [provenance](PROVENANCE.md).
+*28 December 2026.* AI-written, reviewed by AI only (Claude, then GPT Sol). The main statements have since been [checked in Lean](lean/REPORT.md). Not peer reviewed, novelty not established. See [provenance](PROVENANCE.md).
 
 **Scope.** This answers the average-degree question only, NOT the minimum-degree half of the 2013 problem (Carmesin-Diestel-Hamann-Hundertmark, arXiv:1305.4557, Problem 1).
 
 **Credit.** Most of sections 2, 4, 6, 7 and 8 is the method of J. Devine, arXiv:2612.22879v1 (an unrefereed preprint). Each borrowed item carries his printed number and TeX label as [Dev 4.2 halfGraph];
 "adapted" means the statement differs from his. All are proved here in full. Exact originals are in his paper.
-blakestone-x/math (Connected-k-Blocks-Minimum-Degree-Neighborhood-Spread-20261224) claimed earlier, and without any preprint, that minimum degree 2k-3 forces a connected k-block; Theorem A gives, under minimum degree 2k-3, a connected inseparable set of at least k vertices. This is weaker than their conclusion, which is about the maximal set. Their claim predates this work and is not implied here (their proof was not checked).
+blakestone-x/math (Connected-k-Blocks-Minimum-Degree-Neighborhood-Spread-20261224) claimed earlier that minimum degree 2k-3 forces a connected k-block; Theorem A gives, under minimum degree 2k-3, a connected inseparable set of at least k vertices. This is weaker than their conclusion, which is about the maximal set. Their claim predates this work and is not implied here (their proof was not checked).
 
 **Outside results used.** Only Konig's theorem: in a bipartite graph the largest matching and the smallest vertex cover have the same size (CITED, classical).
 
@@ -289,4 +289,4 @@ Now e(G[A]) + e(G[B]) = e(G) + e(G[A n B]) and |A|+|B| = n+a, so eps(G[A]) + eps
 - A negative or zero cutoff k-1-|R_A| in 6.7 means that no p_i q_j is added; 7.6 and 8.5 remain valid.
 - The hypotheses "least order" in 2.2 and 6.1 are used only for (A,B), and for (U,W) of order k-1 in section 5, where k-1 is the least order.
 - Suggested order of attack: 5.1 to 5.3; 6.2; 7.2 to 7.8 (that J may be any inseparable set and that maximality is never used); 8.1 (the injection) and 8.3; the charging in 3.3.
-- No computation and no Lean were done in this round.
+- No computation and no Lean were done in the original written review (historical note; see [the later Lean proof](lean/REPORT.md)).

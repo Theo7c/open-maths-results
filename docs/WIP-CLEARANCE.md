@@ -117,3 +117,7 @@ Lean now covers every global Dedekind domain, including function fields (`DENSQ2
 ## Row 27, 31 December 2026
 
 Lean now proves the claim, including both published versions of the conjecture (`WidomTree.shabat`, `widom_segment`, `widom_preim`). GPT 6.2 Sol (medium) compared the statements with both versions of the source, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/widom-factors-shabat-preimages/reviews/review-gpt-sol.md)). All 14 modules were rebuilt and replayed again before publication ([record](../problems/widom-factors-shabat-preimages/lean/check.log)). An unread 2026 chapter concerns priority, not correctness.
+
+## Row 64, 31 December 2026
+
+The row claims only the average-degree half, and all of it is now proved in Lean (`CIS.connected_inseparable_of_average_degree`, with the edge bound and sharpness). GPT 6.2 Sol (medium) compared the statements with the sources, rebuilt and replayed the modules and passed them with wording fixes, since made and not re-read ([review](../problems/connected-inseparable-sets-average-degree/reviews/review-gpt-sol.md)). All six modules were rebuilt and replayed again before publication ([record](../problems/connected-inseparable-sets-average-degree/lean/check.log)). The row stays "Partial claim": the minimum-degree question is open in general.

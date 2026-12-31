@@ -1,0 +1,18 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== Basic 01:19:01
+== Blocks 01:19:14
+== Counter 01:19:29
+== Side 01:19:48
+== Count 01:20:06
+== Main 01:22:42
+'CIS.connected_inseparable_of_average_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIS.edge_bound_of_no_connected_inseparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CIS.average_degree_bound_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Basic 01:23:25
+== leanchecker Blocks 01:23:32
+== leanchecker Counter 01:23:38
+== leanchecker Side 01:23:45
+== leanchecker Count 01:23:52
+== leanchecker Main 01:23:59
+ALL OK 01:24:06
