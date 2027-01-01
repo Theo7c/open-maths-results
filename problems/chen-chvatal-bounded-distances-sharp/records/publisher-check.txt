@@ -1,0 +1,40 @@
+Clean build and kernel replay by the publisher before release, from the same sources (result lines only).
+
+Compiling CCExt.Statement
+Compiling CCExt.NonVacuous
+Compiling CCExt.Relations
+Compiling CCExt.Matching
+Compiling CCExt.Counting
+Compiling Sharp.Basic
+Compiling Sharp.Weight
+Compiling Sharp.Cross
+Compiling Sharp.Short
+Compiling Sharp.Fork
+Compiling Sharp.Aspect
+Compiling Sharp.Local
+Compiling Sharp.Descent
+Compiling Sharp.Main
+Compiling Sharp.Audit
+'Sharp.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.fixed_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.conjecture_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying CCExt.Statement
+Replaying CCExt.NonVacuous
+Replaying CCExt.Relations
+Replaying CCExt.Matching
+Replaying CCExt.Counting
+Replaying Sharp.Basic
+Replaying Sharp.Weight
+Replaying Sharp.Cross
+Replaying Sharp.Short
+Replaying Sharp.Fork
+Replaying Sharp.Aspect
+Replaying Sharp.Local
+Replaying Sharp.Descent
+Replaying Sharp.Main
+Replaying Sharp.Audit
+All requested checks passed.

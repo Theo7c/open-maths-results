@@ -1,0 +1,151 @@
+Clean build and kernel replay of the bounded-distances theorem
+Started 2026-12-31T23:34:13Z
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+The output directory was empty. One CPU, one Lean thread, one named module per checker process.
+RECHECK=1 bash lean/build.sh
+Compiling CCExt.Statement
+Compiling CCExt.NonVacuous
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/NonVacuous.lean:39:30: warning: `if_true` has been deprecated: Use `ite_true` instead
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/NonVacuous.lean:39:49: warning: `if_false` has been deprecated: Use `ite_false` instead
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/NonVacuous.lean:40:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/NonVacuous.lean:44:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/NonVacuous.lean:47:2: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Compiling CCExt.Relations
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Relations.lean:188:21: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Relations.lean:209:63: warning: This simp argument is unused:
+  Bool.not_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_false] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Relations.lean:210:20: warning: This simp argument is unused:
+  Bool.not_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.not_true] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compiling CCExt.Matching
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Matching.lean:159:0: warning: automatically included section variable(s) unused in theorem `CCExt.singP_of`:
+  h
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Matching.lean:226:72: warning: Variable name `hij'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hij'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Matching.lean:227:73: warning: Variable name `r4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Compiling CCExt.Counting
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:59:69: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:100:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_pairsAt`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:115:0: warning: automatically included section variable(s) unused in theorem `CCExt.two_gen`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:115:36: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:203:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_cls`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:211:0: warning: automatically included section variable(s) unused in theorem `CCExt.mem_bad`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:217:19: warning: Variable name `hm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+problems/chen-chvatal-bounded-distances-exponent/lean/CCExt/Counting.lean:321:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Compiling Sharp.Basic
+Compiling Sharp.Weight
+Compiling Sharp.Cross
+Compiling Sharp.Short
+Compiling Sharp.Fork
+Compiling Sharp.Aspect
+Compiling Sharp.Local
+Compiling Sharp.Descent
+Compiling Sharp.Main
+Compiling Sharp.Audit
+'Sharp.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.fixed_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.conjecture_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.Audit.examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying CCExt.Statement
+replaying CCExt.Statement
+Replaying CCExt.NonVacuous
+replaying CCExt.NonVacuous
+Replaying CCExt.Relations
+replaying CCExt.Relations
+Replaying CCExt.Matching
+replaying CCExt.Matching
+Replaying CCExt.Counting
+replaying CCExt.Counting
+Replaying Sharp.Basic
+replaying Sharp.Basic
+Replaying Sharp.Weight
+replaying Sharp.Weight
+Replaying Sharp.Cross
+replaying Sharp.Cross
+Replaying Sharp.Short
+replaying Sharp.Short
+Replaying Sharp.Fork
+replaying Sharp.Fork
+Replaying Sharp.Aspect
+replaying Sharp.Aspect
+Replaying Sharp.Local
+replaying Sharp.Local
+Replaying Sharp.Descent
+replaying Sharp.Descent
+Replaying Sharp.Main
+replaying Sharp.Main
+Replaying Sharp.Audit
+replaying Sharp.Audit
+All requested checks passed.
+Completed 2026-12-31T23:36:48Z

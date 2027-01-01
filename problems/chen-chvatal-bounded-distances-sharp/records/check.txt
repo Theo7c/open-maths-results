@@ -1,0 +1,10 @@
+n=4, distances 1..6 {'up to relabelling': 973, 'labelled': 16266}
+n=5, distances 1..4 {'up to relabelling': 2727, 'labelled': 228502}
+diameter witness implications = 6087
+forks = 6280
+forks against repeated diameter pairs = 27
+metrics checked = 6119
+nonempty witness checks on disjoint generators = 13682
+nonempty witness choices = 1288
+repeated intermediate groups = 472
+All diagnostics passed.

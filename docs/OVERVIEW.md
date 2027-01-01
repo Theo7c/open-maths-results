@@ -67,11 +67,13 @@ These are the five we would most like a mathematician or physicist to check. Fou
 
 ## Further results of substance
 
-### [More lines than points with few distances](../problems/chen-chvatal-bounded-distances-exponent/README.md)
+### [Metric lines with few distances](../problems/chen-chvatal-bounded-distances-sharp/README.md)
 
-[![Lean](../assets/status-lean.svg)](../problems/chen-chvatal-bounded-distances-exponent/lean/REPORT.md) · *partial result*
+[![Lean](../assets/status-lean.svg)](../problems/chen-chvatal-bounded-distances-sharp/lean/REPORT.md)
 
-A conjecture of Chen and Chvátal says that n points in any metric space give at least n different "lines", unless one line contains them all. This note proves that when only a fixed number of different distances occur, the number of lines grows at least like n to the power 12/11, so there are more than n once n is large enough. The general conjecture, and the expected power 4/3 for these spaces, stay open. Checked in Lean; written and reviewed by AI only. It improves our [earlier bound](../problems/chen-chvatal-bounded-distances/README.md). (Aboulker, Chen, Huzhang, Kapadia and Supko, [arXiv:1412.8283](https://arxiv.org/abs/1412.8283).)
+- **The question.** Chen and Chvátal conjectured that n points in any metric space give at least n different "lines", unless one line contains them all. Aboulker and coauthors conjectured that when only a fixed number of distances occur there are at least order n to the power 4/3 lines ([arXiv:1412.8283](https://arxiv.org/abs/1412.8283), Conjecture 1.3).
+- **What is shown.** Yes, for every fixed number of distances, with any real values. It improves our [earlier bound](../problems/chen-chvatal-bounded-distances-exponent/README.md) of order n to the power 12/11.
+- **Limits.** The general Chen–Chvátal conjecture stays open, and the best dependence on the number of distances is not found. Written and reviewed by AI only; no claim of novelty.
 
 ### [Lines when every distance is 1, 2 or 3](../problems/chen-chvatal-distances-one-two-three/README.md)
 
@@ -393,6 +395,7 @@ These are short descriptions. The exact statements, with every assumption and li
 - **30 December 2026.** One more note: a Lean-checked [answer to a conjecture on commutative 2-cocycles](../problems/commutative-2-cocycles-characteristic-three/README.md) in characteristic 3. Found and reviewed by AI only.
 - **30 December 2026.** One more note: Lean-checked answers to [two questions on n-torsion clean rings](../problems/n-torsion-clean-rings-two-questions/README.md). Parts were already known. Found and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [answer to a question of Glivický and Šaroch](../problems/three-stage-euclidean-not-two-stage/README.md) on stages of Euclidean domains. Found and reviewed by AI only.
+- **1 January 2027.** The [order n^(4/3) bound](../problems/chen-chvatal-bounded-distances-sharp/README.md) for metric spaces with few distances (Conjecture 1.3 of arXiv:1412.8283), checked in Lean.
 - **30 December 2026.** A [stronger bound](../problems/chen-chvatal-bounded-distances-exponent/README.md) for metric spaces with few distances: order n^(12/11) lines. Lean-checked; written and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [special case of the Chen–Chvátal conjecture](../problems/chen-chvatal-distances-one-two-three/README.md), for distances 1, 2 and 3. Written and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [disproof of a conjecture of Salce and Zanardo](../problems/salce-zanardo-idempotent-bezout/README.md) on idempotent matrices and Bezout domains. Found and reviewed by AI only.

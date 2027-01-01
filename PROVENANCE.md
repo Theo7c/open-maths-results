@@ -444,6 +444,7 @@ No human verification, Lean proof or novelty claim. The question is due to Błas
 | [Fourier zeros and the second eigenvalue](problems/fourier-zeros-second-eigenvalue-dimension-six/README.md) | Claude | Claude (same family), GPT Sol, then GPT 6.2 Sol on the release text (two wording fixes not re-read) |
 | [More lines than points with few distances](problems/chen-chvatal-bounded-distances/README.md) | Claude | Claude (same family) and GPT Sol on the written proof; GPT 6.2 Sol on the Lean statement and proof (documentation fixes not re-read) |
 | [More lines than points with few distances, exponent 12/11](problems/chen-chvatal-bounded-distances-exponent/README.md) | Claude | Claude (same family) on the written proof; GPT 6.2 Sol release review and recheck |
+| [Metric lines with few distances, order n^(4/3)](problems/chen-chvatal-bounded-distances-sharp/README.md) | OpenAI GPT-6.3 Astra | Claude Opus 5.6 (other family) on the written proof, then on proof and Lean sources: pass. |
 | [Three-stage but not two-stage Euclidean](problems/three-stage-euclidean-not-two-stage/README.md) | Claude | GPT 6.2 Sol on the whole Lean statement and proof (fixes not re-read) |
 | [n-torsion clean rings](problems/n-torsion-clean-rings-two-questions/PROVENANCE.md) | Claude | GPT 6.2 Sol on the Lean statements and proof (fixes not re-read) |
 | [Commutative 2-cocycles in characteristic 3](problems/commutative-2-cocycles-characteristic-three/PROVENANCE.md) | Claude | Gemini and GPT on the written proof; GPT 6.2 Sol on the Lean statements and proof (fixes not re-read) |

@@ -1,5 +1,7 @@
 # At least order n^(12/11) lines when a metric space has boundedly many distances
 
+**Since improved:** a [later note](../chen-chvatal-bounded-distances-sharp/README.md) reaches the order n^(4/3) for every fixed k.
+
 **Theorem.** Let V be a metric space on n >= 2k*3^k points with at most k >= 1 distinct non-zero distances, and mu its number of lines. Then max(mu, k^2) >= n^(12/11) / (67 k^(2/11) 3^(12k/11)). So for fixed k and large n there are at least c_k n^(12/11) lines, and there are more than n lines once n >= 67^11 k^2 3^(12k).
 
 **Not claimed:** novelty; the full Chen-Chvatal conjecture; the order n^(4/3) (Conjecture 1.3 of arXiv:1412.8283). It adds nothing where stronger bounds are already stated (distances {1,2,3}, bounded-diameter graph metrics) or claimed (largest distance at most twice the smallest); see PRIOR-SEARCH.md. With two distinct distances, three points can be on a line only if the larger is twice the smaller, so for any other ratio every pair gives its own line and there are n(n-1)/2 lines. It strengthens the exponent of our [earlier bounded-distance entry](../chen-chvatal-bounded-distances/README.md).
