@@ -5,7 +5,7 @@
   <img src="../assets/banner-light.svg" alt="Open maths results. AI-written proofs, checked where we can. The drawing shows an ellipse with chords that each cut off the same area, wrapping around a smaller copy of the ellipse." width="100%">
 </picture>
 
-Proofs and partial results on seventy-six open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
+Proofs and partial results on seventy-seven open problems, written by AI and coordinated by [Theo Coates](https://github.com/Theo7c). Many are checked by the proof assistant [Lean](https://lean-lang.org).
 
 [**Results in detail**](RESULTS.md) · [Who checked what](../PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-maths-results/issues/new) · [Cite](../CITATION.cff)
 
@@ -74,6 +74,14 @@ These are the five we would most like a mathematician or physicist to check. Fou
 - **The question.** Chen and Chvátal conjectured that n points in any metric space give at least n different "lines", unless one line contains them all. Aboulker and coauthors conjectured that when only a fixed number of distances occur there are at least order n to the power 4/3 lines ([arXiv:1412.8283](https://arxiv.org/abs/1412.8283), Conjecture 1.3).
 - **What is shown.** Yes, for every fixed number of distances, with any real values. It improves our [earlier bound](../problems/chen-chvatal-bounded-distances-exponent/README.md) of order n to the power 12/11.
 - **Limits.** The general Chen–Chvátal conjecture stays open, and the best dependence on the number of distances is not found. Written and reviewed by AI only; no claim of novelty.
+
+### [Touching balls just above twice the dimension](../problems/erdos-1084-contacts-just-above-2d/README.md)
+
+[![Lean](../assets/status-lean.svg)](../problems/erdos-1084-contacts-just-above-2d/lean/REPORT.md)
+
+- **The question.** Pack equal balls in many dimensions without overlap. How many pairs can touch? Erdős asked this in general ([problem #1084](https://www.erdosproblems.com/1084)); here there are just over twice as many balls as dimensions.
+- **What is shown.** The exact maximum for 2d+j balls when j is at least 4 and small compared with the square root of the dimension d, and examples showing the same formula fails when j is about √(2d).
+- **Limits.** A partial result, not a solution of the problem. The values for each fixed j and large d were claimed earlier by others; what is added is an explicit growing range, the examples and the Lean check. Written and reviewed by AI only.
 
 ### [Lines when every distance is 1, 2 or 3](../problems/chen-chvatal-distances-one-two-three/README.md)
 
@@ -392,6 +400,7 @@ These are short descriptions. The exact statements, with every assumption and li
 
 ## Latest
 
+- **1 January 2027.** A partial result on [touching balls just above twice the dimension](../problems/erdos-1084-contacts-just-above-2d/README.md) (Erdős #1084), checked in Lean. Found and reviewed by AI only.
 - **30 December 2026.** One more note: a Lean-checked [answer to a conjecture on commutative 2-cocycles](../problems/commutative-2-cocycles-characteristic-three/README.md) in characteristic 3. Found and reviewed by AI only.
 - **30 December 2026.** One more note: Lean-checked answers to [two questions on n-torsion clean rings](../problems/n-torsion-clean-rings-two-questions/README.md). Parts were already known. Found and reviewed by AI only.
 - **30 December 2026.** One more note posted as **work in progress**: a Lean-checked [answer to a question of Glivický and Šaroch](../problems/three-stage-euclidean-not-two-stage/README.md) on stages of Euclidean domains. Found and reviewed by AI only.

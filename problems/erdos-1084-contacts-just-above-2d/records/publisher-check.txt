@@ -1,0 +1,80 @@
+Clean build and kernel replay by the publisher before release (1 January 2027), result lines only.
+
+== CONTACT.Section4 09:18:47
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+'ContactSection4.trace_sq_le_rank_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection4.section4_exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection4.rank_one_sub_noncontact_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection4.section4_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CONTACT.LocalTest 09:19:07
+'ContactSection1.card_le_of_pairwise_inner_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection1.weighted_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection1.posSemidef_of_common_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection1.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection1.section4_points_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CONTACT.Section3 09:19:10
+'ContactSection3.sum_bb_le_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.bb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.bb_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.bb_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.split_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.exists_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection3.exact_pair_of_section2' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CONTACT.Section2 09:19:15
+'ContactSection2.claim1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection2.claim2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection2.section2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection2.exists_exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CONTACT.Section5 09:19:26
+'ContactSection5.sphere_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection5.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContactSection5.theoremB_cross_polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+== CONTACT.AuditB 09:19:46
+'auditB' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Sign 09:19:48
+'TA.sign_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Arith 09:19:52
+'TA.full_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.three_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Upper 09:20:15
+'TA.Coord.lower_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.Coord.lower_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.exists_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Construct 09:20:23
+'TA.construct_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.construct_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.TheoremA 09:20:39
+'TA.unique_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.AuditA 09:20:45
+'auditA' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Geo 09:20:48
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+'TA.exists_geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.Embed 09:20:53
+'TA.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.finrank_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.TheoremC 09:20:58
+'TA.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TA.theoremC_infinitely_often' depends on axioms: [propext, Classical.choice, Quot.sound]
+== TA.AuditC 09:21:21
+'auditC' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker 09:21:23
+leanchecker CONTACT.Section4: ok
+leanchecker CONTACT.LocalTest: ok
+leanchecker CONTACT.Section3: ok
+leanchecker CONTACT.Section2: ok
+leanchecker CONTACT.Section5: ok
+leanchecker CONTACT.AuditB: ok
+leanchecker TA.Sign: ok
+leanchecker TA.Arith: ok
+leanchecker TA.Upper: ok
+leanchecker TA.Construct: ok
+leanchecker TA.TheoremA: ok
+leanchecker TA.AuditA: ok
+leanchecker TA.Geo: ok
+leanchecker TA.Embed: ok
+leanchecker TA.TheoremC: ok
+leanchecker TA.AuditC: ok
+ALL OK 09:22:30
